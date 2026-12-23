@@ -325,7 +325,7 @@
   }
  ],
  "nextGame": {
-  "brief": "Both teams are short-handed. Atlanta is without Jalen Johnson and CJ McCollum, while Detroit lists Cade Cunningham, Jalen Duren and Taurean Prince as out. The Hawks won the Nov 22 meeting 107-97 with an 18-0 run to open the fourth quarter. Atlanta is a slim 1.5-point favorite, with Detroit on the second night of a back-to-back.",
+  "brief": "Both teams are short-handed. Atlanta is without Jalen Johnson and CJ McCollum, while Detroit lists Cade Cunningham, Jalen Duren and Taurean Prince as out. The Hawks won the Nov 22 meeting 107-97 with an 18-0 run to open the fourth quarter. Atlanta is a slim favorite, by 1.5 to 2.5 points depending on the sportsbook, with Detroit on the second night of a back-to-back.",
   "date": "2026-12-23",
   "homeAway": "home",
   "keysThem": [
@@ -358,6 +358,15 @@
      "total": "218.5",
      "url": "https://sports.betmgm.com/en/blog/nba/pistons-hawks-player-prop-bets-picks-nba-dec-23-jaa",
      "via": "BetMGM"
+    },
+    {
+     "asOf": "2026-12-23",
+     "book": "DraftKings",
+     "moneyline": "-133",
+     "spread": "ATL -2.5",
+     "total": "219.5",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910172",
+     "via": "ESPN"
     }
    ],
    "consensus": {
@@ -664,7 +673,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Aaron Wiggins, acquired from the Thunder last summer, is out with left Achilles tendinitis, and second-year forward Asa Newell is out with a toe injury."
+   "text": "Aaron Wiggins, acquired from the Thunder last summer, is out with left Achilles tendinitis. Forwards Asa Newell (toe) and Mouhamed Gueye (foot) are out too."
   },
   {
    "tag": "CUP",
@@ -960,7 +969,7 @@
     {
      "name": "NBA TV",
      "kind": "TV",
-     "note": "Listed by one guide, not confirmed"
+     "note": "National broadcast"
     },
     {
      "name": "NBA League Pass",
