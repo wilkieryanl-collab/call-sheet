@@ -1,0 +1,1641 @@
+{
+ "coach": {
+  "buyout": null,
+  "contractThrough": "2030",
+  "hotSeat": "Warm, 4-10 in his first year",
+  "name": "Kevin Stefanski",
+  "note": "Hired January 2026 on a five-year deal after six seasons with Cleveland. Ryan, Cunningham and Stefanski are all in year one together.",
+  "recordHere": "4-10",
+  "salary": "About $15M per year (estimate)",
+  "salaryRank": null,
+  "since": "2026",
+  "staff": [
+   {
+    "name": "Matt Ryan",
+    "role": "President of football",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Former Falcons quarterback, first year in the job"
+   },
+   {
+    "name": "Ian Cunningham",
+    "role": "General manager",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Hired January 2026 from the Bears front office"
+   },
+   {
+    "name": "Tommy Rees",
+    "role": "Offensive coordinator",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Came with Stefanski from Cleveland"
+   },
+   {
+    "name": "Jeff Ulbrich",
+    "role": "Defensive coordinator",
+    "salary": null,
+    "contract": "3 years, signed January 2026",
+    "source": "NBC Sports",
+    "note": "Front Office Sports reported $1.6M a year in 2025"
+   },
+   {
+    "name": "Craig Aukerman",
+    "role": "Special teams coordinator",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Hired January 2026, formerly with Miami"
+   },
+   {
+    "name": "Tanner Engstrand",
+    "role": "Passing game coordinator",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "New in 2026"
+   },
+   {
+    "name": "Patrick Toney",
+    "role": "Defensive passing game coordinator",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "New in 2026"
+   },
+   {
+    "name": "Bill Callahan",
+    "role": "Offensive line coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Worked with Stefanski in Cleveland"
+   },
+   {
+    "name": "Alex Van Pelt",
+    "role": "Quarterbacks coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "New in 2026"
+   },
+   {
+    "name": "Robert Prince",
+    "role": "Wide receivers coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Two decades of NFL coaching experience"
+   },
+   {
+    "name": "Michael Pitre",
+    "role": "Running backs coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept from the previous staff, third season in Atlanta"
+   },
+   {
+    "name": "Kevin Koger",
+    "role": "Tight ends coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept from the previous staff"
+   },
+   {
+    "name": "Nate Ollie",
+    "role": "Defensive line coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept from the previous staff"
+   },
+   {
+    "name": "Barrett Ruud",
+    "role": "Inside linebackers coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept from the previous staff"
+   },
+   {
+    "name": "John Timu",
+    "role": "Outside linebackers coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept and promoted in 2026"
+   },
+   {
+    "name": "Justin Hood",
+    "role": "Secondary coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept from the previous staff"
+   },
+   {
+    "name": "Dave Huxtable",
+    "role": "Senior defensive assistant",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept from the previous staff"
+   },
+   {
+    "name": "Bob Quinn",
+    "role": "Senior adviser to the head coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "New in 2026"
+   },
+   {
+    "name": "Nick Jones",
+    "role": "Assistant offensive line coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Kept from the previous staff, third season in Atlanta"
+   },
+   {
+    "name": "Jordan Reid",
+    "role": "Assistant quarterbacks coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "LaTroy Lewis",
+    "role": "Assistant defensive line coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Ricky Manning",
+    "role": "Assistant defensive backs and nickels coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "New in 2026"
+   },
+   {
+    "name": "Chase Blackburn",
+    "role": "Assistant special teams coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Michael Bearden",
+    "role": "Offensive assistant",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Followed Stefanski to Atlanta"
+   },
+   {
+    "name": "Troy Kruchten",
+    "role": "Defensive quality control coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "The last hire of the 2026 staff"
+   },
+   {
+    "name": "Frank Wintrich",
+    "role": "Assistant director of strength and conditioning",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   }
+  ],
+  "title": "Head coach",
+  "contract": "5 years, signed January 2026",
+  "salarySource": "Sports Illustrated"
+ },
+ "dates": [
+  {
+   "date": "2027-01-16",
+   "label": "NFL playoffs: Wild Card weekend begins"
+  },
+  {
+   "date": "2027-02-14",
+   "label": "NFL: Super Bowl LXI at SoFi Stadium"
+  },
+  {
+   "date": "2027-03-03",
+   "label": "NFL: franchise tag deadline"
+  },
+  {
+   "date": "2027-03-11",
+   "label": "NFL: free agency and trading open"
+  },
+  {
+   "date": "2027-04-29",
+   "label": "NFL Draft begins in Washington, D.C."
+  }
+ ],
+ "dontSay": "Do not say Penix is the locked-in franchise quarterback. He has 10 touchdowns and 10 interceptions, is on injured reserve, and national outlets expect Atlanta to look at a new starter for 2027.",
+ "fit": {
+  "playoffOdds": "0%, eliminated in Week 14",
+  "powerRank": "25th of 32 (Pro Football Talk), 28th (Sharp Football)",
+  "strengths": [
+   "Bijan Robinson and the run game",
+   "Drake London as a No. 1 receiver",
+   "Lots of 2027 cap space and picks"
+  ],
+  "summary": "Atlanta is third in a weak NFC South that Carolina clinched at 8-6, level with New Orleans at 4-10. The Falcons are winless in five games against the AFC and lost six straight before Sunday. They are now playing for pride and draft position.",
+  "titleOdds": "Eliminated",
+  "weaknesses": [
+   "Quarterback chaos, six used",
+   "Turnovers and third downs, last in NFL",
+   "Pass rush fell off without Walker and Pearce"
+  ]
+ },
+ "history": [
+  {
+   "label": "Super Bowl titles",
+   "value": "0 (appearances after 1998 and 2016 seasons)"
+  },
+  {
+   "label": "Losing seasons in a row",
+   "value": "9 (2018 through 2026)"
+  },
+  {
+   "label": "Last playoff trip",
+   "value": "2017 season"
+  },
+  {
+   "label": "Division titles",
+   "value": "6 (last: 2016)"
+  },
+  {
+   "label": "Team sack record",
+   "value": "Set in 2025"
+  },
+  {
+   "label": "First season",
+   "value": "1966"
+  }
+ ],
+ "id": "falcons",
+ "lastGame": {
+  "date": "2026-12-20",
+  "homeAway": "away",
+  "opponent": "Washington Commanders",
+  "performers": [
+   {
+    "line": "24-37, 309 yds, 3 TD, 1 INT",
+    "name": "Andy Dalton"
+   },
+   {
+    "line": "29-yd go-ahead TD catch on 4th down",
+    "name": "Zachariah Branch"
+   },
+   {
+    "line": "23 car, 68 yds, left with knee injury",
+    "name": "Bijan Robinson"
+   }
+  ],
+  "result": "W",
+  "score": "22-21",
+  "summary": "Down 21-14 late, Dalton threw a 29-yard fourth-down touchdown to Zachariah Branch with 25 seconds left and Atlanta went for two and got it. First win since Oct. 25."
+ },
+ "leagueTalk": [
+  "San Francisco is 13-1 on a seven-game winning streak and sits No. 1 in the power rankings.",
+  "49ers quarterback Brock Purdy is the runaway MVP favorite at -1250 on FanDuel. Josh Allen is next at +900 with Buffalo on top of the AFC.",
+  "Carolina was 3-5, then won five of six to take the NFC South again. Bryce Young has thrown four touchdowns in back-to-back games.",
+  "Detroit's Jahmyr Gibbs leads the NFL with 1,470 rushing yards and 19 rushing touchdowns, just ahead of Buffalo's James Cook at 1,441 yards."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 24,
+   "r": "4-10"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 24,
+   "r": "4-10"
+  }
+ ],
+ "money": {
+  "headline": "2026 is a reset year with about $76.6 million in dead money; 2027 cap space is among the most in the NFL.",
+  "items": [
+   {
+    "label": "2026 NFL salary cap",
+    "value": "$301.2M (Spotrac)"
+   },
+   {
+    "label": "2026 dead money",
+    "value": "About $76.6M (Over The Cap)"
+   },
+   {
+    "label": "2027 cap space",
+    "value": "About $107M (Over The Cap)"
+   },
+   {
+    "label": "Kirk Cousins dead cap",
+    "value": "$22.5M in 2026, $12.5M in 2027"
+   },
+   {
+    "label": "Jessie Bates III dead cap",
+    "value": "$19.4M in 2026 after trade to Jacksonville"
+   },
+   {
+    "label": "Drake London extension",
+    "value": "4 years, $141M, $100M guaranteed"
+   }
+  ],
+  "topEarners": [
+   {
+    "name": "Drake London",
+    "note": "3rd-highest-paid receiver when he signed in June",
+    "pos": "WR",
+    "value": "$35.25M per year on extension"
+   },
+   {
+    "name": "Chris Lindstrom",
+    "note": "Spotrac pages disagree on whether his deal was restructured",
+    "pos": "G",
+    "value": "$14.5M to $26.25M 2026 cap hit"
+   },
+   {
+    "name": "Bijan Robinson",
+    "note": "Top-paid running back in the NFL",
+    "pos": "RB",
+    "value": "$22.25M per year on extension"
+   },
+   {
+    "name": "Kyle Pitts Sr.",
+    "note": "3 years, $54M, signed in June",
+    "pos": "TE",
+    "value": "$18M per year on extension"
+   },
+   {
+    "name": "Jake Matthews",
+    "note": null,
+    "pos": "OT",
+    "value": "$16.77M 2026 cap hit"
+   }
+  ]
+ },
+ "news": [
+  {
+   "date": "2026-12-22",
+   "headline": "Falcons Announce Jones Will Make 1st Start at Quarterback After Dalton's 3-Touchdown Game in Win",
+   "source": "U.S. News & World Report",
+   "summary": "Daniel Jones will start at quarterback Sunday against Tampa Bay, even though Andy Dalton just led a comeback win. Coach Kevin Stefanski said Jones has been in Atlanta long enough to be \"comfortable in what we're doing.\" Jones signed three weeks ago after the Colts waived him. He went 3-8 there with seven touchdowns and 13 interceptions. Stefanski did not commit to him beyond this week.",
+   "url": "https://www.usnews.com/news/sports/articles/2026-12-22/falcons-announce-jones-will-make-1st-start-at-quarterback-after-daltons-3-touchdown-game-in-win",
+   "why": "It is a late-season audition for the 2027 quarterback job."
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Falcons RB Bijan Robinson has no structural damage in knee",
+   "source": "ESPN",
+   "summary": "Scans on Bijan Robinson's knee showed no structural damage, coach Kevin Stefanski said Monday. The star running back still has swelling and stiffness, so he is day to day and no decision has been made about Sunday's game against Tampa Bay. Top receiver Drake London is also in doubt because he is in the concussion protocol. If Robinson sits, Brian Robinson Jr. is the likely lead back.",
+   "url": "https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee",
+   "why": "Atlanta is eliminated, so there is little reason to rush either star back."
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "2027 NFL Draft order after Week 15",
+   "source": "CBS Sports",
+   "summary": "Beating Washington cost the Falcons draft position. They slid from No. 5 to No. 8 in the projected 2027 first round, behind several other 4-10 teams. Miami, at 1-13, currently holds the top pick, with the 2-12 Chargers next, and those two play each other Sunday. The order is not final until the season ends. The draft runs April 29 to May 1 in Washington, D.C.",
+   "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+   "why": "A few spots could decide whether Atlanta can draft a top quarterback."
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Falcons 22-21 Commanders: game recap",
+   "source": "ESPN",
+   "summary": "Atlanta trailed Washington by seven until Andy Dalton found rookie Zachariah Branch for a 29-yard touchdown on fourth down with 25 seconds left. Instead of kicking to tie, the Falcons went for two points, and Dalton hit Chris Blair to win 22-21. Dalton threw for 309 yards and three touchdowns. DeMarco Hellams sealed it with his second interception. The win ended a six-game losing streak.",
+   "url": "https://www.espn.com/nfl/recap/_/gameId/401873127",
+   "why": "The most exciting finish of a rough year, with a rookie as the hero."
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Michael Penix Jr. placed on injured reserve as Falcons face more questions at quarterback",
+   "source": "Atlanta News First",
+   "summary": "Michael Penix Jr. sprained his left shoulder on Atlanta's first offensive play against Detroit on December 6 and went on injured reserve, which means missing at least four games. He does not need surgery for now. Stefanski expects him to be ready for the season finale at Carolina. This offseason the team must also decide on his fifth-year option, which would add another season to his rookie contract.",
+   "url": "https://www.atlantanewsfirst.com/2026/12/09/michael-penix-jr-placed-injured-reserve-falcons-face-more-questions-quarterback/",
+   "why": "Penix might get one more game to argue for keeping his job."
+  }
+ ],
+ "nextGame": {
+  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. The big question is whether Bijan Robinson (knee) and Drake London (concussion) can play. Tampa Bay is unsure about running back Bucky Irving, safety Antoine Winfield Jr. and left tackle Tristan Wirfs.",
+  "date": "2026-12-27",
+  "homeAway": "home",
+  "keysThem": [
+   "Baker Mayfield must clean it up after two interceptions in the loss to New Orleans.",
+   "Cover for injuries. Bucky Irving, Antoine Winfield Jr. and Tristan Wirfs are all uncertain for Sunday.",
+   "Pressure Daniel Jones, who threw 13 interceptions in 11 starts for the Colts this season."
+  ],
+  "keysUs": [
+   "Protect the ball. Atlanta had four turnovers in the first meeting, and Daniel Jones has been prone to interceptions this year.",
+   "Convert on third down. Atlanta went 0 for 12 in the first meeting.",
+   "Find receivers. If Drake London sits, rookie Zachariah Branch and Kyle Pitts must carry the passing game."
+  ],
+  "odds": {
+   "asOf": "2026-12-22",
+   "books": [
+    {
+     "asOf": "2026-12-22",
+     "book": "DraftKings",
+     "moneyline": "+135",
+     "spread": "ATL +3",
+     "total": "42.5",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+     "via": "ESPN"
+    },
+    {
+     "asOf": "2026-12-22",
+     "book": "bet365",
+     "moneyline": "+132",
+     "spread": "ATL +2.5",
+     "total": "42.5",
+     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+     "via": "Fox Sports"
+    }
+   ],
+   "consensus": {
+    "moneyline": "ATL +135",
+    "spread": "ATL +3",
+    "total": "42.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
+  },
+  "opponent": "Tampa Bay Buccaneers",
+  "opponentRecord": "5-9",
+  "stakes": "Both teams are eliminated. Atlanta wants payback for a 16-0 loss in Tampa, and draft position is in play.",
+  "time": "1:00 PM ET",
+  "tv": "CBS",
+  "venue": "Mercedes-Benz Stadium",
+  "city": "Atlanta, GA",
+  "watch": [
+   {
+    "name": "CBS",
+    "kind": "TV",
+    "note": null
+   },
+   {
+    "name": "Paramount+",
+    "kind": "Streaming",
+    "note": "Subscription needed; shows your local CBS game"
+   },
+   {
+    "name": "Fubo",
+    "kind": "Streaming",
+    "note": "Live TV subscription; carries CBS"
+   },
+   {
+    "name": "NFL Sunday Ticket",
+    "kind": "Streaming",
+    "note": "Only for viewers outside the local TV area"
+   },
+   {
+    "name": "NFL+",
+    "kind": "Streaming",
+    "note": "Live audio of every game; subscription needed"
+   },
+   {
+    "name": "92.9 The Game",
+    "kind": "Radio",
+    "note": "Falcons flagship in Atlanta, with Wes Durham and Dave Archer"
+   },
+   {
+    "name": "La Mejor",
+    "kind": "Radio",
+    "note": "Falcons broadcast in Spanish"
+   },
+   {
+    "name": "SiriusXM",
+    "kind": "Radio",
+    "note": "Subscription needed"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "in-season",
+ "pipeline": {
+  "classRank": {
+   "label": "2026 draft class grade",
+   "names": [
+    {
+     "detail": "Round 2, No. 48, Clemson",
+     "name": "Avieon Terrell",
+     "pos": "CB"
+    },
+    {
+     "detail": "Round 3, No. 79, Georgia",
+     "name": "Zachariah Branch",
+     "pos": "WR"
+    },
+    {
+     "detail": "Round 4, No. 134",
+     "name": "Kendal Daniels",
+     "pos": "LB"
+    },
+    {
+     "detail": "A- pick grade from CBS",
+     "name": "Harold Perkins Jr.",
+     "pos": "LB"
+    }
+   ],
+   "rank": "B+ (CBS Sports), B (ClutchPoints), B- (Lineups)"
+  },
+  "draftCapital": "Eight 2027 picks: own first (currently about No. 8), two seconds (own and Jacksonville's), a third, a fourth, two sixths and a seventh; fifth was traded to Chicago.",
+  "draftProspects": [
+   {
+    "name": "Avieon Terrell",
+    "note": "A.J. Terrell's brother; A+ pick grade from CBS",
+    "pos": "CB",
+    "projection": "2026 Round 2, No. 48 (Clemson)"
+   },
+   {
+    "name": "Zachariah Branch",
+    "note": "Caught the game-winner in Washington",
+    "pos": "WR",
+    "projection": "2026 Round 3, No. 79 (Georgia)"
+   },
+   {
+    "name": "James Pearce Jr.",
+    "note": "Suspended first eight games of 2026",
+    "pos": "EDGE",
+    "projection": "2025 Round 1"
+   },
+   {
+    "name": "Jalon Walker",
+    "note": "Tore ACL in training camp, out for 2026",
+    "pos": "EDGE",
+    "projection": "2025 Round 1 (Georgia)"
+   },
+   {
+    "name": "Kendal Daniels",
+    "note": "Most criticized pick of the class",
+    "pos": "LB",
+    "projection": "2026 Round 4, No. 134"
+   }
+  ],
+  "headline": "A top-10 pick, an extra second-rounder and huge cap room give the new front office a real rebuild kit.",
+  "portal": null
+ },
+ "players": [
+  {
+   "money": "3 years, $66.75M extension, $22.25M per year",
+   "name": "Bijan Robinson",
+   "pos": "RB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Falcons in rushing by a wide margin"
+    },
+    {
+     "scope": "league",
+     "text": "5th in the NFL in rushing yards"
+    },
+    {
+     "scope": "all-time",
+     "text": "6th on Falcons career rushing list, about 5,129 yards"
+    },
+    {
+     "scope": "all-time",
+     "text": "Holds Falcons single-season scrimmage record, 2,255 yards in 2025"
+    }
+   ],
+   "role": "The offense's engine and the NFL's highest-paid running back.",
+   "statline": "258 car, 1,219 rush yds, 7 TD, 4.7 YPC",
+   "stats": [
+    {
+     "label": "Rush yards",
+     "rank": "5th in NFL",
+     "value": "1,219"
+    },
+    {
+     "label": "Rush TD",
+     "rank": null,
+     "value": "7"
+    },
+    {
+     "label": "Yards per carry",
+     "rank": null,
+     "value": "4.7"
+    },
+    {
+     "label": "Carries",
+     "rank": null,
+     "value": "258"
+    }
+   ]
+  },
+  {
+   "money": "4 years, $141M extension, $100M guaranteed (ESPN)",
+   "name": "Drake London",
+   "pos": "WR",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Falcons in catches and receiving yards"
+    },
+    {
+     "scope": "league",
+     "text": "9th in the NFL in receiving yards (Fox Sports)"
+    }
+   ],
+   "role": "True No. 1 receiver; in concussion protocol this week.",
+   "statline": "72 rec, 1,123 yds, 3 TD",
+   "stats": [
+    {
+     "label": "Receiving yards",
+     "rank": "9th in NFL",
+     "value": "1,123"
+    },
+    {
+     "label": "Catches",
+     "rank": "1st on team",
+     "value": "72"
+    },
+    {
+     "label": "Receiving TD",
+     "rank": null,
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Daniel Jones",
+   "pos": "QB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Atlanta's fourth starting quarterback of 2026"
+    }
+   ],
+   "role": "Starts Sunday in place of Andy Dalton after signing three weeks ago.",
+   "statline": "With the Colts in 2026: 3-8 as starter, 1,974 yds, 7 TD, 13 INT",
+   "stats": [
+    {
+     "label": "Yards with Colts",
+     "rank": null,
+     "value": "1,974"
+    },
+    {
+     "label": "TD with Colts",
+     "rank": null,
+     "value": "7"
+    },
+    {
+     "label": "INT with Colts",
+     "rank": null,
+     "value": "13"
+    },
+    {
+     "label": "Record as Colts starter",
+     "rank": null,
+     "value": "3-8"
+    }
+   ]
+  },
+  {
+   "money": "Rookie deal, entering its fourth year in 2027",
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Falcons in passing yards despite missing time"
+    }
+   ],
+   "role": "Former top-10 pick on injured reserve. His 2027 status is the big question.",
+   "statline": "161-264, 1,905 yds, 10 TD, 10 INT",
+   "stats": [
+    {
+     "label": "Pass yards",
+     "rank": "1st on team",
+     "value": "1,905"
+    },
+    {
+     "label": "Pass TD",
+     "rank": null,
+     "value": "10"
+    },
+    {
+     "label": "INT",
+     "rank": null,
+     "value": "10"
+    },
+    {
+     "label": "Completions",
+     "rank": null,
+     "value": "161 of 264"
+    }
+   ]
+  },
+  {
+   "money": "3 years, $54M extension, $36M guaranteed (Yahoo)",
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Falcons in receiving touchdowns"
+    }
+   ],
+   "role": "Red-zone target and second option in the passing game.",
+   "statline": "45 rec, 418 yds, 5 TD",
+   "stats": [
+    {
+     "label": "Receiving TD",
+     "rank": "1st on team",
+     "value": "5"
+    },
+    {
+     "label": "Catches",
+     "rank": null,
+     "value": "45"
+    },
+    {
+     "label": "Receiving yards",
+     "rank": null,
+     "value": "418"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "James Pearce Jr.",
+   "pos": "EDGE",
+   "ranks": [
+    {
+     "scope": "all-time",
+     "text": "In 2025, first Falcon with double-digit sacks since Dante Fowler Jr. in 2020"
+    }
+   ],
+   "role": "2025 double-digit sack rusher who was suspended for the first eight games.",
+   "statline": "First sack of 2026 came in December",
+   "stats": []
+  }
+ ],
+ "pulse": 24,
+ "pulseWord": "Sliding",
+ "quickHits": [
+  {
+   "tag": "RESULT",
+   "text": "Beat Washington 22-21 on Sunday. Andy Dalton hit rookie Zachariah Branch for 29 yards on fourth down with 25 seconds left, then Chris Blair caught the two-point winner."
+  },
+  {
+   "tag": "INJURY",
+   "text": "Bijan Robinson's knee scans showed no structural damage and he is day to day. Drake London is in concussion protocol. Neither has been cleared for Sunday against Tampa Bay."
+  },
+  {
+   "tag": "PLAYOFFS",
+   "text": "Atlanta is eliminated and headed for a ninth straight losing season. Carolina clinched the NFC South at 8-6, its second division title in a row."
+  },
+  {
+   "tag": "ROSTER",
+   "text": "Daniel Jones replaces Andy Dalton on Sunday and becomes Atlanta's fourth starting quarterback this year. Michael Penix Jr. is on injured reserve with a left shoulder sprain and could return for the finale."
+  },
+  {
+   "tag": "DRAFT",
+   "text": "The Falcons are around No. 8 in the 2027 draft order after the win, down from No. 5. They also hold Jacksonville's second-round pick."
+  },
+  {
+   "tag": "TRADE",
+   "text": "The front office sold at the deadline: All-Pro safety Jessie Bates III went to Jacksonville for a 2027 second and 2028 fifth."
+  }
+ ],
+ "ranking": "28th of 32 (Sharp Football)",
+ "record": "4-10",
+ "recordDetail": "1-2 division, 4-5 conference, 0-5 vs AFC",
+ "rivals": [
+  {
+   "line": "Two straight division titles and a 45-20 rout of the Bengals. Bryce Young looks real. See you in Charlotte on Jan. 10.",
+   "name": "Carolina Panthers",
+   "record": "8-6"
+  },
+  {
+   "line": "You shut us out 16-0 in November, but you just lost to the Saints and you are home for the playoffs too.",
+   "name": "Tampa Bay Buccaneers",
+   "record": "5-9"
+  },
+  {
+   "line": "Nice 32-20 win over Tampa Bay to end a four-game skid. It also handed Carolina the division, and we are still tied at 4-10.",
+   "name": "New Orleans Saints",
+   "record": "4-10"
+  }
+ ],
+ "sayThis": [
+  "The offense is the problem: under 19 points a game, near the bottom of the NFL, and among the league's worst on third down and in turnovers.",
+  "Bijan Robinson is still a star. He is fifth in the NFL with 1,219 rushing yards, and his August extension pays him $22.25 million a year.",
+  "The pass rush that set a franchise sack record in 2025 vanished: Jalon Walker tore his ACL in camp and James Pearce Jr. was suspended eight games.",
+  "The real story is the offseason: a top-10 pick, two second-rounders, around $107 million or more in cap space, and a decision to make on Penix."
+ ],
+ "schedule": [
+  {
+   "date": "2026-11-15",
+   "homeAway": "home",
+   "opponent": "Kansas City Chiefs",
+   "result": "L",
+   "score": "13-35",
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2026-11-29",
+   "homeAway": "away",
+   "opponent": "Minnesota Vikings",
+   "result": "L",
+   "score": "14-28",
+   "venue": "U.S. Bank Stadium",
+   "city": "Minneapolis, MN"
+  },
+  {
+   "date": "2026-12-06",
+   "homeAway": "home",
+   "opponent": "Detroit Lions",
+   "result": "L",
+   "score": "12-20",
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2026-12-13",
+   "homeAway": "away",
+   "opponent": "Cleveland Browns",
+   "result": "L",
+   "score": "13-27",
+   "venue": "Huntington Bank Field",
+   "city": "Cleveland, OH"
+  },
+  {
+   "date": "2026-12-20",
+   "homeAway": "away",
+   "opponent": "Washington Commanders",
+   "result": "W",
+   "score": "22-21",
+   "venue": "Northwest Stadium",
+   "city": "Landover, MD"
+  },
+  {
+   "date": "2026-12-27",
+   "homeAway": "home",
+   "opponent": "Tampa Bay Buccaneers",
+   "result": null,
+   "score": null,
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA",
+   "time": "1:00 PM ET",
+   "tv": "CBS",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Subscription needed; shows your local CBS game"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Live TV subscription; carries CBS"
+    },
+    {
+     "name": "NFL Sunday Ticket",
+     "kind": "Streaming",
+     "note": "Only for viewers outside the local TV area"
+    },
+    {
+     "name": "NFL+",
+     "kind": "Streaming",
+     "note": "Live audio of every game; subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Falcons flagship in Atlanta, with Wes Durham and Dave Archer"
+    },
+    {
+     "name": "La Mejor",
+     "kind": "Radio",
+     "note": "Falcons broadcast in Spanish"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "homeAway": "home",
+   "opponent": "New Orleans Saints",
+   "result": null,
+   "score": null,
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA",
+   "time": "1:00 PM ET",
+   "tv": "FOX",
+   "watch": [
+    {
+     "name": "FOX",
+     "kind": "TV",
+     "note": "WAGA FOX 5 in Atlanta"
+    },
+    {
+     "name": "FOX One",
+     "kind": "Streaming",
+     "note": "Subscription needed; only where the game airs on TV"
+    },
+    {
+     "name": "NFL Sunday Ticket",
+     "kind": "Streaming",
+     "note": "Only for viewers outside the local TV area"
+    },
+    {
+     "name": "NFL+",
+     "kind": "Streaming",
+     "note": "Live audio of every game; subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Falcons flagship in Atlanta, with Wes Durham and Dave Archer"
+    },
+    {
+     "name": "La Mejor",
+     "kind": "Radio",
+     "note": "Falcons broadcast in Spanish"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "homeAway": "away",
+   "opponent": "Carolina Panthers",
+   "result": null,
+   "score": null,
+   "venue": "Bank of America Stadium",
+   "city": "Charlotte, NC",
+   "time": null,
+   "tv": null,
+   "watch": [
+    {
+     "name": "NFL+",
+     "kind": "Streaming",
+     "note": "Live audio of every game; subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Falcons flagship in Atlanta, with Wes Durham and Dave Archer"
+    },
+    {
+     "name": "La Mejor",
+     "kind": "Radio",
+     "note": "Falcons broadcast in Spanish"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ]
+  }
+ ],
+ "seasonLabel": "2026 season, Week 16",
+ "sources": [
+  {
+   "title": "Falcons 22-21 Commanders recap (ESPN)",
+   "url": "https://www.espn.com/nfl/recap?gameId=401873127"
+  },
+  {
+   "title": "Falcons 22-21 Commanders box score (ESPN)",
+   "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873127"
+  },
+  {
+   "title": "NFL Week 16 odds for every game (ESPN)",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
+  },
+  {
+   "title": "Around the NFC South after Week 15 (Panthers.com)",
+   "url": "https://www.panthers.com/news/around-the-nfc-south-a-division-champ-is-crowned-and-losing-streaks-are-broken-in-week-15"
+  },
+  {
+   "title": "2026 NFL rushing leaders (Pro Football Reference)",
+   "url": "https://www.pro-football-reference.com/years/2026/rushing.htm"
+  },
+  {
+   "title": "Buccaneers vs. Falcons Week 16 preview (SI)",
+   "url": "https://www.si.com/betting/buccaneers-vs-falcons-prediction-odds-spread-injuries-trends-for-nfl-week-16-2026"
+  },
+  {
+   "title": "Drake London extension (ESPN)",
+   "url": "https://www.espn.com/nfl/story/_/id/48951347/falcons-drake-london-reach-4-year-141m-extension-agent-says"
+  },
+  {
+   "title": "2026-27 NFL important dates (NFL.com)",
+   "url": "https://www.nfl.com/news/2026-27-national-football-league-important-dates"
+  },
+  {
+   "title": "Falcons announce Jones will start (AP via U.S. News)",
+   "url": "https://www.usnews.com/news/sports/articles/2026-12-22/falcons-announce-jones-will-make-1st-start-at-quarterback-after-daltons-3-touchdown-game-in-win"
+  },
+  {
+   "title": "NFL Week 16 odds from bet365 (Fox Sports)",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
+  }
+ ],
+ "standing": "3rd in NFC South, eliminated",
+ "standings": {
+  "columns": [
+   "W",
+   "L",
+   "PCT",
+   "GB",
+   "DIV"
+  ],
+  "group": "NFC South",
+  "rows": [
+   {
+    "team": "Carolina Panthers",
+    "us": false,
+    "values": [
+     "8",
+     "6",
+     ".571",
+     "-",
+     "4-1"
+    ]
+   },
+   {
+    "team": "Tampa Bay Buccaneers",
+    "us": false,
+    "values": [
+     "5",
+     "9",
+     ".357",
+     "3",
+     "2-2"
+    ]
+   },
+   {
+    "team": "Atlanta Falcons",
+    "us": true,
+    "values": [
+     "4",
+     "10",
+     ".286",
+     "4",
+     "1-2"
+    ]
+   },
+   {
+    "team": "New Orleans Saints",
+    "us": false,
+    "values": [
+     "4",
+     "10",
+     ".286",
+     "4",
+     "1-3"
+    ]
+   }
+  ]
+ },
+ "streak": "W1",
+ "teamStats": [
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Points per game",
+   "of": 32,
+   "rank": 28,
+   "scope": "NFL",
+   "value": "18.7"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Points allowed per game, first 12 games",
+   "of": 32,
+   "rank": 21,
+   "scope": "NFL",
+   "value": "25.5"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Rushing yards per game, first 12 games",
+   "of": 32,
+   "rank": 7,
+   "scope": "NFL",
+   "value": "130.1"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Total yards per game, first 12 games",
+   "of": 32,
+   "rank": 18,
+   "scope": "NFL",
+   "value": "325.7"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Yards allowed per game, first 12 games",
+   "of": 32,
+   "rank": 25,
+   "scope": "NFL",
+   "value": "350.8"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Turnover margin, early December",
+   "of": 32,
+   "rank": 32,
+   "scope": "NFL",
+   "value": "-14"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Third-down conversion rate",
+   "of": 32,
+   "rank": 32,
+   "scope": "NFL",
+   "value": "32.7%"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Sacks, first 13 games",
+   "of": 32,
+   "rank": 17,
+   "scope": "NFL",
+   "value": "21"
+  }
+ ],
+ "tier": "Bottom tier",
+ "tldr": "Year one under Kevin Stefanski is a 4-10 washout, but a wild comeback in Washington ended a six-game skid, and Daniel Jones now gets a start at quarterback.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",
+  "rows": [
+   {
+    "name": "Drake London",
+    "pos": "WR",
+    "salary": "$8.0M cap hit",
+    "contract": "4 years, $141M",
+    "through": "2030",
+    "note": "$100M guaranteed. Signed in June 2026.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Matthew Bergeron",
+    "pos": "G",
+    "salary": "$5.0M cap hit",
+    "contract": "4 years, $96M",
+    "through": "2030",
+    "note": "$60M guaranteed. The new money starts in 2027.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "salary": "$10.0M cap hit",
+    "contract": "3 years, $66.75M, up to $75M",
+    "through": "2030",
+    "note": "$51M guaranteed. Signed in August 2026.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Chris Lindstrom",
+    "pos": "G",
+    "salary": "$14.5M to $26.25M cap hit",
+    "contract": "5 years, $102.5M",
+    "through": "2028",
+    "note": "$48.2M guaranteed. Spotrac pages disagree; the lower figure assumes a restructure.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "A.J. Terrell Jr.",
+    "pos": "CB",
+    "salary": "$13.5M cap hit",
+    "contract": "4 years, $81M",
+    "through": "2028",
+    "note": "$65.8M guaranteed.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Gervon Dexter Sr.",
+    "pos": "DT",
+    "salary": "$3.6M cap hit",
+    "contract": "4 years, $78M",
+    "through": null,
+    "note": "$46.5M guaranteed. Traded from Chicago in August, extended in September.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "salary": "$18.0M cash, $4.6M cap hit",
+    "contract": "3 years, $54M",
+    "through": null,
+    "note": "$36M guaranteed. Signed in June 2026.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jake Matthews",
+    "pos": "OT",
+    "salary": "$16.8M cap hit",
+    "contract": null,
+    "through": "2028",
+    "note": "Restructured in March 2026, turning $14M of salary into a bonus.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Cameron Thomas",
+    "pos": "DE",
+    "salary": "$3.1M",
+    "contract": "3-year extension, up to $33M",
+    "through": "2029",
+    "note": "Extended on November 13. He was on a one-year deal.",
+    "source": "Associated Press"
+   },
+   {
+    "name": "C.J. Henderson",
+    "pos": "CB",
+    "salary": "$2.1M cap hit",
+    "contract": "2-year extension, up to $20M",
+    "through": "2028",
+    "note": "$11M guaranteed. Extended on November 13.",
+    "source": "Associated Press"
+   },
+   {
+    "name": "Jahan Dotson",
+    "pos": "WR",
+    "salary": "$5.0M cap hit",
+    "contract": "2 years, $15M",
+    "through": null,
+    "note": "Signed in 2026. Sports Illustrated reported the total as $17M.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Divine Deablo",
+    "pos": "LB",
+    "salary": "$8.9M cap hit",
+    "contract": "$7M per year",
+    "through": "2026",
+    "note": "Free agent after the season. Listed as injured.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Za'Darius Smith",
+    "pos": "EDGE",
+    "salary": "$6.0M",
+    "contract": "1 year, $6M, up to $8M",
+    "through": "2026",
+    "note": "Signed in August 2026. Free agent after the season.",
+    "source": "NBC Sports"
+   },
+   {
+    "name": "Mike Hughes",
+    "pos": "CB",
+    "salary": "$5.5M cap hit",
+    "contract": "3 years, $18M",
+    "through": "2027",
+    "note": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Michael Penix Jr.",
+    "pos": "QB",
+    "salary": "$6.3M cap hit",
+    "contract": "4 years, $22.9M rookie deal",
+    "through": "2027",
+    "note": "Fully guaranteed. On injured reserve with a shoulder injury.",
+    "source": "Over The Cap"
+   },
+   {
+    "name": "Jalon Walker",
+    "pos": "EDGE",
+    "salary": "$4.7M cap hit",
+    "contract": "4 years, $20.6M rookie deal",
+    "through": null,
+    "note": "Out for the season with a torn ACL.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jawaan Taylor",
+    "pos": "OT",
+    "salary": "$4.6M cap hit",
+    "contract": "1 year, $5M",
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "James Pearce Jr.",
+    "pos": "EDGE",
+    "salary": "$3.4M cap hit",
+    "contract": "4-year rookie deal, about $4.2M per year",
+    "through": null,
+    "note": "Suspended for the first eight games of 2026.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Charlie Woerner",
+    "pos": "TE",
+    "salary": "$5.8M cap hit",
+    "contract": "3 years, $12M",
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Kyle Hinton",
+    "pos": "G",
+    "salary": "$3.3M cap hit",
+    "contract": null,
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Austin Hooper",
+    "pos": "TE",
+    "salary": "$3.2M cap hit",
+    "contract": "1 year, $3.25M",
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Da'Shawn Hand",
+    "pos": "DL",
+    "salary": null,
+    "contract": "1 year, $3M",
+    "through": "2026",
+    "note": "$1.5M guaranteed. Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Christian Harris",
+    "pos": "LB",
+    "salary": null,
+    "contract": "1 year, up to $3M",
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Jake Moody",
+    "pos": "K",
+    "salary": null,
+    "contract": "2-year extension, $6M",
+    "through": "2028",
+    "note": "Extended on December 11. Spotrac lists the value as $4M.",
+    "source": "Yahoo Sports"
+   },
+   {
+    "name": "Jake Bailey",
+    "pos": "P",
+    "salary": null,
+    "contract": "3 years, $9M",
+    "through": null,
+    "note": "Signed in the 2026 offseason.",
+    "source": "ESPN"
+   },
+   {
+    "name": "Samson Ebukam",
+    "pos": "EDGE",
+    "salary": null,
+    "contract": "1 year, $2.8M",
+    "through": "2026",
+    "note": "$700,000 guaranteed. On injured reserve.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "LaCale London",
+    "pos": "DL",
+    "salary": "$2.75M",
+    "contract": "1 year, $2.75M",
+    "through": "2026",
+    "note": "Can earn a $250,000 sack bonus.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Avieon Terrell",
+    "pos": "CB",
+    "salary": "$1.9M cap hit",
+    "contract": "4 years, $10.3M rookie deal",
+    "through": "2029",
+    "note": "Second-round pick in 2026.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Brian Robinson Jr.",
+    "pos": "RB",
+    "salary": "$2.5M",
+    "contract": "1 year, $2.5M",
+    "through": "2026",
+    "note": "Back from injured reserve. Free agent after the season.",
+    "source": "NFL Network"
+   },
+   {
+    "name": "Olamide Zaccheaus",
+    "pos": "WR",
+    "salary": "$2.0M cap hit",
+    "contract": "2 years, $4.5M",
+    "through": null,
+    "note": "Signed in 2026.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Sydney Brown",
+    "pos": "S",
+    "salary": "$1.8M cap hit",
+    "contract": null,
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Zachariah Branch",
+    "pos": "WR",
+    "salary": "$1.3M cap hit",
+    "contract": "4 years, $7.1M rookie deal",
+    "through": "2029",
+    "note": "Third-round pick in 2026, from Georgia.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Xavier Watts",
+    "pos": "S",
+    "salary": "$1.4M cap hit",
+    "contract": "4 years, $6.2M rookie deal",
+    "through": null,
+    "note": "$1.1M guaranteed.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Corey Levin",
+    "pos": "C",
+    "salary": "$1.3M cap hit",
+    "contract": "1 year, $1.5M",
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Andy Dalton",
+    "pos": "QB",
+    "salary": "$867,000 cap hit",
+    "contract": "1 year, $1.3M",
+    "through": "2026",
+    "note": "Signed on October 19.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Brandon Dorlus",
+    "pos": "DE",
+    "salary": "$1.3M cap hit",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "DeMarcco Hellams",
+    "pos": "S",
+    "salary": "$1.2M cap hit",
+    "contract": "4 years, $3.9M rookie deal",
+    "through": "2026",
+    "note": "Free agent after the season. Starting since the Jessie Bates trade.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Harold Perkins Jr.",
+    "pos": "LB",
+    "salary": "$941,000 cap hit",
+    "contract": "4 years, $4.6M rookie deal",
+    "through": "2029",
+    "note": "Sixth-round pick in 2026.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Michael Jerrell",
+    "pos": "OT",
+    "salary": "$1.1M cap hit",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Ethan Onianwa",
+    "pos": "G",
+    "salary": "$929,000 cap hit",
+    "contract": null,
+    "through": null,
+    "note": "Rookie from the 2026 draft class.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Storm Norton",
+    "pos": "OT",
+    "salary": "$726,000 cap hit",
+    "contract": null,
+    "through": "2026",
+    "note": "Free agent after the season.",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Daniel Jones",
+    "pos": "QB",
+    "salary": null,
+    "contract": "Practice squad deal, terms not reported",
+    "through": null,
+    "note": "Signed December 1 after leaving the Colts. Starts Sunday.",
+    "source": "AJC"
+   },
+   {
+    "name": "Kendal Daniels",
+    "pos": "LB",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Rookie from the 2026 draft class.",
+    "source": null
+   },
+   {
+    "name": "Maason Smith",
+    "pos": "DL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Came from Jacksonville in the April trade for Ruke Orhorhoro.",
+    "source": null
+   },
+   {
+    "name": "Jammie Robinson",
+    "pos": "S",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Jack Strand",
+    "pos": "QB",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Third quarterback.",
+    "source": null
+   },
+   {
+    "name": "Liam McCullough",
+    "pos": "LS",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": null
+   }
+  ]
+ }
+}

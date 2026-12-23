@@ -1,0 +1,1616 @@
+{
+ "coach": {
+  "buyout": "40% of remaining pay if fired after this season (AJC)",
+  "contractThrough": "2031",
+  "hotSeat": "Safe, two straight NCAA Tournament trips",
+  "name": "Mike White",
+  "note": "In his fifth season in Athens. His extension, announced in September 2025, adds a $100,000 raise every year.",
+  "recordHere": null,
+  "salary": "About $4.0M for 2026-27 (contract via AJC)",
+  "salaryRank": null,
+  "since": "2022",
+  "staff": [
+   {
+    "name": "Antonio Reynolds Dean",
+    "role": "Associate head coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Jonas Hayes",
+    "role": "Assistant coach",
+    "salary": "$375,000",
+    "contract": null,
+    "source": "Athens Banner-Herald",
+    "note": "Hired April 2026 after four seasons as Georgia State head coach"
+   },
+   {
+    "name": "Jarvis Hayes",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Hired in April 2026"
+   },
+   {
+    "name": "Todd Abernethy",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": "Second season on staff"
+   },
+   {
+    "name": "Pat Blake",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Darryl Hardin",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Collin Crane",
+    "role": "Director of athletic performance",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   }
+  ],
+  "title": "Head coach",
+  "contract": "Extension through the 2030-31 season, announced September 2025",
+  "salarySource": "AJC"
+ },
+ "dates": [
+  {
+   "date": "2027-01-02",
+   "label": "SEC men's basketball: conference play begins"
+  },
+  {
+   "date": "2027-03-06",
+   "label": "SEC men's basketball: last day of the regular season"
+  },
+  {
+   "date": "2027-03-10",
+   "label": "SEC men's basketball: conference tournament begins in Nashville"
+  }
+ ],
+ "dontSay": "Don't call Georgia a basketball afterthought. It has made two straight NCAA Tournaments, won at North Carolina in November and just landed a top-five recruit.",
+ "fit": {
+  "playoffOdds": null,
+  "powerRank": "47th in ESPN BPI (mid-December)",
+  "strengths": [
+   "44 straight home wins over non-conference teams",
+   "Two proven scorers in Catchings and Cain",
+   "Four returning starters"
+  ],
+  "summary": "Georgia is 10-3 in a loaded SEC. Eight league teams are in the AP Top 25 and Georgia is not one of them. It ranked 74th in the first NET ratings and 47th in ESPN's power index, so it needs league wins to feel safe for March.",
+  "titleOdds": null,
+  "weaknesses": [
+   "Rebounding",
+   "0-3 in its toughest neutral-site games",
+   "Defensive effort, according to White"
+  ]
+ },
+ "history": [
+  {
+   "label": "Final Fours",
+   "value": "1 (1983)"
+  },
+  {
+   "label": "Last season",
+   "value": "22 wins, 10-8 SEC, second straight NCAA Tournament trip"
+  },
+  {
+   "label": "Program records set in 2025-26",
+   "value": "Most regular-season wins and most points in a season (UGA)"
+  },
+  {
+   "label": "Home non-conference streak",
+   "value": "44 straight wins through Dec. 20, all under Mike White"
+  },
+  {
+   "label": "ACC/SEC Challenge",
+   "value": "4-0 all-time after beating Boston College"
+  },
+  {
+   "label": "Georgia Tech rivalry",
+   "value": "Four straight Georgia wins, latest Nov. 20, 2026"
+  }
+ ],
+ "id": "uga-bb",
+ "lastGame": {
+  "date": "2026-12-20",
+  "homeAway": "home",
+  "opponent": "Gardner-Webb Runnin' Bulldogs",
+  "performers": [
+   {
+    "line": "20 pts (season high), 7-of-10 shooting",
+    "name": "Marcus Millender"
+   },
+   {
+    "line": "12 pts, first 7 of the game",
+    "name": "Kareem Stagg"
+   },
+   {
+    "line": "10 pts each",
+    "name": "Blue Cain and Kanon Catchings"
+   }
+  ],
+  "result": "W",
+  "score": "71-50",
+  "summary": "Georgia hit 12 threes, had 11 steals and won inside 26-12, but lost the rebounding battle 37-27."
+ },
+ "leagueTalk": [
+  "Texas and Vanderbilt are both 13-0 and LSU is 11-0, so three SEC teams are still unbeaten.",
+  "Eight SEC teams are in the AP Top 25, the most of any league. Texas is No. 2 and LSU is No. 4, behind No. 1 Illinois.",
+  "The SEC beat the ACC 12-4 in this year's head-to-head challenge, and Georgia did its part against Boston College.",
+  "Alabama is 8-5 and Missouri is 7-6, the two weakest records in the league before conference play."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 60,
+   "r": "10-3"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 60,
+   "r": "10-3"
+  }
+ ],
+ "money": {
+  "headline": "Georgia planned to give men's basketball about 15 percent of its $20.5 million revenue-sharing pool, roughly $3 million a year.",
+  "items": [
+   {
+    "label": "School revenue-sharing cap",
+    "value": "$20.5M across all sports (AD Josh Brooks)"
+   },
+   {
+    "label": "Planned men's basketball share",
+    "value": "About 15% of the pool (AD Josh Brooks, via 247Sports)"
+   },
+   {
+    "label": "Athletic department budget",
+    "value": "$223M for fiscal 2026"
+   },
+   {
+    "label": "Head coach pay",
+    "value": "About $4.0M for 2026-27 (via AJC)"
+   }
+  ],
+  "topEarners": []
+ },
+ "news": [
+  {
+   "date": "2026-12-20",
+   "headline": "Marcus Millender scores 20 on 7-of-10 shooting, Georgia beats Gardner-Webb 71-50",
+   "source": "AP via ABC News",
+   "summary": "Georgia beat Gardner-Webb 71-50 in Athens to move to 10-3. Point guard Marcus Millender led the way with a season-high 20 points on 7-of-10 shooting, including four threes. The Bulldogs made 12 threes and shot 48 percent overall, but Gardner-Webb won the rebounding battle 37-27. Georgia led by 10 at halftime and pulled away after that. The next game is at home against North Florida on Dec. 29.",
+   "url": "https://abcnews.com/Sports/wireStory/marcus-millender-scores-20-7-10-shooting-georgia-139078059",
+   "why": "An easy win, but the rebounding problem has not gone away with SEC play close."
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Georgia shakes off slow start to pull away from West Georgia",
+   "source": "Field Level Media",
+   "summary": "Kanon Catchings scored a season-high 24 points as Georgia beat West Georgia 90-71. It was closer than the score looks: the lead was down to 70-66 with about five and a half minutes left. Catchings then scored seven points in a 13-0 run that settled it. Freddie Dilione V added 14 points and Kareem Stagg had 12. It was Georgia's 43rd straight home win over a non-conference team.",
+   "url": "https://fieldlevelmedia.com/ncaab/georgia-shakes-off-slow-start-to-pull-away-from-west-georgia/",
+   "why": "Catchings is the player Georgia turns to when a game gets tight."
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "5-star AJ Williams commits to Georgia basketball",
+   "source": "AJC",
+   "summary": "AJ Williams, a 6-foot-7 forward ranked the No. 5 player in the 2027 class by ESPN and 247Sports, committed to Georgia. He chose the Bulldogs over BYU, Mississippi State and Auburn, and made the announcement live on ESPN. He is Georgia's highest-rated recruit since Anthony Edwards in 2019. Williams joins Justin Wise and Jarvis Hayes Jr. in the class, and says he plans to play one college season before turning pro.",
+   "url": "https://www.ajc.com/sports/2026/12/georgia-basketball-5-star-aj-williams-commits/",
+   "why": "Georgia has not landed a recruit this highly rated since Anthony Edwards."
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Boumtje Boumtje leads No. 6 Duke past Georgia 74-63 in Jimmy V Classic",
+   "source": "AP via ABC11",
+   "summary": "No. 6 Duke beat Georgia 74-63 at Madison Square Garden in New York. Duke freshman Joaquim Boumtje Boumtje had 21 points and 11 rebounds, his first double-double. Kanon Catchings led Georgia with 15 points and Blue Cain had 13. The Bulldogs were within three at halftime, but they made only 20 of 61 shots and were outrebounded 47-31. Georgia has won all three games it has played since.",
+   "url": "https://abc11.com/post/boumtje-leads-no-6-duke-past-georgia-74-63-jimmy-classic-msg-5th-straight-win/20135708/",
+   "why": "Georgia hung around with a top-10 team but was beaten badly on the boards."
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "Where every SEC team ranks in the initial NET rankings for 2026-27",
+   "source": "Saturday Down South",
+   "summary": "Georgia came in at No. 74 when the NCAA released its first NET rankings of the season on Dec. 7. The NET is the computer rating that helps the selection committee pick and seed teams for March Madness. A spot in the 70s usually leaves a team with work to do. The good news is that the rating updates all season, and the SEC schedule offers plenty of chances to climb, starting Jan. 2 at Ole Miss.",
+   "url": "https://www.saturdaydownsouth.com/news/college-basketball/where-every-sec-team-ranks-in-the-initial-net-rankings-for-2026-27/",
+   "why": "This is the number to watch if Georgia wants a third straight NCAA Tournament trip."
+  }
+ ],
+ "nextGame": {
+  "brief": "Georgia closes its holiday homestand against North Florida on Tuesday night. The Bulldogs have won 44 straight home games against non-conference teams and beat the Ospreys 90-77 in their 2024 meeting. The thing to watch is rebounding, because SEC play starts four days later at Ole Miss.",
+  "date": "2026-12-29",
+  "homeAway": "home",
+  "keysThem": [
+   "Attack the glass, where Georgia just got beaten by a 4-10 team.",
+   "Take care of the ball. Georgia had 11 steals in its last game.",
+   "Run shooters off the line. Georgia made 12 threes against Gardner-Webb."
+  ],
+  "keysUs": [
+   "Win the boards after losing them 37-27 to Gardner-Webb.",
+   "Keep moving the ball. Georgia had 17 assists on 26 baskets last time out.",
+   "Defend with effort for 40 minutes, which is what White asked for."
+  ],
+  "odds": null,
+  "opponent": "North Florida Ospreys",
+  "opponentRecord": null,
+  "stakes": "Last tune-up before SEC play starts Jan. 2 at Ole Miss.",
+  "time": "7:00 PM ET",
+  "tv": "SEC Network+",
+  "venue": "Stegeman Coliseum",
+  "city": "Athens, GA",
+  "watch": [
+   {
+    "name": "SEC Network+",
+    "kind": "Streaming",
+    "note": "Online only, shown inside the ESPN app"
+   },
+   {
+    "name": "ESPN app",
+    "kind": "Streaming",
+    "note": "ESPN Unlimited subscription or a TV provider login"
+   },
+   {
+    "name": "Georgia Bulldogs radio network",
+    "kind": "Radio",
+    "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "in-season",
+ "pipeline": {
+  "classRank": {
+   "label": "2027 recruiting class",
+   "names": [
+    {
+     "detail": "5-star, No. 5 overall (ESPN, 247Sports)",
+     "name": "AJ Williams",
+     "pos": "F"
+    },
+    {
+     "detail": "4-star",
+     "name": "Jarvis Hayes Jr.",
+     "pos": "G"
+    },
+    {
+     "detail": "4-star combo guard",
+     "name": "Justin Wise",
+     "pos": "G"
+    }
+   ],
+   "rank": "3 commitments: one 5-star, two 4-stars"
+  },
+  "draftCapital": null,
+  "draftProspects": [],
+  "headline": "Georgia's 2027 class already has three commitments, led by one of the top five recruits in the country.",
+  "portal": {
+   "in": [
+    "James Scott, F (from Ole Miss)",
+    "Andrew Osasuyi (from St. Bonaventure)",
+    "Kemauri Millender (Marcus Millender's brother)"
+   ],
+   "out": [
+    "Jeremiah Wilkinson, G (last season's top scorer)",
+    "Somto Cyril, C (last season's starting center)"
+   ],
+   "summary": "Georgia lost 10 players last offseason, seven to the portal, and added five transfers and four freshmen."
+  }
+ },
+ "players": [
+  {
+   "money": null,
+   "name": "Kanon Catchings",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Georgia in scoring"
+    },
+    {
+     "scope": "team",
+     "text": "22 points in the win at North Carolina"
+    }
+   ],
+   "role": "Junior forward and Georgia's leading scorer.",
+   "statline": "16.1 points per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "1st on team",
+     "value": "16.1"
+    },
+    {
+     "label": "RPG (first 9 games)",
+     "rank": null,
+     "value": "6.6"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "24 pts"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Blue Cain",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "20 points in the win at North Carolina"
+    }
+   ],
+   "role": "Senior guard and second scoring option.",
+   "statline": "14.4 points per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "2nd on team",
+     "value": "14.4"
+    },
+    {
+     "label": "APG (first 9 games)",
+     "rank": null,
+     "value": "3.1"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Marcus \"Smurf\" Millender",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Team-high 20 points on 7-of-10 shooting vs Gardner-Webb"
+    },
+    {
+     "scope": "team",
+     "text": "Had 135 assists last season"
+    }
+   ],
+   "role": "Senior point guard who runs the offense.",
+   "statline": "3.0 assists per game",
+   "stats": [
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "3.0"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "20 pts"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Kareem Stagg",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Scored Georgia's first seven points vs Gardner-Webb"
+    }
+   ],
+   "role": "Sophomore starter who finishes at the rim.",
+   "statline": "9.4 points per game through 9 team games",
+   "stats": [
+    {
+     "label": "PPG (early season)",
+     "rank": null,
+     "value": "9.4"
+    },
+    {
+     "label": "Last game",
+     "rank": null,
+     "value": "12 pts"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "James Scott",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Now on his fourth team in four seasons"
+    }
+   ],
+   "role": "Senior transfer from Ole Miss and the top rebounder.",
+   "statline": "5.2 points, 6.3 rebounds per game through 9 games",
+   "stats": [
+    {
+     "label": "RPG (first 9 games)",
+     "rank": null,
+     "value": "6.3"
+    },
+    {
+     "label": "PPG (first 9 games)",
+     "rank": null,
+     "value": "5.2"
+    },
+    {
+     "label": "FG%",
+     "rank": "23 of 28 before Dec. 20",
+     "value": "82.1"
+    }
+   ]
+  }
+ ],
+ "pulse": 60,
+ "pulseWord": "Steady",
+ "quickHits": [
+  {
+   "tag": "RESULT",
+   "text": "Beat Gardner-Webb 71-50 on Dec. 20. Marcus \"Smurf\" Millender scored a season-high 20 and Georgia hit 12 of 27 threes."
+  },
+  {
+   "tag": "RECRUITING",
+   "text": "Five-star forward AJ Williams, ranked No. 5 in the 2027 class by ESPN and 247Sports, picked Georgia over BYU, Mississippi State and Auburn."
+  },
+  {
+   "tag": "SCHEDULE",
+   "text": "SEC play opens Jan. 2 at 11-1 Ole Miss. Unbeaten Texas, ranked No. 2, comes to Athens right after that."
+  },
+  {
+   "tag": "RESULT",
+   "text": "The best win so far is 78-70 at North Carolina on Nov. 13. Kanon Catchings scored 22 and Blue Cain added 20."
+  },
+  {
+   "tag": "TREND",
+   "text": "Georgia has won 44 straight home games against non-conference teams, all under Mike White."
+  },
+  {
+   "tag": "COACHING",
+   "text": "White was not happy after the last win. Gardner-Webb, a 4-10 team, beat Georgia 37-27 on the boards."
+  }
+ ],
+ "ranking": "No. 74 NET (Dec. 7)",
+ "record": "10-3",
+ "recordDetail": "0-0 SEC, 11 straight home wins",
+ "rivals": [
+  {
+   "line": "That is four in a row for Georgia, including the one in your own gym in November.",
+   "name": "Georgia Tech",
+   "record": null
+  },
+  {
+   "line": "You are tied for No. 8 in the country, but you still have to come to Athens on Jan. 23.",
+   "name": "Florida",
+   "record": "11-2"
+  },
+  {
+   "line": "Georgia visits you Jan. 9, and AJ Williams picked the Bulldogs over your Tigers.",
+   "name": "Auburn",
+   "record": "8-4"
+  }
+ ],
+ "sayThis": [
+  "Georgia won at North Carolina, 78-70. That is the win that will matter in March.",
+  "All three losses came away from home: Cincinnati by two, then UCF and Duke by double digits.",
+  "Rebounding is the worry. Gardner-Webb, a 4-10 team, beat Georgia on the glass 37-27.",
+  "AJ Williams is a huge get. He is a consensus top-five recruit and he chose Georgia over BYU and Auburn."
+ ],
+ "schedule": [
+  {
+   "date": "2026-11-27",
+   "homeAway": "neutral",
+   "opponent": "UCF (ESPN Events Invitational)",
+   "result": "L",
+   "score": "76-88"
+  },
+  {
+   "date": "2026-12-01",
+   "homeAway": "home",
+   "opponent": "Boston College (ACC/SEC Challenge)",
+   "result": "W",
+   "score": "68-61 (OT)",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA"
+  },
+  {
+   "date": "2026-12-08",
+   "homeAway": "neutral",
+   "opponent": "Duke (Jimmy V Classic, New York)",
+   "result": "L",
+   "score": "63-74",
+   "venue": "Madison Square Garden",
+   "city": "New York, NY"
+  },
+  {
+   "date": "2026-12-16",
+   "homeAway": "home",
+   "opponent": "West Georgia",
+   "result": "W",
+   "score": "90-71",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA"
+  },
+  {
+   "date": "2026-12-20",
+   "homeAway": "home",
+   "opponent": "Gardner-Webb",
+   "result": "W",
+   "score": "71-50",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA"
+  },
+  {
+   "date": "2026-12-29",
+   "homeAway": "home",
+   "opponent": "North Florida",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "SEC Network+",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "SEC Network+",
+     "kind": "Streaming",
+     "note": "Online only, shown inside the ESPN app"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "homeAway": "away",
+   "opponent": "Ole Miss",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "tv": "SEC Network",
+   "venue": "The Sandy and John Black Pavilion",
+   "city": "Oxford, MS",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "homeAway": "home",
+   "opponent": "Texas",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "tv": "ESPN or ESPNU",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "homeAway": "away",
+   "opponent": "Auburn",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "tv": "SEC Network",
+   "venue": "Neville Arena",
+   "city": "Auburn, AL",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "homeAway": "home",
+   "opponent": "Oklahoma",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "SEC Network",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "homeAway": "home",
+   "opponent": "Mississippi State",
+   "result": null,
+   "score": null,
+   "time": "3:30 PM ET",
+   "tv": "SEC Network",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "homeAway": "away",
+   "opponent": "Arkansas",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "tv": "ESPNU",
+   "venue": "Bud Walton Arena",
+   "city": "Fayetteville, AR",
+   "watch": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "homeAway": "home",
+   "opponent": "Florida",
+   "result": null,
+   "score": null,
+   "time": "4:00 PM ET",
+   "tv": "ESPN, ESPN2 or ESPNU",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "homeAway": "home",
+   "opponent": "LSU",
+   "result": null,
+   "score": null,
+   "time": "3:30 PM ET",
+   "tv": "SEC Network",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "homeAway": "away",
+   "opponent": "Tennessee",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "ESPN2",
+   "venue": "Food City Center",
+   "city": "Knoxville, TN",
+   "watch": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "homeAway": "away",
+   "opponent": "South Carolina",
+   "result": null,
+   "score": null,
+   "time": "8:30 PM ET",
+   "tv": "SEC Network",
+   "venue": "Colonial Life Arena",
+   "city": "Columbia, SC",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "homeAway": "home",
+   "opponent": "Vanderbilt",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "SEC Network",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "homeAway": "away",
+   "opponent": "Texas A&M",
+   "result": null,
+   "score": null,
+   "time": "3:30 PM ET",
+   "tv": "SEC Network",
+   "venue": "Reed Arena",
+   "city": "College Station, TX",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "homeAway": "home",
+   "opponent": "Kentucky",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "ESPN or ESPN2",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "homeAway": "away",
+   "opponent": "Florida",
+   "result": null,
+   "score": null,
+   "time": "8:30 PM ET",
+   "tv": "SEC Network",
+   "venue": "O'Connell Center",
+   "city": "Gainesville, FL",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "homeAway": "away",
+   "opponent": "Oklahoma",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "tv": "SEC Network",
+   "venue": "Lloyd Noble Center",
+   "city": "Norman, OK",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "homeAway": "home",
+   "opponent": "Missouri",
+   "result": null,
+   "score": null,
+   "time": "6:00 PM ET",
+   "tv": "SEC Network",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "homeAway": "away",
+   "opponent": "Alabama",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "ESPN2 or ESPNU",
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL",
+   "watch": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "homeAway": "home",
+   "opponent": "South Carolina",
+   "result": null,
+   "score": null,
+   "time": "12:00 PM ET",
+   "tv": "SEC Network",
+   "venue": "Stegeman Coliseum",
+   "city": "Athens, GA",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Free at georgiadogs.com and in the Georgia Bulldogs app"
+    }
+   ]
+  }
+ ],
+ "seasonLabel": "2026-27 season, one game before SEC play",
+ "sources": [
+  {
+   "title": "Georgia basketball wins, but Mike White wants more before SEC play (AJC)",
+   "url": "https://www.ajc.com/sports/2026/12/georgia-basketball-beats-gardner-webb/"
+  },
+  {
+   "title": "Josh Brooks breaks down budget with revenue sharing (247Sports)",
+   "url": "https://247sports.com/college/georgia/article/georgia-bulldogs-football-josh-brooks-budget-house-v-ncaa-revenue-sharing-250219540/"
+  },
+  {
+   "title": "SEC men's basketball standings (SEC)",
+   "url": "https://www.secsports.com/standings/basketball-m"
+  },
+  {
+   "title": "2026-27 schedule (UGA Athletics)",
+   "url": "https://georgiadogs.com/sports/mens-basketball/schedule"
+  },
+  {
+   "title": "Mike White contract details (AJC)",
+   "url": "https://www.ajc.com/sports/2026/02/details-of-mike-whites-contract-extension-confirmed-include-escalator-clause"
+  },
+  {
+   "title": "Initial NET rankings (Saturday Down South)",
+   "url": "https://www.saturdaydownsouth.com/news/college-basketball/where-every-sec-team-ranks-in-the-initial-net-rankings-for-2026-27/"
+  },
+  {
+   "title": "SEC BPI after Week 6 (On3)",
+   "url": "https://www.on3.com/news/espn-updates-bpi-rankings-for-each-sec-basketball-team-after-week-6/"
+  },
+  {
+   "title": "2026-27 Georgia stats (Sports-Reference)",
+   "url": "https://www.sports-reference.com/cbb/schools/georgia/men/2027.html"
+  },
+  {
+   "title": "Georgia stats (ESPN)",
+   "url": "https://www.espn.com/mens-college-basketball/team/stats/_/id/61/georgia-bulldogs"
+  },
+  {
+   "title": "Georgia roster reset (AJC)",
+   "url": "https://www.ajc.com/sports/2026/07/offseason-reset-mike-white-breaks-down-georgias-roster-for-2026-27-season/"
+  }
+ ],
+ "standing": "0-0 SEC, tied for 8th in overall record",
+ "standings": {
+  "columns": [
+   "CONF",
+   "ALL"
+  ],
+  "group": "SEC (before league play)",
+  "rows": [
+   {
+    "team": "Texas",
+    "values": [
+     "0-0",
+     "13-0"
+    ]
+   },
+   {
+    "team": "Vanderbilt",
+    "values": [
+     "0-0",
+     "13-0"
+    ]
+   },
+   {
+    "team": "LSU",
+    "values": [
+     "0-0",
+     "11-0"
+    ]
+   },
+   {
+    "team": "Texas A&M",
+    "values": [
+     "0-0",
+     "12-1"
+    ]
+   },
+   {
+    "team": "Ole Miss",
+    "values": [
+     "0-0",
+     "11-1"
+    ]
+   },
+   {
+    "team": "Florida",
+    "values": [
+     "0-0",
+     "11-2"
+    ]
+   },
+   {
+    "team": "South Carolina",
+    "values": [
+     "0-0",
+     "10-2"
+    ]
+   },
+   {
+    "team": "Georgia",
+    "us": true,
+    "values": [
+     "0-0",
+     "10-3"
+    ]
+   },
+   {
+    "team": "Tennessee",
+    "values": [
+     "0-0",
+     "10-3"
+    ]
+   },
+   {
+    "team": "Kentucky",
+    "values": [
+     "0-0",
+     "9-3"
+    ]
+   },
+   {
+    "team": "Mississippi State",
+    "values": [
+     "0-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Arkansas",
+    "values": [
+     "0-0",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Auburn",
+    "values": [
+     "0-0",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Oklahoma",
+    "values": [
+     "0-0",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Alabama",
+    "values": [
+     "0-0",
+     "8-5"
+    ]
+   },
+   {
+    "team": "Missouri",
+    "values": [
+     "0-0",
+     "7-6"
+    ]
+   }
+  ]
+ },
+ "streak": "W3",
+ "teamStats": [
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Points per game (first 9 games)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "83.0"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "NET ranking (Dec. 7)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "74th"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "ESPN power index (mid-December)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "47th"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Home win streak",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "11"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Home non-conference win streak",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "44"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Projected record (ESPN BPI)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "18-14"
+  }
+ ],
+ "tier": "Bubble",
+ "tldr": "Georgia is 10-3 with a big win at North Carolina, but lost to Cincinnati, UCF and Duke. SEC play starts Jan. 2 at Ole Miss.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "Georgia does not publish what it pays players. Only two players had a published value, and both are outside estimates and not actual contracts.",
+  "rows": [
+   {
+    "name": "Freddie Dilione V",
+    "pos": "G",
+    "salary": "$499K NIL valuation",
+    "contract": null,
+    "through": "Senior",
+    "note": "Transfer from Penn State",
+    "source": "On3"
+   },
+   {
+    "name": "James Scott",
+    "pos": "F",
+    "salary": "$486K estimate",
+    "contract": null,
+    "through": "Senior",
+    "note": "Transfer from Ole Miss",
+    "source": "The Sideline"
+   },
+   {
+    "name": "Kanon Catchings",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Leading scorer",
+    "source": null
+   },
+   {
+    "name": "Blue Cain",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Second-leading scorer",
+    "source": null
+   },
+   {
+    "name": "Marcus \"Smurf\" Millender",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Starting point guard",
+    "source": null
+   },
+   {
+    "name": "Kareem Stagg",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Starter",
+    "source": null
+   },
+   {
+    "name": "Brady Dunlap",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": "Transfer and three-point shooter",
+    "source": null
+   },
+   {
+    "name": "Andrew Osasuyi",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Transfer from St. Bonaventure",
+    "source": null
+   },
+   {
+    "name": "Donovan Williams Jr.",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Mading Kuany",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Hakeem Weems",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Kemauri \"Kemo\" Millender",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Transfer from New Mexico Junior College",
+    "source": null
+   },
+   {
+    "name": "David Ugonna Ike",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Markel Jennings",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Brandon Klatsky",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt senior",
+    "note": null,
+    "source": null
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-23",
+  "note": "Former Georgia men's players in the NBA in 2026-27, including Toumani Camara, who later transferred, plus several playing overseas.",
+  "rows": [
+   {
+    "name": "Anthony Edwards",
+    "pos": "G",
+    "team": "Minnesota Timberwolves",
+    "league": "NBA",
+    "status": null,
+    "salary": "$48.9M",
+    "contract": "5 years, $244.6M",
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Nic Claxton",
+    "pos": "C",
+    "team": "Chicago Bulls",
+    "league": "NBA",
+    "status": null,
+    "salary": "$23.1M",
+    "contract": null,
+    "note": "Traded from Brooklyn to Chicago in summer 2026",
+    "years": null,
+    "source": "SalarySwish"
+   },
+   {
+    "name": "Toumani Camara",
+    "pos": "F",
+    "team": "Portland Trail Blazers",
+    "league": "NBA",
+    "status": null,
+    "salary": null,
+    "contract": "4 years, $82M",
+    "note": "Drafted 52nd overall; an All-Defensive pick",
+    "years": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Kentavious Caldwell-Pope",
+    "pos": "G",
+    "team": "Philadelphia 76ers",
+    "league": "NBA",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Signed with Philadelphia in summer 2026",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Asa Newell",
+    "pos": "F",
+    "team": "Atlanta Hawks",
+    "league": "NBA",
+    "status": null,
+    "salary": "$3.4M",
+    "contract": "4 years, $16.2M",
+    "note": "2025 first-round pick, No. 23",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Dakota Leffew",
+    "pos": "G",
+    "team": "Telenet BC Oostende",
+    "league": "Belgium",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Justin Abson",
+    "pos": "C",
+    "team": "Helsinki Seagulls",
+    "league": "Finland",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jalen DeLoach",
+    "pos": "F",
+    "team": "Donar Groningen",
+    "league": "Netherlands",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Braelen Bridges",
+    "pos": "C",
+    "team": "Kavkasia Tbilisi",
+    "league": "Georgia (country)",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Justin Bailey",
+    "pos": "G",
+    "team": "Esgueira",
+    "league": "Portugal",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   }
+  ]
+ }
+}

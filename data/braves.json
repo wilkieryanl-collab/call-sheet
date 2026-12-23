@@ -1,0 +1,1419 @@
+{
+ "coach": {
+  "buyout": null,
+  "contractThrough": "2028, with a club option for 2029",
+  "hotSeat": "Safe, division title in first year",
+  "name": "Walt Weiss",
+  "note": "The former bench coach replaced Brian Snitker on a three-year deal and finished second for NL Manager of the Year.",
+  "recordHere": "94-68",
+  "salary": null,
+  "salaryRank": null,
+  "since": "2026",
+  "staff": [
+   {
+    "name": "Alex Anthopoulos",
+    "role": "President of baseball operations and GM",
+    "salary": null,
+    "contract": "Signed through 2031, extended January 2024",
+    "source": "ESPN",
+    "note": null
+   },
+   {
+    "name": "Tony Mansolino",
+    "role": "Bench coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Jeremy Hefner",
+    "role": "Pitching coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Tim Hyers",
+    "role": "Hitting coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Darnell Coles",
+    "role": "Assistant hitting coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "J.P. Martinez",
+    "role": "Bullpen coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Antoan Richardson",
+    "role": "First base coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Tommy Watkins",
+    "role": "Third base coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Dustin Garneau",
+    "role": "Catching coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Eddie Pérez",
+    "role": "Major league coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   },
+   {
+    "name": "Tony Diaz",
+    "role": "Major league coach",
+    "salary": null,
+    "contract": null,
+    "source": "MLB.com",
+    "note": "Expected back for 2027, per The Athletic"
+   }
+  ],
+  "title": "Manager",
+  "contract": "3 years, signed November 2025, with a club option for 2029. Pay was not announced.",
+  "salarySource": null
+ },
+ "dates": [
+  {
+   "date": "2027-02-09",
+   "label": "MLB spring training scheduled to start, if the lockout ends"
+  },
+  {
+   "date": "2027-03-24",
+   "label": "MLB Opening Day as scheduled, if the lockout ends"
+  }
+ ],
+ "dontSay": "Do not say the Braves' window closed after the 76-86 flop in 2025. They won 94 games and the NL East in 2026 and MLB.com ranks them fifth for 2027.",
+ "fit": {
+  "playoffOdds": null,
+  "powerRank": "5th of 30 (MLB.com early 2027 power rankings)",
+  "strengths": [
+   "Run prevention: 3.63 ERA, 5th in MLB",
+   "Power: 204 HR, 7th in MLB",
+   "Core signed long term"
+  ],
+  "summary": "Atlanta is back on top of the NL East, six games clear of the Phillies, while the Mets fell to last at 74-88. Milwaukee won 103 games and the World Series, and the Dodgers knocked Atlanta out. The core is signed long term, so the Braves should contend again if the rotation gets healthy.",
+  "titleOdds": "+2500 World Series (DraftKings, October)",
+  "weaknesses": [
+   "Rotation health behind Sale",
+   "Closer unsigned",
+   "Austin Riley hit .219 with 201 strikeouts"
+  ]
+ },
+ "history": [
+  {
+   "label": "World Series titles",
+   "value": "4 (1914, 1957, 1995, 2021)"
+  },
+  {
+   "label": "2026 turnaround",
+   "value": "94-68, up 18 wins from 76-86 in 2025"
+  },
+  {
+   "label": "NL East",
+   "value": "Won it in 2026 after missing in 2024 and 2025"
+  },
+  {
+   "label": "Postseason series wins",
+   "value": "2026 Wild Card win over Phillies was first since the 2021 World Series"
+  },
+  {
+   "label": "Last title",
+   "value": "2021; five seasons without a pennant since"
+  }
+ ],
+ "id": "braves",
+ "lastGame": {
+  "date": "2026-10-07",
+  "homeAway": "home",
+  "opponent": "Los Angeles Dodgers",
+  "performers": [
+   {
+    "line": "6.1 IP, 2 R, 1 ER",
+    "name": "Tyler Mahle"
+   }
+  ],
+  "result": "L",
+  "score": "1-4",
+  "summary": "NLDS Game 4. Andy Pages' two-run single in the seventh broke it open and Max Muncy homered off Raisel Iglesias in the ninth. Season over."
+ },
+ "leagueTalk": [
+  "Milwaukee won 103 games and its first World Series, beating Tampa Bay in five. Catcher William Contreras was the series MVP.",
+  "Owners want a hard salary cap of $258.2 million in 2028 with a $180.2 million floor. The players' union calls any cap a nonstarter.",
+  "The Mets finished last in the NL East, then landed ace Tarik Skubal on a reported nine-year, $450 million deal before the lockout.",
+  "Brewers ace Jacob Misiorowski won the NL Cy Young Award after leading the majors with a 1.80 ERA and 252 strikeouts."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 72,
+   "r": "94-68"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 72,
+   "r": "94-68"
+  }
+ ],
+ "money": {
+  "headline": "Atlanta runs a top-10 payroll near the luxury tax line. The owners' push for a salary cap could change the rules for everyone.",
+  "items": [
+   {
+    "label": "2026 luxury tax payroll",
+    "value": "About $256M (FanGraphs)"
+   },
+   {
+    "label": "2026 payroll",
+    "value": "$250.1M, 8th in MLB (Spotrac)"
+   },
+   {
+    "label": "2026 tax threshold",
+    "value": "$244M"
+   },
+   {
+    "label": "2027 projection",
+    "value": "About $254M for luxury tax (FanGraphs)"
+   },
+   {
+    "label": "Offseason spending so far",
+    "value": "Mahle 2 yr/$40M, Phillips 3 yr/$35M, Dubon 3 yr/$30M"
+   },
+   {
+    "label": "Options exercised",
+    "value": "Acuna $17M and Albies $7M for 2027"
+   }
+  ],
+  "topEarners": [
+   {
+    "name": "Chris Sale",
+    "note": "Franchise record average annual value",
+    "pos": "LHP",
+    "value": "$27M in 2027 (AJC)"
+   },
+   {
+    "name": "Austin Riley",
+    "note": null,
+    "pos": "3B",
+    "value": "$22M in 2027 (AJC)"
+   },
+   {
+    "name": "Matt Olson",
+    "note": null,
+    "pos": "1B",
+    "value": "$22M in 2027 (AJC)"
+   },
+   {
+    "name": "Spencer Strider",
+    "note": "Missed most of 2026",
+    "pos": "RHP",
+    "value": "$22M in 2027 (AJC)"
+   },
+   {
+    "name": "Tyler Mahle",
+    "note": "Re-signed Nov. 28",
+    "pos": "RHP",
+    "value": "2 years, $40M (AJC)"
+   }
+  ]
+ },
+ "news": [
+  {
+   "date": "2026-12-23",
+   "headline": "Atlanta Braves Move Blocked After MLB Decision",
+   "source": "Athlon Sports",
+   "summary": "MLB has frozen the January 15 window for signing international amateurs, so the Braves cannot complete their expected deal with 17-year-old Dominican shortstop Alfredo Sena. He is widely ranked as the top player in his class and was projected to get more than $5 million. The union says it offered to keep the window open. The league wants to replace it with an international draft, and no new date has been set.",
+   "url": "https://athlonsports.com/mlb/atlanta-braves/braves-alfredo-sena-international-signing-period-paused-mlb-lockout",
+   "why": "Atlanta could lose, or wait months for, the top international teenager available."
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "2026 Atlanta Braves Player Review: Chris Sale",
+   "source": "Battery Power",
+   "summary": "Chris Sale's year in review reads like an ace's, even at 37. He went 14-9 with a 2.16 ERA and 200 strikeouts in 27 starts, and finished third in the NL Cy Young vote for the league's best pitcher. His fastball averaged 96.1 mph, a career high. He is signed for 2027 at $27 million, and the Braves hold a $30 million option for 2028.",
+   "url": "https://www.batterypower.com/atlanta-braves-analysis/141311/2026-atlanta-braves-player-review-chris-sale",
+   "why": "The rotation is built around Sale, and he shows no sign of slowing down."
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Braves re-sign Elieser Hernández to minors pact",
+   "source": "NBC Sports",
+   "summary": "The Braves brought back right-handed pitcher Elieser Hernández on a minor league contract, the kind of small move teams can still make during the lockout. He had a 2.25 ERA in five appearances for Atlanta in 2026. The team dropped him from the roster just before the playoffs, and he chose free agency. He is expected to begin as Triple-A depth, one step below the majors.",
+   "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-19/braves-re-sign-elieser-hernandez-to-minors-pact",
+   "why": "Minor league deals are the only way Atlanta can add pitching right now."
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "MLB lockout talks end year with no salary cap deal",
+   "source": "Deseret News",
+   "summary": "Owners and the players' union met for about an hour on December 17, their last session of 2026, and never discussed the salary cap that divides them. Owners want a hard limit of $258.2 million per team in 2028, with a minimum payroll of $180.2 million. The union strongly opposes any cap. Talks should resume after New Year's, with spring training scheduled to start February 9.",
+   "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/",
+   "why": "No deal means no spring training, and the proposed cap sits just above Atlanta's payroll."
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "MLB's lockout is here. Here is where Braves' roster stands",
+   "source": "Atlanta News First",
+   "summary": "The lockout stopped the Braves from signing major league free agents or trading for locked-out players, and it left the closer job unsettled. Raisel Iglesias, who saved 34 games in 2026, is a free agent who has said he would like to return. If he leaves, Robert Suarez is the likely closer. Evan Phillips, signed for three years and $35 million, would pitch the innings before him.",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/mlbs-lockout-is-here-here-is-where-braves-roster-stands/",
+   "why": "Who pitches the ninth inning is the biggest hole left on the roster."
+  }
+ ],
+ "nextGame": null,
+ "nextUp": "If the lockout ends in time, spring workouts start Feb. 9 and the Braves open March 25 at the Dodgers. The home opener is April 2 against Houston.",
+ "phase": "offseason",
+ "pipeline": {
+  "classRank": {
+   "label": "Farm system rank",
+   "names": [
+    {
+     "detail": "No. 38 overall prospect",
+     "name": "Eric Hartman",
+     "pos": "OF"
+    },
+    {
+     "detail": "No. 43 overall at midseason",
+     "name": "Cam Caminiti",
+     "pos": "LHP"
+    },
+    {
+     "detail": "No. 60 overall at midseason",
+     "name": "Tate Southisene",
+     "pos": "SS"
+    },
+    {
+     "detail": "Braves No. 5 at midseason",
+     "name": "Alex Lodise",
+     "pos": "SS"
+    },
+    {
+     "detail": "Made MLB debut in April 2026",
+     "name": "JR Ritchie",
+     "pos": "RHP"
+    }
+   ],
+   "rank": "21st of 30 (MLB.com, per AJC)"
+  },
+  "draftCapital": "Early mock drafts put Atlanta's 2027 first-round pick around No. 26, but the official order is not set.",
+  "draftProspects": [
+   {
+    "name": "Eric Hartman",
+    "note": "24 HR, 38 SB, .889 OPS in 94 High-A games",
+    "pos": "OF",
+    "projection": "Braves No. 1 prospect, No. 38 overall (MLB Pipeline)"
+   },
+   {
+    "name": "Cam Caminiti",
+    "note": "Was the system's No. 1 entering 2026",
+    "pos": "LHP",
+    "projection": "Braves No. 2, No. 43 overall at midseason (MLB Pipeline)"
+   },
+   {
+    "name": "Tate Southisene",
+    "note": null,
+    "pos": "SS",
+    "projection": "Braves No. 3, No. 60 overall at midseason (MLB Pipeline)"
+   },
+   {
+    "name": "AJ Gracia",
+    "note": "Signed for $3,997,500, below slot",
+    "pos": "OF",
+    "projection": "2026 first-round pick, No. 9 overall"
+   },
+   {
+    "name": "Carter Beck",
+    "note": "Signed for $2,684,100",
+    "pos": "OF",
+    "projection": "2026 first-round pick, No. 26 overall"
+   }
+  ],
+  "headline": "Bottom-third farm system, but breakout Eric Hartman and lefty Cam Caminiti are top-50 prospects and 2026 produced two first-round outfielders.",
+  "portal": null
+ },
+ "players": [
+  {
+   "money": "$27M in 2027 (AJC)",
+   "name": "Chris Sale",
+   "pos": "LHP",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "3rd in 2026 NL Cy Young voting"
+    },
+    {
+     "scope": "conference",
+     "text": "2nd in the NL in ERA, behind Milwaukee's Jacob Misiorowski"
+    },
+    {
+     "scope": "conference",
+     "text": "Tied for 4th in the NL in strikeouts"
+    },
+    {
+     "scope": "all-time",
+     "text": "Passed 2,700 career strikeouts in 2026"
+    }
+   ],
+   "role": "The ace at 37 and the highest paid Brave.",
+   "statline": "14-9, 2.16 ERA, 200 K, 0.984 WHIP, 162.2 IP in 27 starts",
+   "stats": [
+    {
+     "label": "ERA",
+     "rank": "2nd in NL",
+     "value": "2.16"
+    },
+    {
+     "label": "Strikeouts",
+     "rank": "T-4th in NL",
+     "value": "200"
+    },
+    {
+     "label": "Record",
+     "rank": null,
+     "value": "14-9"
+    },
+    {
+     "label": "WHIP",
+     "rank": null,
+     "value": "0.984"
+    }
+   ]
+  },
+  {
+   "money": "$22M in 2027 (AJC)",
+   "name": "Matt Olson",
+   "pos": "1B",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Led the Braves with 41 home runs"
+    },
+    {
+     "scope": "league",
+     "text": "Finished 4 homers behind MLB co-leaders Schwarber and Crow-Armstrong"
+    },
+    {
+     "scope": "league",
+     "text": "Won his 4th Gold Glove in 2026"
+    }
+   ],
+   "role": "Everyday power bat and Gold Glove first baseman.",
+   "statline": ".251/.321/.502, 41 HR, 93 RBI, played all 162 games",
+   "stats": [
+    {
+     "label": "HR",
+     "rank": "1st on team",
+     "value": "41"
+    },
+    {
+     "label": "RBI",
+     "rank": null,
+     "value": "93"
+    },
+    {
+     "label": "Slugging",
+     "rank": null,
+     "value": ".502"
+    },
+    {
+     "label": "Games",
+     "rank": null,
+     "value": "162"
+    }
+   ]
+  },
+  {
+   "money": "$9M in 2027 (Spotrac)",
+   "name": "Michael Harris II",
+   "pos": "CF",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "3-run homer in the Wild Card clincher vs Phillies"
+    },
+    {
+     "scope": "team",
+     "text": "Go-ahead RBI double won NLDS Game 2 at Dodger Stadium"
+    }
+   ],
+   "role": "Breakout bat and October hero.",
+   "statline": ".294, 26 HR, 87 RBI in 155 games",
+   "stats": [
+    {
+     "label": "AVG",
+     "rank": null,
+     "value": ".294"
+    },
+    {
+     "label": "HR",
+     "rank": null,
+     "value": "26"
+    },
+    {
+     "label": "RBI",
+     "rank": null,
+     "value": "87"
+    }
+   ]
+  },
+  {
+   "money": "About $800K in 2026, not yet eligible for arbitration",
+   "name": "Drake Baldwin",
+   "pos": "C",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "25 HR and 79 RBI despite a May oblique strain and IL stint"
+    }
+   ],
+   "role": "Young catcher who became a middle-of-order bat.",
+   "statline": ".284, 25 HR, 79 RBI, .817 OPS in 138 games",
+   "stats": [
+    {
+     "label": "AVG",
+     "rank": null,
+     "value": ".284"
+    },
+    {
+     "label": "HR",
+     "rank": null,
+     "value": "25"
+    },
+    {
+     "label": "RBI",
+     "rank": null,
+     "value": "79"
+    },
+    {
+     "label": "OPS",
+     "rank": null,
+     "value": ".817"
+    }
+   ]
+  },
+  {
+   "money": "$17M club option for 2027, exercised",
+   "name": "Ronald Acuna Jr.",
+   "pos": "RF",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "20-20 season despite playing only 107 games"
+    },
+    {
+     "scope": "team",
+     "text": "$17M 2027 club option exercised; 2028 option remains"
+    }
+   ],
+   "role": "Former MVP; hamstring issues cost him 55 games.",
+   "statline": ".255, 20 HR, 55 RBI, 21 SB in 107 games",
+   "stats": [
+    {
+     "label": "AVG",
+     "rank": null,
+     "value": ".255"
+    },
+    {
+     "label": "HR",
+     "rank": null,
+     "value": "20"
+    },
+    {
+     "label": "SB",
+     "rank": null,
+     "value": "21"
+    },
+    {
+     "label": "Games",
+     "rank": null,
+     "value": "107"
+    }
+   ]
+  },
+  {
+   "money": "3 years, $30M, signed Nov. 28 (MLB.com)",
+   "name": "Mauricio Dubon",
+   "pos": "SS/UT",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Won a 2026 Gold Glove"
+    },
+    {
+     "scope": "team",
+     "text": "Re-signed for 3 years, $30M on Nov. 28"
+    }
+   ],
+   "role": "Gold Glove utility man, planned 2027 shortstop.",
+   "statline": ".276/.321/.399, 12 HR, 43 extra-base hits",
+   "stats": [
+    {
+     "label": "AVG",
+     "rank": null,
+     "value": ".276"
+    },
+    {
+     "label": "HR",
+     "rank": null,
+     "value": "12"
+    },
+    {
+     "label": "Extra-base hits",
+     "rank": null,
+     "value": "43"
+    }
+   ]
+  }
+ ],
+ "pulse": 72,
+ "pulseWord": "Rising",
+ "quickHits": [
+  {
+   "tag": "LOCKOUT",
+   "text": "The last bargaining session of 2026, on Dec. 17, ended without a word on the salary cap. Talks should resume in January, but no date is set."
+  },
+  {
+   "tag": "PLAYOFFS",
+   "text": "Braves beat the Phillies 2-1 in the Wild Card Series, then lost the NLDS 3-1 to the Dodgers on Oct. 7 at Truist Park."
+  },
+  {
+   "tag": "RESULT",
+   "text": "Final record 94-68, an 18-win jump from 76-86 in 2025, and the NL East title by six games over Philadelphia in Walt Weiss's first year as manager."
+  },
+  {
+   "tag": "ROSTER",
+   "text": "Before the lockout Atlanta re-signed Tyler Mahle (2 years, $40M) and Mauricio Dubon (3 years, $30M) and added reliever Evan Phillips (3 years, $35M)."
+  },
+  {
+   "tag": "CONTRACT",
+   "text": "Closer Raisel Iglesias is still an unsigned free agent. Brent Suter left for the Yankees and Lane Thomas is also a free agent."
+  },
+  {
+   "tag": "INJURY",
+   "text": "Spencer Strider, out since June 12 with elbow and shoulder soreness, should be ready for 2027. Spencer Schwellenbach (elbow surgery) likely will not be ready for the opener."
+  }
+ ],
+ "ranking": "No. 5 in MLB.com early 2027 power rankings",
+ "record": "94-68",
+ "recordDetail": "52-29 home, 42-39 road; lost NLDS 3-1 to Dodgers",
+ "rivals": [
+  {
+   "line": "Kyle Schwarber tied for the major league lead with 45 homers, but Atlanta won the division by six and then knocked you out in October.",
+   "name": "Philadelphia Phillies",
+   "record": "88-74"
+  },
+  {
+   "line": "Tarik Skubal is a terrific get at a reported $450 million. He joins a team that finished 20 games behind Atlanta.",
+   "name": "New York Mets",
+   "record": "74-88"
+  },
+  {
+   "line": "You got us 3-1 in October, but Milwaukee took your crown. We are scheduled to open 2027 at your place.",
+   "name": "Los Angeles Dodgers",
+   "record": null
+  }
+ ],
+ "sayThis": [
+  "Weiss took a 76-win team to 94 wins and a division title in year one, and finished second to Milwaukee's Pat Murphy for NL Manager of the Year.",
+  "Chris Sale is still the ace at 37. He had a 2.16 ERA, finished third in Cy Young voting, and closed out the Wild Card clincher on one day of rest.",
+  "They won 94 despite losing Schwellenbach all year, Strider from June on, Profar to a 162-game PED ban, and Acuna for 55 games with hamstring trouble.",
+  "The big open question is closer: Iglesias is unsigned and nothing can happen until the lockout ends, though Evan Phillips and Robert Suarez are in house."
+ ],
+ "schedule": [
+  {
+   "date": "2026-10-01",
+   "homeAway": "home",
+   "opponent": "Philadelphia Phillies (Wild Card Game 3)",
+   "result": "W",
+   "score": "6-2",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2026-10-03",
+   "homeAway": "away",
+   "opponent": "Los Angeles Dodgers (NLDS Game 1)",
+   "result": "L",
+   "score": "3-5",
+   "venue": "Dodger Stadium",
+   "city": "Los Angeles, CA"
+  },
+  {
+   "date": "2026-10-04",
+   "homeAway": "away",
+   "opponent": "Los Angeles Dodgers (NLDS Game 2)",
+   "result": "W",
+   "score": "3-2",
+   "venue": "Dodger Stadium",
+   "city": "Los Angeles, CA"
+  },
+  {
+   "date": "2026-10-06",
+   "homeAway": "home",
+   "opponent": "Los Angeles Dodgers (NLDS Game 3)",
+   "result": "L",
+   "score": "1-3",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2026-10-07",
+   "homeAway": "home",
+   "opponent": "Los Angeles Dodgers (NLDS Game 4)",
+   "result": "L",
+   "score": "1-4",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2027-03-25",
+   "homeAway": "away",
+   "opponent": "Los Angeles Dodgers",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Dodger Stadium",
+   "city": "Los Angeles, CA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "opponent": "Los Angeles Dodgers",
+   "homeAway": "away",
+   "time": null,
+   "venue": "Dodger Stadium",
+   "city": "Los Angeles, CA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-03-28",
+   "opponent": "Los Angeles Dodgers",
+   "homeAway": "away",
+   "time": null,
+   "venue": "Dodger Stadium",
+   "city": "Los Angeles, CA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-03-29",
+   "opponent": "Milwaukee Brewers",
+   "homeAway": "away",
+   "time": null,
+   "venue": "American Family Field",
+   "city": "Milwaukee, WI",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-03-30",
+   "opponent": "Milwaukee Brewers",
+   "homeAway": "away",
+   "time": "7:40 PM ET",
+   "venue": "American Family Field",
+   "city": "Milwaukee, WI",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-03-31",
+   "opponent": "Milwaukee Brewers",
+   "homeAway": "away",
+   "time": "1:40 PM ET",
+   "venue": "American Family Field",
+   "city": "Milwaukee, WI",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-04-02",
+   "homeAway": "home",
+   "opponent": "Houston Astros",
+   "result": null,
+   "score": null,
+   "time": "7:15 PM ET",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ]
+  },
+  {
+   "date": "2027-04-03",
+   "opponent": "Houston Astros",
+   "homeAway": "home",
+   "time": "7:15 PM ET",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-04-04",
+   "opponent": "Houston Astros",
+   "homeAway": "home",
+   "time": "1:35 PM ET",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-04-05",
+   "opponent": "San Francisco Giants",
+   "homeAway": "home",
+   "time": "7:15 PM ET",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-04-06",
+   "opponent": "San Francisco Giants",
+   "homeAway": "home",
+   "time": "7:15 PM ET",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-04-07",
+   "opponent": "San Francisco Giants",
+   "homeAway": "home",
+   "time": "7:15 PM ET",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-04-08",
+   "opponent": "San Francisco Giants",
+   "homeAway": "home",
+   "time": "12:15 PM ET",
+   "venue": "Truist Park",
+   "city": "Atlanta, GA",
+   "tv": null,
+   "watch": [
+    {
+     "name": "BravesVision",
+     "kind": "TV",
+     "note": "Local home unless a national network claims the game"
+    },
+    {
+     "name": "680 The Fan / 93.7 FM",
+     "kind": "Radio",
+     "note": "Braves flagship station in Atlanta"
+    }
+   ],
+   "result": null,
+   "score": null
+  }
+ ],
+ "seasonLabel": "Offseason, MLB lockout",
+ "sources": [
+  {
+   "title": "Fox 5 Atlanta: Braves fall 4-1 to Dodgers as postseason run ends",
+   "url": "https://www.fox5atlanta.com/sports/atlanta-braves-fall-4-1-dodgers-postseason-run-ends"
+  },
+  {
+   "title": "Yahoo Sports: Atlanta Braves team stats",
+   "url": "https://sports.yahoo.com/mlb/teams/atlanta/stats/"
+  },
+  {
+   "title": "MLB.com: Braves stats",
+   "url": "https://www.mlb.com/braves/stats"
+  },
+  {
+   "title": "WBTV: Where Braves' roster stands as lockout begins",
+   "url": "https://www.wbtv.com/2026/12/02/mlbs-lockout-is-here-here-is-where-braves-roster-stands/"
+  },
+  {
+   "title": "MLB.com: Weiss finishes 2nd in NL Manager of the Year voting",
+   "url": "https://www.mlb.com/news/walt-weiss-finishes-2nd-in-nl-manager-of-the-year"
+  },
+  {
+   "title": "FanGraphs RosterResource: Braves payroll",
+   "url": "https://www.fangraphs.com/roster-resource/payroll/braves"
+  },
+  {
+   "title": "MLB.com: Braves farm system progress report",
+   "url": "https://www.mlb.com/news/braves-farm-system-update-entering-2026-27-offseason"
+  },
+  {
+   "title": "WBTV: Braves 2027 schedule released",
+   "url": "https://www.wbtv.com/2026/07/16/braves-2027-schedule-released-will-open-season-road-vs-dodgers-brewers/"
+  },
+  {
+   "title": "MLB.com: Final 2026 stat leaders",
+   "url": "https://www.mlb.com/news/2026-mlb-regular-season-stat-leaders"
+  },
+  {
+   "title": "Boston Globe: MLB, union to resume bargaining in 2027",
+   "url": "https://www.bostonglobe.com/2026/12/17/sports/mlb-lockout-red-sox/"
+  }
+ ],
+ "standing": "1st in NL East (won division by 6)",
+ "standings": {
+  "columns": [
+   "W",
+   "L",
+   "GB"
+  ],
+  "group": "NL East (final 2026)",
+  "rows": [
+   {
+    "team": "Atlanta Braves",
+    "us": true,
+    "values": [
+     "94",
+     "68",
+     "-"
+    ]
+   },
+   {
+    "team": "Philadelphia Phillies",
+    "us": false,
+    "values": [
+     "88",
+     "74",
+     "6"
+    ]
+   },
+   {
+    "team": "Miami Marlins",
+    "us": false,
+    "values": [
+     "80",
+     "82",
+     "14"
+    ]
+   },
+   {
+    "team": "Washington Nationals",
+    "us": false,
+    "values": [
+     "77",
+     "85",
+     "17"
+    ]
+   },
+   {
+    "team": "New York Mets",
+    "us": false,
+    "values": [
+     "74",
+     "88",
+     "20"
+    ]
+   }
+  ]
+ },
+ "streak": null,
+ "teamStats": [
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Team ERA",
+   "of": 30,
+   "rank": 5,
+   "scope": "MLB",
+   "value": "3.63"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Team WHIP",
+   "of": 30,
+   "rank": 7,
+   "scope": "MLB",
+   "value": "1.24"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Home runs",
+   "of": 30,
+   "rank": 7,
+   "scope": "MLB",
+   "value": "204"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Runs scored",
+   "of": 30,
+   "rank": 8,
+   "scope": "MLB",
+   "value": "742"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Batting average",
+   "of": 30,
+   "rank": 10,
+   "scope": "MLB",
+   "value": ".246"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": null,
+   "label": "Team OPS",
+   "of": 30,
+   "rank": 17,
+   "scope": "MLB",
+   "value": ".718"
+  }
+ ],
+ "tier": "Playoff team",
+ "tldr": "Atlanta jumped from 76 wins to 94 and an NL East title, lost to the Dodgers in the NLDS, and now sits frozen by the MLB lockout.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "Salaries are for 2027. Guaranteed deals are public, while arbitration and younger players have only projected pay because the lockout froze talks.",
+  "rows": [
+   {
+    "name": "Chris Sale",
+    "pos": "LHP",
+    "salary": "$27M",
+    "contract": "1-year extension, $27M",
+    "through": "2027",
+    "note": "$30M club option for 2028",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Austin Riley",
+    "pos": "3B",
+    "salary": "$22M",
+    "contract": "10 years, $212M",
+    "through": "2032",
+    "note": "Club option for 2033",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Matt Olson",
+    "pos": "1B",
+    "salary": "$22M",
+    "contract": "8 years, $168M",
+    "through": "2029",
+    "note": "$20M club option for 2030",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Spencer Strider",
+    "pos": "RHP",
+    "salary": "$22M",
+    "contract": "6 years, $75M",
+    "through": "2028",
+    "note": "Club option for 2029. Expected ready for Opening Day after an elbow injury",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Tyler Mahle",
+    "pos": "RHP",
+    "salary": "$20M",
+    "contract": "2 years, $40M",
+    "through": "2028",
+    "note": "Re-signed November 28",
+    "source": "MLB Trade Rumors"
+   },
+   {
+    "name": "Ronald Acuña Jr.",
+    "pos": "RF",
+    "salary": "$17M",
+    "contract": "8 years, $100M, plus club options",
+    "through": "2027",
+    "note": "2027 option exercised, club option for 2028 remains",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Robert Suarez",
+    "pos": "RHP",
+    "salary": "$16M",
+    "contract": "3 years, $45M",
+    "through": "2028",
+    "note": "Projected closer",
+    "source": "MLB Trade Rumors"
+   },
+   {
+    "name": "Jurickson Profar",
+    "pos": "OF",
+    "salary": "$15M",
+    "contract": null,
+    "through": "2027",
+    "note": "Suspended for all of 2026, back on the roster",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Sean Murphy",
+    "pos": "C",
+    "salary": "$15M",
+    "contract": "6 years, $73M",
+    "through": "2028",
+    "note": "Club option for 2029. Played 33 games in 2026",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Evan Phillips",
+    "pos": "RHP",
+    "salary": "$11M",
+    "contract": "3 years, $35M",
+    "through": "2029",
+    "note": "Signed November 12. Paid $11M, $11M and $13M",
+    "source": "MLB.com"
+   },
+   {
+    "name": "Mauricio Dubon",
+    "pos": "SS/UT",
+    "salary": "$10M",
+    "contract": "3 years, $30M",
+    "through": "2029",
+    "note": "Re-signed November 28 at $10M each year",
+    "source": "MLB Trade Rumors"
+   },
+   {
+    "name": "Mike Yastrzemski",
+    "pos": "OF",
+    "salary": "$10M",
+    "contract": "2 years, $23M",
+    "through": "2027",
+    "note": "$7M club option for 2028 with a $4M buyout",
+    "source": "MLB.com"
+   },
+   {
+    "name": "Michael Harris II",
+    "pos": "CF",
+    "salary": "$9M",
+    "contract": "8 years, $72M",
+    "through": "2030",
+    "note": "Club options for 2031 and 2032",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Reynaldo López",
+    "pos": "RHP",
+    "salary": "$8M",
+    "contract": null,
+    "through": "2027",
+    "note": "Free agent after 2027",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Ozzie Albies",
+    "pos": "2B",
+    "salary": "$7M",
+    "contract": "$7M club option, exercised",
+    "through": "2027",
+    "note": "Free agent after 2027",
+    "source": "Braves Today"
+   },
+   {
+    "name": "Dylan Lee",
+    "pos": "LHP",
+    "salary": "$4.2M projected",
+    "contract": "Arbitration, contract tendered",
+    "through": null,
+    "note": "Projection only, salary not settled",
+    "source": "MLB Trade Rumors"
+   },
+   {
+    "name": "Bryce Elder",
+    "pos": "RHP",
+    "salary": "$4M projected",
+    "contract": "Arbitration, contract tendered",
+    "through": null,
+    "note": "First year of arbitration, can be a free agent after 2029",
+    "source": "MLB Trade Rumors"
+   },
+   {
+    "name": "Joey Wentz",
+    "pos": "LHP",
+    "salary": "$900K projected",
+    "contract": "Arbitration, contract tendered",
+    "through": null,
+    "note": "Projection only, salary not settled",
+    "source": "MLB Trade Rumors"
+   },
+   {
+    "name": "Drake Baldwin",
+    "pos": "C",
+    "salary": "About $1M projected",
+    "contract": "Pre-arbitration",
+    "through": null,
+    "note": "Starting catcher, not yet eligible for arbitration",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Grant Holmes",
+    "pos": "RHP",
+    "salary": "About $1M projected",
+    "contract": "Pre-arbitration",
+    "through": null,
+    "note": "Projected for the 2027 rotation",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Spencer Schwellenbach",
+    "pos": "RHP",
+    "salary": "About $1M projected",
+    "contract": "Pre-arbitration",
+    "through": null,
+    "note": "Missed 2026 after elbow surgery, not expected for Opening Day",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Dylan Dodd",
+    "pos": "LHP",
+    "salary": "About $1M projected",
+    "contract": "Pre-arbitration",
+    "through": null,
+    "note": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Hurston Waldrep",
+    "pos": "RHP",
+    "salary": null,
+    "contract": "Under team control, salary not set",
+    "through": null,
+    "note": "Expected to miss all of 2027",
+    "source": null
+   },
+   {
+    "name": "AJ Smith-Shawver",
+    "pos": "RHP",
+    "salary": null,
+    "contract": "Under team control, salary not set",
+    "through": null,
+    "note": "Competing for the fifth rotation spot",
+    "source": null
+   },
+   {
+    "name": "JR Ritchie",
+    "pos": "RHP",
+    "salary": null,
+    "contract": "Under team control, salary not set",
+    "through": null,
+    "note": "Competing for the fifth rotation spot",
+    "source": null
+   },
+   {
+    "name": "Didier Fuentes",
+    "pos": "RHP",
+    "salary": null,
+    "contract": "Under team control, salary not set",
+    "through": null,
+    "note": "Competing for the fifth rotation spot",
+    "source": null
+   },
+   {
+    "name": "Ray Kerr",
+    "pos": "LHP",
+    "salary": null,
+    "contract": "Under team control, salary not set",
+    "through": null,
+    "note": "Projected for the bullpen",
+    "source": null
+   },
+   {
+    "name": "Mitchell Parker",
+    "pos": "LHP",
+    "salary": null,
+    "contract": "Contract tendered for 2027",
+    "through": null,
+    "note": null,
+    "source": null
+   }
+  ]
+ }
+}

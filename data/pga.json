@@ -1,0 +1,2284 @@
+{
+ "alumni": [
+  {
+   "name": "Russell Henley",
+   "note": "Won once on tour in 2026 and now has six career PGA Tour titles.",
+   "school": "Georgia",
+   "earned": "$8.2 million",
+   "kind": "college"
+  },
+  {
+   "name": "Sepp Straka",
+   "school": "Georgia",
+   "note": "Represents Austria. Played in the 2026 PGA Championship.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Harris English",
+   "note": "Ranked 38th in the world in an August update.",
+   "school": "Georgia",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Brooks Koepka",
+   "note": "Finished the regular season 94th in points and missed the playoffs in his first year back from LIV Golf.",
+   "school": "Florida State",
+   "earned": "$1.8 million",
+   "kind": "college"
+  },
+  {
+   "name": "Brian Harman",
+   "note": "Ranked 61st in the world in an August update.",
+   "school": "Georgia",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Daniel Berger",
+   "note": "Finished second at the Arnold Palmer Invitational in March, which lifted him to 34th in the world at the time.",
+   "school": "Florida State",
+   "earned": "$3.3 million",
+   "kind": "college"
+  },
+  {
+   "name": "Chris Kirk",
+   "school": "Georgia",
+   "note": "Six-time PGA Tour winner. Played in the 2026 PGA Championship.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Keith Mitchell",
+   "school": "Georgia",
+   "note": "Won the 2019 Honda Classic. Played in the 2026 PGA Championship.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Davis Thompson",
+   "note": "Had four top 10s and no wins in 2026. His tour profile lists him 77th in the FedExCup.",
+   "school": "Georgia",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Luke Clanton",
+   "note": "Tied for fifth at the Puerto Rico Open, which moved him to 192nd in the world at the time.",
+   "school": "Florida State",
+   "earned": "$834,000",
+   "kind": "college"
+  },
+  {
+   "name": "Greyson Sigg",
+   "note": "Won back his PGA Tour card for 2027 with a birdie on the last hole of Q-School on December 13.",
+   "school": "Georgia",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Bubba Watson",
+   "school": "Georgia",
+   "note": "Two-time Masters champion.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Kevin Kisner",
+   "school": "Georgia",
+   "note": "Four-time PGA Tour winner, including the 2019 Match Play.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Brendon Todd",
+   "school": "Georgia",
+   "note": "Three-time PGA Tour winner.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Hudson Swafford",
+   "school": "Georgia",
+   "note": "Three-time PGA Tour winner.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Hank Lebioda",
+   "school": "Florida State",
+   "note": "ACC Player of the Year in college, then a winner on the Korn Ferry Tour.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "John Pak",
+   "school": "Florida State",
+   "note": "Won the Ben Hogan Award at Florida State in 2021.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Cole Anderson",
+   "school": "Florida State",
+   "note": "Won the Peru Open in 2026.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Jonas Blixt",
+   "school": "Florida State",
+   "note": "Three-time PGA Tour winner from Sweden.",
+   "earned": null,
+   "kind": "college"
+  }
+ ],
+ "dates": [
+  {
+   "date": "2027-01-21",
+   "label": "PGA Tour golf: 2027 season begins in La Quinta"
+  },
+  {
+   "date": "2027-03-11",
+   "label": "PGA Tour golf: The Players Championship begins"
+  },
+  {
+   "date": "2027-04-08",
+   "label": "Men's golf major: the Masters begins"
+  },
+  {
+   "date": "2027-08-29",
+   "label": "PGA Tour golf: Tour Championship ends the FedExCup season"
+  },
+  {
+   "date": "2027-09-17",
+   "label": "Men's golf: Ryder Cup begins at Adare Manor, Ireland"
+  }
+ ],
+ "dontSay": "Do not say Scheffler won a major this year. He won three tour events and the FedExCup, but the 2026 majors all went to other players.",
+ "history": [
+  {
+   "label": "Career earnings leader",
+   "value": "Scottie Scheffler, who passed Tiger Woods in 2026"
+  },
+  {
+   "label": "Straight Player of the Year awards",
+   "value": "Five, by Woods and Scheffler"
+  },
+  {
+   "label": "Back-to-back Masters winners",
+   "value": "Four players, most recently McIlroy"
+  },
+  {
+   "label": "Straight U.S. Presidents Cup wins",
+   "value": "11"
+  },
+  {
+   "label": "Biggest final-day Presidents Cup comeback",
+   "value": "Three points, by the U.S. in 2026"
+  },
+  {
+   "label": "Last English PGA champion before Rai",
+   "value": "1919"
+  }
+ ],
+ "id": "pga",
+ "kind": "tour",
+ "lastEvent": {
+  "course": "Tiburon Golf Club",
+  "dates": "Dec 11-13",
+  "endDate": "2026-12-13",
+  "leaderboard": [
+   {
+    "name": "Lottie Woad / Alex Fitzpatrick",
+    "note": "Closed with a 65",
+    "pos": "1",
+    "score": "-28"
+   },
+   {
+    "name": "Esther Henseleit / Jacob Bridgeman",
+    "note": null,
+    "pos": "2",
+    "score": "-26"
+   },
+   {
+    "name": "Ruoning Yin / Akshay Bhatia",
+    "note": null,
+    "pos": "3",
+    "score": "-25"
+   }
+  ],
+  "location": "Naples, Florida",
+  "name": "Grant Thornton Invitational",
+  "purse": "$4.1 million",
+  "score": "-28",
+  "summary": "The English pair took a three-shot lead into Sunday, closed with a 65 and won the mixed team event by two. This was an unofficial event with 16 teams, each pairing a PGA Tour player with an LPGA player.",
+  "winner": "Lottie Woad and Alex Fitzpatrick",
+  "winnerPay": "$515,000 each ($1.03 million for the team)"
+ },
+ "leagueTalk": [
+  "LIV Golf filed for Chapter 11 bankruptcy in September, and Saudi Arabia's Public Investment Fund is not paying for it beyond the 2026 season.",
+  "The PGA Tour says it has no plans for another returning member program like the one Brooks Koepka used, so former LIV stars are looking to Europe.",
+  "The 2027 season is the last in the current format. In 2028 the tour moves to a two-track system topped by a new Championship Series.",
+  "Scheffler is far ahead at No. 1. His world ranking average is more than double that of Rory McIlroy at No. 2."
+ ],
+ "majors": [
+  {
+   "course": "TPC Sawgrass",
+   "date": "2027-03-11",
+   "defending": null,
+   "endDate": "2027-03-14",
+   "location": "Ponte Vedra Beach, Florida",
+   "name": "The Players Championship",
+   "city": "Ponte Vedra Beach, Florida",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "purse": "$25 million",
+   "winnerPay": "$4.5 million (2026)"
+  },
+  {
+   "course": "Augusta National",
+   "date": "2027-04-08",
+   "defending": "Rory McIlroy",
+   "endDate": "2027-04-11",
+   "location": "Augusta, Georgia",
+   "name": "The Masters",
+   "city": "Augusta, Georgia",
+   "tv": "CBS, ESPN",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "purse": "$22.5 million (2026)",
+   "winnerPay": "$4.5 million (2026)"
+  },
+  {
+   "course": "Fields Ranch East, PGA Frisco",
+   "date": "2027-05-20",
+   "defending": "Aaron Rai",
+   "endDate": "2027-05-23",
+   "location": "Frisco, Texas",
+   "name": "PGA Championship",
+   "city": "Frisco, Texas",
+   "tv": "CBS, ESPN",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": "Weekend afternoons"
+    },
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Early rounds"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "Early coverage; subscription needed"
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    }
+   ],
+   "purse": "$20.5 million (2026)",
+   "winnerPay": "$3.69 million (2026)"
+  },
+  {
+   "course": "Pebble Beach",
+   "date": "2027-06-17",
+   "defending": "Wyndham Clark",
+   "endDate": "2027-06-20",
+   "location": "Pebble Beach, California",
+   "name": "U.S. Open",
+   "city": "Pebble Beach, California",
+   "tv": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "USA Network",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "purse": "$22.5 million (2026)",
+   "winnerPay": "$4.5 million (2026)"
+  },
+  {
+   "course": "St Andrews, Old Course",
+   "date": "2027-07-15",
+   "defending": "Ryan Fox",
+   "endDate": "2027-07-18",
+   "location": "St Andrews, Scotland",
+   "name": "The Open Championship",
+   "city": "St Andrews, Scotland",
+   "tv": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "purse": "$17.75 million (2026)",
+   "winnerPay": "$3.2 million (2026)"
+  }
+ ],
+ "money": {
+  "headline": "Scheffler earned about $30.9 million in official money in 2026, roughly double anyone else.",
+  "items": [
+   {
+    "label": "Tour Championship purse",
+    "value": "$40 million"
+   },
+   {
+    "label": "Tour Championship winner",
+    "value": "$10 million"
+   },
+   {
+    "label": "Scheffler's extra FedExCup bonuses",
+    "value": "About $33 million"
+   },
+   {
+    "label": "Players earning $10 million or more",
+    "value": "11"
+   },
+   {
+    "label": "2027 Players Championship purse",
+    "value": "$25 million"
+   },
+   {
+    "label": "Masters (Rory McIlroy) winner's check",
+    "value": "$4.5 million"
+   },
+   {
+    "label": "U.S. Open (Wyndham Clark) winner's check",
+    "value": "$4.5 million"
+   },
+   {
+    "label": "Players Championship winner's check",
+    "value": "$4.5 million"
+   },
+   {
+    "label": "PGA Championship (Aaron Rai) winner's check",
+    "value": "$3.69 million"
+   },
+   {
+    "label": "Open Championship (Ryan Fox) winner's check",
+    "value": "$3.2 million"
+   }
+  ],
+  "topEarners": [
+   {
+    "name": "Scottie Scheffler",
+    "note": "Three wins and the FedExCup",
+    "value": "$30,937,524"
+   },
+   {
+    "name": "Cameron Young",
+    "note": null,
+    "value": "$15,068,482"
+   },
+   {
+    "name": "Matt Fitzpatrick",
+    "note": "Three wins",
+    "value": "$14,679,817"
+   },
+   {
+    "name": "Wyndham Clark",
+    "note": "Three wins, including the U.S. Open",
+    "value": "$14,644,936"
+   },
+   {
+    "name": "Jacob Bridgeman",
+    "value": "$11,589,508",
+    "note": "Won the Genesis Invitational"
+   },
+   {
+    "name": "Rory McIlroy",
+    "note": "Masters champion",
+    "value": "$11,573,749"
+   },
+   {
+    "name": "Viktor Hovland",
+    "value": "$11,495,826",
+    "note": "Won the Travelers Championship"
+   },
+   {
+    "name": "Ryan Gerard",
+    "value": "$10,475,998",
+    "note": null
+   },
+   {
+    "name": "Chris Gotterup",
+    "value": "$10,446,028",
+    "note": "Three wins"
+   },
+   {
+    "name": "Si Woo Kim",
+    "value": "$10,271,694",
+    "note": null
+   }
+  ]
+ },
+ "news": [
+  {
+   "date": "2026-12-20",
+   "headline": "David and Brady Duval power their way to three-shot victory in PNC Championship",
+   "source": "Golf Channel",
+   "summary": "David Duval and his son Brady won the PNC Championship in Orlando by three shots, finishing at 27 under. They led by one going into Sunday, when four teams were soon tied, then pulled clear with a 59, the best score of the day. Brady, 21, plays college golf at Lander University and plans to turn pro after this season. David also won the event in 2016 with his stepson, Nick Karavites.",
+   "url": "https://www.golfchannel.com/pga-tour-champions/news/david-and-brady-duval-power-their-way-to-three-shot-victory-in-pnc-championship",
+   "why": "It was the last big televised golf event before the 2027 season starts."
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Scottie Scheffler joins Tiger as only players to win PGA Tour player of the year 5 straight times",
+   "source": "Anchorage Daily News",
+   "summary": "Scottie Scheffler was voted PGA Tour Player of the Year for the fifth season in a row. Only Tiger Woods, from 1999 through 2003, has matched that streak. Scheffler won three times, including the Tour Championship that decides the FedExCup, and finished in the top 25 in 19 of his 20 starts. He did not win a major in 2026. Norway's Kristoffer Reitan was named Rookie of the Year.",
+   "url": "https://www.adn.com/sports/national-sports/2026/12/16/scottie-scheffler-joins-tiger-as-only-players-to-win-pga-tour-player-of-the-year-5-straight-times/",
+   "why": "Tour members do the voting, so this is his rivals calling him the best."
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Greyson Sigg birdies final hole, joins five players to earn 2027 PGA Tour cards at Q-School",
+   "source": "Golf Channel",
+   "summary": "Former Georgia Bulldog Greyson Sigg made birdie on his very last hole to earn a PGA Tour card for 2027. Q-School is the pressure-packed tournament where only a few players win a place on tour, and Sigg took the last one at 11 under after a closing 68. He had wrist surgery in May and missed more than six months. Rico Hoey won the event at 14 under.",
+   "url": "https://www.golfchannel.com/pga-tour/news/greyson-sigg-birdies-final-hole-joins-five-players-to-earn-2027-pga-tour-cards-at-q-school",
+   "why": "One more Georgia golfer to follow on tour when the season opens in January."
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Alex Fitzpatrick wins Grant Thornton with Lottie Woad, completes team double",
+   "source": "Golf Channel",
+   "summary": "England's Alex Fitzpatrick and Lottie Woad won the Grant Thornton Invitational, which pairs PGA Tour men with LPGA women, in Naples, Florida. They began Sunday three shots ahead, saw the lead cut to one on the back nine, then made five birdies in their last six holes. They shot 65 and won by two over Esther Henseleit and Jacob Bridgeman. Their 28-under total tied the tournament record.",
+   "url": "https://www.golfchannel.com/pga-tour/news/alex-fitzpatrick-wins-grant-thornton-with-lottie-woad-completes-team-double",
+   "why": "Woad is a Florida State product, so Seminole fans have a winner to claim."
+  },
+  {
+   "date": "2026-12-06",
+   "headline": "Scottie Scheffler ends the year with another win in the Bahamas as Tiger finishes last",
+   "source": "Golf Channel",
+   "summary": "Scottie Scheffler shot a bogey-free 64 on Sunday to win the Hero World Challenge in the Bahamas by two shots over Cameron Young. Tournament host Tiger Woods closed with a 75 and was last of the 19 players who finished, at 12 over and 34 shots behind. It was Woods' first competitive start since the 2024 British Open. The event is unofficial, so it does not count toward tour win totals.",
+   "url": "https://www.golfchannel.com/pga-tour/news/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last",
+   "why": "Scheffler heads into 2027 in top form, and Woods is at least playing again."
+  }
+ ],
+ "nextEvent": {
+  "brief": "The season starts in the California desert instead of Hawaii. The tournament is played over three courses. Scheffler won it last January at 27 under, four shots clear of the field, for his 20th PGA Tour title.",
+  "course": "PGA West",
+  "defending": "Scottie Scheffler",
+  "endDate": "2027-01-24",
+  "favorites": [],
+  "location": "La Quinta, California",
+  "name": "The American Express",
+  "purse": "$9.6 million",
+  "stakes": "This is the first event of the 2027 season and the first chance to earn FedExCup points.",
+  "startDate": "2027-01-21",
+  "tv": "Golf Channel",
+  "watch": [
+   {
+    "name": "Golf Channel",
+    "kind": "TV",
+    "note": null
+   },
+   {
+    "name": "PGA Tour Live on the ESPN app",
+    "kind": "Streaming",
+    "note": "ESPN subscription needed"
+   }
+  ],
+  "watchFor": [
+   "Whether Scheffler, last year's winner, returns to defend his title.",
+   "Who starts fast in the final season before the tour changes its format in 2028.",
+   "Low scores. Four players tied for second last year at 23 under and still lost by four."
+  ],
+  "city": "La Quinta, California",
+  "winnerPay": "$1.66 million (2026)"
+ },
+ "phase": "offseason",
+ "players": [
+  {
+   "money": "$30.9 million in 2026 official money, per ESPN",
+   "name": "Scottie Scheffler",
+   "pos": "United States",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "First on tour in more than 20 statistical categories in 2026"
+    },
+    {
+     "scope": "all-time",
+     "text": "Most career earnings in PGA Tour history, passing Tiger Woods"
+    },
+    {
+     "scope": "all-time",
+     "text": "Five straight Player of the Year awards, tied with Woods for the longest streak"
+    }
+   ],
+   "role": "World No. 1 and FedExCup champion",
+   "statline": "Three wins, five runner-up finishes and 13 top fives in 20 starts in 2026.",
+   "stats": [
+    {
+     "label": "Wins",
+     "rank": null,
+     "value": "3"
+    },
+    {
+     "label": "Top fives",
+     "rank": null,
+     "value": "13"
+    },
+    {
+     "label": "Scoring average",
+     "rank": "1st on tour",
+     "value": "67.86"
+    },
+    {
+     "label": "Strokes gained per round",
+     "rank": "1st on tour",
+     "value": "2.249"
+    }
+   ],
+   "earned": "$30.9 million",
+   "careerEarned": "$130.4 million"
+  },
+  {
+   "money": "About $11.6 million in 2026 official money, per ESPN",
+   "name": "Rory McIlroy",
+   "pos": "Northern Ireland",
+   "ranks": [
+    {
+     "scope": "all-time",
+     "text": "Fourth player ever to win back-to-back Masters"
+    }
+   ],
+   "role": "Masters champion and world No. 2",
+   "statline": "Won a second straight Masters and tied for fourth at the Tour Championship.",
+   "stats": [
+    {
+     "label": "World ranking",
+     "rank": null,
+     "value": "2nd"
+    },
+    {
+     "label": "Ranking average",
+     "rank": "2nd in the world",
+     "value": "7.33"
+    }
+   ],
+   "earned": "$11.6 million",
+   "careerEarned": "$119.6 million"
+  },
+  {
+   "money": "$14.6 million in 2026 official money, per ESPN",
+   "name": "Wyndham Clark",
+   "pos": "United States",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Fourth on the 2026 money list"
+    }
+   ],
+   "role": "U.S. Open champion",
+   "statline": "Won three times in 2026, including the U.S. Open.",
+   "stats": [
+    {
+     "label": "Wins",
+     "rank": null,
+     "value": "3"
+    },
+    {
+     "label": "Earnings",
+     "rank": "4th on tour",
+     "value": "$14.6M"
+    }
+   ],
+   "earned": "$14.6 million",
+   "careerEarned": null
+  },
+  {
+   "money": "$14.7 million in 2026 official money, per ESPN",
+   "name": "Matt Fitzpatrick",
+   "pos": "England",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Third on the 2026 money list"
+    }
+   ],
+   "role": "Three-time winner in 2026",
+   "statline": "Won three times and finished third on the money list.",
+   "stats": [
+    {
+     "label": "Wins",
+     "rank": null,
+     "value": "3"
+    },
+    {
+     "label": "Earnings",
+     "rank": "3rd on tour",
+     "value": "$14.7M"
+    }
+   ],
+   "earned": "$14.7 million",
+   "careerEarned": null
+  },
+  {
+   "money": "$15.1 million in 2026 official money, per ESPN",
+   "name": "Cameron Young",
+   "pos": "United States",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Second on the 2026 money list"
+    }
+   ],
+   "role": "Second on the money list",
+   "statline": "Closed his year with a 65 to finish second to Scheffler at the Hero World Challenge.",
+   "stats": [
+    {
+     "label": "Earnings",
+     "rank": "2nd on tour",
+     "value": "$15.1M"
+    }
+   ],
+   "earned": "$15.1 million",
+   "careerEarned": "$39.8 million"
+  },
+  {
+   "money": null,
+   "name": "Chris Gotterup",
+   "pos": "United States",
+   "ranks": [],
+   "role": "Three-time winner in 2026",
+   "statline": "Won three times and tied for fourth at the Tour Championship.",
+   "stats": [
+    {
+     "label": "Wins",
+     "rank": null,
+     "value": "3"
+    },
+    {
+     "label": "Tour Championship",
+     "rank": null,
+     "value": "T4"
+    }
+   ],
+   "earned": "$10.4 million",
+   "careerEarned": "$17 million"
+  },
+  {
+   "money": null,
+   "name": "Jacob Bridgeman",
+   "pos": "United States",
+   "ranks": [],
+   "role": "Breakout player of 2026",
+   "statline": "Got his first tour win at the Genesis Invitational, then clinched the Presidents Cup for the United States.",
+   "stats": [
+    {
+     "label": "Tour Championship",
+     "rank": null,
+     "value": "T4"
+    }
+   ],
+   "earned": "$11.6 million",
+   "careerEarned": "$17.3 million"
+  }
+ ],
+ "quickHits": [
+  {
+   "tag": "Awards",
+   "text": "Scheffler won Player of the Year for the fifth straight season, matching Tiger Woods for the longest streak."
+  },
+  {
+   "tag": "Next up",
+   "text": "The American Express opens the 2027 season January 21 to 24 in La Quinta, California."
+  },
+  {
+   "tag": "Majors",
+   "text": "Four different men won the 2026 majors: Rory McIlroy, Aaron Rai, Wyndham Clark and Ryan Fox."
+  },
+  {
+   "tag": "LIV",
+   "text": "Bryson DeChambeau and Jon Rahm will play on the DP World Tour in 2027 after LIV Golf's collapse."
+  },
+  {
+   "tag": "Schedule",
+   "text": "There is no Hawaii stop in 2027, the first time in 56 years the tour has skipped the islands."
+  },
+  {
+   "tag": "Family golf",
+   "text": "David Duval and his son Brady won the PNC Championship on December 20 at 27 under."
+  }
+ ],
+ "rankings": [
+  {
+   "asOf": "2026-12-20",
+   "rows": [
+    {
+     "name": "Scottie Scheffler",
+     "rank": 1,
+     "value": "14.93"
+    },
+    {
+     "name": "Rory McIlroy",
+     "rank": 2,
+     "value": "7.16"
+    },
+    {
+     "name": "Cameron Young",
+     "rank": 3,
+     "value": "6.51"
+    },
+    {
+     "name": "Matt Fitzpatrick",
+     "rank": 4,
+     "value": "6.23"
+    },
+    {
+     "name": "Wyndham Clark",
+     "rank": 5,
+     "value": "5.53"
+    },
+    {
+     "name": "Jon Rahm",
+     "rank": 6,
+     "value": "4.66"
+    },
+    {
+     "name": "Xander Schauffele",
+     "rank": 7,
+     "value": null
+    },
+    {
+     "name": "Sam Burns",
+     "rank": 8,
+     "value": "4.56"
+    },
+    {
+     "name": "Chris Gotterup",
+     "rank": 9,
+     "value": null
+    },
+    {
+     "name": "Tommy Fleetwood",
+     "rank": 10,
+     "value": "4.33"
+    }
+   ],
+   "title": "World ranking"
+  },
+  {
+   "asOf": "2026-08-30",
+   "rows": [
+    {
+     "name": "Scottie Scheffler",
+     "rank": 1,
+     "value": "-16"
+    },
+    {
+     "name": "Viktor Hovland",
+     "rank": 2,
+     "value": "-13"
+    },
+    {
+     "name": "Ryan Gerard",
+     "rank": 3,
+     "value": "-12"
+    },
+    {
+     "name": "Ludvig Aberg",
+     "rank": 4,
+     "value": "-11"
+    },
+    {
+     "name": "Jacob Bridgeman",
+     "rank": 4,
+     "value": "-11"
+    },
+    {
+     "name": "Alex Fitzpatrick",
+     "rank": 4,
+     "value": "-11"
+    },
+    {
+     "name": "Chris Gotterup",
+     "rank": 4,
+     "value": "-11"
+    },
+    {
+     "name": "Min Woo Lee",
+     "rank": 4,
+     "value": "-11"
+    },
+    {
+     "name": "Rory McIlroy",
+     "rank": 4,
+     "value": "-11"
+    }
+   ],
+   "title": "2026 FedExCup final"
+  }
+ ],
+ "sayThis": [
+  "Scheffler won Player of the Year without winning a major. That tells you how good he was every other week.",
+  "McIlroy is only the fourth man ever to win the Masters two years in a row.",
+  "The Americans were three points down on Sunday at the Presidents Cup and still won 17-13.",
+  "DeChambeau is headed to the DP World Tour, and nobody knows yet when he gets back on the PGA Tour."
+ ],
+ "schedule": [
+  {
+   "course": "PGA West",
+   "date": "2027-01-21",
+   "defending": "Scottie Scheffler",
+   "endDate": "2027-01-24",
+   "kind": "Regular",
+   "location": "La Quinta, California",
+   "name": "The American Express",
+   "purse": "$9.6 million",
+   "city": "La Quinta, California",
+   "tv": "Golf Channel",
+   "watch": [
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "$1.66 million (2026)"
+  },
+  {
+   "course": "Torrey Pines",
+   "date": "2027-01-27",
+   "defending": null,
+   "endDate": "2027-01-30",
+   "kind": "Other",
+   "location": "San Diego, California",
+   "name": "The Sentry",
+   "purse": "$10 million",
+   "city": "San Diego, California",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "course": "Pebble Beach and Spyglass Hill",
+   "date": "2027-02-04",
+   "defending": null,
+   "endDate": "2027-02-07",
+   "kind": "Signature",
+   "location": "Pebble Beach, California",
+   "name": "AT&T Pebble Beach Pro-Am",
+   "purse": "$20 million",
+   "city": "Pebble Beach, California",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.6 million (2026)"
+  },
+  {
+   "course": "TPC Scottsdale",
+   "date": "2027-02-11",
+   "defending": null,
+   "endDate": "2027-02-14",
+   "kind": "Regular",
+   "location": "Scottsdale, Arizona",
+   "name": "WM Phoenix Open",
+   "purse": "$10 million",
+   "city": "Scottsdale, Arizona",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.73 million (2026)"
+  },
+  {
+   "course": "Riviera Country Club",
+   "date": "2027-02-18",
+   "defending": "Jacob Bridgeman",
+   "endDate": "2027-02-21",
+   "kind": "Signature",
+   "location": "Pacific Palisades, California",
+   "name": "The Genesis Invitational",
+   "purse": "$20 million",
+   "city": "Pacific Palisades, California",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$4 million (2026)"
+  },
+  {
+   "course": "Grand Reserve Golf Club",
+   "date": "2027-02-18",
+   "defending": null,
+   "endDate": "2027-02-21",
+   "kind": "Regular",
+   "location": "Rio Grande, Puerto Rico",
+   "name": "Puerto Rico Open",
+   "purse": "$4 million",
+   "city": "Rio Grande, Puerto Rico",
+   "tv": null,
+   "watch": [
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    }
+   ],
+   "winnerPay": "$720,000 (2026)"
+  },
+  {
+   "course": "PGA National, Champion Course",
+   "date": "2027-02-25",
+   "defending": null,
+   "endDate": "2027-02-28",
+   "kind": "Regular",
+   "location": "Palm Beach Gardens, Florida",
+   "name": "Cognizant Classic",
+   "purse": "$10 million",
+   "city": "Palm Beach Gardens, Florida",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.73 million (2026)"
+  },
+  {
+   "course": "Trump National Doral",
+   "date": "2027-03-04",
+   "defending": null,
+   "endDate": "2027-03-07",
+   "kind": "Signature",
+   "location": "Doral, Florida",
+   "name": "Cadillac Championship",
+   "purse": "$20 million",
+   "city": "Doral, Florida",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.6 million (2026)"
+  },
+  {
+   "course": "TPC Sawgrass",
+   "date": "2027-03-11",
+   "defending": null,
+   "endDate": "2027-03-14",
+   "kind": "Other",
+   "location": "Ponte Vedra Beach, Florida",
+   "name": "The Players Championship",
+   "purse": "$25 million",
+   "city": "Ponte Vedra Beach, Florida",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$4.5 million (2026)"
+  },
+  {
+   "course": "Bay Hill Club & Lodge",
+   "date": "2027-03-18",
+   "defending": null,
+   "endDate": "2027-03-21",
+   "kind": "Signature",
+   "location": "Orlando, Florida",
+   "name": "Arnold Palmer Invitational",
+   "purse": "$20 million",
+   "city": "Orlando, Florida",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$4 million (2026)"
+  },
+  {
+   "course": "Memorial Park Golf Course",
+   "date": "2027-03-25",
+   "defending": null,
+   "endDate": "2027-03-28",
+   "kind": "Regular",
+   "location": "Houston, Texas",
+   "name": "Texas Children's Houston Open",
+   "purse": "$10.3 million",
+   "city": "Houston, Texas",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.78 million (2026)"
+  },
+  {
+   "course": "TPC San Antonio",
+   "date": "2027-04-01",
+   "defending": null,
+   "endDate": "2027-04-04",
+   "kind": "Regular",
+   "location": "San Antonio, Texas",
+   "name": "Valero Texas Open",
+   "purse": "$10.2 million",
+   "city": "San Antonio, Texas",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.76 million (2026)"
+  },
+  {
+   "course": "Augusta National",
+   "date": "2027-04-08",
+   "defending": "Rory McIlroy",
+   "endDate": "2027-04-11",
+   "kind": "Major",
+   "location": "Augusta, Georgia",
+   "name": "The Masters",
+   "purse": "$22.5 million (2026)",
+   "city": "Augusta, Georgia",
+   "tv": "CBS, ESPN",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$4.5 million (2026)"
+  },
+  {
+   "course": "Harbour Town Golf Links",
+   "date": "2027-04-15",
+   "defending": null,
+   "endDate": "2027-04-18",
+   "kind": "Signature",
+   "location": "Hilton Head Island, South Carolina",
+   "name": "RBC Heritage",
+   "purse": "$20 million",
+   "city": "Hilton Head Island, South Carolina",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.6 million (2026)"
+  },
+  {
+   "course": "TPC Louisiana",
+   "date": "2027-04-22",
+   "defending": null,
+   "endDate": "2027-04-25",
+   "kind": "Regular",
+   "location": "Avondale, Louisiana",
+   "name": "Zurich Classic of New Orleans",
+   "purse": "$9.9 million",
+   "city": "Avondale, Louisiana",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.37 million for each partner (2026)"
+  },
+  {
+   "course": "TPC Craig Ranch",
+   "date": "2027-04-29",
+   "defending": null,
+   "endDate": "2027-05-02",
+   "kind": "Regular",
+   "location": "McKinney, Texas",
+   "name": "CJ Cup Byron Nelson",
+   "purse": "$10.7 million",
+   "city": "McKinney, Texas",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.85 million (2026)"
+  },
+  {
+   "course": "Innisbrook Resort",
+   "date": "2027-05-06",
+   "defending": null,
+   "endDate": "2027-05-09",
+   "kind": "Regular",
+   "location": "Palm Harbor, Florida",
+   "name": "Valspar Championship",
+   "purse": "$9.5 million",
+   "city": "Palm Harbor, Florida",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.64 million (2026)"
+  },
+  {
+   "course": "Quail Hollow Club",
+   "date": "2027-05-13",
+   "defending": null,
+   "endDate": "2027-05-16",
+   "kind": "Signature",
+   "location": "Charlotte, North Carolina",
+   "name": "Truist Championship",
+   "purse": "$20 million",
+   "city": "Charlotte, North Carolina",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.6 million (2026)"
+  },
+  {
+   "course": "Dunes Golf and Beach Club",
+   "date": "2027-05-13",
+   "defending": null,
+   "endDate": "2027-05-16",
+   "kind": "Regular",
+   "location": "Myrtle Beach, South Carolina",
+   "name": "Myrtle Beach Classic",
+   "purse": "$4 million",
+   "city": "Myrtle Beach, South Carolina",
+   "tv": null,
+   "watch": [
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    }
+   ],
+   "winnerPay": "$720,000 (2026)"
+  },
+  {
+   "course": "Fields Ranch East, PGA Frisco",
+   "date": "2027-05-20",
+   "defending": "Aaron Rai",
+   "endDate": "2027-05-23",
+   "kind": "Major",
+   "location": "Frisco, Texas",
+   "name": "PGA Championship",
+   "purse": "$20.5 million (2026)",
+   "city": "Frisco, Texas",
+   "tv": "CBS, ESPN",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": "Weekend afternoons"
+    },
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Early rounds"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "Early coverage; subscription needed"
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    }
+   ],
+   "winnerPay": "$3.69 million (2026)"
+  },
+  {
+   "course": "Colonial Country Club",
+   "date": "2027-05-27",
+   "defending": null,
+   "endDate": "2027-05-30",
+   "kind": "Regular",
+   "location": "Fort Worth, Texas",
+   "name": "Charles Schwab Challenge",
+   "purse": "$10.3 million",
+   "city": "Fort Worth, Texas",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.78 million (2026)"
+  },
+  {
+   "course": "Muirfield Village Golf Club",
+   "date": "2027-06-03",
+   "defending": null,
+   "endDate": "2027-06-06",
+   "kind": "Signature",
+   "location": "Dublin, Ohio",
+   "name": "Memorial Tournament",
+   "purse": "$20 million",
+   "city": "Dublin, Ohio",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$4 million (2026)"
+  },
+  {
+   "course": "TPC Toronto, North Course",
+   "date": "2027-06-10",
+   "defending": null,
+   "endDate": "2027-06-13",
+   "kind": "Regular",
+   "location": "Caledon, Ontario, Canada",
+   "name": "RBC Canadian Open",
+   "purse": "$10.2 million",
+   "city": "Caledon, Ontario, Canada",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.76 million (2026)"
+  },
+  {
+   "course": "Pebble Beach",
+   "date": "2027-06-17",
+   "defending": "Wyndham Clark",
+   "endDate": "2027-06-20",
+   "kind": "Major",
+   "location": "Pebble Beach, California",
+   "name": "U.S. Open",
+   "purse": "$22.5 million (2026)",
+   "city": "Pebble Beach, California",
+   "tv": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "USA Network",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$4.5 million (2026)"
+  },
+  {
+   "course": "TPC River Highlands",
+   "date": "2027-06-24",
+   "defending": null,
+   "endDate": "2027-06-27",
+   "kind": "Signature",
+   "location": "Cromwell, Connecticut",
+   "name": "Travelers Championship",
+   "purse": "$20 million",
+   "city": "Cromwell, Connecticut",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.6 million (2026)"
+  },
+  {
+   "course": "TPC Deere Run",
+   "date": "2027-07-01",
+   "defending": null,
+   "endDate": "2027-07-04",
+   "kind": "Regular",
+   "location": "Silvis, Illinois",
+   "name": "John Deere Classic",
+   "purse": "$9.2 million",
+   "city": "Silvis, Illinois",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.58 million (2026)"
+  },
+  {
+   "course": "The Renaissance Club",
+   "date": "2027-07-08",
+   "defending": null,
+   "endDate": "2027-07-11",
+   "kind": "Regular",
+   "location": "North Berwick, Scotland",
+   "name": "Genesis Scottish Open",
+   "purse": "$9 million",
+   "city": "North Berwick, Scotland",
+   "tv": null,
+   "watch": [
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    }
+   ],
+   "winnerPay": "$1.58 million (2026)"
+  },
+  {
+   "course": "Hurstbourne Country Club",
+   "date": "2027-07-08",
+   "defending": null,
+   "endDate": "2027-07-11",
+   "kind": "Regular",
+   "location": "Louisville, Kentucky",
+   "name": "ISCO Championship",
+   "purse": "$4 million",
+   "city": "Louisville, Kentucky",
+   "tv": null,
+   "watch": [
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    }
+   ],
+   "winnerPay": "$720,000 (2026)"
+  },
+  {
+   "course": "St Andrews, Old Course",
+   "date": "2027-07-15",
+   "defending": "Ryan Fox",
+   "endDate": "2027-07-18",
+   "kind": "Major",
+   "location": "St Andrews, Scotland",
+   "name": "The Open Championship",
+   "purse": "$17.75 million (2026)",
+   "city": "St Andrews, Scotland",
+   "tv": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.2 million (2026)"
+  },
+  {
+   "course": "TPC Twin Cities",
+   "date": "2027-07-22",
+   "defending": null,
+   "endDate": "2027-07-25",
+   "kind": "Regular",
+   "location": "Blaine, Minnesota",
+   "name": "3M Open",
+   "purse": "$9.2 million",
+   "city": "Blaine, Minnesota",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$1.58 million (2026)"
+  },
+  {
+   "course": "Silverado Resort, North Course",
+   "date": "2027-07-29",
+   "defending": null,
+   "endDate": "2027-08-01",
+   "kind": "Regular",
+   "location": "Napa, California",
+   "name": "Sompo Championship",
+   "purse": "$10.4 million",
+   "city": "Napa, California",
+   "tv": null,
+   "watch": [
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "course": "Sedgefield Country Club",
+   "date": "2027-08-05",
+   "defending": null,
+   "endDate": "2027-08-08",
+   "kind": "Regular",
+   "location": "Greensboro, North Carolina",
+   "name": "GO by Raymond James",
+   "purse": null,
+   "city": "Greensboro, North Carolina",
+   "tv": "CBS, Golf Channel",
+   "watch": [
+    {
+     "name": "CBS",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Paramount+",
+     "kind": "Streaming",
+     "note": "Streams the CBS coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "course": "TPC Southwind",
+   "date": "2027-08-12",
+   "defending": null,
+   "endDate": "2027-08-15",
+   "kind": "Playoff",
+   "location": "Memphis, Tennessee",
+   "name": "FedEx St. Jude Championship",
+   "purse": "$20 million",
+   "city": "Memphis, Tennessee",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.6 million (2026)"
+  },
+  {
+   "course": "Liberty National Golf Club",
+   "date": "2027-08-19",
+   "defending": null,
+   "endDate": "2027-08-22",
+   "kind": "Playoff",
+   "location": "Jersey City, New Jersey",
+   "name": "BMW Championship",
+   "purse": "$20 million",
+   "city": "Jersey City, New Jersey",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$3.6 million (2026)"
+  },
+  {
+   "course": "East Lake Golf Club",
+   "date": "2027-08-26",
+   "defending": null,
+   "endDate": "2027-08-29",
+   "kind": "Playoff",
+   "location": "Atlanta, Georgia",
+   "name": "Tour Championship",
+   "purse": "$40 million",
+   "city": "Atlanta, Georgia",
+   "tv": "NBC, Golf Channel",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Golf Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Streams NBC coverage; subscription needed"
+    },
+    {
+     "name": "PGA Tour Live on the ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    },
+    {
+     "name": "SiriusXM",
+     "kind": "Radio",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "$10 million (2026)"
+  },
+  {
+   "course": null,
+   "date": "2027-09-30",
+   "defending": null,
+   "endDate": "2027-10-03",
+   "kind": "Other",
+   "location": "Asheville, North Carolina",
+   "name": "Biltmore Championship",
+   "purse": "$5 million",
+   "city": "Asheville, North Carolina",
+   "tv": null,
+   "watch": [],
+   "winnerPay": "$900,000 (2026)"
+  },
+  {
+   "course": null,
+   "date": "2027-10-07",
+   "defending": null,
+   "endDate": "2027-10-10",
+   "kind": "Other",
+   "location": "Ivins, Utah",
+   "name": "Bank of Utah Championship",
+   "purse": "$6 million",
+   "city": "Ivins, Utah",
+   "tv": null,
+   "watch": [],
+   "winnerPay": "$1.08 million (2026)"
+  },
+  {
+   "course": null,
+   "date": "2027-10-21",
+   "defending": null,
+   "endDate": "2027-10-24",
+   "kind": "Other",
+   "location": "Yokohama, Japan",
+   "name": "Baycurrent Classic",
+   "purse": "$8 million",
+   "city": "Yokohama, Japan",
+   "tv": null,
+   "watch": [],
+   "winnerPay": "$1.44 million (2026)"
+  },
+  {
+   "course": null,
+   "date": "2027-11-04",
+   "defending": null,
+   "endDate": "2027-11-07",
+   "kind": "Other",
+   "location": "Los Cabos, Mexico",
+   "name": "World Wide Technology Championship",
+   "purse": "$6 million",
+   "city": "Los Cabos, Mexico",
+   "tv": null,
+   "watch": [],
+   "winnerPay": null
+  },
+  {
+   "course": null,
+   "date": "2027-11-11",
+   "defending": null,
+   "endDate": "2027-11-14",
+   "kind": "Other",
+   "location": "Southampton, Bermuda",
+   "name": "Butterfield Bermuda Championship",
+   "purse": "$6 million (2026)",
+   "city": "Southampton, Bermuda",
+   "tv": null,
+   "watch": [],
+   "winnerPay": "$1.08 million (2026)"
+  },
+  {
+   "course": null,
+   "date": "2027-11-18",
+   "defending": null,
+   "endDate": "2027-11-21",
+   "kind": "Other",
+   "location": "St. Simons Island, Georgia",
+   "name": "RSM Classic",
+   "purse": "$7.8 million",
+   "city": "St. Simons Island, Georgia",
+   "tv": null,
+   "watch": [],
+   "winnerPay": "$1.33 million (2026)"
+  }
+ ],
+ "seasonLabel": "Offseason, 2027 season starts Jan 21",
+ "sources": [
+  {
+   "title": "PGA Tour 2027 schedule",
+   "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+  },
+  {
+   "title": "CBS Sports 2027 schedule",
+   "url": "https://cbssports.com/golf/news/pga-tour-2027-schedule"
+  },
+  {
+   "title": "Golf News Net 2027 schedule and purses",
+   "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/08/26/2027-pga-tour-schedule-tournaments-dates-purses-and-venues-144597/"
+  },
+  {
+   "title": "World rankings, December 14",
+   "url": "https://nriglobe.com/sports/official-world-golf-ranking-december-2026-indian-golfers/"
+  },
+  {
+   "title": "PGA Tour, Tour Championship payouts",
+   "url": "https://www.pgatour.com/article/news/betting-dfs/2026/08/30/points-and-payouts-see-what-each-player-brings-home-from-tour-championship-east-lake-golf-club-fedexcup"
+  },
+  {
+   "title": "Golf Digest on Scheffler's 2026 stats",
+   "url": "https://www.golfdigest.com/story/scottie-scheffler-finished-year-no1-in-more-than-20-pga-tour-stats-heres-list-2026"
+  },
+  {
+   "title": "Golf Monthly on 2026 prize money",
+   "url": "https://www.golfmonthly.com/news/how-much-did-the-average-pga-tour-pro-make-in-2026"
+  },
+  {
+   "title": "Front Office Sports on LIV players",
+   "url": "https://frontofficesports.com/article/dechambeau-led-liv-contingent-joins-dp-world-tour-with-pga-return-unclear/"
+  },
+  {
+   "title": "PGA of America, 2027 PGA Championship",
+   "url": "https://www.pgamediacenter.com/events/2027-pga-championship"
+  },
+  {
+   "title": "Ryder Cup on captain Jim Furyk",
+   "url": "https://www.rydercup.com/news-media/jim-furyk-named-united-states-captain-for-2027-ryder-cup"
+  },
+  {
+   "title": "Today's Golfer on the Presidents Cup",
+   "url": "https://www.todays-golfer.com/news-and-events/tour-news/2026-presidents-cup-results/"
+  },
+  {
+   "title": "Bet365 on the Grant Thornton Invitational",
+   "url": "https://news.bet365.com/en-us/article/woad-fitzpatricks-birdie-run-seals-grant-thornton-invitational-victory/2026121321561355605"
+  },
+  {
+   "title": "Official World Golf Ranking",
+   "url": "https://www.owgr.com/current-world-ranking"
+  }
+ ],
+ "teamGolf": "The United States beat the Internationals 17-13 at Medinah in September for its 11th straight Presidents Cup. The Ryder Cup is September 17 to 19, 2027 at Adare Manor in Ireland, with Jim Furyk captaining the Americans and Luke Donald leading Europe.",
+ "tldr": "The tour is on holiday break. Scottie Scheffler owns golf again, LIV Golf has filed for bankruptcy, and the 2027 season opens January 21 in California.",
+ "updatedAt": "2026-12-23"
+}

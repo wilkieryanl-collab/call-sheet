@@ -1,0 +1,1823 @@
+{
+ "id": "wta",
+ "kind": "tour",
+ "updatedAt": "2026-12-23",
+ "phase": "offseason",
+ "seasonLabel": "Offseason, 2027 season starts Jan 1",
+ "tldr": "The women's tour is on its short holiday break. Elena Rybakina won two majors and finished 2026 at No. 1, 19-year-old Mirra Andreeva is right behind her, and the 2027 season opens January 1 in Australia.",
+ "quickHits": [
+  {
+   "tag": "No. 1",
+   "text": "Elena Rybakina won the Australian Open and U.S. Open and ended the year at No. 1 for the first time."
+  },
+  {
+   "tag": "Next up",
+   "text": "The United Cup starts January 1 in Perth and Sydney. In U.S. time, the first matches are New Year's Eve at 9 PM ET."
+  },
+  {
+   "tag": "Americans",
+   "text": "Coco Gauff finished the year No. 4 and Jessica Pegula finished No. 5."
+  },
+  {
+   "tag": "Comeback",
+   "text": "Serena Williams is reported to be planning to play doubles at the Australian Open. It is not official yet."
+  },
+  {
+   "tag": "Charlotte",
+   "text": "The WTA Finals move to Spectrum Center in Charlotte for 2027 through 2029, and the tour is moving its headquarters there too."
+  },
+  {
+   "tag": "Odds",
+   "text": "bet365 had Aryna Sabalenka at +250 and Rybakina at +400 to win the Australian Open in an early December update."
+  }
+ ],
+ "sayThis": [
+  "Rybakina beat Sabalenka in the final of both hard-court majors this year. That is the rivalry to watch in Melbourne.",
+  "Andreeva is 19 and already has a French Open and a WTA Finals title.",
+  "Nobody dominated this year. The tour's 10 biggest regular events had nine different winners.",
+  "The WTA Finals will be in Charlotte next November, so the best eight players in the world are coming to the Hornets' arena."
+ ],
+ "dontSay": "Do not say Sabalenka is still No. 1. Rybakina passed her after the U.S. Open, Andreeva passed her in November, and Sabalenka finished the year third without a major.",
+ "leagueTalk": [
+  "The tour is short on money. It reportedly expects to lose about $23 million this year and is laying off staff after ending its Saudi Arabia deal for the WTA Finals a year early.",
+  "Prize money still hit a record $283 million in 2026, up 14 percent.",
+  "In 2027 every WTA 1000 event shared with the men will pay women and men equally for the first time.",
+  "Top players get a lighter load in 2027. Players in the top 50 must enter four WTA 500 events instead of six."
+ ],
+ "news": [
+  {
+   "date": "2026-12-23",
+   "headline": "Top women's tennis stars flocking to Korea for Christmas weekend exhibition",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/sports/20261223/top-womens-tennis-stars-flocking-to-korea-for-christmas-weekend-exhibition",
+   "summary": "Six of the biggest names in the sport are spending Christmas weekend in Incheon, South Korea, for a new exhibition called The Six. The field is Elena Rybakina, Mirra Andreeva, Aryna Sabalenka, Iga Swiatek, Naomi Osaka and Jasmine Paolini. Play runs December 25 to 27, and the winner takes home $500,000. Rybakina and Andreeva were reported as the top two seeds, with byes into Saturday's semifinals.",
+   "why": "It is the last look at the top players before the season starts a week later."
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "Serena Williams plans to make a big return in 2027",
+   "source": "Punto de Break",
+   "url": "https://www.puntodebreak.com/en/2026/12/22/serena-williams-plans-to-make-big-return-in-2027",
+   "summary": "Italian journalist Angelo Mangiante reports that Serena Williams will play doubles at the Australian Open with Linda Noskova, the reigning Wimbledon champion. The same report says she will team with her sister Venus at the Madrid Open and the French Open. Williams came out of retirement in June and played mixed doubles at the U.S. Open with Carlos Alcaraz. Neither she nor Noskova has confirmed the plan.",
+   "why": "A Serena return in Melbourne would be one of the biggest stories of the tournament."
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Report: WTA laying off employees as losses mount",
+   "source": "WTVB",
+   "url": "https://wtvbam.com/2026/12/17/report-wta-laying-off-employees-as-losses-mount/",
+   "summary": "The WTA is cutting staff, with reports putting the number at 20 to 30 people. The tour is projected to lose about $23 million this year on $112 million in revenue. Much of that is tied to ending its deal to hold the WTA Finals in Saudi Arabia a year early. Prize money at this year's Finals was cut from about $15 million to $10 million.",
+   "why": "Players are earning record money while the tour itself is struggling to pay its bills."
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "WTA Tour 2027 calendar and schedule",
+   "source": "bet365 News",
+   "url": "https://news.bet365.com/en-gb/article/wta-tour-2027-calendar-and-schedule/2026120417345059247",
+   "summary": "The 2027 calendar has 55 events in 26 countries and territories. It opens with the United Cup in Perth and Sydney and closes with the WTA Finals in Charlotte. February brings three straight weeks in Abu Dhabi, Doha and Dubai. Manila gets a new event in November, a week before the Finals.",
+   "why": "This is the map for the whole season, and the big finish is in North Carolina."
+  },
+  {
+   "date": null,
+   "headline": "Player of the Year Elena Rybakina Headlines 2026 WTA Awards",
+   "source": "Just Women's Sports",
+   "url": "https://justwomenssports.com/reads/2026-wta-awards-elena-rybakina-player-of-the-year-kostyuk-chwalinska-eala/",
+   "summary": "Elena Rybakina won WTA Player of the Year for the first time with more than 70 percent of the media vote. Marta Kostyuk was Most Improved and Zheng Qinwen was Comeback Player of the Year after elbow surgery. Maja Chwalinska, who came through qualifying to reach the French Open final, was Newcomer of the Year. Katerina Siniakova and American Taylor Townsend were the top doubles team for the second straight year.",
+   "why": "It settles the debate over who had the best season."
+  }
+ ],
+ "nextEvent": {
+  "name": "United Cup",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-10",
+  "course": "RAC Arena and Ken Rosewall Arena",
+  "city": "Perth and Sydney, Australia",
+  "location": "Perth and Sydney, Australia",
+  "surface": "Hard",
+  "purse": "$11.8 million total for men and women (2026)",
+  "defending": "Poland",
+  "tv": "Tennis Channel",
+  "watch": [
+   {
+    "name": "Tennis Channel",
+    "kind": "TV",
+    "note": "Showed the 2026 event; 2027 listing not published yet"
+   },
+   {
+    "name": "Tennis Channel streaming",
+    "kind": "Streaming",
+    "note": "Tennis Channel subscription needed, also sold through Amazon"
+   }
+  ],
+  "brief": "Men and women play for the same team in this season opener. Eighteen countries are split into six groups of three, with group matches in Perth and Sydney and the final in Sydney on January 10. Coco Gauff and Ben Shelton lead the United States, which plays in Perth in a group with Croatia and Kazakhstan.",
+  "stakes": "It is the first event of the 2027 season and the top players' first real test before the Australian Open on January 17.",
+  "favorites": [],
+  "watchFor": [
+   "Whether Gauff starts the year sharp after going out in the group stage of the WTA Finals.",
+   "How Poland defends its title without Iga Swiatek. Maja Chwalinska takes her place.",
+   "The clock. Perth is far ahead of the United States, so the first matches are on New Year's Eve at 9 PM ET."
+  ],
+  "winnerPay": null
+ },
+ "lastEvent": {
+  "name": "WTA Finals",
+  "course": null,
+  "location": "Indian Wells, California",
+  "dates": "Nov 8-15",
+  "endDate": "2026-11-15",
+  "purse": "$10 million",
+  "winner": "Mirra Andreeva",
+  "score": "7-5, 6-3",
+  "summary": "Mirra Andreeva won the season-ending event in her first try, taking all five of her matches without losing a set. She beat Elina Svitolina in the final and earned $3.37 million. Only the top eight singles players of the season qualify. Rybakina withdrew during the event.",
+  "leaderboard": [
+   {
+    "pos": "Champion",
+    "name": "Mirra Andreeva",
+    "score": "7-5, 6-3",
+    "note": "Beat Svitolina in the final"
+   },
+   {
+    "pos": "Runner-up",
+    "name": "Elina Svitolina",
+    "score": "5-7, 3-6",
+    "note": "Beat Noskova 6-2, 6-1 in the semifinal"
+   },
+   {
+    "pos": "Semifinal",
+    "name": "Jessica Pegula",
+    "score": "3-6, 4-6",
+    "note": "Lost to Andreeva"
+   },
+   {
+    "pos": "Semifinal",
+    "name": "Linda Noskova",
+    "score": "2-6, 1-6",
+    "note": "Lost to Svitolina"
+   }
+  ],
+  "winnerPay": "$3.37 million"
+ },
+ "rankings": [
+  {
+   "title": "World ranking, year end",
+   "asOf": "2026-11-16",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Elena Rybakina",
+     "value": "8,099"
+    },
+    {
+     "rank": 2,
+     "name": "Mirra Andreeva",
+     "value": "7,806"
+    },
+    {
+     "rank": 3,
+     "name": "Aryna Sabalenka",
+     "value": "6,685"
+    },
+    {
+     "rank": 4,
+     "name": "Coco Gauff",
+     "value": "6,163"
+    },
+    {
+     "rank": 5,
+     "name": "Jessica Pegula",
+     "value": "6,160"
+    },
+    {
+     "rank": 6,
+     "name": "Elina Svitolina",
+     "value": "5,921"
+    },
+    {
+     "rank": 7,
+     "name": "Linda Noskova",
+     "value": "4,743"
+    },
+    {
+     "rank": 8,
+     "name": "Karolina Muchova",
+     "value": "4,665"
+    },
+    {
+     "rank": 9,
+     "name": "Iga Swiatek",
+     "value": "4,188"
+    },
+    {
+     "rank": 10,
+     "name": "Marta Kostyuk",
+     "value": "3,910"
+    }
+   ]
+  },
+  {
+   "title": "Top Americans, world ranking",
+   "asOf": "2026-11-30",
+   "rows": [
+    {
+     "rank": 4,
+     "name": "Coco Gauff",
+     "value": null
+    },
+    {
+     "rank": 5,
+     "name": "Jessica Pegula",
+     "value": null
+    },
+    {
+     "rank": 13,
+     "name": "Iva Jovic",
+     "value": null
+    },
+    {
+     "rank": 19,
+     "name": "Madison Keys",
+     "value": null
+    },
+    {
+     "rank": 23,
+     "name": "Amanda Anisimova",
+     "value": null
+    },
+    {
+     "rank": 27,
+     "name": "Emma Navarro",
+     "value": null
+    },
+    {
+     "rank": 36,
+     "name": "Peyton Stearns",
+     "value": null
+    }
+   ]
+  }
+ ],
+ "majors": [
+  {
+   "course": "Melbourne Park",
+   "date": "2027-01-17",
+   "defending": "Elena Rybakina",
+   "endDate": "2027-01-31",
+   "location": "Melbourne, Australia",
+   "name": "Australian Open",
+   "city": "Melbourne, Australia",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "surface": "Hard",
+   "purse": "A$111.5 million total (2026)",
+   "winnerPay": "A$4.15 million (2026)"
+  },
+  {
+   "course": "Roland Garros",
+   "date": "2027-05-23",
+   "defending": "Mirra Andreeva",
+   "endDate": "2027-06-06",
+   "location": "Paris, France",
+   "name": "French Open",
+   "city": "Paris, France",
+   "tv": "TNT, truTV",
+   "watch": [
+    {
+     "name": "TNT",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "truTV",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "HBO Max",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "surface": "Clay",
+   "purse": "€61.7 million total (2026)",
+   "winnerPay": "€2.8 million, about $3.25 million (2026)"
+  },
+  {
+   "course": "All England Club",
+   "date": "2027-06-28",
+   "defending": "Linda Noskova",
+   "endDate": "2027-07-11",
+   "location": "London, England",
+   "name": "Wimbledon",
+   "city": "London, England",
+   "tv": "ESPN, ABC",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ABC",
+     "kind": "TV",
+     "note": "Selected coverage"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "surface": "Grass",
+   "purse": "£64.2 million total (2026)",
+   "winnerPay": "£3.6 million, about $4.8 million (2026)"
+  },
+  {
+   "course": "USTA Billie Jean King National Tennis Center",
+   "date": "2027-08-29",
+   "defending": "Elena Rybakina",
+   "endDate": "2027-09-12",
+   "location": "New York, New York",
+   "name": "U.S. Open",
+   "city": "New York, New York",
+   "tv": "ESPN, ABC",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ABC",
+     "kind": "TV",
+     "note": "Selected coverage"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "surface": "Hard",
+   "purse": "$108 million total (2026)",
+   "winnerPay": "$5.5 million (2026)"
+  }
+ ],
+ "schedule": [
+  {
+   "date": "2027-01-01",
+   "endDate": "2027-01-10",
+   "name": "United Cup",
+   "course": "RAC Arena and Ken Rosewall Arena",
+   "city": "Perth and Sydney, Australia",
+   "location": "Perth and Sydney, Australia",
+   "surface": "Hard",
+   "purse": "$11.8 million total for men and women (2026)",
+   "defending": "Poland",
+   "kind": "Team",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Showed the 2026 event; 2027 listing not published yet"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-01-03",
+   "endDate": "2027-01-10",
+   "name": "Brisbane International",
+   "course": "Queensland Tennis Centre",
+   "city": "Brisbane, Australia",
+   "location": "Brisbane, Australia",
+   "surface": "Hard, outdoor",
+   "purse": "$1.7 million (2026)",
+   "defending": "Aryna Sabalenka",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$214,530 (2026)"
+  },
+  {
+   "date": "2027-01-04",
+   "endDate": "2027-01-10",
+   "name": "ASB Classic",
+   "course": null,
+   "city": "Auckland, New Zealand",
+   "location": "Auckland, New Zealand",
+   "surface": "Hard, outdoor",
+   "purse": "$283,347 (2026)",
+   "defending": "Elina Svitolina",
+   "kind": "250",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-01-11",
+   "endDate": "2027-01-16",
+   "name": "Adelaide International",
+   "course": "Memorial Drive",
+   "city": "Adelaide, Australia",
+   "location": "Adelaide, Australia",
+   "surface": "Hard, outdoor",
+   "purse": "$1.2 million (2026)",
+   "defending": "Mirra Andreeva",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$185,500 (2026)"
+  },
+  {
+   "date": "2027-01-11",
+   "endDate": "2027-01-16",
+   "name": "Hobart International",
+   "course": "Domain Tennis Centre",
+   "city": "Hobart, Australia",
+   "location": "Hobart, Australia",
+   "surface": "Hard, outdoor",
+   "purse": "$283,347 (2026)",
+   "defending": "Elisabetta Cocciaretto",
+   "kind": "250",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-01-17",
+   "endDate": "2027-01-31",
+   "name": "Australian Open",
+   "course": "Melbourne Park",
+   "city": "Melbourne, Australia",
+   "location": "Melbourne, Australia",
+   "surface": "Hard, outdoor",
+   "purse": "A$111.5 million total (2026)",
+   "defending": "Elena Rybakina",
+   "kind": "Major",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "A$4.15 million (2026)"
+  },
+  {
+   "date": "2027-01-31",
+   "endDate": null,
+   "name": "Abu Dhabi Open",
+   "course": "Zayed Sports City",
+   "city": "Abu Dhabi, United Arab Emirates",
+   "location": "Abu Dhabi, United Arab Emirates",
+   "surface": "Hard, outdoor",
+   "purse": "$1.2 million (2026)",
+   "defending": "Sara Bejlek",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$185,500 (2026)"
+  },
+  {
+   "date": "2027-02-07",
+   "endDate": "2027-02-13",
+   "name": "Qatar Open",
+   "course": "Khalifa International Tennis and Squash Complex",
+   "city": "Doha, Qatar",
+   "location": "Doha, Qatar",
+   "surface": "Hard, outdoor",
+   "purse": "$4.1 million (2026)",
+   "defending": "Karolina Muchova",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$665,000 (2026)"
+  },
+  {
+   "date": "2027-02-14",
+   "endDate": "2027-02-20",
+   "name": "Dubai Tennis Championships",
+   "course": "Dubai Duty Free Tennis Stadium",
+   "city": "Dubai, United Arab Emirates",
+   "location": "Dubai, United Arab Emirates",
+   "surface": "Hard, outdoor",
+   "purse": "$4.1 million (2026)",
+   "defending": "Jessica Pegula",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$665,000 (2026)"
+  },
+  {
+   "date": "2027-02-22",
+   "endDate": null,
+   "name": "Merida Open",
+   "course": null,
+   "city": "Merida, Mexico",
+   "location": "Merida, Mexico",
+   "surface": "Hard, outdoor",
+   "purse": "$1.2 million (2026)",
+   "defending": "Cristina Bucsa",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-03-03",
+   "endDate": null,
+   "name": "Indian Wells (BNP Paribas Open)",
+   "course": "Indian Wells Tennis Garden",
+   "city": "Indian Wells, California",
+   "location": "Indian Wells, California",
+   "surface": "Hard, outdoor",
+   "purse": "$9.4 million (2026)",
+   "defending": "Aryna Sabalenka",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$1,151,380 (2026)"
+  },
+  {
+   "date": "2027-03-16",
+   "endDate": null,
+   "name": "Miami Open",
+   "course": "Hard Rock Stadium",
+   "city": "Miami Gardens, Florida",
+   "location": "Miami Gardens, Florida",
+   "surface": "Hard, outdoor",
+   "purse": "$9.4 million (2026)",
+   "defending": "Aryna Sabalenka",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-03-29",
+   "endDate": "2027-04-04",
+   "name": "Charleston Open",
+   "course": "Credit One Stadium",
+   "city": "Charleston, South Carolina",
+   "location": "Charleston, South Carolina",
+   "surface": "Green clay, outdoor",
+   "purse": "$2.3 million (2026)",
+   "defending": "Jessica Pegula",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$354,345 (2026)"
+  },
+  {
+   "date": "2027-04-05",
+   "endDate": null,
+   "name": "Upper Austria Ladies Linz",
+   "course": null,
+   "city": "Linz, Austria",
+   "location": "Linz, Austria",
+   "surface": "Clay, indoor",
+   "purse": "€1.05 million, about $1.2 million (2026)",
+   "defending": "Mirra Andreeva",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "€161,310, about $188,000 (2026)"
+  },
+  {
+   "date": "2027-04-12",
+   "endDate": null,
+   "name": "Stuttgart Open",
+   "course": "Porsche Arena",
+   "city": "Stuttgart, Germany",
+   "location": "Stuttgart, Germany",
+   "surface": "Clay, indoor",
+   "purse": "€1.05 million, about $1.2 million (2026)",
+   "defending": "Elena Rybakina",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "€161,310, about $188,000 (2026)"
+  },
+  {
+   "date": "2027-04-20",
+   "endDate": "2027-05-02",
+   "name": "Madrid Open",
+   "course": "Caja Mágica",
+   "city": "Madrid, Spain",
+   "location": "Madrid, Spain",
+   "surface": "Clay, outdoor",
+   "purse": "€8.2 million (2026)",
+   "defending": "Marta Kostyuk",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "€1,007,165, about $1.19 million (2026)"
+  },
+  {
+   "date": "2027-05-04",
+   "endDate": "2027-05-16",
+   "name": "Italian Open",
+   "course": "Foro Italico",
+   "city": "Rome, Italy",
+   "location": "Rome, Italy",
+   "surface": "Clay, outdoor",
+   "purse": "$8.3 million (2026)",
+   "defending": "Elina Svitolina",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-05-17",
+   "endDate": "2027-05-22",
+   "name": "Strasbourg International",
+   "course": null,
+   "city": "Strasbourg, France",
+   "location": "Strasbourg, France",
+   "surface": "Clay, outdoor",
+   "purse": "€1.05 million, about $1.2 million (2026)",
+   "defending": "Emma Navarro",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-05-23",
+   "endDate": "2027-06-06",
+   "name": "French Open",
+   "course": "Roland Garros",
+   "city": "Paris, France",
+   "location": "Paris, France",
+   "surface": "Clay, outdoor",
+   "purse": "€61.7 million total (2026)",
+   "defending": "Mirra Andreeva",
+   "kind": "Major",
+   "tv": "TNT, truTV",
+   "watch": [
+    {
+     "name": "TNT",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "truTV",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "HBO Max",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "winnerPay": "€2.8 million, about $3.25 million (2026)"
+  },
+  {
+   "date": "2027-06-07",
+   "endDate": "2027-06-13",
+   "name": "HSBC Championships (Queen's Club)",
+   "course": "Queen's Club",
+   "city": "London, England",
+   "location": "London, England",
+   "surface": "Grass, outdoor",
+   "purse": "$1.9 million (2026)",
+   "defending": null,
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-06-14",
+   "endDate": "2027-06-20",
+   "name": "Berlin Tennis Open",
+   "course": "Steffi Graf Stadium",
+   "city": "Berlin, Germany",
+   "location": "Berlin, Germany",
+   "surface": "Grass, outdoor",
+   "purse": null,
+   "defending": "Linda Noskova",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-06-20",
+   "endDate": "2027-06-26",
+   "name": "Bad Homburg Open",
+   "course": null,
+   "city": "Bad Homburg, Germany",
+   "location": "Bad Homburg, Germany",
+   "surface": "Grass, outdoor",
+   "purse": null,
+   "defending": "Karolina Muchova",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-06-28",
+   "endDate": "2027-07-11",
+   "name": "Wimbledon",
+   "course": "All England Club",
+   "city": "London, England",
+   "location": "London, England",
+   "surface": "Grass, outdoor",
+   "purse": "£64.2 million total (2026)",
+   "defending": "Linda Noskova",
+   "kind": "Major",
+   "tv": "ESPN, ABC",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ABC",
+     "kind": "TV",
+     "note": "Selected coverage"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "£3.6 million, about $4.8 million (2026)"
+  },
+  {
+   "date": "2027-07-26",
+   "endDate": "2027-08-01",
+   "name": "Mubadala DC Open",
+   "course": "William H.G. FitzGerald Tennis Center",
+   "city": "Washington, D.C.",
+   "location": "Washington, D.C.",
+   "surface": "Hard, outdoor",
+   "purse": "$1.6 million (2026)",
+   "defending": null,
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$252,000 (2026)"
+  },
+  {
+   "date": "2027-08-01",
+   "endDate": "2027-08-12",
+   "name": "Canadian Open",
+   "course": "IGA Stadium",
+   "city": "Montreal, Canada",
+   "location": "Montreal, Canada",
+   "surface": "Hard, outdoor",
+   "purse": "$7.4 million (2026)",
+   "defending": "Iga Swiatek",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$1,085,220 (2026)"
+  },
+  {
+   "date": "2027-08-12",
+   "endDate": "2027-08-22",
+   "name": "Cincinnati Open",
+   "course": "Lindner Family Tennis Center",
+   "city": "Mason, Ohio",
+   "location": "Mason, Ohio",
+   "surface": "Hard, outdoor",
+   "purse": "$7.4 million (2026)",
+   "defending": "Coco Gauff",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$1,085,220 (2026)"
+  },
+  {
+   "date": "2027-08-22",
+   "endDate": "2027-08-28",
+   "name": "Monterrey Open",
+   "course": null,
+   "city": "Monterrey, Mexico",
+   "location": "Monterrey, Mexico",
+   "surface": "Hard, outdoor",
+   "purse": "$1.2 million (2026)",
+   "defending": null,
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-08-29",
+   "endDate": "2027-09-12",
+   "name": "U.S. Open",
+   "course": "USTA Billie Jean King National Tennis Center",
+   "city": "New York, New York",
+   "location": "New York, New York",
+   "surface": "Hard, outdoor",
+   "purse": "$108 million total (2026)",
+   "defending": "Elena Rybakina",
+   "kind": "Major",
+   "tv": "ESPN, ABC",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ABC",
+     "kind": "TV",
+     "note": "Selected coverage"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "$5.5 million (2026)"
+  },
+  {
+   "date": "2027-09-12",
+   "endDate": "2027-09-18",
+   "name": "Guadalajara Open",
+   "course": null,
+   "city": "Guadalajara, Mexico",
+   "location": "Guadalajara, Mexico",
+   "surface": "Hard, outdoor",
+   "purse": "$1.2 million (2026)",
+   "defending": "Iva Jovic",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$185,500 (2026)"
+  },
+  {
+   "date": "2027-09-20",
+   "endDate": "2027-09-26",
+   "name": "Singapore Tennis Open",
+   "course": null,
+   "city": "Singapore",
+   "location": "Singapore",
+   "surface": "Hard",
+   "purse": "$1.2 million (2026)",
+   "defending": "Leylah Fernandez",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$185,500 (2026)"
+  },
+  {
+   "date": "2027-09-29",
+   "endDate": "2027-10-10",
+   "name": "China Open",
+   "course": "National Tennis Center",
+   "city": "Beijing, China",
+   "location": "Beijing, China",
+   "surface": "Hard, outdoor",
+   "purse": "$9.4 million (2026)",
+   "defending": "Zheng Qinwen",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$1,151,380 (2026)"
+  },
+  {
+   "date": "2027-10-11",
+   "endDate": "2027-10-17",
+   "name": "Wuhan Open",
+   "course": "Optics Valley International Tennis Center",
+   "city": "Wuhan, China",
+   "location": "Wuhan, China",
+   "surface": "Hard, outdoor",
+   "purse": null,
+   "defending": "Maja Chwalinska",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$665,000 (2026)"
+  },
+  {
+   "date": "2027-10-18",
+   "endDate": "2027-10-24",
+   "name": "Ningbo Open",
+   "course": null,
+   "city": "Ningbo, China",
+   "location": "Ningbo, China",
+   "surface": "Hard, outdoor",
+   "purse": null,
+   "defending": "Elena Rybakina",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$185,500 (2026)"
+  },
+  {
+   "date": "2027-10-25",
+   "endDate": "2027-10-31",
+   "name": "Pan Pacific Open",
+   "course": "Ariake Coliseum",
+   "city": "Tokyo, Japan",
+   "location": "Tokyo, Japan",
+   "surface": "Hard, outdoor",
+   "purse": null,
+   "defending": null,
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$185,500 (2026)"
+  },
+  {
+   "date": "2027-11-10",
+   "endDate": "2027-11-14",
+   "name": "WTA Finals",
+   "course": "Spectrum Center",
+   "city": "Charlotte, North Carolina",
+   "location": "Charlotte, North Carolina",
+   "surface": "Hard, indoor",
+   "purse": "$10 million (2026)",
+   "defending": "Mirra Andreeva",
+   "kind": "Finals",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Subscription needed; has WTA rights through 2032"
+    }
+   ],
+   "winnerPay": "$3.37 million (2026)"
+  }
+ ],
+ "players": [
+  {
+   "name": "Elena Rybakina",
+   "pos": "Kazakhstan",
+   "role": "World No. 1 and Player of the Year",
+   "money": "$11.1 million in 2026 prize money",
+   "statline": "Won the Australian Open, U.S. Open, Stuttgart and Ningbo and went 54-14.",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "First on tour in prize money and total aces in 2026"
+    },
+    {
+     "scope": "league",
+     "text": "Tied for the most titles on tour with four"
+    },
+    {
+     "scope": "all-time",
+     "text": "Sixth woman to win both hard-court majors in the same year"
+    },
+    {
+     "scope": "all-time",
+     "text": "First player from Kazakhstan to reach No. 1"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Record",
+     "value": "54-14",
+     "rank": null
+    },
+    {
+     "label": "Titles",
+     "value": "4",
+     "rank": "Tied for 1st on tour"
+    },
+    {
+     "label": "Aces",
+     "value": "438",
+     "rank": "1st on tour"
+    },
+    {
+     "label": "Against the top 10",
+     "value": "10-5",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": "$11.1 million",
+   "careerEarned": "$35.6 million"
+  },
+  {
+   "name": "Mirra Andreeva",
+   "pos": "Russia",
+   "role": "French Open and WTA Finals champion",
+   "money": "About $10.5 million in 2026 prize money",
+   "statline": "Won the French Open, WTA Finals, Adelaide and Linz and went 55-16 at age 19.",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Tied for the most titles on tour with four"
+    },
+    {
+     "scope": "league",
+     "text": "Second in the world, a career high"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Record",
+     "value": "55-16",
+     "rank": null
+    },
+    {
+     "label": "Titles",
+     "value": "4",
+     "rank": "Tied for 1st on tour"
+    },
+    {
+     "label": "World ranking",
+     "value": "2nd",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": "$10.5 million",
+   "careerEarned": "$18.1 million"
+  },
+  {
+   "name": "Aryna Sabalenka",
+   "pos": "Belarus",
+   "role": "World No. 3 and betting favorite for Melbourne",
+   "money": "$8.6 million in 2026 prize money",
+   "statline": "Won Brisbane, Indian Wells and Miami but lost the Australian Open and U.S. Open finals to Rybakina.",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Only player to win two WTA 1000 events in 2026"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Record",
+     "value": "48-13",
+     "rank": null
+    },
+    {
+     "label": "Titles",
+     "value": "3",
+     "rank": null
+    },
+    {
+     "label": "World ranking",
+     "value": "3rd",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": "$8.6 million",
+   "careerEarned": "$53.8 million"
+  },
+  {
+   "name": "Coco Gauff",
+   "pos": "United States",
+   "role": "Top American, world No. 4",
+   "money": "About $7.8 million in 2026 prize money",
+   "statline": "Won Cincinnati, reached the Miami and Rome finals and made the semifinals at Wimbledon and the U.S. Open.",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Highest-ranked American at No. 4"
+    },
+    {
+     "scope": "career",
+     "text": "First Wimbledon semifinal"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Record",
+     "value": "49-16",
+     "rank": null
+    },
+    {
+     "label": "Record at majors",
+     "value": "16-4",
+     "rank": null
+    },
+    {
+     "label": "Record in deciding sets",
+     "value": "19-11",
+     "rank": null
+    },
+    {
+     "label": "Titles",
+     "value": "1",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": "$7.8 million",
+   "careerEarned": "$37.5 million"
+  },
+  {
+   "name": "Jessica Pegula",
+   "pos": "United States",
+   "role": "World No. 5",
+   "money": "About $6.5 million in 2026 prize money",
+   "statline": "Won Dubai and Charleston, lost the Cincinnati final to Gauff and reached the WTA Finals semifinals.",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Second-highest American at No. 5"
+    },
+    {
+     "scope": "career",
+     "text": "Four WTA 1000 titles"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Titles",
+     "value": "2",
+     "rank": null
+    },
+    {
+     "label": "World ranking",
+     "value": "5th",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": "$6.5 million",
+   "careerEarned": "$28.3 million"
+  },
+  {
+   "name": "Iva Jovic",
+   "pos": "United States",
+   "role": "Rising American teenager",
+   "money": null,
+   "statline": "Won Guadalajara for the second straight year without dropping a set.",
+   "ranks": [
+    {
+     "scope": "career",
+     "text": "Career-high ranking of 11 in October"
+    }
+   ],
+   "stats": [
+    {
+     "label": "World ranking",
+     "value": "13th",
+     "rank": null
+    },
+    {
+     "label": "Titles",
+     "value": "1",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": "About $2.4 million",
+   "careerEarned": "$3.9 million"
+  },
+  {
+   "name": "Taylor Townsend",
+   "pos": "United States",
+   "role": "Doubles star based in Atlanta",
+   "money": null,
+   "statline": "Won the French Open, U.S. Open, Indian Wells, Miami and WTA Finals doubles titles with Katerina Siniakova.",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Doubles Team of the Year with Siniakova for the second straight year"
+    },
+    {
+     "scope": "career",
+     "text": "Has won all four majors in doubles"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Doubles ranking",
+     "value": "2nd",
+     "rank": null
+    },
+    {
+     "label": "Career doubles titles",
+     "value": "18",
+     "rank": null
+    },
+    {
+     "label": "Doubles titles in 2026",
+     "value": "6",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": "$3.1 million",
+   "careerEarned": "$10.7 million"
+  },
+  {
+   "name": "Dasha Vidmanova",
+   "pos": "Czech Republic",
+   "role": "Former Georgia star",
+   "money": null,
+   "statline": "Reached No. 75 in the world in August after winning NCAA titles in singles and doubles at Georgia.",
+   "ranks": [
+    {
+     "scope": "career",
+     "text": "Career-high ranking of 75 on August 31, 2026"
+    }
+   ],
+   "stats": [
+    {
+     "label": "Career-high ranking",
+     "value": "75th",
+     "rank": null
+    },
+    {
+     "label": "NCAA titles",
+     "value": "2",
+     "rank": null
+    }
+   ],
+   "sayThis": [],
+   "earned": null,
+   "careerEarned": "About $763,000"
+  }
+ ],
+ "alumni": [
+  {
+   "name": "Dasha Vidmanova",
+   "school": "Georgia",
+   "note": "Won NCAA titles in singles and doubles for the Bulldogs. Reached a career-high No. 75 in the world on August 31.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Ellen Perez",
+   "school": "Georgia",
+   "note": "Australian doubles specialist who earned All-SEC honors for the Bulldogs. Ranked around 19th in the world in doubles and reached the 2026 Wimbledon quarterfinals.",
+   "earned": "About $531,000",
+   "kind": "college"
+  },
+  {
+   "name": "Lea Ma",
+   "school": "Georgia",
+   "note": "Played for the Bulldogs from 2019 to 2023. Ranked around 288th in the world.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Taylor Townsend",
+   "school": "Atlanta",
+   "note": "Based in Atlanta. Ranked No. 2 in the world in doubles in November.",
+   "earned": "$3.1 million",
+   "kind": "atlanta"
+  },
+  {
+   "name": "Coco Gauff",
+   "school": "Atlanta",
+   "note": "Spent her early childhood in Atlanta before her family moved back to Delray Beach, Florida. Her father, Corey, played basketball at Georgia State.",
+   "earned": "$7.8 million",
+   "kind": "atlanta"
+  }
+ ],
+ "history": [
+  {
+   "label": "2026 major champions",
+   "value": "Rybakina (Australia and U.S.), Andreeva (France), Noskova (Wimbledon)"
+  },
+  {
+   "label": "Women to win both hard-court majors in one year",
+   "value": "Six, most recently Rybakina"
+  },
+  {
+   "label": "Different winners at the 10 WTA 1000 events in 2026",
+   "value": "Nine"
+  },
+  {
+   "label": "Different tour champions in 2026",
+   "value": "40 across 54 tournaments"
+  },
+  {
+   "label": "Billie Jean King Cup titles for the Czechs",
+   "value": "12, including 2026"
+  },
+  {
+   "label": "Record Australian Open purse",
+   "value": "A$111.5 million in 2026"
+  }
+ ],
+ "money": {
+  "headline": "Rybakina led the tour with $11.1 million in 2026, the first time she has topped the list.",
+  "items": [
+   {
+    "label": "Total tour prize money in 2026",
+    "value": "$283 million, a record"
+   },
+   {
+    "label": "Andreeva's WTA Finals payday",
+    "value": "$3.37 million"
+   },
+   {
+    "label": "2026 Australian Open purse",
+    "value": "A$111.5 million"
+   },
+   {
+    "label": "2026 Australian Open singles champion",
+    "value": "A$4.15 million"
+   },
+   {
+    "label": "First-round loser at the 2026 Australian Open",
+    "value": "A$150,000"
+   },
+   {
+    "label": "2026 WTA Finals purse",
+    "value": "About $10 million, down from about $15 million"
+   },
+   {
+    "label": "Rybakina's U.S. Open winner's check",
+    "value": "$5.5 million"
+   },
+   {
+    "label": "Noskova's Wimbledon winner's check",
+    "value": "£3.6 million, about $4.8 million"
+   },
+   {
+    "label": "Andreeva's French Open winner's check",
+    "value": "€2.8 million, about $3.25 million"
+   },
+   {
+    "label": "Sabalenka's Indian Wells winner's check",
+    "value": "$1,151,380"
+   }
+  ],
+  "topEarners": [
+   {
+    "name": "Elena Rybakina",
+    "value": "$11,134,420",
+    "note": "Won two majors"
+   },
+   {
+    "name": "Mirra Andreeva",
+    "value": "$10,522,615",
+    "note": "French Open and WTA Finals champion"
+   },
+   {
+    "name": "Aryna Sabalenka",
+    "value": "$8,585,243",
+    "note": "Three titles"
+   },
+   {
+    "name": "Linda Noskova",
+    "value": "$8,286,284",
+    "note": "Wimbledon champion"
+   },
+   {
+    "name": "Coco Gauff",
+    "value": "$7,757,496",
+    "note": "Top American"
+   },
+   {
+    "name": "Jessica Pegula",
+    "value": "About $6.45 million",
+    "note": "Won Dubai and Charleston"
+   },
+   {
+    "name": "Marta Kostyuk",
+    "value": "About $4.58 million",
+    "note": "Ninth on tour, Madrid champion"
+   },
+   {
+    "name": "Iga Swiatek",
+    "value": "About $4.50 million",
+    "note": "Tenth on tour, Canadian Open champion"
+   }
+  ]
+ },
+ "teamGolf": "The Czech Republic beat Ukraine 2-0 in Shenzhen, China, on September 27 to win the Billie Jean King Cup, the women's team world championship. It was their 12th title and first since 2018. The next team event is the United Cup, a mixed men's and women's competition that starts January 1 with Poland defending.",
+ "dates": [
+  {
+   "date": "2027-03-29",
+   "label": "Women's tennis: Charleston Open begins in South Carolina"
+  },
+  {
+   "date": "2027-11-10",
+   "label": "Women's tennis: WTA Finals begin in Charlotte"
+  }
+ ],
+ "sources": [
+  {
+   "title": "WTA 2027 calendar announcement",
+   "url": "https://wtatennis.com/news/4585126/wta-announces-2027-calendar-equal-prize-money-milestone-and-player-tournament-led-enhancements"
+  },
+  {
+   "title": "Tennis Majors 2027 calendar",
+   "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+  },
+  {
+   "title": "WTA year-end rankings wrap",
+   "url": "https://www.wtatennis.com/news/4610892/the-2026-year-end-rankings-wrap-milestones-movers-records-and-more"
+  },
+  {
+   "title": "Yahoo Sports year-end top 10",
+   "url": "https://sports.yahoo.com/articles/wta-top-10-looks-end-130000469.html"
+  },
+  {
+   "title": "ESPN WTA rankings",
+   "url": "https://www.espn.com/tennis/rankings/_/type/wta"
+  },
+  {
+   "title": "WTA and Tennis Channel deal through 2032",
+   "url": "https://www.wtatennis.com/news/4295643/wta-ventures-tennis-channel-extend-us-media-deal-through-2032"
+  },
+  {
+   "title": "U.S. tennis broadcasters",
+   "url": "https://livetennis.io/watch/us/"
+  },
+  {
+   "title": "WTA Finals move to Charlotte",
+   "url": "https://wtatennis.com/news/4577350/wta-announces-new-host-for-2027-2029-wta-finals"
+  },
+  {
+   "title": "Andreeva wins WTA Finals",
+   "url": "https://www.timeslive.co.za/sport/2026-11-16-unbeaten-mirra-andreeva-captures-wta-finals-crown-on-debut/"
+  },
+  {
+   "title": "SI on Rybakina's prize money",
+   "url": "https://www.si.com/onsi/serve/news/elena-rybakina-tops-2026-wta-prize-money-standings-11-million-haul-01m7q7y0wgp7"
+  },
+  {
+   "title": "Compound 2026 prize money table",
+   "url": "https://compound.ie/sport/tennis/tennis-prize-money-rankings-2026/"
+  },
+  {
+   "title": "2026 WTA 1000 champions",
+   "url": "https://sports.yahoo.com/articles/every-wta-1000-champion-far-190000472.html"
+  },
+  {
+   "title": "United Cup 2027 schedule in ET",
+   "url": "https://sportsbrackets.net/2026/12/23/united-cup-2027-schedule-printable-bracket/"
+  },
+  {
+   "title": "Billie Jean King Cup final",
+   "url": "https://www.rte.ie/sport/tennis/2026/0927/1593112-czechs-down-ukraine-to-claim-12th-billie-jean-king-cup/"
+  },
+  {
+   "title": "Coco Gauff's 2026 season",
+   "url": "https://tennisnow.com/coco-gauff-reflects-on-2026-season-a-lot-of-things-to-be-proud-of/"
+  },
+  {
+   "title": "Australian Open guide",
+   "url": "https://australianopenpass.com/"
+  },
+  {
+   "title": "VegasInsider Australian Open odds",
+   "url": "https://www.vegasinsider.com/tennis/odds/australian-open/"
+  }
+ ]
+}

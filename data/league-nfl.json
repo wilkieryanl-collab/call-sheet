@@ -1,0 +1,62 @@
+{
+ "id": "nfl",
+ "items": [
+  {
+   "text": "San Francisco is 13-1 and ranked first almost everywhere. Buffalo is 12-2 after rallying from 14 points down to beat Chicago 34-28. Denver, Chicago and Detroit are all 11-3.",
+   "title": "The title race"
+  },
+  {
+   "text": "The 49ers, Bills, Jaguars and Panthers have clinched. Jacksonville is 10-4. Carolina started 3-5, then won five of six to take the NFC South, the Falcons' division.",
+   "title": "Divisions already won"
+  },
+  {
+   "text": "49ers quarterback Brock Purdy is the runaway favorite, at -1000 on DraftKings, and Buffalo's Josh Allen is next at +900. Joe Burrow fell from +450 to +4000 after Carolina beat his Bengals 45-20.",
+   "title": "The MVP race"
+  },
+  {
+   "text": "The Steelers released Aaron Rodgers on November 25 after he publicly criticized coach Mike McCarthy. Replacement Mason Rudolph has now hurt his hamstring, so Will Howard makes his first NFL start this week. Pittsburgh is still 8-5-1 and in the wild-card hunt.",
+   "title": "Pittsburgh's quarterback mess"
+  },
+  {
+   "text": "Losing matters too, because the worst record earns the first draft pick. Miami is 1-13 and the Chargers are 2-12, and they play each other Sunday. Atlanta currently sits eighth.",
+   "title": "The race for No. 1"
+  },
+  {
+   "text": "Christmas Day has three games: Packers at Bears, Bills at Broncos and Rams at Seahawks. Bills at Broncos could decide the AFC's top seed. Detroit and Chicago then meet in Week 17 with the NFC North at stake.",
+   "title": "What is coming next"
+  }
+ ],
+ "name": "NFL",
+ "sources": [
+  {
+   "title": "Yahoo Sports: Playoff picture after Week 15",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-week-15-130221761.html"
+  },
+  {
+   "title": "NBC Sports: PFT Week 16 power rankings",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-16-2026-nfl-power-rankings"
+  },
+  {
+   "title": "SI: 2026 NFL MVP odds",
+   "url": "https://www.si.com/betting/2026-nfl-mvp-odds-josh-allen-makes-push-after-win-vs-bears-brock-purdy-remains-odds-on-favorite"
+  },
+  {
+   "title": "Yahoo Sports: Steelers to start Will Howard",
+   "url": "https://sports.yahoo.com/nfl/breaking-news/article/steelers-to-start-will-howard-in-week-16-after-mason-rudolph-injured-hamstring-in-tie-vs-ravens-202315793.html"
+  },
+  {
+   "title": "NBC News: Steelers cut Aaron Rodgers",
+   "url": "https://www.nbcnews.com/sports/nfl/aaron-rodgers-blasts-steelers-coach-mike-mccarthy-benching-re-unhealth-rcna611340"
+  },
+  {
+   "title": "FanSided: Draft order after Week 15",
+   "url": "https://fansided.com/nfl/nfl-mock-draft-2027-updated-draft-order-and-projected-top-10-picks-after-week-15"
+  },
+  {
+   "title": "Yahoo Sports: Christmas games guide",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-teams-play-christmas-guide-110840682.html"
+  }
+ ],
+ "summary": "Three weeks remain, and San Francisco and Buffalo have been the two best teams. Four division titles are already settled, but the top playoff seeds are not. The loudest story off the field is the mess at quarterback in Pittsburgh.",
+ "updatedAt": "2026-12-23"
+}

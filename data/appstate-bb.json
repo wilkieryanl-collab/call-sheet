@@ -1,0 +1,1553 @@
+{
+ "coach": {
+  "buyout": null,
+  "contractThrough": "2029-30",
+  "hotSeat": "Safe: extended through 2030, consistent winner",
+  "name": "Dustin Kerns",
+  "note": "Eighth season. Signed a six-year extension in April 2024. The school did not announce the pay in that deal, but public payroll data shows $375,000 for 2025.",
+  "recordHere": "142 wins",
+  "salary": "$375,000 (2025)",
+  "salaryRank": null,
+  "since": "2019",
+  "staff": [
+   {
+    "name": "Bob Szorc",
+    "role": "Associate head coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Jonathan Mitchell",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "Hired June 2026 from Mercer"
+   },
+   {
+    "name": "AJ Clark",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "Hired July 2026 from Eastern Kentucky"
+   },
+   {
+    "name": "Bradley Fey",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Carson Barrett",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "Hired June 2026 from Purdue; first full-time coaching job"
+   },
+   {
+    "name": "Michael Henson",
+    "role": "Director of basketball operations",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Patrick Brooks",
+    "role": "Athletic performance (strength) coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "Also works with women's golf"
+   }
+  ],
+  "title": "Head coach",
+  "contract": "6-year extension signed April 2024, runs through the 2029-30 season",
+  "salarySource": "OpenPayrolls"
+ },
+ "dates": [
+  {
+   "date": "2027-03-02",
+   "label": "Sun Belt men's basketball: conference tournament begins in Pensacola"
+  },
+  {
+   "date": "2027-03-08",
+   "label": "Sun Belt men's basketball: conference championship game in Pensacola"
+  }
+ ],
+ "dontSay": "Don't call this an NCAA tournament lock. The Sun Belt is a one-bid league, so only winning the conference tournament in March gets App State in.",
+ "fit": {
+  "playoffOdds": null,
+  "powerRank": "125th in NET (NCAA)",
+  "strengths": [
+   "Defense (held Louisiana Tech to 47)",
+   "Size: 7-2 and 7-0 centers",
+   "Veteran coach"
+  ],
+  "summary": "App State is unbeaten in Sun Belt play, just behind 2-0 Arkansas State, James Madison and Coastal Carolina. Arkansas State has the best overall record at 11-3. App State tied for second last season at 11-7, one game behind Troy.",
+  "titleOdds": null,
+  "weaknesses": [
+   "Cold shooting nights",
+   "Closing games on the road"
+  ]
+ },
+ "history": [
+  {
+   "label": "NCAA tournament trips",
+   "value": "3 (1979, 2000, 2021)"
+  },
+  {
+   "label": "Last NCAA tournament",
+   "value": "2021, as Sun Belt tournament champion under Kerns"
+  },
+  {
+   "label": "Last season",
+   "value": "19-13, 11-7 Sun Belt, tied for 2nd"
+  },
+  {
+   "label": "Kerns milestones",
+   "value": "150th career win in December 2025; 140th at App State on Dec. 1, 2026"
+  },
+  {
+   "label": "Vs. East Carolina under Kerns",
+   "value": "3-0"
+  }
+ ],
+ "id": "appstate-bb",
+ "lastGame": {
+  "date": "2026-12-21",
+  "homeAway": "away",
+  "opponent": "Grambling State",
+  "performers": [
+   {
+    "line": "14 pts (6-10 FG), 11 reb",
+    "name": "Da'Mori Lytch"
+   },
+   {
+    "line": "10 pts",
+    "name": "Ted Neal"
+   }
+  ],
+  "result": "L",
+  "score": "62-68",
+  "summary": "App State led by 11 in the second half, then gave up a 16-4 run. Grambling's Dwayne Pierce had 20 points and 8 assists."
+ },
+ "leagueTalk": [
+  "Arkansas State has the best record in the league at 11-3 and 2-0. Guard Layne Taylor scored 31 in a wild 118-115 win over Rice.",
+  "Coastal Carolina has won five straight. Jaylen Cross is the hottest player in the league, with 31 points and 10 rebounds at Troy.",
+  "Troy went from regular-season champion last year to 0-2 in league play and 6-8 overall this year.",
+  "James Madison is also 2-0 in the league and has won three in a row to reach 9-4."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 56,
+   "r": "9-5"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 56,
+   "r": "9-5"
+  }
+ ],
+ "money": {
+  "headline": "App State does not publish its athlete payments. The school dropped the TIGMA collective and now funds athletes through its own athletics department.",
+  "items": [
+   {
+    "label": "Collective",
+    "value": "TIGMA deal not being renewed (RallyFuel)"
+   },
+   {
+    "label": "Athletics budget (late 2024)",
+    "value": "$48 million (App State Athletics)"
+   }
+  ],
+  "topEarners": []
+ },
+ "news": [
+  {
+   "date": "2026-12-21",
+   "headline": "Men's Basketball Drops Nonconference Finale",
+   "source": "App State Athletics",
+   "summary": "App State lost 68-62 at Grambling State after leading by as many as 11 points in the second half. Grambling turned the game with a 16-4 run. Dwayne Pierce led the home team with 20 points and eight assists. Da'Mori Lytch had 14 points and 11 rebounds for App State, and Ted Neal added 10 points. The Mountaineers are 9-5 and return to league play at home against Troy on Dec. 31.",
+   "url": "https://appstatesports.com/news/2026/12/21/mens-basketball-drops-nonconference-finale.aspx",
+   "why": "Holding a lead is the thing to watch when league play resumes."
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "Men's Basketball Rallies Past Bulldogs for Road Win in Sun Belt Opener",
+   "source": "App State Athletics",
+   "summary": "App State won its first Sun Belt game of the season 51-47 at Louisiana Tech despite trailing for nearly 30 of the 40 minutes. Down 44-39 with about four minutes left, the Mountaineers got a three-pointer and two free throws from Jaylen Colon to tie it. Ben Kopetzki led the team with 13 points. Freshman Jonathan Moss scored 10 of his 12 in the second half, including two late free throws that sealed the win.",
+   "url": "https://appstatesports.com/news/2026/12/19/mens-basketball-rallies-past-bulldogs-for-road-win-in-sun-belt-opener.aspx",
+   "why": "A road win is a valuable way to start league play."
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Moss Named Sun Belt Player of the Week for Men's Basketball",
+   "source": "App State Athletics",
+   "summary": "Freshman guard Jonathan Moss won the Sun Belt's weekly award after scoring 25 points on 10-of-14 shooting against East Carolina. The league says he is the first true freshman to win it since 2016. Moss had already tied the school's freshman scoring record with 36 points in an overtime win over Dartmouth on Nov. 29. He averaged 19 points in his first four starts after stepping in for injured guard Eren Banks.",
+   "url": "https://appstatesports.com/news/2026/12/15/moss-named-sun-belt-player-of-the-week-for-mens-basketball.aspx",
+   "why": "He is the player to know on this team."
+  },
+  {
+   "date": "2026-12-13",
+   "headline": "Men's Basketball Routs Pirates to Claim In-State Showdown",
+   "source": "App State Athletics",
+   "summary": "App State beat East Carolina 89-62 in Boone, using nine first-half threes and a 15-3 run to open the second half. Jonathan Moss scored 25 points, Ben Kopetzki had 20 and Jaylen Colon added 19. Coach Dustin Kerns called it the team's most complete game of the season at both ends of the floor. App State is now 3-0 against its in-state rival under Kerns.",
+   "url": "https://appstatesports.com/news/2026/12/13/mens-basketball-routs-pirates-to-claim-in-state-showdown.aspx",
+   "why": "This is the best App State has looked all season."
+  },
+  {
+   "date": "2026-12-05",
+   "headline": "Kentucky Holds Off App State in Rupp Arena Showdown",
+   "source": "App State Athletics",
+   "summary": "App State lost 76-65 at Kentucky in front of 19,413 fans at Rupp Arena. The Mountaineers trailed 40-30 at halftime and cut the gap to nine in the second half but got no closer to an upset. Kentucky's size decided it, with a 44-25 rebounding edge and 19 points and 10 rebounds from Malachi Moreno. Coach Dustin Kerns said he was disappointed by the result but not by his team's effort.",
+   "url": "https://appstatesports.com/news/2026/12/5/mens-basketball-kentucky-holds-off-app-state-in-rupp-arena-showdown.aspx",
+   "why": "They hung around with a big-name program, but rebounding was the weak spot."
+  }
+ ],
+ "nextGame": {
+  "brief": "App State opens its Sun Belt home slate against Troy, which won the league's regular season last year but has started 0-2 in conference play and is 6-8 overall. Guard Jacoi Hutchinson leads the Trojans and scored 24 in their last league loss. Troy has been leaning on about seven players, so App State's depth could matter late. If the Mountaineers shoot even average, their defense should give them a real chance to start 2-0.",
+  "date": "2026-12-31",
+  "homeAway": "home",
+  "keysThem": [
+   "Get Jacoi Hutchinson going. He averages 14.4 points and 4.5 assists.",
+   "Keep a short, seven-man rotation fresh and out of foul trouble.",
+   "Slow down Kopetzki, Moss and Colon, the main App State scorers."
+  ],
+  "keysUs": [
+   "Shoot better than the 33 percent they hit at Louisiana Tech.",
+   "Finish: they led Grambling State by 11 and lost.",
+   "Get Lytch and the bigs going on the glass."
+  ],
+  "odds": null,
+  "opponent": "Troy",
+  "opponentRecord": "6-8",
+  "stakes": "Sun Belt home opener against last season's regular-season champion, now 0-2 in the league.",
+  "time": "1:00 PM ET",
+  "tv": "ESPN+",
+  "venue": "Holmes Center",
+  "city": "Boone, NC",
+  "watch": [
+   {
+    "name": "ESPN+ (now also called ESPN Select)",
+    "kind": "Streaming",
+    "note": "Subscription needed; watch in the ESPN app"
+   },
+   {
+    "name": "ESPN Unlimited",
+    "kind": "Streaming",
+    "note": "The pricier ESPN plan; includes everything on ESPN+"
+   },
+   {
+    "name": "App State Sports Network",
+    "kind": "Radio",
+    "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "in-season",
+ "pipeline": {
+  "classRank": null,
+  "draftCapital": null,
+  "draftProspects": [],
+  "headline": "No NBA draft prospects on the radar, but a freshman, Jonathan Moss, is already one of the top scorers.",
+  "portal": {
+   "in": [
+    "Ben Kopetzki (from Concordia St. Paul)",
+    "Jaylen Colon, G (from South Plains College)",
+    "Da'Mori Lytch, F (from junior college)",
+    "Mason Costello, G (from junior college)",
+    "Hermann Koffi, G (from Stonehill)"
+   ],
+   "out": [],
+   "summary": "Nine scholarship newcomers: three Division I transfers, three from junior college, one from Division II and two freshmen."
+  }
+ },
+ "players": [
+  {
+   "money": null,
+   "name": "Ben Kopetzki",
+   "pos": null,
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads App State in scoring"
+    }
+   ],
+   "role": "Leading scorer, up from Division II Concordia St. Paul.",
+   "statline": "12.3 pts, 4.3 reb, 2.2 ast per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "1st on team",
+     "value": "12.3"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "4.3"
+    },
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "2.2"
+    },
+    {
+     "label": "MPG",
+     "rank": null,
+     "value": "29.9"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Jonathan Moss",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "Sun Belt Player of the Week, Dec. 15"
+    },
+    {
+     "scope": "team",
+     "text": "Highest single-game point total this season"
+    }
+   ],
+   "role": "Explosive freshman who can take over a game.",
+   "statline": "10.7 pts per game; 36 vs. Dartmouth",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "10.7"
+    },
+    {
+     "label": "PPG as a starter",
+     "rank": null,
+     "value": "19.0"
+    },
+    {
+     "label": "Season high",
+     "rank": "1st on team",
+     "value": "36"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Jaylen Colon",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads App State in assists"
+    }
+   ],
+   "role": "Senior junior college transfer who shoots threes and sets the table.",
+   "statline": "11.0 pts, 3.1 ast per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "11.0"
+    },
+    {
+     "label": "APG",
+     "rank": "1st on team",
+     "value": "3.1"
+    },
+    {
+     "label": "Threes vs. ECU",
+     "rank": null,
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Eren Banks",
+   "pos": "G",
+   "ranks": [],
+   "role": "Senior guard and returning starter.",
+   "statline": "10.5 pts, 2.6 reb, 2.4 ast in 8 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "10.5"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "2.6"
+    },
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "2.4"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "44.0"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Da'Mori Lytch",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads App State in rebounding"
+    }
+   ],
+   "role": "Junior college transfer who finishes inside and rebounds.",
+   "statline": "7.3 pts, 4.4 reb, 67% shooting in first 11 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "7.3"
+    },
+    {
+     "label": "RPG",
+     "rank": "1st on team",
+     "value": "4.4"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "67.4"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Chad Moodie",
+   "pos": "F",
+   "ranks": [],
+   "role": "Senior rim protector whose late blocks sealed the Louisiana Tech win.",
+   "statline": "6.0 pts per game, 52% shooting, starts every night",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "6.0"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "51.9"
+    },
+    {
+     "label": "Late blocks at La. Tech",
+     "rank": null,
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "pulse": 56,
+ "pulseWord": "Steady",
+ "quickHits": [
+  {
+   "tag": "RESULT",
+   "text": "Lost 68-62 at Grambling State on Dec. 21 after leading by 11 in the second half. Grambling closed with a 16-4 run."
+  },
+  {
+   "tag": "RESULT",
+   "text": "Won the Sun Belt opener 51-47 at Louisiana Tech on Dec. 19, rallying from nine down while shooting just 33 percent."
+  },
+  {
+   "tag": "AWARD",
+   "text": "Freshman guard Jonathan Moss was Sun Belt Player of the Week on Dec. 15 after scoring 25 on 10-of-14 shooting against East Carolina."
+  },
+  {
+   "tag": "RESULT",
+   "text": "Routed in-state rival East Carolina 89-62 on Dec. 13. Jaylen Colon hit six threes. Dustin Kerns is 3-0 against the Pirates."
+  },
+  {
+   "tag": "ROSTER",
+   "text": "Nine scholarship newcomers joined this year, including leading scorer Ben Kopetzki, who came from Division II Concordia St. Paul."
+  },
+  {
+   "tag": "COACHING",
+   "text": "Kerns, in his eighth season, earned his 140th App State win on Dec. 1 against Carolina University."
+  }
+ ],
+ "ranking": "No. 125 NET",
+ "record": "9-5",
+ "recordDetail": "1-0 Sun Belt",
+ "rivals": [
+  {
+   "line": "You are 2-0 in the league and rolling, but App State won 80-65 when we met last January.",
+   "name": "James Madison",
+   "record": "9-4"
+  },
+  {
+   "line": "Football had a great year, but basketball has lost three straight and started 0-2 in the Sun Belt.",
+   "name": "Georgia Southern",
+   "record": "5-10"
+  },
+  {
+   "line": "That 89-62 game in Boone was over early. Kerns still has not lost to the Pirates in three tries.",
+   "name": "East Carolina",
+   "record": null
+  }
+ ],
+ "sayThis": [
+  "They won a conference road game scoring 51 points. This team wins with defense, allowing only about 62 points a game.",
+  "Jonathan Moss is the freshman to watch. He had 36 in the overtime win over Dartmouth and averaged 19 points in his first four starts.",
+  "They stayed within 11 points of Kentucky in a 76-65 loss, so they can hang around with bigger programs.",
+  "App State went 11-7 in the Sun Belt last year and tied for second, so a top-half finish is the baseline."
+ ],
+ "schedule": [
+  {
+   "date": "2026-11-29",
+   "homeAway": "home",
+   "opponent": "Dartmouth",
+   "result": "W",
+   "score": "85-84 (OT)",
+   "venue": "Holmes Center",
+   "city": "Boone, NC"
+  },
+  {
+   "date": "2026-12-01",
+   "homeAway": "home",
+   "opponent": "Carolina University",
+   "result": "W",
+   "score": "98-47",
+   "venue": "Holmes Center",
+   "city": "Boone, NC"
+  },
+  {
+   "date": "2026-12-05",
+   "homeAway": "away",
+   "opponent": "Kentucky",
+   "result": "L",
+   "score": "65-76",
+   "venue": "Rupp Arena",
+   "city": "Lexington, KY"
+  },
+  {
+   "date": "2026-12-13",
+   "homeAway": "home",
+   "opponent": "East Carolina",
+   "result": "W",
+   "score": "89-62",
+   "venue": "Holmes Center",
+   "city": "Boone, NC"
+  },
+  {
+   "date": "2026-12-19",
+   "homeAway": "away",
+   "opponent": "Louisiana Tech",
+   "result": "W",
+   "score": "51-47",
+   "venue": "Thomas Assembly Center",
+   "city": "Ruston, LA"
+  },
+  {
+   "date": "2026-12-21",
+   "homeAway": "away",
+   "opponent": "Grambling State",
+   "result": "L",
+   "score": "62-68",
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "city": "Grambling, LA"
+  },
+  {
+   "date": "2026-12-31",
+   "homeAway": "home",
+   "opponent": "Troy",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "homeAway": "home",
+   "opponent": "South Alabama",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "opponent": "Arkansas State",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "First National Bank Arena",
+   "city": "Jonesboro, AR",
+   "tv": "ESPNU",
+   "watch": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Cable or live TV package needed"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "Subscription needed; includes ESPNU in the ESPN app"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "Sign in with a TV provider that carries ESPNU"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "homeAway": "away",
+   "opponent": "ULM",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Fant-Ewing Coliseum",
+   "city": "Monroe, LA",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "opponent": "Old Dominion",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Chartway Arena",
+   "city": "Norfolk, VA",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "opponent": "Georgia State",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "opponent": "Coastal Carolina",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "6:30 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "opponent": "Georgia Southern",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "5:00 PM ET",
+   "venue": "Hill Convocation Center",
+   "city": "Statesboro, GA",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "opponent": "Old Dominion",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "6:30 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "opponent": "Marshall",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Cam Henderson Center",
+   "city": "Huntington, WV",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "opponent": "Southern Miss",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "opponent": "James Madison",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Atlantic Union Bank Center",
+   "city": "Harrisonburg, VA",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "opponent": "Georgia Southern",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "opponent": "Marshall",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "6:30 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "opponent": "Georgia State",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Georgia State Convocation Center",
+   "city": "Atlanta, GA",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "opponent": "Coastal Carolina",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "HTC Center",
+   "city": "Conway, SC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "opponent": "James Madison",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "6:30 PM ET",
+   "venue": "Holmes Center",
+   "city": "Boone, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    },
+    {
+     "name": "App State Sports Network",
+     "kind": "Radio",
+     "note": "Flagship WKBC 97.3 FM; also streams in the App State Athletics app"
+    }
+   ]
+  }
+ ],
+ "seasonLabel": "2026-27 season, start of Sun Belt play",
+ "sources": [
+  {
+   "title": "Men's Basketball Drops Nonconference Finale",
+   "url": "https://appstatesports.com/news/2026/12/21/mens-basketball-drops-nonconference-finale.aspx"
+  },
+  {
+   "title": "AP: Grambling defeats Appalachian State 68-62",
+   "url": "https://www.thetelegraph.com/sports/article/pierce-scores-20-as-grambling-defeats-appalachian-22592408.php"
+  },
+  {
+   "title": "Men's Basketball Rallies Past Bulldogs",
+   "url": "https://appstatesports.com/news/2026/12/19/mens-basketball-rallies-past-bulldogs-for-road-win-in-sun-belt-opener.aspx"
+  },
+  {
+   "title": "App State schedule 2026-27 - CBS Sports",
+   "url": "https://www.cbssports.com/college-basketball/teams/APPST/app-state-mountaineers/schedule/"
+  },
+  {
+   "title": "2026-27 Men's Basketball Standings - Sun Belt Conference",
+   "url": "https://sunbeltsports.org/standings.aspx?path=mbball"
+  },
+  {
+   "title": "Sun Belt standings - Fox Sports",
+   "url": "https://www.foxsports.com/college-basketball/sun-belt/standings"
+  },
+  {
+   "title": "2026-27 Cumulative Statistics - App State Athletics",
+   "url": "https://appstatesports.com/sports/mens-basketball/stats"
+  },
+  {
+   "title": "Troy Trojans 2026-27 schedule - ESPN",
+   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/2653/troy-trojans"
+  },
+  {
+   "title": "NCAA Men's Basketball NET Rankings",
+   "url": "https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-net-rankings"
+  },
+  {
+   "title": "Jaylen Cross Named SBC Player of the Week",
+   "url": "https://goccusports.com/news/2026/12/22/mens-basketball-jaylen-cross-named-sbc-player-of-the-week"
+  }
+ ],
+ "standing": "4th in Sun Belt",
+ "standings": {
+  "columns": [
+   "CONF",
+   "ALL"
+  ],
+  "group": "Sun Belt",
+  "rows": [
+   {
+    "team": "Arkansas State",
+    "us": false,
+    "values": [
+     "2-0",
+     "11-3"
+    ]
+   },
+   {
+    "team": "James Madison",
+    "us": false,
+    "values": [
+     "2-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Coastal Carolina",
+    "us": false,
+    "values": [
+     "2-0",
+     "8-6"
+    ]
+   },
+   {
+    "team": "App State",
+    "us": true,
+    "values": [
+     "1-0",
+     "9-5"
+    ]
+   },
+   {
+    "team": "Old Dominion",
+    "us": false,
+    "values": [
+     "1-1",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Louisiana Tech",
+    "us": false,
+    "values": [
+     "1-1",
+     "9-5"
+    ]
+   },
+   {
+    "team": "Marshall",
+    "us": false,
+    "values": [
+     "1-1",
+     "7-6"
+    ]
+   },
+   {
+    "team": "Georgia State",
+    "us": false,
+    "values": [
+     "1-1",
+     "5-9"
+    ]
+   },
+   {
+    "team": "Louisiana",
+    "us": false,
+    "values": [
+     "1-1",
+     "4-8"
+    ]
+   },
+   {
+    "team": "ULM",
+    "us": false,
+    "values": [
+     "1-1",
+     "3-11"
+    ]
+   },
+   {
+    "team": "Southern Miss",
+    "us": false,
+    "values": [
+     "0-1",
+     "6-8"
+    ]
+   },
+   {
+    "team": "South Alabama",
+    "us": false,
+    "values": [
+     "0-2",
+     "7-7"
+    ]
+   },
+   {
+    "team": "Troy",
+    "us": false,
+    "values": [
+     "0-2",
+     "6-8"
+    ]
+   },
+   {
+    "team": "Georgia Southern",
+    "us": false,
+    "values": [
+     "0-2",
+     "5-10"
+    ]
+   }
+  ]
+ },
+ "streak": "L1",
+ "teamStats": [
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Points per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "73.1"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Points allowed per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "62.5"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Shooting percentage (first 11 games)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "44.7%"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Opponent shooting (first 11 games)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "39.7%"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "NET ranking",
+   "of": null,
+   "rank": 125,
+   "scope": "D-I",
+   "value": "125th"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Fewest points allowed to a D-I team",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "47 (Louisiana Tech)"
+  },
+  {
+   "confOf": 14,
+   "confRank": 2,
+   "confScope": "Sun Belt (tied)",
+   "label": "Last season",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "19-13, 11-7 Sun Belt"
+  }
+ ],
+ "tier": "Middle of the pack",
+ "tldr": "App State is 9-5 and 1-0 in the Sun Belt. The defense travels, but a blown 11-point lead at Grambling State soured the final nonconference game.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "App State does not publish what it pays players and no outlet has reported figures for this roster, so the list shows class year instead.",
+  "rows": [
+   {
+    "name": "Ben Kopetzki",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Leading scorer; transferred from Division II Concordia St. Paul",
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Jonathan Moss",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Sun Belt Player of the Week on Dec. 15",
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Jaylen Colon",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Transferred from South Plains College",
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Eren Banks",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Hurt Nov. 25 against Akron; no return date found",
+    "source": "ESPN"
+   },
+   {
+    "name": "Da'Mori Lytch",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Transferred from Walters State Community College",
+    "source": "Wikipedia"
+   },
+   {
+    "name": "Ted Neal",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Had 14 rebounds against East Carolina",
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Chad Moodie",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": null,
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Hermann Koffi",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Transferred from Stonehill; five threes at Kentucky",
+    "source": "Wikipedia"
+   },
+   {
+    "name": "Mason Costello",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Junior college transfer",
+    "source": "ESPN"
+   },
+   {
+    "name": "Andrin Njock",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": null,
+    "source": "The Appalachian"
+   },
+   {
+    "name": "Rrezon Elezaj",
+    "pos": "C",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "7-foot-2; transferred from UConn",
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Bryan Chretien",
+    "pos": "C",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "7 feet tall",
+    "source": "ESPN"
+   },
+   {
+    "name": "Luke Ledford",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": null,
+    "source": "ESPN"
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-23",
+  "note": "Former App State men's players in the G League, then those found playing overseas this season; none is on an NBA roster now.",
+  "rows": [
+   {
+    "name": "CJ Huntley",
+    "pos": "F",
+    "team": "Valley Suns",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Played for Phoenix last season on a two-way contract; waived October 19",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Tre'Von Spillers",
+    "pos": "F",
+    "team": "Cleveland Charge",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Undrafted in 2026 out of Wake Forest; in camp with the Cavaliers",
+    "years": "2023-2024",
+    "source": null
+   },
+   {
+    "name": "Chris Mantis",
+    "pos": "F",
+    "team": "Texas Legends",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "In camp with Dallas in October; finished college at Maine",
+    "years": "2021-2024",
+    "source": null
+   },
+   {
+    "name": "Myles Tate",
+    "pos": null,
+    "team": "AEK Larnaca",
+    "league": "Cyprus",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Averaging 17.6 points through 14 games",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Adrian Delph",
+    "pos": null,
+    "team": "Sheffield Sharks",
+    "league": "Great Britain",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2024 G League draft pick; averaging 13.9 points through nine games",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jackson Threadgill",
+    "pos": null,
+    "team": "Lahti Basketball",
+    "league": "Finland",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Averaging 13.6 points through 13 games",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Kasen Jennings",
+    "pos": null,
+    "team": "Bristol Flyers",
+    "league": "Great Britain",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "O'Showen Williams",
+    "pos": null,
+    "team": "OKK Sloboda Tuzla",
+    "league": "Bosnia and Herzegovina",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Dibaji Walker",
+    "pos": null,
+    "team": "Randers Cimbria",
+    "league": "Denmark",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jamil Muttilib",
+    "pos": null,
+    "team": "SC Rist Wedel",
+    "league": "Germany",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jalil Beaubrun",
+    "pos": null,
+    "team": "SCM CSU Craiova",
+    "league": "Romania",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   }
+  ]
+ }
+}

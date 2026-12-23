@@ -1,0 +1,1298 @@
+{
+ "coach": {
+  "buyout": "$2.45 million as of Dec. 2025 (Boyd's Bets)",
+  "contractThrough": "2029",
+  "hotSeat": "Safe: three-win jump and bowl win",
+  "name": "Dowell Loggains",
+  "note": "Hired in December 2024 from South Carolina on a five-year deal. His contract pays a $20,000 bonus for beating a Power Four team (CBS Sports).",
+  "recordHere": "13-13",
+  "salary": "$1 million per year (USA Today, via HERO Sports)",
+  "salaryRank": "Tied for 2nd among reported Sun Belt salaries",
+  "since": "2025",
+  "staff": [
+   {
+    "name": "Clyde Christensen",
+    "role": "Associate head coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Mike Anthony",
+    "role": "Offensive coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "New to the staff in 2026"
+   },
+   {
+    "name": "DJ Smith",
+    "role": "Defensive coordinator, linebackers",
+    "salary": "$400,000 (2025)",
+    "contract": null,
+    "source": "OpenPayrolls",
+    "note": "Former App State All-American; hired from Missouri in December 2024"
+   },
+   {
+    "name": "Tyler Zielenske",
+    "role": "Special teams coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Curtis Fuller",
+    "role": "Defensive pass game coordinator, defensive backs",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "Joined in January 2025"
+   },
+   {
+    "name": "Ryan Yurachek",
+    "role": "Run game coordinator, tight ends",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Anthony Shakir",
+    "role": "Defensive recruiting coordinator, edge rushers",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Riley Watkins",
+    "role": "Quarterbacks",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Ryan Pugh",
+    "role": "Offensive line",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "New to the staff in 2026"
+   },
+   {
+    "name": "Justin Harper",
+    "role": "Wide receivers",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "New to the staff in 2026"
+   },
+   {
+    "name": "Tyler Kelley",
+    "role": "Running backs",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "New to the staff in 2026"
+   },
+   {
+    "name": "Antonio James",
+    "role": "Defensive line",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "New to the staff in 2026"
+   },
+   {
+    "name": "Aaron Fierbaugh",
+    "role": "Safeties",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": "New to the staff in 2026"
+   },
+   {
+    "name": "Devin Coleman",
+    "role": "Assistant secondary coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Macho Arza",
+    "role": "Assistant wide receivers coach",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Matt Greenhalgh",
+    "role": "Football athletic performance (strength)",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Kevin Higgins",
+    "role": "Chief of staff, pass game specialist",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   },
+   {
+    "name": "Landon Grier",
+    "role": "General manager",
+    "salary": null,
+    "contract": null,
+    "source": "App State Athletics",
+    "note": null
+   }
+  ],
+  "title": "Head coach",
+  "contract": "5 years, signed December 2024, runs through the 2029 season",
+  "salarySource": "USA Today, via HERO Sports"
+ },
+ "dates": [
+  {
+   "date": "2027-01-04",
+   "label": "College football: transfer portal opens"
+  },
+  {
+   "date": "2027-01-13",
+   "label": "College football: transfer portal closes"
+  },
+  {
+   "date": "2027-08-28",
+   "label": "College football: App State opens the 2027 season at Charlotte"
+  }
+ ],
+ "dontSay": "Don't say App State is back on top of the Sun Belt. They went 4-4 in the league and lost 19-3 to East champion Georgia Southern, which won the conference title.",
+ "fit": {
+  "playoffOdds": null,
+  "powerRank": null,
+  "strengths": [
+   "First-team All-Sun Belt defenders",
+   "Winning close games (6-2 in one-score games)",
+   "Top-rated Sun Belt recruiting class"
+  ],
+  "summary": "App State finished in the middle of the Sun Belt but closed strong. Georgia Southern went 7-1, won the league and just reached 10 wins with a Cure Bowl victory. App State beat James Madison in overtime but tied Marshall for third in the East at 4-4.",
+  "titleOdds": null,
+  "weaknesses": [
+   "Offense scored 3 points in two league losses",
+   "Top receiver headed to the portal",
+   "4-4 in conference play"
+  ]
+ },
+ "history": [
+  {
+   "label": "FCS national titles",
+   "value": "3 straight (2005, 2006, 2007)"
+  },
+  {
+   "label": "Famous upset",
+   "value": "Beat No. 5 Michigan 34-32 in Ann Arbor in 2007 as an FCS team"
+  },
+  {
+   "label": "FBS bowl record",
+   "value": "8-2 (latest: 2026 Myrtle Beach Bowl)"
+  },
+  {
+   "label": "Myrtle Beach Bowl",
+   "value": "First two-time winner"
+  },
+  {
+   "label": "Conference titles",
+   "value": "21 all-time across leagues"
+  },
+  {
+   "label": "Vs. Middle Tennessee in bowls",
+   "value": "2-0 (45-13 in 2018 New Orleans Bowl, 45-10 in 2026)"
+  }
+ ],
+ "id": "appstate-fb",
+ "lastGame": {
+  "date": "2026-12-21",
+  "homeAway": "neutral",
+  "opponent": "Middle Tennessee (Myrtle Beach Bowl)",
+  "performers": [
+   {
+    "line": "19 car, 94 yds, 3 TD, bowl MVP",
+    "name": "Jaquari Lewis"
+   },
+   {
+    "line": "18-22, 243 yds, 1 TD; 27 rush yds",
+    "name": "Malachi Singleton"
+   },
+   {
+    "line": "25-yard interception return TD",
+    "name": "Kevin Henderson"
+   }
+  ],
+  "result": "W",
+  "score": "45-10",
+  "summary": "App State led 31-0 at the half behind two 52-yard touchdowns and a pick-six, outgaining Middle Tennessee 504-308."
+ },
+ "leagueTalk": [
+  "Georgia Southern is the story of the league. It won the Sun Belt, then beat Toledo 21-13 in the Cure Bowl for its eighth straight win.",
+  "James Madison is 9-3 in Billy Napier's first year and faces Pittsburgh in the Fenway Bowl on Dec. 26.",
+  "Bowl season is mixed so far. App State and Georgia Southern won, but South Alabama lost 38-7 to Fresno State.",
+  "Marshall still has a chance at an eighth win against Central Michigan in the 68 Ventures Bowl on Dec. 26."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 68,
+   "r": "8-5"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 68,
+   "r": "8-5"
+  }
+ ],
+ "money": {
+  "headline": "App State does not publish its athlete payments. The school dropped the TIGMA collective and now funds athletes through its own athletics department.",
+  "items": [
+   {
+    "label": "Collective",
+    "value": "TIGMA deal not being renewed (RallyFuel)"
+   },
+   {
+    "label": "In-house funding",
+    "value": "Donor fund helps pay for revenue sharing"
+   },
+   {
+    "label": "Athletics budget (late 2024)",
+    "value": "$48 million (App State Athletics)"
+   }
+  ],
+  "topEarners": []
+ },
+ "news": [
+  {
+   "date": "2026-12-21",
+   "headline": "Jaquari Lewis' 3 touchdowns lead App State to first bowl win since 2023",
+   "source": "The Appalachian",
+   "summary": "App State beat Middle Tennessee 45-10 in the Myrtle Beach Bowl after scoring the first 31 points. Running back Jaquari Lewis was named game MVP with 94 rushing yards and three touchdowns. Quarterback Malachi Singleton threw for 243 yards, and Kevin Henderson returned an interception for a touchdown in his first start. The 504 total yards were a school bowl record. App State finished 8-5, three wins better than last season.",
+   "url": "https://theappalachianonline.com/jaquari-lewis-3-touchdowns-lead-app-state-to-first-bowl-win-since-2023/",
+   "why": "It is the first bowl win under Dowell Loggains."
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "App State Hauls in Top Sun Belt Signing Class for Second Straight Year",
+   "source": "App State Athletics",
+   "summary": "App State signed 20 recruits on the first day of the early signing period, and the class rated best in the Sun Belt for the second year in a row. It includes 19 high school seniors and one junior college player, with an emphasis on defensive depth. The headliners are two players from Hoschton, Georgia: cornerback Dylan Haley and quarterback Ben Musser. Transfers can be added once the portal opens Jan. 4.",
+   "url": "https://appstatesports.com/news/2026/12/3/football-app-state-hauls-in-top-sun-belt-signing-class-for-second-straight-year.aspx",
+   "why": "Haley and Musser are the names to know for the future."
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Mountaineers Earn All-Sun Belt Recognition",
+   "source": "App State Athletics",
+   "summary": "Nine App State players earned All-Sun Belt honors, including three on the first team. Linebacker Colton Phares had 99 tackles in the regular season, and lineman Caleb Sandstrom led the team with seven sacks. Offensive lineman Devon Manuel did not allow a sack in 465 snaps before an injury ended his season. Receiver Sam Pickett III made the second team, and running back Jaquari Lewis made the third.",
+   "url": "https://appstatesports.com/news/2026/12/3/football-mountaineers-earn-all-sun-belt-recognition.aspx",
+   "why": "These are the players who drove the turnaround from 5-8 to 8-5."
+  },
+  {
+   "date": null,
+   "headline": "App State 50-Catch WR Makes Transfer Decision",
+   "source": "Heavy",
+   "summary": "Sam Pickett III, App State's top receiver, plans to enter the transfer portal, according to ESPN's Max Olson, who cited the player's agent. Pickett came from Samford, a smaller-division program, and caught 50 passes for 727 yards and four touchdowns in his only season in Boone. He has three seasons of eligibility left. No new school has been reported, and the portal does not open until Jan. 4.",
+   "url": "https://heavy.com/sports/college-football/app-state-50-catch-wr-makes-transfer-decision/",
+   "why": "Replacing him is the first big job of the offseason."
+  },
+  {
+   "date": "2026-11-27",
+   "headline": "Jaguars Edge Mountaineers In Regular-Season Finale",
+   "source": "App State Athletics",
+   "summary": "App State lost 20-13 at South Alabama to finish the regular season 7-5 overall and 4-4 in the Sun Belt. The Mountaineers rallied from 10-0 down to tie it at 13, but Keenan Phillips ran in the winning score with 1:46 left. Malachi Singleton completed 22 of 28 passes for 240 yards, but he threw two interceptions in the end zone, including one in the final seconds.",
+   "url": "https://appstatesports.com/news/2026/11/27/football-jaguars-edge-mountaineers-in-regular-season-finale.aspx",
+   "why": "It is why an 8-5 team finished only mid-pack in its league."
+  }
+ ],
+ "nextGame": null,
+ "nextUp": "The transfer portal opens Jan. 4 and closes Jan. 13. App State needs a replacement for top receiver Sam Pickett III.",
+ "phase": "offseason",
+ "pipeline": {
+  "classRank": {
+   "label": "2027 recruiting class",
+   "names": [
+    {
+     "detail": "4-star, top-35 cornerback (247Sports)",
+     "name": "Dylan Haley",
+     "pos": "DB"
+    },
+    {
+     "detail": "3-star, top-35 quarterback nationally",
+     "name": "Ben Musser",
+     "pos": "QB"
+    },
+    {
+     "detail": "3-star, 2,399 career high school rushing yards",
+     "name": "Arwin Jackson",
+     "pos": "RB"
+    },
+    {
+     "detail": "From South Aiken, S.C.",
+     "name": "Kyson McLeod",
+     "pos": "WR"
+    },
+    {
+     "detail": "From Palmetto, Fla.",
+     "name": "Jok Harris",
+     "pos": "WR"
+    }
+   ],
+   "rank": "No. 74 nationally (247Sports), 1st in Sun Belt"
+  },
+  "draftCapital": null,
+  "draftProspects": [],
+  "headline": "Best signing class in the Sun Belt two years running, but no Mountaineers on major 2027 NFL draft boards.",
+  "portal": {
+   "in": [],
+   "out": [
+    "Sam Pickett III, WR (plans to enter)"
+   ],
+   "summary": "The window runs Jan. 4 to 13. Top receiver Sam Pickett III plans to leave. App State added 35 transfers last cycle."
+  }
+ },
+ "players": [
+  {
+   "money": null,
+   "name": "Malachi Singleton",
+   "pos": "QB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Led App State in passing yards"
+    }
+   ],
+   "role": "Redshirt junior starter; transfer who played at Arkansas and Purdue.",
+   "statline": "2,958 pass yds and 14 TD, bowl included",
+   "stats": [
+    {
+     "label": "Pass yards",
+     "rank": "1st on team",
+     "value": "2,958"
+    },
+    {
+     "label": "Pass TD",
+     "rank": null,
+     "value": "14"
+    },
+    {
+     "label": "Completion % (before bowl)",
+     "rank": null,
+     "value": "65.3"
+    },
+    {
+     "label": "Passer rating (before bowl)",
+     "rank": null,
+     "value": "137.2"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Jaquari Lewis",
+   "pos": "RB",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "Third-team All-Sun Belt"
+    },
+    {
+     "scope": "team",
+     "text": "Team leader in rushing yards"
+    }
+   ],
+   "role": "Lead back and Myrtle Beach Bowl MVP.",
+   "statline": "786 rush yds and 12 TD, bowl included",
+   "stats": [
+    {
+     "label": "Rush yards",
+     "rank": "1st on team",
+     "value": "786"
+    },
+    {
+     "label": "Rush TD",
+     "rank": null,
+     "value": "12"
+    },
+    {
+     "label": "Yards per carry",
+     "rank": null,
+     "value": "4.9"
+    },
+    {
+     "label": "Catches (before bowl)",
+     "rank": null,
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Colton Phares",
+   "pos": "LB",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "First-team All-Sun Belt"
+    },
+    {
+     "scope": "conference",
+     "text": "Only Sun Belt linebacker with 90-plus tackles and two interceptions"
+    }
+   ],
+   "role": "Tackling machine in the middle of the defense.",
+   "statline": "99 tackles, 2 INT, 1 forced fumble before bowl",
+   "stats": [
+    {
+     "label": "Tackles",
+     "rank": null,
+     "value": "99"
+    },
+    {
+     "label": "INT",
+     "rank": null,
+     "value": "2"
+    },
+    {
+     "label": "Forced fumbles",
+     "rank": null,
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Caleb Sandstrom",
+   "pos": "DL",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "First-team All-Sun Belt"
+    }
+   ],
+   "role": "Top pass rusher.",
+   "statline": "7 sacks, 9 tackles for loss before bowl",
+   "stats": [
+    {
+     "label": "Sacks",
+     "rank": null,
+     "value": "7"
+    },
+    {
+     "label": "Tackles for loss",
+     "rank": null,
+     "value": "9"
+    },
+    {
+     "label": "Forced fumbles",
+     "rank": null,
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Sam Pickett III",
+   "pos": "WR",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "Second-team All-Sun Belt"
+    }
+   ],
+   "role": "Top receiver, but he plans to enter the transfer portal.",
+   "statline": "50 catches, 727 yds, 4 TD",
+   "stats": [
+    {
+     "label": "Catches",
+     "rank": null,
+     "value": "50"
+    },
+    {
+     "label": "Rec yards",
+     "rank": "1st on team",
+     "value": "727"
+    },
+    {
+     "label": "Rec TD",
+     "rank": null,
+     "value": "4"
+    },
+    {
+     "label": "Yards per catch",
+     "rank": null,
+     "value": "14.5"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Devon Manuel",
+   "pos": "OL",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "First-team All-Sun Belt"
+    }
+   ],
+   "role": "Best lineman; missed last five regular-season games injured.",
+   "statline": "First-team All-Sun Belt despite missing five games",
+   "stats": []
+  }
+ ],
+ "pulse": 68,
+ "pulseWord": "Rising",
+ "quickHits": [
+  {
+   "tag": "RESULT",
+   "text": "Beat Middle Tennessee 45-10 in the Myrtle Beach Bowl on Dec. 21. Led 31-0 at halftime and gained 504 yards, a program bowl record."
+  },
+  {
+   "tag": "TREND",
+   "text": "Finished 8-5 after going 5-8 in 2025. Regular season was 7-5 with a 4-4 Sun Belt mark, tied for third in the East."
+  },
+  {
+   "tag": "RECRUITING",
+   "text": "Signed 20 players in early December, the top class in the Sun Belt for a second straight year and No. 74 nationally per 247Sports."
+  },
+  {
+   "tag": "PORTAL",
+   "text": "Leading receiver Sam Pickett III plans to enter the portal, per ESPN's Max Olson. He had 727 yards and has three seasons left."
+  },
+  {
+   "tag": "AWARD",
+   "text": "Nine players earned All-Sun Belt honors. LB Colton Phares, DL Caleb Sandstrom and OL Devon Manuel made the first team."
+  },
+  {
+   "tag": "RESULT",
+   "text": "Lost the regular-season finale 20-13 at South Alabama on Nov. 27, with an end-zone interception on the final play."
+  }
+ ],
+ "ranking": null,
+ "record": "8-5",
+ "recordDetail": "4-4 Sun Belt, 7-5 regular season, won Myrtle Beach Bowl",
+ "rivals": [
+  {
+   "line": "Hats off, 10 wins and a league title is a real season. The 19-3 game was no fun, and we want another shot in 2027.",
+   "name": "Georgia Southern",
+   "record": "10-4"
+  },
+  {
+   "line": "You finished 6-2 in the league, but one of those losses came in overtime against us.",
+   "name": "James Madison",
+   "record": "9-3"
+  },
+  {
+   "line": "We both finished 4-4 in the league, but App State won 20-16 at your place in November.",
+   "name": "Marshall",
+   "record": "7-5"
+  }
+ ],
+ "sayThis": [
+  "Loggains added three wins in year two: 5-8 in 2025, 8-5 in 2026, and the program's first bowl win since 2023.",
+  "They lived on the edge: 6-2 in games decided by one score, including overtime wins over James Madison and ULM.",
+  "The defense carried them. Phares had 99 tackles and Sandstrom 7 sacks, and both were first-team All-Sun Belt.",
+  "App State is the first two-time Myrtle Beach Bowl champion and is now 8-2 in bowls as an FBS program."
+ ],
+ "schedule": [
+  {
+   "date": "2026-11-07",
+   "homeAway": "home",
+   "opponent": "Georgia State",
+   "result": "L",
+   "score": "23-39",
+   "venue": "Kidd Brewer Stadium",
+   "city": "Boone, NC"
+  },
+  {
+   "date": "2026-11-14",
+   "homeAway": "away",
+   "opponent": "Marshall",
+   "result": "W",
+   "score": "20-16",
+   "venue": "Joan C. Edwards Stadium",
+   "city": "Huntington, WV"
+  },
+  {
+   "date": "2026-11-21",
+   "homeAway": "home",
+   "opponent": "ULM",
+   "result": "W",
+   "score": "17-16 (OT)",
+   "venue": "Kidd Brewer Stadium",
+   "city": "Boone, NC"
+  },
+  {
+   "date": "2026-11-27",
+   "homeAway": "away",
+   "opponent": "South Alabama",
+   "result": "L",
+   "score": "13-20",
+   "venue": "Hancock Whitney Stadium",
+   "city": "Mobile, AL"
+  },
+  {
+   "date": "2026-12-21",
+   "homeAway": "neutral",
+   "opponent": "Middle Tennessee (Myrtle Beach Bowl)",
+   "result": "W",
+   "score": "45-10",
+   "venue": "Brooks Stadium",
+   "city": "Conway, SC"
+  },
+  {
+   "date": "2027-08-28",
+   "opponent": "Charlotte",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Jerry Richardson Stadium",
+   "city": "Charlotte, NC",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-09-04",
+   "opponent": "Boise State",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Kidd Brewer Stadium",
+   "city": "Boone, NC",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-09-11",
+   "opponent": "South Carolina",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Williams-Brice Stadium",
+   "city": "Columbia, SC",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-09-18",
+   "opponent": "Gardner-Webb",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Kidd Brewer Stadium",
+   "city": "Boone, NC",
+   "tv": null,
+   "watch": []
+  }
+ ],
+ "seasonLabel": "2026 season, final (bowl played)",
+ "sources": [
+  {
+   "title": "App State Football Rolls to Victory at Myrtle Beach Bowl",
+   "url": "https://appstatesports.com/news/2026/12/21/app-state-football-rolls-to-victory-at-myrtle-beach-bowl.aspx"
+  },
+  {
+   "title": "2026 App State Football schedule - Sun Belt Conference",
+   "url": "https://sunbeltsports.org/schedule.aspx?schedule=2294"
+  },
+  {
+   "title": "2026 Football Standings - Sun Belt Conference",
+   "url": "https://sunbeltsports.org/standings.aspx?path=football"
+  },
+  {
+   "title": "2026 Football Statistics - Sun Belt Conference",
+   "url": "https://sunbeltsports.org/stats.aspx?path=football&year=2026"
+  },
+  {
+   "title": "App State Hauls in Top Sun Belt Signing Class",
+   "url": "https://appstatesports.com/news/2026/12/3/football-app-state-hauls-in-top-sun-belt-signing-class-for-second-straight-year.aspx"
+  },
+  {
+   "title": "Highest-Paid Head Coaches in the Sun Belt - HERO Sports",
+   "url": "https://herosports.com/fbs-cfb-ranking-highest-paid-head-coaches-sun-belt-cpcp/"
+  },
+  {
+   "title": "Highest-Paid College Football Coaches 2026 - Boyd's Bets",
+   "url": "https://www.boydsbets.com/highest-paid-college-football-coaches/"
+  },
+  {
+   "title": "2026 App State stats - Sports Reference",
+   "url": "https://www.sports-reference.com/cfb/schools/appalachian-state/2026.html"
+  },
+  {
+   "title": "Georgia Southern beats Toledo 21-13 at Cure Bowl - AP",
+   "url": "https://accessnorthga.com/ap_article/georgia-southern-beats-toledo-21-13-at-cure-bowl-reaches-10-wins-for-first-time-since-2018"
+  },
+  {
+   "title": "App State Signing Class - WataugaOnline",
+   "url": "https://wataugaonline.com/app-state-hauls-in-top-sun-belt-signing-class-for-second-straight-year/"
+  }
+ ],
+ "standing": "T-3rd in Sun Belt East",
+ "standings": {
+  "columns": [
+   "CONF",
+   "ALL"
+  ],
+  "group": "Sun Belt East",
+  "rows": [
+   {
+    "team": "Georgia Southern",
+    "us": false,
+    "values": [
+     "7-1",
+     "10-4"
+    ]
+   },
+   {
+    "team": "James Madison",
+    "us": false,
+    "values": [
+     "6-2",
+     "9-3"
+    ]
+   },
+   {
+    "team": "App State",
+    "us": true,
+    "values": [
+     "4-4",
+     "8-5"
+    ]
+   },
+   {
+    "team": "Marshall",
+    "us": false,
+    "values": [
+     "4-4",
+     "7-5"
+    ]
+   },
+   {
+    "team": "Coastal Carolina",
+    "us": false,
+    "values": [
+     "3-5",
+     "4-8"
+    ]
+   },
+   {
+    "team": "Georgia State",
+    "us": false,
+    "values": [
+     "2-6",
+     "5-7"
+    ]
+   },
+   {
+    "team": "Old Dominion",
+    "us": false,
+    "values": [
+     "2-6",
+     "3-9"
+    ]
+   }
+  ]
+ },
+ "streak": "W1",
+ "teamStats": [
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Points per game (with bowl)",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "25.5"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Points allowed per game (before bowl)",
+   "of": 138,
+   "rank": 49,
+   "scope": "FBS",
+   "value": "22.7"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Yards per game (with bowl)",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "385.2"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Yards allowed per game (with bowl)",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "356.6"
+  },
+  {
+   "confOf": 14,
+   "confRank": 3,
+   "confScope": "Sun Belt",
+   "label": "Passing yards per game (through 9 games)",
+   "of": 138,
+   "rank": 31,
+   "scope": "FBS",
+   "value": "239.6"
+  },
+  {
+   "confOf": 14,
+   "confRank": 3,
+   "confScope": "Sun Belt",
+   "label": "Interceptions (through 9 games)",
+   "of": 138,
+   "rank": 15,
+   "scope": "FBS",
+   "value": "10"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Rushing yards per game (before bowl)",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "127.3"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "Sun Belt",
+   "label": "Record in one-score games",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "6-2"
+  }
+ ],
+ "tier": "Middle of the pack",
+ "tldr": "App State went from 5-8 to 8-5 in Dowell Loggains' second year and capped it by routing Middle Tennessee 45-10 in the Myrtle Beach Bowl.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "App State does not publish what it pays players, so the only dollar figure here is an outside market estimate, and the list shows class year instead.",
+  "rows": [
+   {
+    "name": "Malachi Singleton",
+    "pos": "QB",
+    "salary": "$383,000 (estimate)",
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": "Outside market estimate, not confirmed pay; top figure on the roster",
+    "source": "The Sideline"
+   },
+   {
+    "name": "Jaquari Lewis",
+    "pos": "RB",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Myrtle Beach Bowl MVP",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Sam Pickett III",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Plans to enter the transfer portal; three seasons of eligibility left",
+    "source": "Heavy, Wikipedia"
+   },
+   {
+    "name": "Colton Phares",
+    "pos": "LB",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": "First-team All-Sun Belt",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Caleb Sandstrom",
+    "pos": "DL",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": "First-team All-Sun Belt",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Devon Manuel",
+    "pos": "OL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "First-team All-Sun Belt; season ended by injury",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Mac Walters",
+    "pos": "OL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Starting right tackle on the December depth chart",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Trent Ramsey",
+    "pos": "OL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Starting right guard",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Ben Jones",
+    "pos": "OL",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Starting center on the December depth chart",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Cayden Sweatt",
+    "pos": "OL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Starting left guard on the December depth chart",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Big Al Oliver",
+    "pos": "OL",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt freshman",
+    "note": "Starting left tackle on the December depth chart",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Chris Lofton",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Jackson Grier",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Sam Mbake",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Daz James",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Darrin Fugitt",
+    "pos": "TE",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt senior",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Treyaun Webb",
+    "pos": "RB",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Kanye Roberts",
+    "pos": "RB",
+    "salary": null,
+    "contract": null,
+    "through": "Fifth year",
+    "note": null,
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Aiden Benton",
+    "pos": "DL",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt junior",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Xavier Joseph",
+    "pos": "DL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Aaron Clark",
+    "pos": "DL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Jehchys Brown",
+    "pos": "DL",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Carson Sloan",
+    "pos": "LB",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Kevin Henderson",
+    "pos": "LB",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Returned an interception for a touchdown in the bowl win",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Kaleb Purdy",
+    "pos": "S",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt senior",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Devin Henderson",
+    "pos": "S",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt sophomore",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Khalil Conley",
+    "pos": "CB",
+    "salary": null,
+    "contract": null,
+    "through": "Redshirt sophomore",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Juan Berchal",
+    "pos": "CB",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": null,
+    "source": "Ourlads"
+   },
+   {
+    "name": "Ja'Den McBurrows",
+    "pos": "NB",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Starting nickel back",
+    "source": "Ourlads"
+   },
+   {
+    "name": "Ja'Cari Henderson",
+    "pos": "CB",
+    "salary": null,
+    "contract": null,
+    "through": "Fifth year",
+    "note": null,
+    "source": "App State Athletics"
+   },
+   {
+    "name": "Andrew Cummings",
+    "pos": "K",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "CFBTrack"
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-23",
+  "note": "Includes injured reserve, practice squads and players who later transferred.",
+  "rows": [
+   {
+    "name": "D'Marco Jackson",
+    "pos": "LB",
+    "team": "Chicago Bears",
+    "league": "NFL",
+    "status": null,
+    "salary": "$3.0M cap hit",
+    "contract": "2 years, $7.5M",
+    "note": "2022 fifth-round pick; made seven tackles in his seventh start of 2026 in Week 15",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Ryan Neuzil",
+    "pos": "C",
+    "team": "Baltimore Ravens",
+    "league": "NFL",
+    "status": null,
+    "salary": "$2.3M cap hit",
+    "contract": "2 years, $9.5M",
+    "note": "Traded from the Atlanta Falcons to Baltimore at the November 2026 deadline",
+    "years": "2016-2020",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Akeem Davis-Gaither",
+    "pos": "LB",
+    "team": "Indianapolis Colts",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": "About $2.7M",
+    "contract": "1 year, about $2.7M",
+    "note": "2020 fourth-round pick; knee injury, cleared to resume practice on December 22",
+    "years": "2015-2019",
+    "source": "RotoWire"
+   },
+   {
+    "name": "Sam Martin",
+    "pos": "P",
+    "team": "Carolina Panthers",
+    "league": "NFL",
+    "status": null,
+    "salary": "$1.7M cap hit",
+    "contract": "2 years, up to $5M",
+    "note": "2013 fifth-round pick; averaged 49 yards on two punts in Week 15",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jalen McLeod",
+    "pos": "LB",
+    "team": "Jacksonville Jaguars",
+    "league": "NFL",
+    "status": null,
+    "salary": "$942,632 cap hit",
+    "contract": null,
+    "note": "2025 sixth-round pick; missed Week 15 with a concussion; finished college at Auburn",
+    "years": "2020-2022",
+    "source": "Over The Cap"
+   },
+   {
+    "name": "Joey Aguilar",
+    "pos": "QB",
+    "team": "Arizona Cardinals",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Undrafted rookie signed off Jacksonville's practice squad in November; finished college at Tennessee",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Nick Hampton",
+    "pos": "OLB",
+    "team": "Carolina Panthers",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "2023 fifth-round pick of the Rams; elevated for a game in Week 12",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Tyrek Funderburk",
+    "pos": "CB",
+    "team": "Dallas Cowboys",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "Undrafted in 2024; joined Dallas on September 30 after a stint with Carolina",
+    "years": "2023",
+    "source": null
+   },
+   {
+    "name": "Ahmani Marshall",
+    "pos": "RB",
+    "team": "Carolina Panthers",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "Joined Carolina in September after a year on Cleveland's practice squad",
+    "years": null,
+    "source": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "nba",
+ "items": [
+  {
+   "text": "Boston is 21-8 and took over No. 1 in NBA.com's rankings after winning the NBA Cup, the in-season tournament. San Antonio is 25-6 and the Lakers are 23-6. Miami is 20-9 with Giannis Antetokounmpo.",
+   "title": "Who is best"
+  },
+  {
+   "text": "San Antonio's Victor Wembanyama leads NBA.com's MVP Ladder. Luka Doncic of the Lakers is second, scoring about 36 points a game. Antetokounmpo is also in the top five, averaging about 27 points and 13 rebounds.",
+   "title": "The MVP race"
+  },
+  {
+   "text": "The Bucks are 5-26. The league also fined them $15 million and took their 2031 and 2032 first-round picks for getting around salary cap rules with Gary Trent Jr.'s contract. General manager Jon Horst is reportedly out.",
+   "title": "Milwaukee's collapse"
+  },
+  {
+   "text": "Oklahoma City is only 15-14 with Jalen Williams and Chet Holmgren hurt. New York, which reached last season's Finals, is 15-14 too. Dallas is a pleasant surprise at 17-11 behind Cooper Flagg.",
+   "title": "Surprise strugglers"
+  },
+  {
+   "text": "Washington's Anthony Davis is the star to watch, and he just passed 20,000 career points. Atlanta and Golden State have been linked to him, but his next contract is a sticking point. The Hawks have not committed.",
+   "title": "The big trade name"
+  },
+  {
+   "text": "Christmas has five games: Spurs at Knicks, Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves and Nuggets at Warriors. Spurs at Knicks is a Finals rematch, and LeBron James returns to Los Angeles with the 76ers.",
+   "title": "What is coming next"
+  }
+ ],
+ "name": "NBA",
+ "sources": [
+  {
+   "title": "NBA.com: Power Rankings, Week 10",
+   "url": "https://www.nba.com/news/power-rankings-2026-27-week-10"
+  },
+  {
+   "title": "NBA.com: Kia MVP Ladder",
+   "url": "https://www.nba.com/news/kia-mvp-ladder-dec-18-2026"
+  },
+  {
+   "title": "NBA.com: Penalties for the Milwaukee Bucks",
+   "url": "https://www.nba.com/news/nba-announces-penalties-milwaukee-bucks"
+  },
+  {
+   "title": "Yahoo Sports: Bucks firing GM Jon Horst",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/bucks-firing-longtime-gm-jon-horst-after-suspension-gary-trent-jr-salary-cap-circumvention-scandal-225929971.html"
+  },
+  {
+   "title": "Bleacher Report: Anthony Davis rumors",
+   "url": "https://bleacherreport.com/articles/25548335-new-anthony-davis-rumors-reveal-why-hawks-havent-firmly-decided-trade-wizards-star"
+  },
+  {
+   "title": "ESPN: Pistons 127, Thunder 117",
+   "url": "https://www.espn.com/nba/recap?gameId=401910170"
+  },
+  {
+   "title": "ESPN: Mavericks 128, Warriors 118",
+   "url": "https://www.espn.com/nba/recap?gameId=401910171"
+  },
+  {
+   "title": "NBA.com: Christmas Day schedule",
+   "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+  }
+ ],
+ "summary": "Boston, San Antonio and the Lakers are setting the pace about a third of the way in. Miami has surged with Giannis Antetokounmpo, while his old team, Milwaukee, has fallen apart. Trade talk is heating up before the February 11 deadline.",
+ "updatedAt": "2026-12-23"
+}

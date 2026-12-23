@@ -1,0 +1,1597 @@
+{
+ "coach": {
+  "buyout": null,
+  "contractThrough": "Five-year deal; end date not public",
+  "hotSeat": "Safe: just hired, first head coaching job",
+  "name": "Glenn Schumann",
+  "note": "He made $2.2 million as Georgia's coordinator in 2026. His FSU salary has not been made public. He stays with Georgia through the playoff.",
+  "recordHere": "0-0",
+  "salary": null,
+  "salaryRank": null,
+  "since": "2026 (hired Nov. 23)",
+  "staff": [
+   {
+    "name": "Slade Nagle",
+    "role": "Offensive coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Houston Chronicle",
+    "note": "New from Houston, which paid him $900,000 in 2026"
+   },
+   {
+    "name": "Matt Guerrieri",
+    "role": "Defensive coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Yahoo Sports",
+    "note": "New from Ohio State, where he made about $1 million"
+   },
+   {
+    "name": "Chidera Uzo-Diribe",
+    "role": "Co-defensive coordinator and outside linebackers",
+    "salary": null,
+    "contract": null,
+    "source": "Yahoo Sports",
+    "note": "New from the Dallas Cowboys; coached with Schumann at Georgia"
+   },
+   {
+    "name": "Todd Goebbel",
+    "role": "Special teams coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "New from NC State, where he was interim head coach"
+   },
+   {
+    "name": "Thomas Sheffield",
+    "role": "Co-special teams coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "New from Hawai'i after five seasons there"
+   },
+   {
+    "name": "Eman Naghavi",
+    "role": "Offensive line",
+    "salary": null,
+    "contract": null,
+    "source": "Houston Chronicle",
+    "note": "New from Houston, which paid him $425,000 in 2026"
+   },
+   {
+    "name": "Anwar Stewart",
+    "role": "Defensive line",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "New from Kentucky after seven seasons there"
+   },
+   {
+    "name": "Holmon Wiggins",
+    "role": "Wide receivers",
+    "salary": null,
+    "contract": null,
+    "source": "The Florida Press",
+    "note": "Newly hired; named Dec. 22"
+   },
+   {
+    "name": "Norval McKenzie",
+    "role": "Running backs",
+    "salary": null,
+    "contract": null,
+    "source": "247Sports",
+    "note": "New from Virginia Tech"
+   },
+   {
+    "name": "Henry Stone",
+    "role": "Tight ends",
+    "salary": null,
+    "contract": null,
+    "source": "Sports Illustrated",
+    "note": "Reported hire from Houston; no school announcement found"
+   },
+   {
+    "name": "Ernie Sims",
+    "role": "Linebackers",
+    "salary": null,
+    "contract": null,
+    "source": "247Sports",
+    "note": "Kept from the previous staff"
+   },
+   {
+    "name": "Corey Bell",
+    "role": "Cornerbacks",
+    "salary": null,
+    "contract": null,
+    "source": "Sports Illustrated",
+    "note": "New from Mississippi State"
+   },
+   {
+    "name": "Kobie Jones",
+    "role": "Nickels and stars",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "New from Georgia Tech; named Dec. 22"
+   },
+   {
+    "name": "Tyler Owens",
+    "role": "Head strength and conditioning coach",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "New from Washington"
+   },
+   {
+    "name": "Neyland Raper",
+    "role": "Chief of staff",
+    "salary": null,
+    "contract": null,
+    "source": "Sports Illustrated",
+    "note": "Newly hired"
+   },
+   {
+    "name": "Wes Fritz",
+    "role": "General manager (expected)",
+    "salary": null,
+    "contract": null,
+    "source": "On3",
+    "note": "Houston GM; FSU reported closing in, not announced"
+   },
+   {
+    "name": "Taylor Edwards",
+    "role": "Director of football and player acquisition",
+    "salary": null,
+    "contract": null,
+    "source": "Sports Illustrated",
+    "note": "Staying in an expanded role; new title not announced"
+   },
+   {
+    "name": "Matt Godwin",
+    "role": "Executive director of football strategy",
+    "salary": null,
+    "contract": null,
+    "source": "Sports Illustrated",
+    "note": "Newly hired; former Georgia staffer"
+   }
+  ],
+  "title": "Head coach",
+  "contract": "5 years, signed November 2026; pay not released",
+  "salarySource": "Associated Press"
+ },
+ "dates": [
+  {
+   "date": "2027-01-04",
+   "label": "College football: transfer portal opens"
+  },
+  {
+   "date": "2027-01-13",
+   "label": "College football: transfer portal closes"
+  },
+  {
+   "date": "2027-01-30",
+   "label": "College football: Senior Bowl, with FSU safety Ashlynd Barker invited"
+  },
+  {
+   "date": "2027-02-03",
+   "label": "College football: traditional signing period begins"
+  },
+  {
+   "date": "2027-08-28",
+   "label": "College football: FSU opens the 2027 season at home against Louisiana-Monroe"
+  }
+ ],
+ "dontSay": "Do not say Norvell is on the hot seat. He was fired Nov. 1, and Glenn Schumann of Georgia is the head coach now.",
+ "fit": {
+  "playoffOdds": null,
+  "powerRank": null,
+  "strengths": [
+   "Fresh start under Schumann",
+   "Donors gave $33.4 million since Nov. 1",
+   "Beat Virginia 38-7"
+  ],
+  "summary": "FSU finished in the bottom half of a 17-team ACC won by Wake Forest, which beat Miami 34-31 in the title game. The Seminoles lost to SMU, Louisville, Miami, Clemson and NC State and beat Virginia, Boston College and Pitt. They are a rebuild, not a contender.",
+  "titleOdds": null,
+  "weaknesses": [
+   "16 interceptions, 31 sacks by starting QB",
+   "102nd nationally in passing yards",
+   "At least 15 players leaving via portal"
+  ]
+ },
+ "history": [
+  {
+   "label": "National titles",
+   "value": "3 (1993, 1999, 2013)"
+  },
+  {
+   "label": "ACC titles",
+   "value": "16 (last: 2023)"
+  },
+  {
+   "label": "Heisman winners",
+   "value": "3 (Charlie Ward, Chris Weinke, Jameis Winston)"
+  },
+  {
+   "label": "Last three seasons",
+   "value": "12-24 (2-10, 5-7, 5-7), no bowl games"
+  },
+  {
+   "label": "Norvell era",
+   "value": "41-39 from 2020 to 2026, one ACC title (2023)"
+  },
+  {
+   "label": "Florida rivalry",
+   "value": "Florida has won the last two meetings"
+  }
+ ],
+ "id": "fsu-fb",
+ "lastGame": {
+  "date": "2026-11-27",
+  "homeAway": "home",
+  "opponent": "Florida Gators",
+  "performers": [
+   {
+    "line": "7 rec, 53 yds (tied career high in catches)",
+    "name": "Jasen Lopez"
+   }
+  ],
+  "result": "L",
+  "score": "10-26",
+  "summary": "No. 20 Florida controlled the rivalry game in Tallahassee with four field goals and a J'Vari Flowers pick-six. FSU finished 5-7."
+ },
+ "leagueTalk": [
+  "Wake Forest is the story of the ACC: 12-1, conference champion after beating Miami 34-31, and now facing Texas in the Rose Bowl playoff quarterfinal.",
+  "Miami survived Texas Tech 35-33 in double overtime in the playoff's first round and plays No. 2 seed Utah in the Fiesta Bowl.",
+  "Miami quarterback Darian Mensah won ACC Player of the Year. Wake Forest's Jake Dickert won Coach of the Year.",
+  "Georgia Tech collapsed to 3-9 and last place in the ACC, and Virginia Tech managed only a 6-6 season."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 36,
+   "r": "5-7"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 36,
+   "r": "5-7"
+  }
+ ],
+ "money": {
+  "headline": "FSU owes its old coach about $50.3 million, but donors have given $33.4 million since he was fired.",
+  "items": [
+   {
+    "label": "Norvell buyout",
+    "value": "About $50.3M (Fox Sports)"
+   },
+   {
+    "label": "New gifts since Nov. 1",
+    "value": "$33.4M (Front Office Sports)"
+   },
+   {
+    "label": "2026 roster budget",
+    "value": "$23M to $30M (The Athletic projection)"
+   },
+   {
+    "label": "Where that ranked",
+    "value": "4th in ACC, 28th nationally"
+   },
+   {
+    "label": "Schumann's roster budget",
+    "value": "About $40M a year (search reports)"
+   },
+   {
+    "label": "Schumann's 2026 Georgia pay",
+    "value": "$2.2M"
+   }
+  ],
+  "topEarners": []
+ },
+ "news": [
+  {
+   "date": "2026-12-22",
+   "headline": "Florida State DL Mandrell, Darryll Desir intend to enter transfer portal",
+   "source": "On3",
+   "summary": "Twin defensive linemen Mandrell and Darryll Desir plan to enter the transfer portal, the system players use to change schools. Together they have 92 tackles and 13.5 sacks over two seasons, and each has three years of eligibility left. They did the same thing last January, then negotiated new terms and stayed. A return is possible again, but the portal opens Jan. 4 and other major programs are expected to pursue them.",
+   "url": "https://www.on3.com/teams/florida-state-seminoles/news/desir-twins-to-enter-portal-leave-florida-state-122226/",
+   "why": "Losing both would strip an already thin defensive line of proven young talent."
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Florida State football announces hires of Todd Goebbel & Thomas Sheffield to lead special teams",
+   "source": "On3",
+   "summary": "New head coach Glenn Schumann hired two coaches to run the kicking and return units. Todd Goebbel is the coordinator. He has 15 years of experience in that job and was NC State's interim head coach for the last five games of 2026. Thomas Sheffield joins as co-coordinator after five seasons at Hawai'i, which ranked second in the country with four blocked kicks this year.",
+   "url": "https://www.on3.com/teams/florida-state-seminoles/news/florida-state-football-special-teams-hires/",
+   "why": "Schumann's first staff is nearly complete before the portal opens."
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "FSU football sack leader Rylan Kennedy entering transfer portal",
+   "source": "Yahoo Sports",
+   "summary": "Edge rusher Rylan Kennedy, who came from Texas A&M, plans to leave after one season in Tallahassee. He led the team with six sacks and 9.5 tackles for loss before an elbow injury ended his season with two games left. Fellow pass rusher Jalen Anderson is also leaving, and the pair produced 10 of FSU's 30 sacks. Neither can officially enter the portal until it opens Jan. 4.",
+   "url": "https://sports.yahoo.com/college-football/articles/fsu-football-sack-leader-rylan-183209614.html",
+   "why": "Schumann must now find new pass rushers in January."
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Florida State safety Ashlynd Barker releases farewell message as he declares for NFL Draft",
+   "source": "247Sports",
+   "summary": "Safety Ashlynd Barker announced on social media that he is entering the 2027 NFL Draft after four seasons at Florida State. The Columbus, Georgia, native played 48 games for the Seminoles and started 21. He finished 2026 with 71 tackles, third most on the team, plus two interceptions. His next stop is the Senior Bowl, a showcase game for NFL scouts, on Jan. 30 in Mobile, Alabama.",
+   "url": "https://247sports.com/college/florida-state/article/florida-state-safety-ashlynd-barker-releases-farewell-message-as-he-declares-for-nfl-draft-294556913/",
+   "why": "He is a likely FSU name to follow on draft weekend."
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Florida State Raises $33.4M Amid Coach Glenn Schumann Hiring",
+   "source": "Front Office Sports",
+   "summary": "Seminole Boosters, the group that raises money for FSU athletics, has brought in $33.4 million since Nov. 1, according to its chief executive, Stephen Ponder. He estimated that donor renewals jumped from about 30 a week to more than 300 a week after Schumann was hired on Nov. 23. The boosters have also partnered with The Battle's End, the group that arranges endorsement money for players, to combine their fundraising.",
+   "url": "https://frontofficesports.com/article/florida-state-raises-33-4m-amid-coach-glenn-schumann-hiring/",
+   "why": "Donor money helps pay for the roster rebuild."
+  }
+ ],
+ "nextGame": null,
+ "nextUp": "The transfer portal opens Jan. 4-13, 2027, and the traditional signing period begins Feb. 3, 2027.",
+ "phase": "offseason",
+ "pipeline": {
+  "classRank": {
+   "label": "2027 recruiting class",
+   "names": [
+    {
+     "detail": "Top-100 recruit, headliner of the class",
+     "name": "Ta'Shawn Poole",
+     "pos": "S"
+    },
+    {
+     "detail": "4-star, flipped from Auburn",
+     "name": "Jatori Williams",
+     "pos": "OL"
+    },
+    {
+     "detail": "Flipped from Louisville",
+     "name": "Kadin Fife",
+     "pos": "DL"
+    },
+    {
+     "detail": "Flipped from Illinois",
+     "name": "Steven Alexis",
+     "pos": "RB"
+    },
+    {
+     "detail": "Flipped from Iowa State",
+     "name": "Robenson Duclona",
+     "pos": "LB"
+    }
+   ],
+   "rank": "35th nationally, 7th in ACC (247Sports)"
+  },
+  "draftCapital": null,
+  "draftProspects": [
+   {
+    "name": "Ashlynd Barker",
+    "note": "Declared Dec. 18; invited to the Jan. 30 Senior Bowl",
+    "pos": "S",
+    "projection": null
+   },
+   {
+    "name": "Xavier Chaplin",
+    "note": "Invited to the Shrine Bowl",
+    "pos": "OT",
+    "projection": null
+   },
+   {
+    "name": "Duce Robinson",
+    "note": "Top-rated FSU prospect in preseason; injured after eight games",
+    "pos": "WR",
+    "projection": null
+   }
+  ],
+  "headline": "Late flips rescued the signing class. Now Schumann must rebuild the roster through the portal in January.",
+  "portal": {
+   "in": [],
+   "out": [
+    "Mandrell Desir, DL (plans to enter)",
+    "Darryll Desir, DL (plans to enter)",
+    "Rylan Kennedy, EDGE (plans to enter)",
+    "Jalen Anderson, EDGE (plans to enter)",
+    "Kevin Sperry, QB (plans to enter)",
+    "Malachi Marshall, QB (plans to enter)",
+    "Tre Wisner, RB (plans to enter)",
+    "Nehemiah Chandler, CB (plans to enter)",
+    "Quindarrius Jones, CB (plans to enter)"
+   ],
+   "summary": "The window is Jan. 4-13. At least 15 players plan to enter, including two quarterbacks and the top pass rushers. Defensive back Jordan Crutchfield is staying. No incoming transfers yet."
+  }
+ },
+ "players": [
+  {
+   "money": null,
+   "name": "Ashton Daniels",
+   "pos": "QB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Led FSU in passing"
+    }
+   ],
+   "role": "Starting quarterback; productive but turnover prone.",
+   "statline": "2,698 pass yds, 14 TD, 16 INT, sacked 31 times",
+   "stats": [
+    {
+     "label": "Pass yds",
+     "rank": "1st on team",
+     "value": "2,698"
+    },
+    {
+     "label": "TD",
+     "rank": null,
+     "value": "14"
+    },
+    {
+     "label": "INT",
+     "rank": null,
+     "value": "16"
+    },
+    {
+     "label": "Sacked",
+     "rank": null,
+     "value": "31"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Ousmane Kromah",
+   "pos": "RB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Led FSU in rushing yards"
+    }
+   ],
+   "role": "Leading rusher and a building block for 2027.",
+   "statline": "114 car, 609 yds, 5 TD",
+   "stats": [
+    {
+     "label": "Rush yds",
+     "rank": "1st on team",
+     "value": "609"
+    },
+    {
+     "label": "Carries",
+     "rank": null,
+     "value": "114"
+    },
+    {
+     "label": "YPC",
+     "rank": null,
+     "value": "5.3"
+    },
+    {
+     "label": "TD",
+     "rank": null,
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Micahi Danzy",
+   "pos": "WR",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Led FSU in receiving yards"
+    }
+   ],
+   "role": "Big-play receiver; led the team in receiving.",
+   "statline": "37 rec, 659 yds, 3 TD",
+   "stats": [
+    {
+     "label": "Rec yds",
+     "rank": "1st on team",
+     "value": "659"
+    },
+    {
+     "label": "Catches",
+     "rank": null,
+     "value": "37"
+    },
+    {
+     "label": "TD",
+     "rank": null,
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Chris Jones",
+   "pos": "LB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Led FSU in tackles"
+    },
+    {
+     "scope": "conference",
+     "text": "Earned All-ACC honors"
+    }
+   ],
+   "role": "Leading tackler who earned All-ACC honors in his first FSU season.",
+   "statline": "91 tackles",
+   "stats": [
+    {
+     "label": "Tackles",
+     "rank": "1st on team",
+     "value": "91"
+    },
+    {
+     "label": "All-ACC",
+     "rank": null,
+     "value": "Yes"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Ashlynd Barker",
+   "pos": "S",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Among FSU's top three tacklers"
+    }
+   ],
+   "role": "Veteran safety headed to the Senior Bowl and the 2027 NFL Draft.",
+   "statline": "71 tackles, started all 12 games",
+   "stats": [
+    {
+     "label": "Tackles",
+     "rank": "Top 3 on team",
+     "value": "71"
+    },
+    {
+     "label": "Starts",
+     "rank": null,
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Duce Robinson",
+   "pos": "WR",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Led FSU in receiving touchdowns"
+    },
+    {
+     "scope": "conference",
+     "text": "All-ACC honorable mention"
+    }
+   ],
+   "role": "Star receiver whose season ended with an injury after eight games.",
+   "statline": "24 rec, 438 yds, 4 TD in 8 games",
+   "stats": [
+    {
+     "label": "Rec yds",
+     "rank": null,
+     "value": "438"
+    },
+    {
+     "label": "Catches",
+     "rank": null,
+     "value": "24"
+    },
+    {
+     "label": "TD",
+     "rank": "1st on team",
+     "value": "4"
+    },
+    {
+     "label": "YPC",
+     "rank": null,
+     "value": "18.3"
+    }
+   ]
+  }
+ ],
+ "pulse": 36,
+ "pulseWord": "Shaky",
+ "quickHits": [
+  {
+   "tag": "COACHING",
+   "text": "Glenn Schumann, Georgia's defensive coordinator, was hired Nov. 23 on a five-year deal. He is expected to stay with Georgia through the College Football Playoff."
+  },
+  {
+   "tag": "COACHING",
+   "text": "Mike Norvell was fired Nov. 1 after a 3-5 start and is owed about $50.3 million. Rick Stockstill went 2-2 as interim."
+  },
+  {
+   "tag": "RESULT",
+   "text": "The season ended with a 26-10 home loss to No. 20 Florida on Nov. 27. FSU finished 5-7 and 3-5 in the ACC."
+  },
+  {
+   "tag": "COACHING",
+   "text": "New coordinators: Slade Nagle (Houston) runs the offense, Matt Guerrieri (Ohio State) the defense, with Chidera Uzo-Diribe as co-defensive coordinator and Todd Goebbel on special teams."
+  },
+  {
+   "tag": "RECRUITING",
+   "text": "Five signing-day flips, led by four-star lineman Jatori Williams from Auburn, lifted the 2027 class from 71st to 35th nationally and 7th in the ACC (247Sports)."
+  },
+  {
+   "tag": "PORTAL",
+   "text": "At least 15 players plan to leave when the portal opens Jan. 4-13, including defensive linemen Mandrell and Darryll Desir, sack leader Rylan Kennedy, quarterbacks Kevin Sperry and Malachi Marshall, and running back Tre Wisner."
+  }
+ ],
+ "ranking": null,
+ "record": "5-7",
+ "recordDetail": "3-5 ACC; 3-5 under Mike Norvell, 2-2 under interim Rick Stockstill",
+ "rivals": [
+  {
+   "line": "Jon Sumrall's first year ended with three straight wins, including one in Tallahassee. Now see if they can handle Nebraska in the ReliaQuest Bowl on Dec. 31.",
+   "name": "Florida Gators",
+   "record": "8-4"
+  },
+  {
+   "line": "A 5-7 FSU team took you to double overtime in your own stadium. Great playoff run, but Wake Forest still has the ACC trophy.",
+   "name": "Miami Hurricanes",
+   "record": "12-2"
+  },
+  {
+   "line": "You won 36-24 in Tallahassee and cornerback Ashton Hampton is the ACC's best defender. Still, you watched the title game at home like us.",
+   "name": "Clemson Tigers",
+   "record": "8-4"
+  }
+ ],
+ "sayThis": [
+  "Schumann has never been a head coach, and reports say FSU wanted exactly that: a Saban and Kirby Smart disciple who has run Georgia's defense since 2022.",
+  "FSU is 12-24 over the last three seasons after going 13-1 in 2023. That is why Norvell was fired despite a buyout of about $50.3 million.",
+  "The offense's problem was turnovers and protection: Ashton Daniels threw 16 interceptions against 14 touchdowns and was sacked 31 times.",
+  "The rebuild really starts Jan. 4, when the portal opens. Reports during the search said Schumann would get about $40 million a year for his roster."
+ ],
+ "schedule": [
+  {
+   "date": "2026-10-31",
+   "homeAway": "home",
+   "opponent": "Clemson",
+   "result": "L",
+   "score": "24-36",
+   "venue": "Doak Campbell Stadium",
+   "city": "Tallahassee, FL"
+  },
+  {
+   "date": "2026-11-07",
+   "homeAway": "away",
+   "opponent": "Boston College",
+   "result": "W",
+   "score": "31-24",
+   "venue": "Alumni Stadium",
+   "city": "Chestnut Hill, MA"
+  },
+  {
+   "date": "2026-11-13",
+   "homeAway": "away",
+   "opponent": "Pitt",
+   "result": "W",
+   "score": "16-10",
+   "venue": "Acrisure Stadium",
+   "city": "Pittsburgh, PA"
+  },
+  {
+   "date": "2026-11-21",
+   "homeAway": "home",
+   "opponent": "NC State",
+   "result": "L",
+   "score": "10-28",
+   "venue": "Doak Campbell Stadium",
+   "city": "Tallahassee, FL"
+  },
+  {
+   "date": "2026-11-27",
+   "homeAway": "home",
+   "opponent": "Florida",
+   "result": "L",
+   "score": "10-26",
+   "venue": "Doak Campbell Stadium",
+   "city": "Tallahassee, FL"
+  },
+  {
+   "date": "2027-08-28",
+   "opponent": "Louisiana-Monroe",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Doak Campbell Stadium",
+   "city": "Tallahassee, FL",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-11-20",
+   "opponent": "East Tennessee State",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Doak Campbell Stadium",
+   "city": "Tallahassee, FL",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-11-27",
+   "opponent": "Florida",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": null,
+   "venue": "Ben Hill Griffin Stadium",
+   "city": "Gainesville, FL",
+   "tv": null,
+   "watch": []
+  }
+ ],
+ "seasonLabel": "2026 season over, coaching transition",
+ "sources": [
+  {
+   "title": "2026 Florida State Seminoles football team (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/2026_Florida_State_Seminoles_football_team"
+  },
+  {
+   "title": "Florida 26-10 Florida State recap (ESPN)",
+   "url": "https://www.espn.com/college-football/recap/_/gameId/401856759"
+  },
+  {
+   "title": "Florida State hires Georgia DC Glenn Schumann (NBC Sports/AP)",
+   "url": "https://www.nbcsports.com/college-football/news/florida-state-hires-georgia-defensive-coordinator-glenn-schumann-as-its-next-football-coach"
+  },
+  {
+   "title": "Florida State hires Slade Nagle as offensive coordinator (Tomahawk Nation)",
+   "url": "https://www.tomahawknation.com/florida-state-football/141732/fsu-seminoles-houston-slade-nagle-offensive-coordinator"
+  },
+  {
+   "title": "Noles247 Signing Day HQ",
+   "url": "https://247sports.com/college/florida-state/longformarticle/fsu-football-signing-day-hq-293745269/"
+  },
+  {
+   "title": "FSU football transfer portal tracker (Yahoo Sports)",
+   "url": "https://sports.yahoo.com/college-football/articles/fsu-football-transfer-portal-tracker-163311877.html"
+  },
+  {
+   "title": "Mike Norvell buyout and contract details (Fox Sports)",
+   "url": "https://www.foxsports.com/stories/college-football/florida-state-coach-mike-norvell-buyout-contract"
+  },
+  {
+   "title": "Florida State 2026 schedule and scores (Fox Sports)",
+   "url": "https://www.foxsports.com/college-football/florida-state-seminoles-team-schedule"
+  },
+  {
+   "title": "ACC football standings (NCFootballNews)",
+   "url": "https://ncfootballnews.com/acc-football-standings/"
+  },
+  {
+   "title": "FSU 2027 class finishes mid-ACC (Yahoo Sports)",
+   "url": "https://sports.yahoo.com/college-football/articles/fsu-finishes-middle-acc-2027-002240887.html"
+  }
+ ],
+ "standing": "Tied for 9th in ACC",
+ "standings": {
+  "columns": [
+   "CONF",
+   "ALL"
+  ],
+  "group": "ACC (through title game, before bowls)",
+  "rows": [
+   {
+    "team": "Miami",
+    "us": false,
+    "values": [
+     "9-0",
+     "11-2"
+    ]
+   },
+   {
+    "team": "Wake Forest",
+    "us": false,
+    "values": [
+     "8-1",
+     "12-1"
+    ]
+   },
+   {
+    "team": "Louisville",
+    "us": false,
+    "values": [
+     "7-2",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Clemson",
+    "us": false,
+    "values": [
+     "5-3",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Stanford",
+    "us": false,
+    "values": [
+     "5-4",
+     "7-5"
+    ]
+   },
+   {
+    "team": "SMU",
+    "us": false,
+    "values": [
+     "5-4",
+     "7-5"
+    ]
+   },
+   {
+    "team": "Virginia",
+    "us": false,
+    "values": [
+     "5-4",
+     "7-5"
+    ]
+   },
+   {
+    "team": "Duke",
+    "us": false,
+    "values": [
+     "4-5",
+     "7-5"
+    ]
+   },
+   {
+    "team": "Florida State",
+    "us": true,
+    "values": [
+     "3-5",
+     "5-7"
+    ]
+   },
+   {
+    "team": "North Carolina",
+    "us": false,
+    "values": [
+     "3-5",
+     "6-6"
+    ]
+   },
+   {
+    "team": "Boston College",
+    "us": false,
+    "values": [
+     "3-5",
+     "5-7"
+    ]
+   },
+   {
+    "team": "California",
+    "us": false,
+    "values": [
+     "3-6",
+     "4-8"
+    ]
+   },
+   {
+    "team": "Pitt",
+    "us": false,
+    "values": [
+     "3-6",
+     "6-6"
+    ]
+   },
+   {
+    "team": "Syracuse",
+    "us": false,
+    "values": [
+     "3-6",
+     "5-7"
+    ]
+   },
+   {
+    "team": "NC State",
+    "us": false,
+    "values": [
+     "3-6",
+     "5-7"
+    ]
+   },
+   {
+    "team": "Virginia Tech",
+    "us": false,
+    "values": [
+     "3-6",
+     "6-6"
+    ]
+   },
+   {
+    "team": "Georgia Tech",
+    "us": false,
+    "values": [
+     "2-6",
+     "3-9"
+    ]
+   }
+  ]
+ },
+ "streak": "L2",
+ "teamStats": [
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Points per game",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "26.0"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Points allowed per game",
+   "of": null,
+   "rank": 82,
+   "scope": "FBS",
+   "value": "26.6"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Passing yards per game",
+   "of": null,
+   "rank": 102,
+   "scope": "FBS",
+   "value": "227.3"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Rushing yards per game",
+   "of": null,
+   "rank": 79,
+   "scope": "FBS",
+   "value": "150.0"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Record in one-score games",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "2-2"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Interceptions by starting QB",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "16"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Sacks taken by starting QB",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "31"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Games allowing 43 or more",
+   "of": null,
+   "rank": null,
+   "scope": "FBS",
+   "value": "3"
+  }
+ ],
+ "tier": "Rebuilding",
+ "tldr": "FSU went 5-7, fired Mike Norvell on Nov. 1 and hired Georgia defensive coordinator Glenn Schumann, who is rebuilding the staff and roster.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "FSU does not publish what it pays players, so most figures here are outside estimates of market value for 2026, not actual contracts.",
+  "rows": [
+   {
+    "name": "Ashton Daniels",
+    "pos": "QB",
+    "salary": "$1.81M (estimate)",
+    "contract": null,
+    "through": "Fifth-year senior",
+    "note": "2026 starter",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Xavier Chaplin",
+    "pos": "LT",
+    "salary": "$1.22M (estimate)",
+    "contract": null,
+    "through": "Fifth-year senior",
+    "note": "2026 starter at left tackle",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Duce Robinson",
+    "pos": "WR",
+    "salary": "$1M (On3 valuation)",
+    "contract": null,
+    "through": null,
+    "note": "Hurt after eight games; no draft or return decision found",
+    "source": "On3"
+   },
+   {
+    "name": "Ashlynd Barker",
+    "pos": "S",
+    "salary": "$764K (estimate)",
+    "contract": null,
+    "through": null,
+    "note": "Declared for the 2027 NFL Draft",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Daniel Lyons",
+    "pos": "DT",
+    "salary": "$734K (estimate)",
+    "contract": null,
+    "through": "Fifth-year senior",
+    "note": "2026 starter",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Mandrell Desir",
+    "pos": "DL",
+    "salary": "$714K (estimate)",
+    "contract": null,
+    "through": null,
+    "note": "Plans to enter the transfer portal in January",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Darryll Desir",
+    "pos": "DE",
+    "salary": "$697K (estimate)",
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Plans to enter the transfer portal in January",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Micahi Danzy",
+    "pos": "WR",
+    "salary": "$657K (estimate)",
+    "contract": null,
+    "through": "Junior",
+    "note": "Top 2026 receiver; no portal move reported",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Ja'Bril Rawls",
+    "pos": "CB",
+    "salary": "$552K (estimate)",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Chris Jones",
+    "pos": "LB",
+    "salary": "$438K (estimate)",
+    "contract": null,
+    "through": "Junior",
+    "note": "Leading tackler in 2026",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Ousmane Kromah",
+    "pos": "RB",
+    "salary": "$124K to $194K (estimate)",
+    "contract": null,
+    "through": null,
+    "note": "Recovering from season-ending ankle injury; could be back near the 2027 opener",
+    "source": "HowMuchNIL"
+   },
+   {
+    "name": "Zay Parks",
+    "pos": "RB",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Started late in 2026",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Jasen Lopez",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "2026 starter",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Desirrio Riles",
+    "pos": "TE",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Shared the starting job in 2026",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Landen Thomas",
+    "pos": "TE",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Shared the starting job in 2026",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Andre Otto",
+    "pos": "LG",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "2026 starter",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Chavez Thompson",
+    "pos": "C",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Listed starter for the Florida game",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Paul Bowling",
+    "pos": "RG",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Listed starter for the Florida game",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Nate Pabst",
+    "pos": "RT",
+    "salary": null,
+    "contract": null,
+    "through": "Fifth-year senior",
+    "note": "2026 starter",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Omar Graham Jr.",
+    "pos": "LB",
+    "salary": null,
+    "contract": null,
+    "through": "Fifth-year senior",
+    "note": "2026 starter",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Charles Lester III",
+    "pos": "CB",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "2026 starter",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "CJ Richard Jr.",
+    "pos": "S",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "2026 starter",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Nehemiah Chandler",
+    "pos": "CB",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "2026 starter; plans to enter the transfer portal",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Rylan Kennedy",
+    "pos": "EDGE",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Plans to enter the transfer portal",
+    "source": "Tomahawk Nation"
+   },
+   {
+    "name": "Tre Wisner",
+    "pos": "RB",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Plans to enter the transfer portal",
+    "source": "Tomahawk Nation"
+   },
+   {
+    "name": "Kevin Sperry",
+    "pos": "QB",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Backup quarterback; plans to enter the transfer portal",
+    "source": "Yahoo Sports"
+   },
+   {
+    "name": "Jayvan Boggs",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Plans to enter the transfer portal",
+    "source": "Tomahawk Nation"
+   },
+   {
+    "name": "Samuel Singleton Jr.",
+    "pos": "RB",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Plans to return in 2027",
+    "source": "Tomahawk Nation"
+   },
+   {
+    "name": "Jordan Crutchfield",
+    "pos": "DB",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Re-signed for the 2027 season",
+    "source": "Yahoo Sports"
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-23",
+  "note": "Includes injured reserve and practice squads. A few backups come from early-season lists and may have moved.",
+  "rows": [
+   {
+    "name": "Derwin James Jr.",
+    "pos": "S",
+    "team": "Los Angeles Chargers",
+    "league": "NFL",
+    "status": null,
+    "salary": "$24.6M cap hit",
+    "contract": "3 years, $75.6M",
+    "note": "Returned from injured reserve in Week 15 with four tackles",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Brian Burns",
+    "pos": "OLB",
+    "team": "New York Giants",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": "$21.4M cap hit",
+    "contract": "5 years, $141M",
+    "note": "Pro Bowl pick last season; No. 14 on the NFL Top 100",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jalen Ramsey",
+    "pos": "DB",
+    "team": "Pittsburgh Steelers",
+    "league": "NFL",
+    "status": null,
+    "salary": "$17.2M cap hit",
+    "contract": null,
+    "note": "2016 first-round pick, No. 5 overall",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Josh Sweat",
+    "pos": "OLB",
+    "team": "Arizona Cardinals",
+    "league": "NFL",
+    "status": null,
+    "salary": "$16.4M cap hit",
+    "contract": "4 years, $76.4M",
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jermaine Johnson II",
+    "pos": "DE",
+    "team": "Tennessee Titans",
+    "league": "NFL",
+    "status": null,
+    "salary": "$13.4M",
+    "contract": "Fifth-year option, free agent in 2027",
+    "note": "Traded from the Jets in February 2026; four sacks through Week 14",
+    "years": null,
+    "source": "Yahoo Sports"
+   },
+   {
+    "name": "Jared Verse",
+    "pos": "DE",
+    "team": "Cleveland Browns",
+    "league": "NFL",
+    "status": null,
+    "salary": "$2.2M cap hit",
+    "contract": "4 years, $15.1M",
+    "note": "2024 first-round pick; came from the Rams in the Myles Garrett trade",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jameis Winston",
+    "pos": "QB",
+    "team": "New York Giants",
+    "league": "NFL",
+    "status": null,
+    "salary": "$3.5M cap hit",
+    "contract": "2 years, $13M",
+    "note": "2015 first-round pick, No. 1 overall",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Asante Samuel Jr.",
+    "pos": "CB",
+    "team": "Pittsburgh Steelers",
+    "league": "NFL",
+    "status": null,
+    "salary": "$4M cap hit",
+    "contract": "1 year, $4M",
+    "note": "2021 second-round pick",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Keon Coleman",
+    "pos": "WR",
+    "team": "Buffalo Bills",
+    "league": "NFL",
+    "status": null,
+    "salary": "$2.7M cap hit",
+    "contract": "4-year rookie deal through 2027",
+    "note": "2024 second-round pick",
+    "years": null,
+    "source": "Over The Cap"
+   },
+   {
+    "name": "Braden Fiske",
+    "pos": "DE",
+    "team": "Los Angeles Rams",
+    "league": "NFL",
+    "status": null,
+    "salary": "$2.6M cap hit",
+    "contract": "4 years, $9.4M",
+    "note": "2024 second-round pick",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Renardo Green",
+    "pos": "CB",
+    "team": "San Francisco 49ers",
+    "league": "NFL",
+    "status": null,
+    "salary": "$1.8M cap hit",
+    "contract": null,
+    "note": "Six solo tackles and two passes defended in the Week 15 win",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Trey Benson",
+    "pos": "RB",
+    "team": "Arizona Cardinals",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": "$1.7M cap hit",
+    "contract": "4 years, $6.1M",
+    "note": "2024 third-round pick; out since September with a knee injury",
+    "years": null,
+    "source": "Over The Cap"
+   },
+   {
+    "name": "Jarrian Jones",
+    "pos": "CB",
+    "team": "Jacksonville Jaguars",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": "Had 28 tackles and an interception in 11 games before getting hurt",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Mario Edwards Jr.",
+    "pos": "DT",
+    "team": "Houston Texans",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": "2015 second-round pick; tore his ACL in September",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Azareye'h Thomas",
+    "pos": "CB",
+    "team": "New York Jets",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "In his second NFL season",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Darrell Jackson Jr.",
+    "pos": "DT",
+    "team": "New York Jets",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 fourth-round pick",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Joshua Farmer",
+    "pos": "DL",
+    "team": "New England Patriots",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2025 fourth-round pick, No. 137 overall",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Tatum Bethune",
+    "pos": "LB",
+    "team": "Tennessee Titans",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "In his third NFL season",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Ryan Fitzgerald",
+    "pos": "K",
+    "team": "Carolina Panthers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Undrafted in 2025",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Kevin Knowles II",
+    "pos": "CB",
+    "team": "Tampa Bay Buccaneers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "In his second NFL season",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Malik Benson",
+    "pos": "WR",
+    "team": "Las Vegas Raiders",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 sixth-round pick; finished college at Oregon",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "DJ Uiagalelei",
+    "pos": "QB",
+    "team": "Los Angeles Chargers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Backup; active but did not play in Week 15",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Bobby Hart",
+    "pos": "OT",
+    "team": "Seattle Seahawks",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Veteran tackle who opened the season on the practice squad",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Johnny Wilson",
+    "pos": "WR",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": "2024 sixth-round pick",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jarvis Brownlee Jr.",
+    "pos": "CB",
+    "team": "New York Giants",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "2024 fifth-round pick; waived by the Jets and signed by the Giants in December",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jashaun Corbin",
+    "pos": "RB",
+    "team": "Dallas Cowboys",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "Undrafted in 2022",
+    "years": null,
+    "source": null
+   }
+  ]
+ }
+}

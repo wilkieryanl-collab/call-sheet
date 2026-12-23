@@ -1,0 +1,1941 @@
+{
+ "coach": {
+  "buyout": null,
+  "contractThrough": null,
+  "hotSeat": "Safe: signed multi-year extension June 2026",
+  "name": "Quin Snyder",
+  "note": "Extended in June 2026 on undisclosed terms after a 46-36 season. He has made the playoffs twice in Atlanta and is 4-8 in playoff games.",
+  "recordHere": "149-146",
+  "salary": "About $8M a year (SalarySwish, from his prior deal)",
+  "salaryRank": null,
+  "since": "2023",
+  "staff": [
+   {
+    "name": "Onsi Saleh",
+    "role": "President of basketball operations",
+    "salary": null,
+    "contract": "Long-term extension signed May 2026, terms not disclosed",
+    "source": "AJC",
+    "note": "Promoted from general manager in May 2026"
+   },
+   {
+    "name": "Mike Brey",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Igor Kokoskov",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Antonio Lang",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Ronald Nored",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Bryan Bailey",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Jeff Watkinson",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Ekpe Udoh",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Ryan Schmidt",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": null
+   },
+   {
+    "name": "Jason Love",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": "Hired September 2026 from the Milwaukee Bucks"
+   },
+   {
+    "name": "Sanjay Lumpkin",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "AJC",
+    "note": "Also head coach of the College Park Skyhawks"
+   },
+   {
+    "name": "Reggis Onwukamuche",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "AJC",
+    "note": "Also works with the College Park Skyhawks"
+   },
+   {
+    "name": "Ettore Messina",
+    "role": "Coaching consultant",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": "New this season"
+   },
+   {
+    "name": "Sergi Oliva",
+    "role": "Basketball strategy and development adviser",
+    "salary": null,
+    "contract": null,
+    "source": "NBA.com",
+    "note": "New this season, former Portland assistant GM"
+   }
+  ],
+  "title": "Head coach",
+  "contract": "Multi-year extension signed June 2026, terms not disclosed. His original Hawks deal was 5 years, $40M.",
+  "salarySource": "SalarySwish"
+ },
+ "dates": [
+  {
+   "date": "2027-02-11",
+   "label": "NBA trade deadline, 3:00 PM ET"
+  },
+  {
+   "date": "2027-02-21",
+   "label": "NBA All-Star Game in Phoenix"
+  },
+  {
+   "date": "2027-04-11",
+   "label": "NBA regular season ends"
+  },
+  {
+   "date": "2027-04-13",
+   "label": "NBA Play-In Tournament starts"
+  }
+ ],
+ "dontSay": "Do not call this Trae Young's team. He was traded during the 2025-26 season, and the Hawks got better defensively without him. Jalen Johnson is the franchise player now.",
+ "fit": {
+  "playoffOdds": "91.3% (Power Rankings Guru model, Dec 7)",
+  "powerRank": "7th of 30 (Deseret News, Dec 21); 8th (Yahoo Sports, Week 10)",
+  "strengths": [
+   "Top-six defense",
+   "Fastest pace in the NBA",
+   "Perimeter defenders: Daniels, Dort, Alexander-Walker"
+  ],
+  "summary": "Atlanta sits 4th in the East at 17-11, 3.5 games behind Boston and 2.5 behind Miami for the Southeast lead. The defense is elite and the pace is very fast, but the offense is below average. They look like a solid playoff team, a tier below Boston.",
+  "titleOdds": "+8000 NBA title (FanDuel, as of Dec 12)",
+  "weaknesses": [
+   "Three-point shooting, 25th in early December",
+   "Injuries to Johnson, McCollum, Wiggins",
+   "Only 7-6 at home"
+  ]
+ },
+ "history": [
+  {
+   "label": "NBA titles",
+   "value": "1 (1958, as the St. Louis Hawks)"
+  },
+  {
+   "label": "Last season",
+   "value": "46-36, lost to the Knicks in 6 in the first round"
+  },
+  {
+   "label": "Last conference finals",
+   "value": "2021"
+  },
+  {
+   "label": "Best season",
+   "value": "60-22 in 2014-15"
+  },
+  {
+   "label": "This start",
+   "value": "Best start in a decade (Deseret News)"
+  },
+  {
+   "label": "2026 NBA Cup",
+   "value": "Won East Group C, lost to Boston in the semifinals"
+  }
+ ],
+ "id": "hawks",
+ "lastGame": {
+  "date": "2026-12-20",
+  "homeAway": "home",
+  "opponent": "Oklahoma City Thunder",
+  "performers": [
+   {
+    "line": "28 pts, 10 reb, 5 ast",
+    "name": "Onyeka Okongwu"
+   },
+   {
+    "line": "22 pts, 3 threes",
+    "name": "Nickeil Alexander-Walker"
+   }
+  ],
+  "result": "L",
+  "score": "110-120",
+  "summary": "Atlanta erased an early 17-2 hole, but a 21-9 Thunder run to end the third quarter put it away. Shai Gilgeous-Alexander scored 34."
+ },
+ "leagueTalk": [
+  "Victor Wembanyama leads NBA.com's MVP Ladder, averaging about 32 points and 12 rebounds for a Spurs team that is 25-6.",
+  "Luka Doncic leads the league in scoring. He had 39 on Monday as the Lakers won their fifth straight and reached 23-6.",
+  "Giannis Antetokounmpo now plays for Miami. The Heat are 20-9 and have won 13 straight at home.",
+  "Milwaukee is 5-26 without Giannis. The league also took two first-round picks and fined the Bucks $15 million over the Gary Trent Jr. case."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 68,
+   "r": "17-11"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 68,
+   "r": "17-11"
+  }
+ ],
+ "money": {
+  "headline": "Payroll about $193.5M, 19th of 30 and just under the luxury tax, with roughly $70M in expiring deals to trade.",
+  "items": [
+   {
+    "label": "2026-27 payroll",
+    "value": "$193.5M, 19th of 30 (NBASalaries.com)"
+   },
+   {
+    "label": "Salary cap",
+    "value": "$164.96M (Spotrac); Hawks are over the cap"
+   },
+   {
+    "label": "Luxury tax line (Spotrac)",
+    "value": "About $1.7M under on opening night"
+   },
+   {
+    "label": "Expiring contracts",
+    "value": "About $70M before the Feb 11 trade deadline"
+   },
+   {
+    "label": "Trade chips",
+    "value": "McCollum $21M and Landale $14.1M are both expiring"
+   }
+  ],
+  "topEarners": [
+   {
+    "name": "Jalen Johnson",
+    "note": "15.5% of team payroll",
+    "pos": "F",
+    "value": "$30.0M (Spotrac)"
+   },
+   {
+    "name": "Dyson Daniels",
+    "note": "First year of four-year extension",
+    "pos": "G",
+    "value": "$25.0M (Spotrac)"
+   },
+   {
+    "name": "CJ McCollum",
+    "note": "One-year deal, expiring",
+    "pos": "G",
+    "value": "$21.0M (SI)"
+   },
+   {
+    "name": "Luguentz Dort",
+    "note": "Acquired from Thunder in offseason",
+    "pos": "G/F",
+    "value": "$17.7M (SI, Yahoo Sports)"
+   },
+   {
+    "name": "Onyeka Okongwu",
+    "note": null,
+    "pos": "C",
+    "value": "$16.1M (Spotrac)"
+   }
+  ]
+ },
+ "news": [
+  {
+   "date": "2026-12-22",
+   "headline": "New Anthony Davis Rumors Reveal Why Hawks Haven't 'Firmly Decided' to Trade for Wizards' Star",
+   "source": "Bleacher Report",
+   "summary": "The Hawks keep coming up as a possible trade partner for Washington big man Anthony Davis, but NBA insider Jake Fischer reports they have not firmly decided to chase him. Part of the hesitation is the cost of the contract extension he would want. Davis' camp is said to like Atlanta, and the Wizards hope to send him to a competitive team. The trade deadline is February 11.",
+   "url": "https://bleacherreport.com/articles/25548335-new-anthony-davis-rumors-reveal-why-hawks-havent-firmly-decided-trade-wizards-star",
+   "why": "It would be the season's biggest swing, and it hinges on his next contract."
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "Atlanta Hawks Deal with Frustrating Injury News vs. Detroit Pistons",
+   "source": "Heavy",
+   "summary": "Atlanta will face Detroit tonight without All-Star forward Jalen Johnson, who sprained his left ankle on December 12 in Portland, and guard CJ McCollum, who has a calf injury. The team first said Johnson would be checked again in 10 to 14 days, and that exam is now expected late this week or early next week. Aaron Wiggins is also out with Achilles tendinitis.",
+   "url": "https://heavy.com/sports/nba/atlanta-hawks/atlanta-hawks-injury-report-detroit-pistons",
+   "why": "Johnson's exam will show how long Atlanta must get by without its best player."
+  },
+  {
+   "date": "2026-12-22",
+   "headline": "Pistons 127-117 Thunder: game recap",
+   "source": "ESPN",
+   "summary": "Tonight's opponent arrives off a strong win. Detroit made 20 three-pointers and beat Oklahoma City 127-117 on Tuesday without injured stars Cade Cunningham and Jalen Duren. Duncan Robinson scored 22 points, Daniss Jenkins added 21, and Ausar Thompson had a career-high 13 assists. The Pistons are now 17-12, half a game behind the Hawks. They must travel and play again tonight in Atlanta.",
+   "url": "https://www.espn.com/nba/recap?gameId=401910170",
+   "why": "A Detroit win tonight would push the Pistons past Atlanta in the East."
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Power Rankings, Week 10: Celtics ride win streak to No. 1 spot",
+   "source": "NBA.com",
+   "summary": "NBA.com ranks the Hawks eighth in the league this week, while Boston moved up to No. 1. Atlanta is 5-2 this season when Jalen Johnson does not play, including 2-2 during his current absence, and that has kept the team in the East's top four. The Hawks and Magic are the only teams with a top-10 defense and a bottom-10 offense. Lu Dort has taken Johnson's starting spot.",
+   "url": "https://www.nba.com/news/power-rankings-2026-27-week-10",
+   "why": "The defense is good enough to keep Atlanta afloat until Johnson returns."
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Thunder 120-110 Hawks: game recap",
+   "source": "ESPN",
+   "summary": "The Hawks lost 120-110 at home to Oklahoma City in a game that stayed close into the third quarter. The Thunder then closed the period on a 21-9 run as Atlanta's shooting went cold. Shai Gilgeous-Alexander scored 34 points, and Jared McCain added a season-high 25. Onyeka Okongwu was Atlanta's best player with 28 points, 10 rebounds and six three-pointers. The Hawks host Detroit next.",
+   "url": "https://www.espn.com/nba/recap?gameId=401910154",
+   "why": "Okongwu's outside shooting is a real bonus while Johnson and McCollum are hurt."
+  }
+ ],
+ "nextGame": {
+  "brief": "Both teams are short-handed. Atlanta is without Jalen Johnson and CJ McCollum, while Detroit lists Cade Cunningham, Jalen Duren and Taurean Prince as out. The Hawks won the Nov 22 meeting 107-97 with an 18-0 run to open the fourth quarter. Atlanta is a slim 1.5-point favorite, with Detroit on the second night of a back-to-back.",
+  "date": "2026-12-23",
+  "homeAway": "home",
+  "keysThem": [
+   "Slow the game down and keep Atlanta out of transition.",
+   "Find offense without Cade Cunningham, who is listed out with a knee injury.",
+   "Protect the ball against Dyson Daniels, the NBA steals leader."
+  ],
+  "keysUs": [
+   "Push the pace and test tired legs. Detroit played last night in Oklahoma City.",
+   "Guard the three-point line. Detroit just hit a season-high 20 threes against the Thunder.",
+   "Get another big night from Alexander-Walker, who scored 27 in the first meeting."
+  ],
+  "odds": {
+   "asOf": "2026-12-23",
+   "books": [
+    {
+     "asOf": "2026-12-23",
+     "book": "FanDuel",
+     "moneyline": "-130",
+     "spread": "ATL -1.5",
+     "total": "219.5",
+     "url": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s",
+     "via": "Sports Illustrated"
+    },
+    {
+     "asOf": "2026-12-23",
+     "book": "BetMGM",
+     "moneyline": "-130",
+     "spread": "ATL -1.5",
+     "total": "218.5",
+     "url": "https://sports.betmgm.com/en/blog/nba/pistons-hawks-player-prop-bets-picks-nba-dec-23-jaa",
+     "via": "BetMGM"
+    }
+   ],
+   "consensus": {
+    "moneyline": "ATL -130",
+    "spread": "ATL -1.5",
+    "total": "219.5"
+   },
+   "source": "FanDuel line shown on Sports Illustrated",
+   "sourceUrl": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s"
+  },
+  "opponent": "Detroit Pistons",
+  "opponentRecord": "17-12",
+  "stakes": "Detroit is half a game behind Atlanta for 4th in the East.",
+  "time": "7:00 PM ET",
+  "tv": "Atlanta News First",
+  "venue": "State Farm Arena",
+  "city": "Atlanta, GA",
+  "watch": [
+   {
+    "name": "Atlanta News First (WANF)",
+    "kind": "TV",
+    "note": "Free over the air in Atlanta and north Georgia"
+   },
+   {
+    "name": "Peachtree Sports Network",
+    "kind": "TV",
+    "note": "Free with an antenna in many Georgia markets"
+   },
+   {
+    "name": "Prime Video",
+    "kind": "Streaming",
+    "note": "Hawks home territory only, included with Prime"
+   },
+   {
+    "name": "NBA League Pass",
+    "kind": "Streaming",
+    "note": "Outside the Hawks home territory, subscription needed"
+   },
+   {
+    "name": "92.9 The Game",
+    "kind": "Radio",
+    "note": "Every game, plus the Hawks radio network in Georgia"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "in-season",
+ "pipeline": {
+  "classRank": {
+   "label": "2026 draft class grade",
+   "names": [
+    {
+     "detail": "No. 8 overall, Houston; CBS grade B+",
+     "name": "Kingston Flemings",
+     "pos": "G"
+    },
+    {
+     "detail": "No. 23 overall; CBS grade C+",
+     "name": "Zuby Ejiofor",
+     "pos": "F/C"
+    },
+    {
+     "detail": "No. 52 overall, North Carolina; CBS grade A",
+     "name": "Henri Veesaar",
+     "pos": "C"
+    }
+   ],
+   "rank": "A- (ESPN), B (CBS Sports), B+ to A- (Yahoo Sports)"
+  },
+  "draftCapital": "The Hawks' own 2027 first-rounder goes to San Antonio. They can get a first from the Bucks or Pelicans, the less favorable one, if it lands between picks 5 and 30.",
+  "draftProspects": [
+   {
+    "name": "Kingston Flemings",
+    "note": "One of the quickest guards in his class; from Houston",
+    "pos": "G",
+    "projection": "2026 No. 8 overall pick"
+   },
+   {
+    "name": "Zuby Ejiofor",
+    "note": "Defense-first big; some called it a reach",
+    "pos": "F/C",
+    "projection": "2026 No. 23 overall pick"
+   },
+   {
+    "name": "Henri Veesaar",
+    "note": "Widely called a steal; 17 pts, 8.7 reb at North Carolina",
+    "pos": "C",
+    "projection": "2026 No. 52 overall pick"
+   },
+   {
+    "name": "Asa Newell",
+    "note": "Former Georgia Bulldog in his second season",
+    "pos": "F",
+    "projection": "2025 first-round pick"
+   }
+  ],
+  "headline": "Three 2026 draftees on the roster, led by No. 8 pick Kingston Flemings. Own 2027 first is owed to San Antonio.",
+  "portal": null
+ },
+ "players": [
+  {
+   "money": "$30.0M this season (Spotrac)",
+   "name": "Jalen Johnson",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "2nd on Hawks in scoring, highest salary at $30M"
+    }
+   ],
+   "role": "Franchise player and top-paid Hawk; out with an ankle sprain.",
+   "statline": "19.7 pts, 8.9 reb, 6.2 ast",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "2nd on Hawks",
+     "value": "19.7"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "8.9"
+    },
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "6.2"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Nickeil Alexander-Walker",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Hawks in scoring"
+    }
+   ],
+   "role": "Leading scorer, carrying the offense during the injuries.",
+   "statline": "20.7 pts, 3.3 reb, 2.8 ast",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "1st on Hawks",
+     "value": "20.7"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "3.3"
+    },
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "2.8"
+    }
+   ]
+  },
+  {
+   "money": "$25.0M this season, four-year deal (Spotrac)",
+   "name": "Dyson Daniels",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "1st in NBA in steals per game (Basketball-Reference)"
+    },
+    {
+     "scope": "team",
+     "text": "2nd-highest salary on team at $25M"
+    }
+   ],
+   "role": "Best perimeter defender in the league by steals.",
+   "statline": "9.5 pts, 8.3 reb, 5.8 ast, 2.9 stl",
+   "stats": [
+    {
+     "label": "SPG",
+     "rank": "1st in NBA",
+     "value": "2.9"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "8.3"
+    },
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "5.8"
+    },
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "9.5"
+    }
+   ]
+  },
+  {
+   "money": "$16.1M this season (Spotrac)",
+   "name": "Onyeka Okongwu",
+   "pos": "C",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "25th in NBA in rebounds per game (ESPN)"
+    }
+   ],
+   "role": "Starting center; had 28 and 10 against the Thunder.",
+   "statline": "14.4 pts, 7.9 reb, 2.6 ast, 48.5% FG",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "14.4"
+    },
+    {
+     "label": "RPG",
+     "rank": "25th in NBA",
+     "value": "7.9"
+    },
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "2.6"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "48.5%"
+    }
+   ]
+  },
+  {
+   "money": "$21.0M, one-year deal (SI)",
+   "name": "CJ McCollum",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "3rd-highest salary on team at $21M"
+    }
+   ],
+   "role": "Veteran guard on a one-year, $21M deal; out with calf strain.",
+   "statline": "14.5 pts in 14 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "14.5"
+    },
+    {
+     "label": "Games",
+     "rank": null,
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Kingston Flemings",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "8th overall pick in the 2026 NBA draft"
+    }
+   ],
+   "role": "Rookie guard, No. 8 pick in the 2026 draft out of Houston.",
+   "statline": "7.3 pts, 4.3 ast through his first 15 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "7.3"
+    },
+    {
+     "label": "APG",
+     "rank": null,
+     "value": "4.3"
+    }
+   ]
+  }
+ ],
+ "pulse": 68,
+ "pulseWord": "Rising",
+ "quickHits": [
+  {
+   "tag": "TONIGHT",
+   "text": "Detroit visits at 7:00 PM ET, half a game behind Atlanta for 4th in the East. The Pistons played last night in Oklahoma City and won 127-117."
+  },
+  {
+   "tag": "INJURY",
+   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are out tonight. Johnson, hurt Dec 12, is expected to be checked again late this week or early next week."
+  },
+  {
+   "tag": "RESULT",
+   "text": "Lost 120-110 at home to Oklahoma City on Dec 20. Onyeka Okongwu had 28 points and 10 rebounds, but a 21-9 Thunder run late in the third decided it."
+  },
+  {
+   "tag": "TRADE",
+   "text": "Anthony Davis' camp likes Atlanta, but Jake Fischer reports the Hawks have not firmly decided to chase the Wizards star, partly because of what his next contract would cost."
+  },
+  {
+   "tag": "INJURY",
+   "text": "Aaron Wiggins, acquired from the Thunder last summer, is out with left Achilles tendinitis, and second-year forward Asa Newell is out with a toe injury."
+  },
+  {
+   "tag": "CUP",
+   "text": "Reached the NBA Cup semifinals by winning their group and beating Philadelphia, then lost to Boston, which went on to win the Cup."
+  }
+ ],
+ "ranking": "No. 7 power ranking (Deseret News, Dec 21)",
+ "record": "17-11",
+ "recordDetail": "7-6 home, 10-5 road",
+ "rivals": [
+  {
+   "line": "You knocked us out in six last spring, so enjoy it. Right now we are 4th in the East and you are 7th.",
+   "name": "New York Knicks",
+   "record": "15-14"
+  },
+  {
+   "line": "Giannis and 13 straight home wins is a real start. We are 2.5 games back with Jalen Johnson hurt, so do not get comfortable.",
+   "name": "Miami Heat",
+   "record": "20-9"
+  },
+  {
+   "line": "Winning in Oklahoma City without Cade Cunningham was impressive. The last time you came to Atlanta, though, you scored 12 points in the fourth quarter.",
+   "name": "Detroit Pistons",
+   "record": "17-12"
+  }
+ ],
+ "sayThis": [
+  "This is a defense-first team now. They rank sixth in defensive rating, and Dyson Daniels leads the NBA in steals at about 2.9 per game.",
+  "They play as fast as anyone, but shooting holds them back. They were 25th in three-point percentage in early December, at 33.7 percent.",
+  "Nickeil Alexander-Walker is the leading scorer at about 20 a night, and he has carried them while Jalen Johnson is out.",
+  "They have roughly $70 million in expiring contracts before the Feb 11 deadline, which is why their name is in the Anthony Davis rumors."
+ ],
+ "schedule": [
+  {
+   "date": "2026-12-12",
+   "homeAway": "away",
+   "opponent": "Portland Trail Blazers",
+   "result": "W",
+   "score": "121-114",
+   "venue": "Moda Center",
+   "city": "Portland, OR"
+  },
+  {
+   "date": "2026-12-14",
+   "homeAway": "away",
+   "opponent": "Phoenix Suns",
+   "result": "L",
+   "score": "106-124",
+   "venue": "Mortgage Matchup Center",
+   "city": "Phoenix, AZ"
+  },
+  {
+   "date": "2026-12-17",
+   "homeAway": "away",
+   "opponent": "Denver Nuggets",
+   "result": "W",
+   "score": "122-115",
+   "venue": "Ball Arena",
+   "city": "Denver, CO"
+  },
+  {
+   "date": "2026-12-19",
+   "homeAway": "home",
+   "opponent": "Orlando Magic",
+   "result": "W",
+   "score": "99-91",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2026-12-20",
+   "homeAway": "home",
+   "opponent": "Oklahoma City Thunder",
+   "result": "L",
+   "score": "110-120",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2026-12-23",
+   "homeAway": "home",
+   "opponent": "Detroit Pistons",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "homeAway": "home",
+   "opponent": "Charlotte Hornets",
+   "result": null,
+   "score": null,
+   "time": "3:30 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "homeAway": "away",
+   "opponent": "San Antonio Spurs",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Frost Bank Center",
+   "city": "San Antonio, TX",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "homeAway": "home",
+   "opponent": "Chicago Bulls",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "homeAway": "home",
+   "opponent": "Milwaukee Bucks",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "opponent": "Dallas Mavericks",
+   "homeAway": "home",
+   "time": "7:30 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA TV",
+     "kind": "TV",
+     "note": "Listed by one guide, not confirmed"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-04",
+   "opponent": "Philadelphia 76ers",
+   "homeAway": "away",
+   "time": "7:00 PM ET",
+   "venue": "Xfinity Mobile Arena",
+   "city": "Philadelphia, PA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-05",
+   "opponent": "Charlotte Hornets",
+   "homeAway": "away",
+   "time": "7:00 PM ET",
+   "venue": "Spectrum Center",
+   "city": "Charlotte, NC",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-07",
+   "opponent": "Indiana Pacers",
+   "homeAway": "home",
+   "time": "7:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-10",
+   "opponent": "San Antonio Spurs",
+   "homeAway": "home",
+   "time": "3:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-11",
+   "opponent": "Washington Wizards",
+   "homeAway": "away",
+   "time": "7:00 PM ET",
+   "venue": "Capital One Arena",
+   "city": "Washington, DC",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-13",
+   "opponent": "Cleveland Cavaliers",
+   "homeAway": "home",
+   "time": "7:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-15",
+   "opponent": "Golden State Warriors",
+   "homeAway": "home",
+   "time": "7:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-18",
+   "opponent": "Philadelphia 76ers",
+   "homeAway": "home",
+   "time": "2:30 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "NBC",
+   "watch": [
+    {
+     "name": "NBC",
+     "kind": "TV",
+     "note": "National broadcast"
+    },
+    {
+     "name": "Peacock",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-20",
+   "opponent": "Portland Trail Blazers",
+   "homeAway": "home",
+   "time": "7:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-22",
+   "opponent": "New York Knicks",
+   "homeAway": "home",
+   "time": "7:00 PM ET",
+   "venue": "State Farm Arena",
+   "city": "Atlanta, GA",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "National broadcast"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited or a TV login needed"
+    },
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Listed by one guide, not confirmed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-23",
+   "opponent": "Miami Heat",
+   "homeAway": "away",
+   "time": "8:00 PM ET",
+   "venue": "Kaseya Center",
+   "city": "Miami, FL",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-26",
+   "opponent": "Detroit Pistons",
+   "homeAway": "away",
+   "time": "7:00 PM ET",
+   "venue": "Little Caesars Arena",
+   "city": "Detroit, MI",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-28",
+   "opponent": "New York Knicks",
+   "homeAway": "away",
+   "time": "7:00 PM ET",
+   "venue": "Madison Square Garden",
+   "city": "New York, NY",
+   "tv": "Prime Video",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "National game, Prime membership needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  },
+  {
+   "date": "2027-01-30",
+   "opponent": "Milwaukee Bucks",
+   "homeAway": "away",
+   "time": "8:00 PM ET",
+   "venue": "Fiserv Forum",
+   "city": "Milwaukee, WI",
+   "tv": "Atlanta News First",
+   "watch": [
+    {
+     "name": "Atlanta News First (WANF)",
+     "kind": "TV",
+     "note": "Free over the air in Atlanta and north Georgia"
+    },
+    {
+     "name": "Peachtree Sports Network",
+     "kind": "TV",
+     "note": "Free with an antenna in many Georgia markets"
+    },
+    {
+     "name": "Prime Video",
+     "kind": "Streaming",
+     "note": "Hawks home territory only, included with Prime"
+    },
+    {
+     "name": "NBA League Pass",
+     "kind": "Streaming",
+     "note": "Outside the Hawks home territory, subscription needed"
+    },
+    {
+     "name": "92.9 The Game",
+     "kind": "Radio",
+     "note": "Every game, plus the Hawks radio network in Georgia"
+    }
+   ],
+   "result": null,
+   "score": null
+  }
+ ],
+ "seasonLabel": "2026-27 season, 28 games in",
+ "sources": [
+  {
+   "title": "Thunder 120-110 Hawks final score - ESPN",
+   "url": "https://www.espn.com/nba/game/_/gameId/401910154/thunder-hawks"
+  },
+  {
+   "title": "2026-27 Atlanta Hawks season - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Atlanta_Hawks_season"
+  },
+  {
+   "title": "Deseret News NBA power rankings, Week 10",
+   "url": "https://www.deseret.com/sports/2026/12/21/deseret-news-nba-power-rankings-week-10/"
+  },
+  {
+   "title": "2026-27 Atlanta Hawks Roster: Contracts, Salaries - SI",
+   "url": "https://www.si.com/nba/hawks/onsi/2026-27-atlanta-hawks-roster-contracts-salaries-options-and-depth-chart-01kz6jmdtnw3"
+  },
+  {
+   "title": "Hawks reward Quin Snyder with contract extension - NBA.com",
+   "url": "https://www.nba.com/news/quin-snyder-contract-extension-2026"
+  },
+  {
+   "title": "Hawks promote Onsi Saleh to president - ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/48892361/sources-hawks-giving-gm-onsi-saleh-promotion-extension"
+  },
+  {
+   "title": "Pistons at Hawks injuries - Hoops Nightly",
+   "url": "https://hoopsnightly.com/games/2026-12-23-det-at-atl"
+  },
+  {
+   "title": "Hawks team ranks - Malter Analytics",
+   "url": "https://www.malteranalytics.com/sports/nba/team?team=ATL"
+  },
+  {
+   "title": "Hawks coaching staff 2026-27 - NBA.com",
+   "url": "https://www.nba.com/news/atlanta-hawks-finalize-coaching-staff-2026-27"
+  },
+  {
+   "title": "Hawks vs. Pistons preview and FanDuel odds - SI",
+   "url": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s"
+  }
+ ],
+ "standing": "4th in East, 2nd in Southeast",
+ "standings": {
+  "columns": [
+   "W",
+   "L",
+   "PCT",
+   "GB"
+  ],
+  "group": "Eastern Conference",
+  "rows": [
+   {
+    "team": "Boston Celtics",
+    "us": false,
+    "values": [
+     "21",
+     "8",
+     ".724",
+     "-"
+    ]
+   },
+   {
+    "team": "Miami Heat",
+    "us": false,
+    "values": [
+     "20",
+     "9",
+     ".690",
+     "1"
+    ]
+   },
+   {
+    "team": "Philadelphia 76ers",
+    "us": false,
+    "values": [
+     "19",
+     "10",
+     ".655",
+     "2"
+    ]
+   },
+   {
+    "team": "Atlanta Hawks",
+    "us": true,
+    "values": [
+     "17",
+     "11",
+     ".607",
+     "3.5"
+    ]
+   },
+   {
+    "team": "Detroit Pistons",
+    "us": false,
+    "values": [
+     "17",
+     "12",
+     ".586",
+     "4"
+    ]
+   },
+   {
+    "team": "Orlando Magic",
+    "us": false,
+    "values": [
+     "15",
+     "13",
+     ".536",
+     "5.5"
+    ]
+   },
+   {
+    "team": "New York Knicks",
+    "us": false,
+    "values": [
+     "15",
+     "14",
+     ".517",
+     "6"
+    ]
+   },
+   {
+    "team": "Cleveland Cavaliers",
+    "us": false,
+    "values": [
+     "13",
+     "17",
+     ".433",
+     "8.5"
+    ]
+   },
+   {
+    "team": "Toronto Raptors",
+    "us": false,
+    "values": [
+     "12",
+     "17",
+     ".414",
+     "9"
+    ]
+   },
+   {
+    "team": "Chicago Bulls",
+    "us": false,
+    "values": [
+     "12",
+     "17",
+     ".414",
+     "9"
+    ]
+   },
+   {
+    "team": "Indiana Pacers",
+    "us": false,
+    "values": [
+     "12",
+     "17",
+     ".414",
+     "9"
+    ]
+   },
+   {
+    "team": "Brooklyn Nets",
+    "us": false,
+    "values": [
+     "11",
+     "18",
+     ".379",
+     "10"
+    ]
+   },
+   {
+    "team": "Washington Wizards",
+    "us": false,
+    "values": [
+     "11",
+     "19",
+     ".367",
+     "10.5"
+    ]
+   },
+   {
+    "team": "Charlotte Hornets",
+    "us": false,
+    "values": [
+     "10",
+     "18",
+     ".357",
+     "10.5"
+    ]
+   },
+   {
+    "team": "Milwaukee Bucks",
+    "us": false,
+    "values": [
+     "5",
+     "26",
+     ".161",
+     "17"
+    ]
+   }
+  ]
+ },
+ "streak": "L1",
+ "teamStats": [
+  {
+   "confOf": 15,
+   "confRank": null,
+   "confScope": "East",
+   "label": "Defensive rating",
+   "of": 30,
+   "rank": 6,
+   "scope": "NBA",
+   "value": "111.0"
+  },
+  {
+   "confOf": 15,
+   "confRank": null,
+   "confScope": "East",
+   "label": "Offensive rating",
+   "of": 30,
+   "rank": 23,
+   "scope": "NBA",
+   "value": "113.0"
+  },
+  {
+   "confOf": 15,
+   "confRank": null,
+   "confScope": "East",
+   "label": "Net rating",
+   "of": 30,
+   "rank": 12,
+   "scope": "NBA",
+   "value": "+1.9"
+  },
+  {
+   "confOf": 15,
+   "confRank": 1,
+   "confScope": "East",
+   "label": "Pace (possessions per 48)",
+   "of": 30,
+   "rank": 1,
+   "scope": "NBA",
+   "value": "103.5"
+  },
+  {
+   "confOf": 15,
+   "confRank": null,
+   "confScope": "East",
+   "label": "Points per game",
+   "of": 30,
+   "rank": 13,
+   "scope": "NBA",
+   "value": "113.7"
+  },
+  {
+   "confOf": 15,
+   "confRank": null,
+   "confScope": "East",
+   "label": "Three-point percentage",
+   "of": 30,
+   "rank": 25,
+   "scope": "NBA",
+   "value": "33.7%"
+  },
+  {
+   "confOf": 15,
+   "confRank": null,
+   "confScope": "East",
+   "label": "Effective field goal percentage",
+   "of": 30,
+   "rank": 23,
+   "scope": "NBA",
+   "value": "52.8%"
+  },
+  {
+   "confOf": 15,
+   "confRank": null,
+   "confScope": "East",
+   "label": "Offensive rebound rate",
+   "of": 30,
+   "rank": 9,
+   "scope": "NBA",
+   "value": "29.0%"
+  }
+ ],
+ "tier": "Playoff team",
+ "tldr": "Off to their best start in a decade behind a top-six defense, and holding 4th in the East while Jalen Johnson and CJ McCollum are hurt.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "NBA salaries are widely tracked, but outlets differ slightly on a few players because of bonuses, and two-way pay was not listed.",
+  "rows": [
+   {
+    "name": "Jalen Johnson",
+    "pos": "F",
+    "salary": "$30.0M",
+    "contract": "5 years, $150M",
+    "through": "2030",
+    "note": "Flat $30M every season",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Dyson Daniels",
+    "pos": "G",
+    "salary": "$25.0M",
+    "contract": "4 years, $100M",
+    "through": "2030",
+    "note": "Extension starts this season, no options",
+    "source": "Spotrac"
+   },
+   {
+    "name": "CJ McCollum",
+    "pos": "G",
+    "salary": "$21.0M",
+    "contract": "1 year, $21M",
+    "through": "2027",
+    "note": "Expiring deal, free agent next summer",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Luguentz Dort",
+    "pos": "G",
+    "salary": "About $17.7M",
+    "contract": "5 years, $82.5M",
+    "through": "2027",
+    "note": "Expiring. Acquired from Oklahoma City in July. Some outlets list $18.2M",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Onyeka Okongwu",
+    "pos": "C",
+    "salary": "$16.1M",
+    "contract": "4 years, $62M",
+    "through": "2028",
+    "note": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Nickeil Alexander-Walker",
+    "pos": "G",
+    "salary": "$14.4M",
+    "contract": "4 years, about $61M",
+    "through": "2029",
+    "note": "Player option for 2028-29",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Dorian Finney-Smith",
+    "pos": "F",
+    "salary": "$14.2M",
+    "contract": null,
+    "through": "2029",
+    "note": "Final two years are not guaranteed. Acquired from Charlotte in September",
+    "source": "Sports Illustrated"
+   },
+   {
+    "name": "Jock Landale",
+    "pos": "C",
+    "salary": "$14.1M",
+    "contract": "1 year, $14.1M",
+    "through": "2027",
+    "note": "Expiring deal, became trade eligible December 15",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Corey Kispert",
+    "pos": "F",
+    "salary": "$14.0M",
+    "contract": null,
+    "through": "2029",
+    "note": "Club option for 2028-29",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Aaron Wiggins",
+    "pos": "G",
+    "salary": "About $9.0M",
+    "contract": null,
+    "through": "2029",
+    "note": "Acquired from Oklahoma City in July",
+    "source": "HoopsHype"
+   },
+   {
+    "name": "Kingston Flemings",
+    "pos": "G",
+    "salary": "$7.3M",
+    "contract": "4-year rookie deal",
+    "through": "2030",
+    "note": "Team options for 2028-29 and 2029-30",
+    "source": "HoopsHype"
+   },
+   {
+    "name": "Asa Newell",
+    "pos": "F",
+    "salary": "$3.4M",
+    "contract": "4-year rookie deal",
+    "through": "2029",
+    "note": "Team options for 2027-28 and 2028-29",
+    "source": "HoopsHype"
+   },
+   {
+    "name": "Zuby Ejiofor",
+    "pos": "F",
+    "salary": "$3.3M",
+    "contract": "Rookie deal, up to 4 years, $17.3M",
+    "through": "2030",
+    "note": "No. 23 pick in 2026. Rookie deals usually carry two team options",
+    "source": "SalarySwish"
+   },
+   {
+    "name": "Mouhamed Gueye",
+    "pos": "F/C",
+    "salary": "$2.4M",
+    "contract": null,
+    "through": "2027",
+    "note": "Expiring deal, listed as not guaranteed",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Henri Veesaar",
+    "pos": "C",
+    "salary": "Rookie minimum",
+    "contract": "4 years, about $9.3M",
+    "through": "2030",
+    "note": "No. 52 pick in 2026. First two years are guaranteed",
+    "source": "HoopsHype"
+   },
+   {
+    "name": "RayJ Dennis",
+    "pos": "G",
+    "salary": null,
+    "contract": "Two-way contract",
+    "through": null,
+    "note": "Can play in up to 50 NBA games",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jalen Wilson",
+    "pos": "F",
+    "salary": null,
+    "contract": "Two-way contract",
+    "through": null,
+    "note": "Signed July 2026, limited to 50 NBA games",
+    "source": "Spotrac"
+   },
+   {
+    "name": "Rafael Castro",
+    "pos": "F",
+    "salary": null,
+    "contract": "Two-way contract",
+    "through": null,
+    "note": "Signed November 16, 2026, limited to 50 NBA games",
+    "source": "Spotrac"
+   }
+  ]
+ }
+}

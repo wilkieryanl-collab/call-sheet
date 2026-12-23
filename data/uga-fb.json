@@ -1,0 +1,2200 @@
+{
+ "coach": {
+  "buyout": "$92.08 million (USA Today)",
+  "contractThrough": "2033",
+  "hotSeat": "Safe, three straight SEC titles",
+  "name": "Kirby Smart",
+  "note": "AP SEC Coach of the Year. Must replace his defensive coordinator and DB coach after the playoff.",
+  "recordHere": "129-22",
+  "salary": "$13 million per year (USA Today)",
+  "salaryRank": "Tied 2nd nationally with LSU's Lane Kiffin, behind Indiana's Curt Cignetti (USA Today)",
+  "since": "2016",
+  "staff": [
+   {
+    "name": "Glenn Schumann",
+    "role": "Defensive coordinator, inside linebackers",
+    "salary": "$2.2M",
+    "contract": "Signed through Jan. 31, 2029",
+    "source": "FootballScoop",
+    "note": "Leaving to be Florida State head coach after the playoff"
+   },
+   {
+    "name": "Mike Bobo",
+    "role": "Offensive coordinator, quarterbacks",
+    "salary": "$2.2M",
+    "contract": "Through Jan. 31, 2029, rising to $2.4M in 2028",
+    "source": "FootballScoop",
+    "note": null
+   },
+   {
+    "name": "Donte Williams",
+    "role": "Associate head coach, defensive backs",
+    "salary": "$875,000",
+    "contract": "Three years, through June 30, 2027",
+    "source": "Athens Banner-Herald",
+    "note": "Leaving to be Eastern Michigan head coach after the playoff"
+   },
+   {
+    "name": "Todd Hartley",
+    "role": "Assistant head coach, tight ends",
+    "salary": "$925,000",
+    "contract": null,
+    "source": "DawgNation",
+    "note": "Raise took effect July 1, 2026"
+   },
+   {
+    "name": "Travaris Robinson",
+    "role": "Co-defensive coordinator, safeties",
+    "salary": "$1.5M",
+    "contract": "Through June 2027",
+    "source": "Dawgs247 via Sports Illustrated",
+    "note": "Seen as an in-house option to replace Schumann"
+   },
+   {
+    "name": "Tray Scott",
+    "role": "Defensive line",
+    "salary": "$1.205M (2025)",
+    "contract": null,
+    "source": "FootballScoop",
+    "note": "Last published figure; 2026 pay not found"
+   },
+   {
+    "name": "James Coley",
+    "role": "Wide receivers",
+    "salary": "$650,000 (2024)",
+    "contract": null,
+    "source": "AJC",
+    "note": "Last published figure; 2026 pay not found"
+   },
+   {
+    "name": "Josh Crawford",
+    "role": "Run game coordinator, running backs",
+    "salary": "$450,000 (2024)",
+    "contract": null,
+    "source": "AJC",
+    "note": "Last published figure; 2026 pay not found"
+   },
+   {
+    "name": "Phil Rauscher",
+    "role": "Offensive line",
+    "salary": "$650,000",
+    "contract": null,
+    "source": "Dawgs247",
+    "note": "Promoted this year when Stacy Searels became an analyst"
+   },
+   {
+    "name": "Larry Knight",
+    "role": "Outside linebackers",
+    "salary": "$400,000",
+    "contract": null,
+    "source": "AJC",
+    "note": "Hired from West Virginia in February 2026"
+   },
+   {
+    "name": "Kirk Benedict",
+    "role": "Special teams coordinator",
+    "salary": "$400,000 (year not stated)",
+    "contract": null,
+    "source": "On3",
+    "note": "Figure dates from his promotion to coordinator"
+   },
+   {
+    "name": "Scott Sinclair",
+    "role": "Director of strength and conditioning",
+    "salary": "$550,000 (older report)",
+    "contract": null,
+    "source": "Saturday Down South",
+    "note": "Figure is several years old"
+   }
+  ],
+  "title": "Head coach",
+  "contract": "10 years, $130M, agreed May 2024",
+  "salarySource": "USA Today"
+ },
+ "dates": [
+  {
+   "date": "2027-01-04",
+   "label": "College football: transfer portal window opens"
+  }
+ ],
+ "dontSay": "Don't say Georgia has slipped since the 2021-22 titles. It just won a third straight SEC crown and is the No. 1 seed and betting favorite.",
+ "fit": {
+  "playoffOdds": "Title chance 47.4% (SP+), 32.8% (FPI), both before SEC title game",
+  "powerRank": "1st in SP+ and FPI (ESPN, before SEC title game)",
+  "strengths": [
+   "Elite defense, 2nd in yards and points allowed",
+   "Efficient, mistake-free quarterback play",
+   "Deep run game, 202 rush yards per game"
+  ],
+  "summary": "Georgia is the class of the SEC: 8-1 in the league, a game clear of Texas and Tennessee, then a 17-point win over Texas in the title game. Computer ratings had it No. 1 nationally by a wide margin. It is the betting favorite to win the national title.",
+  "titleOdds": "+100 national title (FanDuel, after first round)",
+  "weaknesses": [
+   "Frazier ankle injury",
+   "Two defensive coaches leaving after the playoff",
+   "Nearly four weeks off before the quarterfinal"
+  ]
+ },
+ "history": [
+  {
+   "label": "National titles",
+   "value": "4 claimed (1942, 1980, 2021, 2022)"
+  },
+  {
+   "label": "SEC titles",
+   "value": "Three straight (2024, 2025, 2026)"
+  },
+  {
+   "label": "SEC Championship Game",
+   "value": "7 wins in the game's 35 years; record 6 straight appearances; won the final one"
+  },
+  {
+   "label": "Last season",
+   "value": "12-1 and SEC champs in 2025, then lost the Sugar Bowl CFP quarterfinal to Ole Miss as the No. 3 seed"
+  },
+  {
+   "label": "Unanimous All-Americans",
+   "value": "18 all-time after Cole and Bolden in 2026"
+  }
+ ],
+ "id": "uga-fb",
+ "lastGame": {
+  "date": "2026-12-05",
+  "homeAway": "neutral",
+  "opponent": "Texas Longhorns",
+  "performers": [
+   {
+    "line": "20-of-25, 255 yds, 1 pass TD, 1 rush TD, game MVP",
+    "name": "Gunner Stockton"
+   },
+   {
+    "line": "9-yard TD run with 1:45 left",
+    "name": "Dwight Phillips Jr."
+   }
+  ],
+  "result": "W",
+  "score": "34-17",
+  "summary": "SEC Championship in Atlanta. Georgia outgained Texas 397-289 and sealed it on a late Dwight Phillips Jr. touchdown run."
+ },
+ "leagueTalk": [
+  "Defending champion Indiana is out. BYU beat the Hoosiers 31-21 in Provo in the first round.",
+  "Utah, Notre Dame and Wake Forest joined Georgia with first-round byes. Alabama and USC were left out of the 12-team field.",
+  "Georgia beat Texas in the last SEC Championship Game ever played, so the league title will be decided differently from now on.",
+  "Lane Kiffin's LSU finished 7-5 even though he is tied for the second-highest coaching salary in the country."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 96,
+   "r": "12-1"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 96,
+   "r": "12-1"
+  }
+ ],
+ "money": {
+  "headline": "Roster budget estimated at $31-34 million (The Athletic tracker), 7th among the 12 playoff teams. Not the biggest spender in the field.",
+  "items": [
+   {
+    "label": "Estimated roster budget",
+    "value": "$31-34M, 7th of 12 CFP teams (The Athletic via The Big Lead)"
+   },
+   {
+    "label": "Roster NIL value",
+    "value": "$30.4M, 13th nationally (The NIL Standard)"
+   },
+   {
+    "label": "School revenue-sharing cap",
+    "value": "$20.5M across all sports, about 75% planned for football (AD Josh Brooks)"
+   },
+   {
+    "label": "Athletic department budget",
+    "value": "$223M for fiscal 2026, up about 16%"
+   }
+  ],
+  "topEarners": [
+   {
+    "name": "Gunner Stockton",
+    "note": "Out of eligibility after this season",
+    "pos": "QB",
+    "value": "$2M NIL valuation (On3)"
+   },
+   {
+    "name": "Elijah Griffin",
+    "note": null,
+    "pos": "DL",
+    "value": "$1M NIL valuation (On3)"
+   },
+   {
+    "name": "Earnest Greene III",
+    "note": "All-America honors in 2026",
+    "pos": "OL",
+    "value": "$1M NIL valuation (On3)"
+   },
+   {
+    "name": "KJ Bolden",
+    "note": "Unanimous All-American",
+    "pos": "S",
+    "value": "About $821K (The NIL Standard, Sept. 2026)"
+   }
+  ]
+ },
+ "news": [
+  {
+   "date": "2026-12-21",
+   "headline": "Kirby Smart has made changes to Georgia's Peach Bowl prep, but he's not sharing them",
+   "source": "AP via Fox Sports",
+   "summary": "Georgia has lost its first playoff game two years in a row, both times after a long break. Kirby Smart says he has changed how the team prepares this time, but he would not give details. \"I'll be honest with you, I don't really want to share those things,\" he said Monday, sitting alongside BYU coach Kalani Sitake. The Bulldogs will have gone nearly a month without a game when they play on Jan. 1.",
+   "url": "https://www.foxsports.com/articles/cfb/kirby-smart-has-made-changes-to-georgias-peach-bowl-prep-but-hes-not-sharing-them",
+   "why": "The long layoff is the biggest worry for a team favored by more than two touchdowns."
+  },
+  {
+   "date": "2026-12-21",
+   "headline": "Kirby Smart shares encouraging news on Nate Frazier, declines to update RB's status for Peach Bowl",
+   "source": "Saturday Down South",
+   "summary": "Running back Nate Frazier is \"doing great,\" according to Kirby Smart, but the coach would not say whether he will play against BYU. Frazier was hurt in the regular-season finale against Georgia Tech after three carries, and Georgia won the SEC title without him. He has 578 rushing yards and 11 touchdowns this season. Smart said the official injury report should offer more detail when it comes out before the game.",
+   "url": "https://www.saturdaydownsouth.com/news/college-football/kirby-smart-shares-encouraging-news-on-nate-frazier-declines-to-update-georgia-rbs-status-for-peach-bowl/",
+   "why": "Georgia won without him, but he is its most proven scorer on the ground."
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
+   "source": "ESPN via ABC7 Chicago",
+   "summary": "Georgia opened as a 17.5-point favorite over BYU, the widest gap of the four quarterfinals. ESPN's research team says it is the second-largest point spread ever for a playoff game in the second round or later. Notre Dame is next at 10 points over Iowa. Miami is the smallest favorite, by just 1.5 over Utah. Georgia and BYU kick off Jan. 1 at 4 p.m. ET in Atlanta.",
+   "url": "https://abc7chicago.com/post/georgia-notre-dame-texas-miami-favored-cfp-quarterfinals/20182096/",
+   "why": "Anything short of a comfortable win over BYU would count as a surprise."
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "Chris Cole, KJ Bolden earn unanimous All-America honors",
+   "source": "247Sports",
+   "summary": "Linebacker Chris Cole and safety KJ Bolden are unanimous All-Americans, meaning all five major selectors put them on the first team. They bring Georgia's all-time total to 18. Cole also won the Butkus Award for best linebacker and the Bednarik Award for best defender, and he is the first SEC player to win both in the same season. Both are projected as first-round NFL draft picks, but the Peach Bowl comes first.",
+   "url": "https://247sports.com/college/georgia/article/georgia-football-chris-cole-kj-bolden-unanimous-all-americans-2026-294513083/",
+   "why": "Two of the best defenders in the country play on the same Georgia defense."
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Eastern Michigan names Georgia assistant Donte Williams as head coach",
+   "source": "Field Level Media",
+   "summary": "Eastern Michigan hired Donte Williams, who has coached Georgia's defensive backs since 2024 and was also associate head coach. Williams, 44, replaces Chris Creighton in his first permanent head coaching job, although he was USC's interim coach in 2021. Smart said he \"has earned this opportunity.\" Georgia is also losing defensive coordinator Glenn Schumann, who agreed to become Florida State's head coach, so Smart has two big jobs to fill on defense.",
+   "url": "https://fieldlevelmedia.com/ncaaf/eastern-michigan-names-georgia-assistant-donte-williams-as-head-coach/",
+   "why": "Georgia's defense will have new leadership next season, whatever happens in the playoff."
+  }
+ ],
+ "nextGame": {
+  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away.",
+  "date": "2027-01-01",
+  "homeAway": "neutral",
+  "keysThem": [
+   "QB Bear Bachmeier must hurt Georgia with his legs. He ran for 73 yards against Indiana.",
+   "Keep the run game alive. BYU averages 173.8 rush yards per game, 44th in FBS.",
+   "BYU corners must hold up against Georgia's speed at receiver."
+  ],
+  "keysUs": [
+   "Stop the run first. Georgia allows 93.9 rush yards per game, 7th nationally.",
+   "Shake off the rust early after nearly four weeks without a game.",
+   "Let Stockton stay efficient. He has only 4 interceptions all season."
+  ],
+  "odds": {
+   "asOf": "2026-12-23",
+   "books": [
+    {
+     "asOf": "2026-12-23",
+     "book": "FanDuel",
+     "moneyline": "UGA -1200, BYU +680",
+     "spread": "UGA -17.5",
+     "total": "49.5",
+     "url": "https://fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027",
+     "via": "FanDuel Research"
+    },
+    {
+     "asOf": "2026-12-20",
+     "book": "DraftKings",
+     "moneyline": null,
+     "spread": "UGA -17.5",
+     "total": null,
+     "url": "https://www.si.com/betting/byu-vs-georgia-opening-odds-for-college-football-playoff-quarterfinal-georgia-set-to-dominate-in-peach-bowl-2026",
+     "via": "Sports Illustrated"
+    }
+   ],
+   "consensus": {
+    "moneyline": "UGA -1200, BYU +680",
+    "spread": "UGA -17.5",
+    "total": "49.5"
+   },
+   "source": "FanDuel line shown on FanDuel Research",
+   "sourceUrl": "https://fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027"
+  },
+  "opponent": "BYU Cougars",
+  "opponentRecord": "11-2",
+  "stakes": "CFP quarterfinal. Win and Georgia is two games from a national title.",
+  "time": "4:00 PM ET",
+  "tv": "ABC",
+  "venue": "Mercedes-Benz Stadium",
+  "city": "Atlanta, GA",
+  "watch": [
+   {
+    "name": "ABC",
+    "kind": "TV",
+    "note": "Free with an antenna"
+   },
+   {
+    "name": "ESPN",
+    "kind": "TV",
+    "note": "Same game on cable or satellite"
+   },
+   {
+    "name": "ESPN app",
+    "kind": "Streaming",
+    "note": "ESPN Unlimited subscription or a TV provider login"
+   },
+   {
+    "name": "Fubo",
+    "kind": "Streaming",
+    "note": "Carries ABC and ESPN; subscription needed"
+   },
+   {
+    "name": "Sling",
+    "kind": "Streaming",
+    "note": "Sling Orange or Essentials, through ESPN"
+   },
+   {
+    "name": "DIRECTV",
+    "kind": "Streaming",
+    "note": "Carries ABC and ESPN; subscription needed"
+   },
+   {
+    "name": "YouTube TV",
+    "kind": "Streaming",
+    "note": "Subscription needed"
+   },
+   {
+    "name": "Georgia Bulldogs radio network",
+    "kind": "Radio",
+    "note": "Jeff Dantzler and Jon Stinchcomb; free stream at georgiadogs.com"
+   },
+   {
+    "name": "BYUradio and KSL NewsRadio",
+    "kind": "Radio",
+    "note": "BYU broadcast; KSL is 102.7 FM and 1160 AM in Utah"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "postseason",
+ "pipeline": {
+  "classRank": {
+   "label": "2027 recruiting class (signed Dec. 2-4, 2026)",
+   "names": [
+    {
+     "detail": "5-star, No. 3 overall",
+     "name": "Mark Matthews",
+     "pos": "OT"
+    },
+    {
+     "detail": "5-star, No. 6 overall",
+     "name": "Kemon Spell",
+     "pos": "RB"
+    },
+    {
+     "detail": "No. 25 overall",
+     "name": "Jaxon Dollar",
+     "pos": "TE"
+    }
+   ],
+   "rank": "7th nationally (247Sports Composite; also 7th per On3 and Rivals), 29 signees"
+  },
+  "draftCapital": "Offensive tackle Monroe Freeling was Georgia's only first-round pick in the 2026 draft.",
+  "draftProspects": [
+   {
+    "name": "Chris Cole",
+    "note": "Called the top linebacker in the 2027 class",
+    "pos": "LB",
+    "projection": "Round 1, No. 9 (ESPN, Field Yates); No. 17 (USA Today, Bleacher Report)"
+   },
+   {
+    "name": "Ellis Robinson IV",
+    "note": "Praised for coverage skills",
+    "pos": "CB",
+    "projection": "Round 1 (ESPN); No. 11 (CBS); No. 19 (USA Today)"
+   },
+   {
+    "name": "KJ Bolden",
+    "note": "Unanimous All-American",
+    "pos": "S",
+    "projection": "Round 1 (ESPN, CBS); No. 21 (USA Today)"
+   },
+   {
+    "name": "Nate Frazier",
+    "note": "Could enter the 2027 draft",
+    "pos": "RB",
+    "projection": null
+   },
+   {
+    "name": "Earnest Greene III",
+    "note": "Could enter the 2027 draft",
+    "pos": "OT",
+    "projection": null
+   }
+  ],
+  "headline": "Three defenders are projected first-round picks in 2027, and a top-10 signing class is on the way.",
+  "portal": {
+   "in": [],
+   "out": [],
+   "summary": "The portal opens Jan. 4, with extra time for playoff teams. Quarterback is the big question with Stockton out of eligibility."
+  }
+ },
+ "players": [
+  {
+   "money": "$2M NIL valuation (On3)",
+   "name": "Gunner Stockton",
+   "pos": "QB",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "AP SEC Offensive Player of the Year, first-team All-SEC"
+    },
+    {
+     "scope": "all-time",
+     "text": "First Georgia QB to win SEC Offensive Player of the Year since 2003"
+    },
+    {
+     "scope": "all-time",
+     "text": "Joined Danny Wuerffel as the only two-time SEC title game MVPs"
+    },
+    {
+     "scope": "league",
+     "text": "One of five finalists for the Unitas Golden Arm Award; not a Heisman finalist"
+    }
+   ],
+   "role": "Senior leader, AP SEC Offensive Player of the Year.",
+   "statline": "2,878 pass yds, 27 TD, 4 INT, 73.5% comp; 299 rush yds, 5 TD",
+   "stats": [
+    {
+     "label": "Pass yards",
+     "rank": null,
+     "value": "2,878"
+    },
+    {
+     "label": "Pass TD",
+     "rank": null,
+     "value": "27"
+    },
+    {
+     "label": "INT",
+     "rank": null,
+     "value": "4"
+    },
+    {
+     "label": "Completion %",
+     "rank": null,
+     "value": "73.5"
+    },
+    {
+     "label": "Rush TD",
+     "rank": null,
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Chris Cole",
+   "pos": "LB",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Won the Butkus (top LB) and Bednarik (top defender) awards"
+    },
+    {
+     "scope": "all-time",
+     "text": "First SEC player to win the Butkus and Bednarik in the same season"
+    },
+    {
+     "scope": "all-time",
+     "text": "One of 18 unanimous All-Americans in Georgia history"
+    }
+   ],
+   "role": "Best defender in the country by the awards.",
+   "statline": "78 tackles, 15 TFL, 6 sacks, 2 fumble-return TDs",
+   "stats": [
+    {
+     "label": "Tackles",
+     "rank": null,
+     "value": "78"
+    },
+    {
+     "label": "Tackles for loss",
+     "rank": null,
+     "value": "15"
+    },
+    {
+     "label": "Sacks",
+     "rank": null,
+     "value": "6"
+    },
+    {
+     "label": "Fumble-return TD",
+     "rank": null,
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "money": "About $821K NIL value (The NIL Standard)",
+   "name": "KJ Bolden",
+   "pos": "S",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "First-team All-American on all five major teams"
+    },
+    {
+     "scope": "league",
+     "text": "Jim Thorpe Award semifinalist"
+    }
+   ],
+   "role": "Unanimous All-American on the back end.",
+   "statline": "48 tackles, 4 TFL, 3 INT, 3 pass breakups",
+   "stats": [
+    {
+     "label": "Tackles",
+     "rank": null,
+     "value": "48"
+    },
+    {
+     "label": "INT",
+     "rank": null,
+     "value": "3"
+    },
+    {
+     "label": "Tackles for loss",
+     "rank": null,
+     "value": "4"
+    },
+    {
+     "label": "Pass breakups",
+     "rank": null,
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Ellis Robinson IV",
+   "pos": "CB",
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Second-team All-American (AP, Walter Camp)"
+    }
+   ],
+   "role": "Lockdown corner and projected first-round pick.",
+   "statline": null,
+   "stats": []
+  },
+  {
+   "money": null,
+   "name": "Dwight Phillips Jr.",
+   "pos": "RB",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Georgia in rushing yards"
+    }
+   ],
+   "role": "Speed back who took over with Frazier hurt.",
+   "statline": "692 rush yds on 98 carries",
+   "stats": [
+    {
+     "label": "Rush yards",
+     "rank": "1st on team",
+     "value": "692"
+    },
+    {
+     "label": "Carries",
+     "rank": null,
+     "value": "98"
+    },
+    {
+     "label": "Yards per carry",
+     "rank": null,
+     "value": "7.1"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Talyn Taylor",
+   "pos": "WR",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Georgia in catches, receiving yards and receiving TDs"
+    }
+   ],
+   "role": "Top target in a spread-it-around passing game.",
+   "statline": "39 catches, 671 yds, 7 TD",
+   "stats": [
+    {
+     "label": "Catches",
+     "rank": "1st on team",
+     "value": "39"
+    },
+    {
+     "label": "Receiving yards",
+     "rank": "1st on team",
+     "value": "671"
+    },
+    {
+     "label": "Receiving TD",
+     "rank": "1st on team",
+     "value": "7"
+    }
+   ]
+  }
+ ],
+ "pulse": 96,
+ "pulseWord": "Surging",
+ "quickHits": [
+  {
+   "tag": "PLAYOFFS",
+   "text": "Georgia is the No. 1 CFP seed and had a first-round bye. It plays BYU in the Peach Bowl quarterfinal Jan. 1, 4 PM ET, in Atlanta."
+  },
+  {
+   "tag": "RESULT",
+   "text": "Beat Texas 34-17 on Dec. 5 in the last SEC Championship Game ever played. It was Georgia's third straight SEC title."
+  },
+  {
+   "tag": "COACHING",
+   "text": "Defensive coordinator Glenn Schumann is Florida State's new head coach. DB coach Donte Williams took the Eastern Michigan job. Both stay through the playoff."
+  },
+  {
+   "tag": "AWARD",
+   "text": "LB Chris Cole won the Butkus and Bednarik awards. Cole and safety KJ Bolden are unanimous All-Americans. QB Gunner Stockton is AP SEC Offensive Player of the Year."
+  },
+  {
+   "tag": "RECRUITING",
+   "text": "Georgia signed 29 players in the December early period. The 2027 class ranks No. 7 in the 247Sports Composite, led by OT Mark Matthews and RB Kemon Spell."
+  },
+  {
+   "tag": "INJURY",
+   "text": "Running back Nate Frazier hurt an ankle against Georgia Tech on Nov. 28. Smart said Dec. 21 that he is \"doing great\" but would not say if he will play in the Peach Bowl."
+  }
+ ],
+ "ranking": "No. 1 CFP seed, No. 1 AP",
+ "record": "12-1",
+ "recordDetail": "8-1 SEC, 11-1 regular season, won SEC Championship",
+ "rivals": [
+  {
+   "line": "We can talk about anything except Nov. 28. It was 63-0.",
+   "name": "Georgia Tech",
+   "record": null
+  },
+  {
+   "line": "Credit to you: 27-24 in October is the only loss on Georgia's record all year.",
+   "name": "Auburn",
+   "record": "8-4"
+  },
+  {
+   "line": "Nine wins and no playoff spot is a strange December in Tuscaloosa. Georgia has now won three straight SEC titles.",
+   "name": "Alabama",
+   "record": "9-3"
+  }
+ ],
+ "sayThis": [
+  "Georgia's only loss was 27-24 to Auburn in October. Since then it has won six straight, none closer than 17 points.",
+  "This is a defense-first team again: about 13 points and 261 yards allowed per game, both second-best in the country.",
+  "Stockton is not flashy but he is efficient: 73.5 percent completions, 27 touchdowns, only 4 interceptions, and two straight SEC title game MVPs.",
+  "The real question is next year: Stockton is out of eligibility and the defensive coordinator is leaving for Florida State."
+ ],
+ "schedule": [
+  {
+   "date": "2026-11-07",
+   "homeAway": "away",
+   "opponent": "Ole Miss",
+   "result": "W",
+   "score": "42-7",
+   "venue": "Vaught-Hemingway Stadium",
+   "city": "Oxford, MS"
+  },
+  {
+   "date": "2026-11-14",
+   "homeAway": "home",
+   "opponent": "Missouri",
+   "result": "W",
+   "score": "48-21",
+   "venue": "Sanford Stadium",
+   "city": "Athens, GA"
+  },
+  {
+   "date": "2026-11-21",
+   "homeAway": "away",
+   "opponent": "South Carolina",
+   "result": "W",
+   "score": "34-6",
+   "venue": "Williams-Brice Stadium",
+   "city": "Columbia, SC"
+  },
+  {
+   "date": "2026-11-28",
+   "homeAway": "home",
+   "opponent": "Georgia Tech",
+   "result": "W",
+   "score": "63-0",
+   "venue": "Sanford Stadium",
+   "city": "Athens, GA"
+  },
+  {
+   "date": "2026-12-05",
+   "homeAway": "neutral",
+   "opponent": "Texas (SEC Championship)",
+   "result": "W",
+   "score": "34-17",
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA"
+  },
+  {
+   "date": "2027-01-01",
+   "homeAway": "neutral",
+   "opponent": "BYU (Peach Bowl, CFP quarterfinal)",
+   "result": null,
+   "score": null,
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA",
+   "time": "4:00 PM ET",
+   "tv": "ABC",
+   "watch": [
+    {
+     "name": "ABC",
+     "kind": "TV",
+     "note": "Free with an antenna"
+    },
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Same game on cable or satellite"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Carries ABC and ESPN; subscription needed"
+    },
+    {
+     "name": "Sling",
+     "kind": "Streaming",
+     "note": "Sling Orange or Essentials, through ESPN"
+    },
+    {
+     "name": "DIRECTV",
+     "kind": "Streaming",
+     "note": "Carries ABC and ESPN; subscription needed"
+    },
+    {
+     "name": "YouTube TV",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    },
+    {
+     "name": "Georgia Bulldogs radio network",
+     "kind": "Radio",
+     "note": "Jeff Dantzler and Jon Stinchcomb; free stream at georgiadogs.com"
+    },
+    {
+     "name": "BYUradio and KSL NewsRadio",
+     "kind": "Radio",
+     "note": "BYU broadcast; KSL is 102.7 FM and 1160 AM in Utah"
+    }
+   ]
+  }
+ ],
+ "seasonLabel": "2026 season, College Football Playoff (No. 1 seed, first-round bye)",
+ "sources": [
+  {
+   "title": "Georgia claims No. 1 seed in final CFP bracket (FOX 5 Atlanta)",
+   "url": "https://www.fox5atlanta.com/news/georgia-claims-no-1-seed-final-college-football-playoff-bracket"
+  },
+  {
+   "title": "No. 1 Georgia beats No. 5 Texas 34-17 (AP via WABE)",
+   "url": "https://www.wabe.org/no-1-georgia-beats-no-5-texas-34-17-to-close-out-sec-title-game-era-with-3rd-straight-championship/"
+  },
+  {
+   "title": "Georgia vs BYU odds (FanDuel Research)",
+   "url": "https://www.fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027"
+  },
+  {
+   "title": "Opening BYU vs Georgia odds (Sports Betting Dime)",
+   "url": "https://www.sportsbettingdime.com/news/college-football/opening-byu-vs-georgia-odds-peach-bowl-spread-early-prediction-2026/"
+  },
+  {
+   "title": "No. 1 Georgia and No. 10 BYU meet in the Peach Bowl (AP via ABC News)",
+   "url": "https://abcnews.com/Sports/wireStory/1-georgia-10-byu-meet-peach-bowl-139061670"
+  },
+  {
+   "title": "Final 2026 SEC football standings (A Sea of Blue)",
+   "url": "https://www.aseaofblue.com/kentucky-wildcats-news/189530/final-2026-sec-football-standings-georgia-texas-alabama-auburn-iron-bowl"
+  },
+  {
+   "title": "USA Today coach salary database recap (FootballScoop)",
+   "url": "https://www.footballscoop.com/2026/12/01/usa-today-releases-their-annual-salary-database-where-cignetti-passes-kirby-16-coaches-clear-10-million"
+  },
+  {
+   "title": "2026 Georgia Bulldogs stats (Sports-Reference)",
+   "url": "https://www.sports-reference.com/cfb/schools/georgia/2026.html"
+  },
+  {
+   "title": "NIL money by CFP teams (Yahoo Sports / The Big Lead)",
+   "url": "https://sports.yahoo.com/college-football/articles/nil-money-teams-2026-college-080001247.html"
+  },
+  {
+   "title": "Georgia football releases official 2027 signees (SicEmDawgs)",
+   "url": "https://sicemdawgs.com/2026/12/georgia-football-releases-official-2027-signees-and-bios/"
+  }
+ ],
+ "standing": "1st in SEC, SEC champion",
+ "standings": {
+  "columns": [
+   "CONF W",
+   "CONF L",
+   "ALL"
+  ],
+  "group": "SEC (final regular season)",
+  "rows": [
+   {
+    "team": "Georgia",
+    "us": true,
+    "values": [
+     "8",
+     "1",
+     "11-1"
+    ]
+   },
+   {
+    "team": "Texas",
+    "values": [
+     "7",
+     "2",
+     "10-2"
+    ]
+   },
+   {
+    "team": "Tennessee",
+    "values": [
+     "7",
+     "2",
+     "10-2"
+    ]
+   },
+   {
+    "team": "Alabama",
+    "values": [
+     "6",
+     "3",
+     "9-3"
+    ]
+   },
+   {
+    "team": "Oklahoma",
+    "values": [
+     "6",
+     "3",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Auburn",
+    "values": [
+     "5",
+     "4",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Florida",
+    "values": [
+     "5",
+     "4",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Ole Miss",
+    "values": [
+     "5",
+     "4",
+     "8-4"
+    ]
+   },
+   {
+    "team": "Kentucky",
+    "values": [
+     "5",
+     "4",
+     "8-4"
+    ]
+   },
+   {
+    "team": "LSU",
+    "values": [
+     "4",
+     "5",
+     "7-5"
+    ]
+   },
+   {
+    "team": "Missouri",
+    "values": [
+     "4",
+     "5",
+     "7-5"
+    ]
+   },
+   {
+    "team": "South Carolina",
+    "values": [
+     "4",
+     "5",
+     "6-6"
+    ]
+   },
+   {
+    "team": "Mississippi State",
+    "values": [
+     "2",
+     "7",
+     "5-7"
+    ]
+   },
+   {
+    "team": "Arkansas",
+    "values": [
+     "2",
+     "7",
+     "4-8"
+    ]
+   },
+   {
+    "team": "Texas A&M",
+    "values": [
+     "1",
+     "8",
+     "4-8"
+    ]
+   },
+   {
+    "team": "Vanderbilt",
+    "values": [
+     "1",
+     "8",
+     "4-8"
+    ]
+   }
+  ]
+ },
+ "streak": "W6",
+ "teamStats": [
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Points per game",
+   "of": 138,
+   "rank": 2,
+   "scope": "FBS",
+   "value": "42.2"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Points allowed per game",
+   "of": 138,
+   "rank": 2,
+   "scope": "FBS",
+   "value": "13.1"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Yards allowed per game",
+   "of": 138,
+   "rank": 2,
+   "scope": "FBS",
+   "value": "261.1"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Rush yards allowed per game",
+   "of": 138,
+   "rank": 7,
+   "scope": "FBS",
+   "value": "93.9"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Total offense, yards per game",
+   "of": 138,
+   "rank": null,
+   "scope": "FBS",
+   "value": "459.5"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Rush yards per game",
+   "of": 138,
+   "rank": null,
+   "scope": "FBS",
+   "value": "202.5"
+  }
+ ],
+ "tier": "Title contender",
+ "tldr": "SEC champs for the third straight year, No. 1 overall CFP seed, and title favorite. Next: BYU in the Peach Bowl quarterfinal on Jan. 1 in Atlanta.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "Georgia does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",
+  "rows": [
+   {
+    "name": "Gunner Stockton",
+    "pos": "QB",
+    "salary": "$2M NIL valuation",
+    "contract": null,
+    "through": "Senior",
+    "note": "Georgia's only player in On3's NIL 100",
+    "source": "On3 via Legion Report"
+   },
+   {
+    "name": "Earnest Greene III",
+    "pos": "LT",
+    "salary": "$1M estimate",
+    "contract": null,
+    "through": "Senior",
+    "note": "First-team All-SEC by the coaches",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Gabe Harris Jr.",
+    "pos": "EDGE",
+    "salary": "$906K estimate",
+    "contract": null,
+    "through": "Senior",
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Juan Gaston",
+    "pos": "RT",
+    "salary": "$875K estimate",
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Second-team All-SEC by the coaches",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Isiah Canion",
+    "pos": "WR",
+    "salary": "$841K estimate",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Elijah Griffin",
+    "pos": "DT",
+    "salary": "$833K estimate",
+    "contract": null,
+    "through": "Sophomore",
+    "note": "On3 values him at $1 million",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "KJ Bolden",
+    "pos": "S",
+    "salary": "$821K estimate",
+    "contract": null,
+    "through": "Junior",
+    "note": "Projected first-round NFL draft pick",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Quintavius Johnson",
+    "pos": "EDGE",
+    "salary": "$800K estimate",
+    "contract": null,
+    "through": "Junior",
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Drew Bobo",
+    "pos": "C",
+    "salary": "$796K estimate",
+    "contract": null,
+    "through": "Fifth-year senior",
+    "note": "Missed three games with a back injury, practicing with the starters",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Jordan Hall",
+    "pos": "NT",
+    "salary": "$777K estimate",
+    "contract": null,
+    "through": "Junior",
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Nate Frazier",
+    "pos": "RB",
+    "salary": "$750K estimate",
+    "contract": null,
+    "through": "Junior",
+    "note": "Hurt against Georgia Tech, Peach Bowl status not announced",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Ellis Robinson IV",
+    "pos": "CB",
+    "salary": "$750K estimate",
+    "contract": null,
+    "through": "Junior",
+    "note": "Projected first-round NFL draft pick",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "London Humphreys",
+    "pos": "WR",
+    "salary": "$703K estimate",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Khalil Barnes",
+    "pos": "Nickel",
+    "salary": "$605K estimate",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Dontrell Glover",
+    "pos": "LG",
+    "salary": "$596K estimate",
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Second-team All-SEC by the coaches",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Chris Cole",
+    "pos": "LB",
+    "salary": "$590K estimate",
+    "contract": null,
+    "through": "Junior",
+    "note": "Butkus and Bednarik winner, projected first-round NFL draft pick",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Demello Jones",
+    "pos": "CB",
+    "salary": "$586K estimate",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Raylen Wilson",
+    "pos": "LB",
+    "salary": "$582K estimate",
+    "contract": null,
+    "through": "Senior",
+    "note": "Third-team All-SEC by the coaches",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Lawson Luckie",
+    "pos": "TE",
+    "salary": "$503K estimate",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Zykie Helton",
+    "pos": "RG",
+    "salary": "$492K estimate",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Rasean Dinkins",
+    "pos": "S",
+    "salary": "$466K estimate",
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Talyn Taylor",
+    "pos": "WR",
+    "salary": "$211K estimate",
+    "contract": null,
+    "through": null,
+    "note": "Team leader in catches, yards and receiving touchdowns",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Dwight Phillips Jr.",
+    "pos": "RB",
+    "salary": "$86K estimate",
+    "contract": null,
+    "through": null,
+    "note": "Team's leading rusher",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Chauncey Bowens",
+    "pos": "RB",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Sacovie White-Helton",
+    "pos": "WR",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Kyron Jones",
+    "pos": "S",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Ruled out of the SEC Championship game",
+    "source": null
+   },
+   {
+    "name": "Ekene Ogboko",
+    "pos": "OT",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Backup left tackle",
+    "source": null
+   },
+   {
+    "name": "Elyiss Williams",
+    "pos": "TE",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Shares the tight end job",
+    "source": null
+   },
+   {
+    "name": "Amaris Williams",
+    "pos": "EDGE",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Ruled out of the SEC Championship game",
+    "source": null
+   },
+   {
+    "name": "Ryan Puglisi",
+    "pos": "QB",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Backup quarterback",
+    "source": null
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-23",
+  "note": "Includes injured reserve, practice squads and players who later transferred. Some backups come from September roster lists, so a few may have moved.",
+  "rows": [
+   {
+    "name": "Matthew Stafford",
+    "pos": "QB",
+    "team": "Los Angeles Rams",
+    "league": "NFL",
+    "status": null,
+    "salary": "$48.3M cap hit",
+    "contract": "1-year extension worth $55M, signed May 2026",
+    "note": "Rams starting quarterback",
+    "years": null,
+    "source": "Spotrac, Newsweek"
+   },
+   {
+    "name": "Jalen Carter",
+    "pos": "DT",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "4 years, $152M",
+    "note": "Highest-paid defensive tackle ever by yearly average; returned an interception for a touchdown in Week 13",
+    "years": null,
+    "source": "AJC"
+   },
+   {
+    "name": "George Pickens",
+    "pos": "WR",
+    "team": "Dallas Cowboys",
+    "league": "NFL",
+    "status": null,
+    "salary": "$27.3M",
+    "contract": "1 year, $27.3M franchise tag",
+    "note": "Playing on the one-year franchise tag",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jordan Davis",
+    "pos": "DT",
+    "team": "Jacksonville Jaguars",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "3 years, $78M",
+    "note": "Traded from Philadelphia in November 2026; had a sack in Week 15's division-clinching win",
+    "years": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Travon Walker",
+    "pos": "DE",
+    "team": "Jacksonville Jaguars",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "4 years, $110M",
+    "note": "Had two sacks in Week 14",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Andrew Thomas",
+    "pos": "OT",
+    "team": "New York Giants",
+    "league": "NFL",
+    "status": null,
+    "salary": "$13M cap hit",
+    "contract": "5 years, $117.5M",
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Roquan Smith",
+    "pos": "LB",
+    "team": "Baltimore Ravens",
+    "league": "NFL",
+    "status": null,
+    "salary": "$32.7M cap hit",
+    "contract": "5 years, $100M",
+    "note": "Led Baltimore with nine tackles in Week 15",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Tyson Campbell",
+    "pos": "CB",
+    "team": "Cleveland Browns",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "4 years, $76.5M",
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Quay Walker",
+    "pos": "LB",
+    "team": "Las Vegas Raiders",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "3 years, $40.5M",
+    "note": "Joined the Raiders from Green Bay in March 2026",
+    "years": null,
+    "source": "AP"
+   },
+   {
+    "name": "Nakobe Dean",
+    "pos": "LB",
+    "team": "Las Vegas Raiders",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "3 years, $36M",
+    "note": "Joined the Raiders from Philadelphia; led them with 10 tackles in Week 12",
+    "years": null,
+    "source": "AP"
+   },
+   {
+    "name": "James Cook",
+    "pos": "RB",
+    "team": "Buffalo Bills",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "$46M total, $11.5M a year",
+    "note": "Tied an NFL record with rushing touchdowns in 12 straight games through Week 14",
+    "years": null,
+    "source": "Over The Cap"
+   },
+   {
+    "name": "D'Andre Swift",
+    "pos": "RB",
+    "team": "Chicago Bears",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "3 years, $33.8M",
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Eric Stokes",
+    "pos": "CB",
+    "team": "Las Vegas Raiders",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "3 years, $30M",
+    "note": "Re-signed with the Raiders in March 2026",
+    "years": null,
+    "source": "AP"
+   },
+   {
+    "name": "Cade Mays",
+    "pos": "C",
+    "team": "Detroit Lions",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "3 years, $25M",
+    "note": "Transferred to Tennessee after Georgia; ankle injury likely ends his season",
+    "years": null,
+    "source": "Yahoo Sports"
+   },
+   {
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "team": "Las Vegas Raiders",
+    "league": "NFL",
+    "status": null,
+    "salary": "$4.9M cap hit",
+    "contract": "4 years, $18.1M",
+    "note": "Returned in Week 14 after missing two games with an ankle injury",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Justin Fields",
+    "pos": "QB",
+    "team": "Kansas City Chiefs",
+    "league": "NFL",
+    "status": null,
+    "salary": "$3M from the Chiefs",
+    "contract": "2 years, $40M, signed with the Jets",
+    "note": "Backs up Patrick Mahomes after a March 2026 trade from the Jets",
+    "years": null,
+    "source": "Over The Cap"
+   },
+   {
+    "name": "Broderick Jones",
+    "pos": "OT",
+    "team": "Dallas Cowboys",
+    "league": "NFL",
+    "status": null,
+    "salary": "$1.5M",
+    "contract": null,
+    "note": "2023 first-round pick; traded from Pittsburgh in August 2026",
+    "years": null,
+    "source": "AP"
+   },
+   {
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "team": "Los Angeles Chargers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Carson Beck",
+    "pos": "QB",
+    "team": "Arizona Cardinals",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": "4 years, $7.4M",
+    "note": "2026 third-round pick, No. 65; named the starter for Week 16",
+    "years": null,
+    "source": "NFL Network"
+   },
+   {
+    "name": "Zamir White",
+    "pos": "RB",
+    "team": "New Orleans Saints",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Traded from the 49ers in 2026",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Mykel Williams",
+    "pos": "DE",
+    "team": "San Francisco 49ers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Returned in October 2026 from a torn ACL",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jalon Walker",
+    "pos": "LB",
+    "team": "Atlanta Falcons",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Malaki Starks",
+    "pos": "S",
+    "team": "Baltimore Ravens",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Nolan Smith Jr.",
+    "pos": "OLB",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Had multiple sacks in Week 13",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Amarius Mims",
+    "pos": "OT",
+    "team": "Cincinnati Bengals",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Monroe Freeling",
+    "pos": "OT",
+    "team": "Carolina Panthers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 first-round pick, No. 19",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Devonte Wyatt",
+    "pos": "DT",
+    "team": "Green Bay Packers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Kamari Lassiter",
+    "pos": "CB",
+    "team": "Houston Texans",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Played every defensive snap in Week 12, with seven tackles",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "CJ Allen",
+    "pos": "LB",
+    "team": "Indianapolis Colts",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 second-round pick",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Warren McClendon Jr.",
+    "pos": "OT",
+    "team": "Los Angeles Rams",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": "Started 13 games before a season-ending triceps injury in December",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Darnell Washington",
+    "pos": "TE",
+    "team": "Pittsburgh Steelers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Adonai Mitchell",
+    "pos": "WR",
+    "team": "New York Jets",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Had a 44-yard catch against Arizona in Week 15",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Javon Bullard",
+    "pos": "DB",
+    "team": "Green Bay Packers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Tykee Smith",
+    "pos": "S",
+    "team": "Tampa Bay Buccaneers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Christen Miller",
+    "pos": "DT",
+    "team": "New Orleans Saints",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": "2026 second-round pick, No. 42",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Zachariah Branch",
+    "pos": "WR",
+    "team": "Atlanta Falcons",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 rookie; missed Week 12 with a hamstring injury",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Smael Mondon Jr.",
+    "pos": "LB",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Had a game-high 16 tackles in Week 14",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Kelee Ringo",
+    "pos": "CB",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Daylen Everette",
+    "pos": "CB",
+    "team": "Pittsburgh Steelers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 third-round pick",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Tate Ratledge",
+    "pos": "G",
+    "team": "Detroit Lions",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jared Wilson",
+    "pos": "OL",
+    "team": "New England Patriots",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Dylan Fairchild",
+    "pos": "G",
+    "team": "Cincinnati Bengals",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Tyrion Ingram-Dawkins",
+    "pos": "DL",
+    "team": "Minnesota Vikings",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Had six tackles and a half-sack in Week 14",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Oscar Delp",
+    "pos": "TE",
+    "team": "New Orleans Saints",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 rookie",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Colbie Young",
+    "pos": "WR",
+    "team": "Cincinnati Bengals",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 fourth-round pick, No. 140",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Arian Smith",
+    "pos": "WR",
+    "team": "New York Jets",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Trevor Etienne",
+    "pos": "RB",
+    "team": "Carolina Panthers",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Came off injured reserve in October 2026; also returns kicks and punts",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Stetson Bennett IV",
+    "pos": "QB",
+    "team": "Los Angeles Rams",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Backs up fellow Bulldog Matthew Stafford",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Micah Morris",
+    "pos": "OL",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "2026 sixth-round pick, No. 207",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Sedrick Van Pran-Granger",
+    "pos": "C",
+    "team": "Indianapolis Colts",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Charlie Woerner",
+    "pos": "TE",
+    "team": "Atlanta Falcons",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "John Jenkins",
+    "pos": "DT",
+    "team": "Baltimore Ravens",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Nick Moore",
+    "pos": "LS",
+    "team": "Baltimore Ravens",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Chaz Chambliss",
+    "pos": "OLB",
+    "team": "Minnesota Vikings",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Brett Thorson",
+    "pos": "P",
+    "team": "Minnesota Vikings",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Undrafted 2026 rookie; averaged a career-best 62.8 yards per punt in Week 15",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Dillon Bell",
+    "pos": "WR",
+    "team": "Minnesota Vikings",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Undrafted 2026 rookie",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Ben Yurosek",
+    "pos": "TE",
+    "team": "Minnesota Vikings",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Malik Herring",
+    "pos": "DE",
+    "team": "Miami Dolphins",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Warren Brinson",
+    "pos": "DT",
+    "team": "Green Bay Packers",
+    "league": "NFL",
+    "status": "Injured reserve",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Nazir Stackhouse",
+    "pos": "DT",
+    "team": "Tennessee Titans",
+    "league": "NFL",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Inactive for Tennessee in Week 12",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Mecole Hardman Jr.",
+    "pos": "WR",
+    "team": "Indianapolis Colts",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Azeez Ojulari",
+    "pos": "OLB",
+    "team": "Las Vegas Raiders",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jamaree Salyer",
+    "pos": "OL",
+    "team": "Arizona Cardinals",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Robert Beal Jr.",
+    "pos": "DE",
+    "team": "Indianapolis Colts",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "Signed December 21, 2026, after 27 career games",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Dominic Lovett",
+    "pos": "WR",
+    "team": "Detroit Lions",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Dan Jackson",
+    "pos": "S",
+    "team": "Carolina Panthers",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "2025 seventh-round pick of Detroit; signed with Carolina in November 2026",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Kendall Milton",
+    "pos": "RB",
+    "team": "Cincinnati Bengals",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Noah Thomas",
+    "pos": "WR",
+    "team": "Cincinnati Bengals",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Zion Logue",
+    "pos": "DT",
+    "team": "Cleveland Browns",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Xavier Truss",
+    "pos": "OL",
+    "team": "Cleveland Browns",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Beau Gardner",
+    "pos": "LS",
+    "team": "Chicago Bears",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": "2026 rookie",
+    "years": null,
+    "source": null
+   }
+  ]
+ }
+}

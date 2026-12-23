@@ -1,0 +1,2076 @@
+{
+ "id": "atp",
+ "kind": "tour",
+ "updatedAt": "2026-12-23",
+ "phase": "offseason",
+ "seasonLabel": "Offseason, 2027 season starts Jan 1",
+ "tldr": "The men's tour is on a short holiday break. Alexander Zverev finished No. 1 for the first time, Jannik Sinner is out of the Australian Open after knee surgery, and the 2027 season opens January 1 with the United Cup in Australia.",
+ "quickHits": [
+  {
+   "tag": "No. 1",
+   "text": "Zverev finished 2026 on top of the rankings after winning the French Open and U.S. Open."
+  },
+  {
+   "tag": "Next up",
+   "text": "The United Cup, a mixed team event, runs January 1 to 10 in Perth and Sydney. Ben Shelton and Coco Gauff lead the Americans."
+  },
+  {
+   "tag": "Injury",
+   "text": "Sinner had surgery on his right knee and will miss the Australian Open, which starts January 17."
+  },
+  {
+   "tag": "Finals",
+   "text": "Carlos Alcaraz beat Zverev 6-2, 7-6 in Turin in November to win his first ATP Finals."
+  },
+  {
+   "tag": "Coaching",
+   "text": "Shelton has added Juan Carlos Ferrero, Alcaraz's former coach, to his team for 2027."
+  },
+  {
+   "tag": "Americans",
+   "text": "Shelton, Frances Tiafoe and Taylor Fritz all finished the year in the top 10."
+  }
+ ],
+ "sayThis": [
+  "Alcaraz has already won all four Slams, and nobody has ever done it younger.",
+  "Sinner went 44-3 and still lost the No. 1 ranking because his knee gave out.",
+  "Shelton hiring Alcaraz's old coach is the most interesting move of the offseason.",
+  "An American man made the U.S. Open final this year, but the Slam drought goes on."
+ ],
+ "dontSay": "Do not pick Sinner to win the Australian Open. He had knee surgery in November and is not playing.",
+ "leagueTalk": [
+  "Alcaraz is the clear betting favorite for the Australian Open now that Sinner is out. bet365 had him at -200 on December 7.",
+  "Alcaraz is skipping official warm-up events before Melbourne and playing exhibitions instead, starting with the Six Kings Slam in Riyadh after Christmas.",
+  "A plan to combine the business side of the men's and women's tours has stalled. The WTA reportedly turned down a deal that would have given the men 80 percent.",
+  "Zverev is skipping the United Cup, where he usually plays for Germany, to start his year in Brisbane."
+ ],
+ "news": [
+  {
+   "date": "2026-12-22",
+   "headline": "Frances Tiafoe in 2026: A Year of Resurgence",
+   "source": "Last Word on Sports",
+   "url": "https://lastwordonsports.com/tennis/2026/12/22/frances-tiafoe-2026-resurgence/",
+   "summary": "Frances Tiafoe finished 2026 ranked eighth in the world. He reached three finals and won the grass event in Halle, beating Taylor Fritz for his first title since 2023. He also made the Cincinnati final, where he lost to Arthur Fils.",
+   "why": "The US now has three men in the top 10."
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards",
+   "source": "ATP Tour",
+   "url": "https://www.atptour.com/en/news/atp-awards-2026-all-winners",
+   "summary": "Alexander Zverev was honored as the year-end No. 1, the first German to finish on top of the ATP rankings. His father, Alexander Zverev Sr., was named Coach of the Year. Jannik Sinner was voted fans' favorite for the fourth straight year, and Carlos Alcaraz won the sportsmanship award for the third time. Rafael Jodar of Spain was the breakthrough player.",
+   "why": "It is a quick guide to the names that mattered most this year."
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Ben Shelton - His 2026 season in review",
+   "source": "Last Word on Sports",
+   "url": "https://lastwordonsports.com/tennis/2026/12/14/ben-shelton-2026-season/",
+   "summary": "Ben Shelton won four titles in 2026, in Dallas, Munich, Stuttgart and Montreal. He reached his first Slam final at the U.S. Open and lost to Alexander Zverev in four sets. He finished a career-best fourth in the world. Juan Carlos Ferrero joins his father, Bryan, on the coaching team for 2027.",
+   "why": "He was born in Atlanta and is the highest ranked American man."
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Brisbane International 2027 Entry List: Zverev Leads Field",
+   "source": "Crush and Rush News",
+   "url": "https://www.crushrushnews.com/2026/12/09/brisbane-international-2027-entry-list/",
+   "summary": "Zverev will open his season at the Brisbane International, which runs January 3 to 10. Defending champion Daniil Medvedev is also entered, along with Taylor Fritz and Alex de Minaur. Zverev usually plays the United Cup for Germany that week but changed his plans.",
+   "why": "It is the first look at the new No. 1 before the Australian Open."
+  },
+  {
+   "date": "2026-11-29",
+   "headline": "Davis Cup 2026: Italy beat Spain for fourth straight title",
+   "source": "Nation Press",
+   "url": "https://www.nationpress.com/sports/italy-seal-fourth-straight-davis-cup-crown",
+   "summary": "Italy beat Spain 2-1 in Bologna to win the Davis Cup for the fourth year in a row. Lorenzo Musetti won the opening singles match before Alcaraz tied it by beating Flavio Cobolli. Musetti and Andrea Vavassori then won the deciding doubles over Alcaraz and Marcel Granollers.",
+   "why": "Italy did it without Sinner, who was out with his knee injury."
+  }
+ ],
+ "nextEvent": {
+  "name": "United Cup",
+  "startDate": "2027-01-01",
+  "endDate": "2027-01-10",
+  "course": "RAC Arena and Ken Rosewall Arena",
+  "city": "Perth and Sydney, Australia",
+  "location": "Perth and Sydney, Australia",
+  "surface": "Hard",
+  "purse": "About $11.8 million, men and women combined (2026)",
+  "defending": "Poland",
+  "tv": "Tennis Channel",
+  "watch": [
+   {
+    "name": "Tennis Channel",
+    "kind": "TV",
+    "note": "Showed the 2026 event; 2027 listing not published yet"
+   },
+   {
+    "name": "Tennis Channel streaming",
+    "kind": "Streaming",
+    "note": "Tennis Channel subscription needed, also sold through Amazon"
+   }
+  ],
+  "watchFor": [
+   "Shelton in his first event of the season with Ferrero on his coaching team.",
+   "The Americans' two group matches in Perth, against Kazakhstan on January 2 and Croatia on January 4, Australian dates.",
+   "Whether the event has a future. There have been reports that this could be the last edition."
+  ],
+  "brief": "Men and women play on the same national team, with 18 countries split into six groups of three. Three groups play in Perth and three in Sydney, where the finals are held. The United States is in a group with Croatia and Kazakhstan.",
+  "stakes": "This is the first event of the 2027 season and the main team warm-up for the Australian Open. Poland beat Switzerland in last year's final, and the US won in 2025.",
+  "favorites": [],
+  "winnerPay": null
+ },
+ "lastEvent": {
+  "name": "ATP Finals",
+  "course": null,
+  "location": "Turin, Italy",
+  "dates": "Final on Nov 22",
+  "endDate": "2026-11-22",
+  "purse": "$15.75 million (2026)",
+  "winner": "Carlos Alcaraz",
+  "score": "6-2, 7-6 (7)",
+  "summary": "Alcaraz beat Zverev in straight sets, saving three set points in the second-set tiebreak, to win the season-ending event for the first time. He did not lose a match all week and earned $5,171,000, a tournament record. Sinner, who had won it in 2025, missed the event with his knee injury.",
+  "leaderboard": [
+   {
+    "pos": "Champion",
+    "name": "Carlos Alcaraz",
+    "score": "6-2, 7-6 (7)",
+    "note": "Beat Zverev in the final"
+   },
+   {
+    "pos": "Runner-up",
+    "name": "Alexander Zverev",
+    "score": "7-6 (0), 6-4",
+    "note": "Beat Medvedev in the semifinals"
+   },
+   {
+    "pos": "Semifinal",
+    "name": "Ben Shelton",
+    "score": "3-6, 6-3, 7-6 (1)",
+    "note": "Lost to Alcaraz"
+   },
+   {
+    "pos": "Semifinal",
+    "name": "Daniil Medvedev",
+    "score": "7-6 (0), 6-4",
+    "note": "Lost to Zverev"
+   }
+  ],
+  "winnerPay": "$5,171,000 for an undefeated champion (2026)"
+ },
+ "rankings": [
+  {
+   "title": "World ranking",
+   "asOf": "2026-12-14",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Alexander Zverev",
+     "value": "10,350"
+    },
+    {
+     "rank": 2,
+     "name": "Jannik Sinner",
+     "value": "7,950"
+    },
+    {
+     "rank": 3,
+     "name": "Carlos Alcaraz",
+     "value": "7,600"
+    },
+    {
+     "rank": 4,
+     "name": "Ben Shelton",
+     "value": "5,570"
+    },
+    {
+     "rank": 5,
+     "name": "Daniil Medvedev",
+     "value": "4,220"
+    },
+    {
+     "rank": 6,
+     "name": "Arthur Fils",
+     "value": "3,825"
+    },
+    {
+     "rank": 7,
+     "name": "Flavio Cobolli",
+     "value": "3,680"
+    },
+    {
+     "rank": 8,
+     "name": "Frances Tiafoe",
+     "value": "3,590"
+    },
+    {
+     "rank": 9,
+     "name": "Taylor Fritz",
+     "value": "3,300"
+    },
+    {
+     "rank": 10,
+     "name": "Rafael Jodar",
+     "value": "3,234"
+    }
+   ]
+  },
+  {
+   "title": "Top American men, by world ranking",
+   "asOf": "2026-12-14",
+   "rows": [
+    {
+     "rank": 4,
+     "name": "Ben Shelton",
+     "value": "5,570"
+    },
+    {
+     "rank": 8,
+     "name": "Frances Tiafoe",
+     "value": "3,590"
+    },
+    {
+     "rank": 9,
+     "name": "Taylor Fritz",
+     "value": "3,300"
+    },
+    {
+     "rank": 13,
+     "name": "Tommy Paul",
+     "value": "2,925"
+    },
+    {
+     "rank": 19,
+     "name": "Brandon Nakashima",
+     "value": "2,360"
+    }
+   ]
+  }
+ ],
+ "majors": [
+  {
+   "date": "2027-01-17",
+   "endDate": "2027-01-31",
+   "name": "Australian Open",
+   "course": "Melbourne Park",
+   "city": "Melbourne, Australia",
+   "location": "Melbourne, Australia",
+   "surface": "Hard",
+   "purse": "A$111.5 million total, about $75 million (2026)",
+   "defending": "Carlos Alcaraz",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "A$4.15 million, about $2.8 million (2026)"
+  },
+  {
+   "date": "2027-05-23",
+   "endDate": "2027-06-06",
+   "name": "French Open",
+   "course": "Roland Garros",
+   "city": "Paris, France",
+   "location": "Paris, France",
+   "surface": "Clay",
+   "purse": "€61.7 million total, about $72 million (2026)",
+   "defending": "Alexander Zverev",
+   "tv": "TNT, truTV",
+   "watch": [
+    {
+     "name": "TNT",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "truTV",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "HBO Max",
+     "kind": "Streaming",
+     "note": "Every match, subscription needed"
+    }
+   ],
+   "winnerPay": "€2.8 million, about $3.25 million (2026)"
+  },
+  {
+   "date": "2027-06-28",
+   "endDate": "2027-07-11",
+   "name": "Wimbledon",
+   "course": "All England Club",
+   "city": "London, England",
+   "location": "London, England",
+   "surface": "Grass",
+   "purse": "£64.2 million total (2026)",
+   "defending": "Jannik Sinner",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "£3.6 million, about $4.8 million (2026)"
+  },
+  {
+   "date": "2027-08-29",
+   "endDate": "2027-09-12",
+   "name": "U.S. Open",
+   "course": "USTA Billie Jean King National Tennis Center",
+   "city": "New York, New York",
+   "location": "New York, New York",
+   "surface": "Hard",
+   "purse": "$108 million total (2026)",
+   "defending": "Alexander Zverev",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "$5.5 million (2026)"
+  }
+ ],
+ "schedule": [
+  {
+   "date": "2027-01-01",
+   "endDate": "2027-01-10",
+   "name": "United Cup",
+   "course": "RAC Arena and Ken Rosewall Arena",
+   "city": "Perth and Sydney, Australia",
+   "location": "Perth and Sydney, Australia",
+   "surface": "Hard",
+   "purse": "About $11.8 million, men and women combined (2026)",
+   "defending": "Poland",
+   "kind": "Team",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Showed the 2026 event; 2027 listing not published yet"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-01-03",
+   "endDate": "2027-01-10",
+   "name": "Brisbane International",
+   "course": "Queensland Tennis Centre",
+   "city": "Brisbane, Australia",
+   "location": "Brisbane, Australia",
+   "surface": "Hard",
+   "purse": "$800,045 (2026)",
+   "defending": "Daniil Medvedev",
+   "kind": "250",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$114,060 (2026)"
+  },
+  {
+   "date": "2027-01-04",
+   "endDate": null,
+   "name": "Hong Kong Open",
+   "course": "Victoria Park Tennis Stadium",
+   "city": "Hong Kong",
+   "location": "Hong Kong",
+   "surface": "Hard",
+   "purse": "$700,045 (2026)",
+   "defending": "Alexander Bublik",
+   "kind": "250",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$106,460 (2026)"
+  },
+  {
+   "date": "2027-01-11",
+   "endDate": null,
+   "name": "Adelaide International",
+   "course": "Memorial Drive",
+   "city": "Adelaide, Australia",
+   "location": "Adelaide, Australia",
+   "surface": "Hard",
+   "purse": "$700,045 (2026)",
+   "defending": "Tomas Machac",
+   "kind": "250",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$106,490 (2026)"
+  },
+  {
+   "date": "2027-01-11",
+   "endDate": null,
+   "name": "ASB Classic",
+   "course": null,
+   "city": "Auckland, New Zealand",
+   "location": "Auckland, New Zealand",
+   "surface": "Hard",
+   "purse": "$700,045 (2026)",
+   "defending": "Jakub Mensik",
+   "kind": "250",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$106,460 (2026)"
+  },
+  {
+   "date": "2027-01-17",
+   "endDate": "2027-01-31",
+   "name": "Australian Open",
+   "course": "Melbourne Park",
+   "city": "Melbourne, Australia",
+   "location": "Melbourne, Australia",
+   "surface": "Hard",
+   "purse": "A$111.5 million total, about $75 million (2026)",
+   "defending": "Carlos Alcaraz",
+   "kind": "Major",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "A$4.15 million, about $2.8 million (2026)"
+  },
+  {
+   "date": "2027-02-05",
+   "endDate": "2027-02-07",
+   "name": "Davis Cup first round: United States vs. Chinese Taipei",
+   "course": null,
+   "city": "United States, site not confirmed",
+   "location": "United States, site not confirmed",
+   "surface": null,
+   "purse": null,
+   "defending": null,
+   "kind": "Team",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    }
+   ],
+   "winnerPay": null
+  },
+  {
+   "date": "2027-02-08",
+   "endDate": null,
+   "name": "Dallas Open",
+   "course": "Ford Center at The Star",
+   "city": "Frisco, Texas",
+   "location": "Frisco, Texas",
+   "surface": "Hard, indoor",
+   "purse": "$2,833,335 (2026)",
+   "defending": "Ben Shelton",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$529,945 (2026)"
+  },
+  {
+   "date": "2027-02-08",
+   "endDate": "2027-02-14",
+   "name": "Rotterdam Open",
+   "course": "Rotterdam Ahoy",
+   "city": "Rotterdam, Netherlands",
+   "location": "Rotterdam, Netherlands",
+   "surface": "Hard, indoor",
+   "purse": "€2,462,660 (2026)",
+   "defending": "Alex de Minaur",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€460,555, about $542,000 (2026)"
+  },
+  {
+   "date": "2027-02-15",
+   "endDate": null,
+   "name": "Qatar Open",
+   "course": "Khalifa International Tennis and Squash Complex",
+   "city": "Doha, Qatar",
+   "location": "Doha, Qatar",
+   "surface": "Hard",
+   "purse": "$2,833,335 (2026)",
+   "defending": "Carlos Alcaraz",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$529,945 (2026)"
+  },
+  {
+   "date": "2027-02-15",
+   "endDate": null,
+   "name": "Rio Open",
+   "course": "Jockey Club Brasileiro",
+   "city": "Rio de Janeiro, Brazil",
+   "location": "Rio de Janeiro, Brazil",
+   "surface": null,
+   "purse": "$2,469,450 (2026)",
+   "defending": "Tomas Martin Etcheverry",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$461,835 (2026)"
+  },
+  {
+   "date": "2027-02-22",
+   "endDate": null,
+   "name": "Dubai Championships",
+   "course": "Dubai Duty Free Tennis Stadium",
+   "city": "Dubai, United Arab Emirates",
+   "location": "Dubai, United Arab Emirates",
+   "surface": "Hard",
+   "purse": "$3,311,005 (2026)",
+   "defending": "Daniil Medvedev",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$619,160 (2026)"
+  },
+  {
+   "date": "2027-02-22",
+   "endDate": null,
+   "name": "Mexican Open",
+   "course": "Arena GNP Seguros",
+   "city": "Acapulco, Mexico",
+   "location": "Acapulco, Mexico",
+   "surface": "Hard",
+   "purse": "More than $2.4 million (2026)",
+   "defending": "Flavio Cobolli",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$461,835 (2026)"
+  },
+  {
+   "date": "2027-03-03",
+   "endDate": "2027-03-14",
+   "name": "Indian Wells",
+   "course": "Indian Wells Tennis Garden",
+   "city": "Indian Wells, California",
+   "location": "Indian Wells, California",
+   "surface": "Hard",
+   "purse": "$9.4 million (2026)",
+   "defending": "Jannik Sinner",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$1,151,380 (2026)"
+  },
+  {
+   "date": "2027-03-17",
+   "endDate": "2027-03-28",
+   "name": "Miami Open",
+   "course": "Hard Rock Stadium",
+   "city": "Miami Gardens, Florida",
+   "location": "Miami Gardens, Florida",
+   "surface": "Hard",
+   "purse": "$9.4 million (2026)",
+   "defending": "Jannik Sinner",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$1,151,380 (2026)"
+  },
+  {
+   "date": "2027-04-04",
+   "endDate": "2027-04-11",
+   "name": "Monte-Carlo Masters",
+   "course": "Monte-Carlo Country Club",
+   "city": "Monte Carlo, Monaco",
+   "location": "Monte Carlo, Monaco",
+   "surface": "Clay",
+   "purse": "€6.3 million (2026)",
+   "defending": "Jannik Sinner",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€974,370, about $1.14 million (2026)"
+  },
+  {
+   "date": "2027-04-12",
+   "endDate": "2027-04-18",
+   "name": "Barcelona Open",
+   "course": "Real Club de Tenis Barcelona",
+   "city": "Barcelona, Spain",
+   "location": "Barcelona, Spain",
+   "surface": "Clay",
+   "purse": "€2,950,310, about $3.4 million (2026)",
+   "defending": "Arthur Fils",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€546,400 (2026)"
+  },
+  {
+   "date": "2027-04-12",
+   "endDate": "2027-04-18",
+   "name": "Munich Open",
+   "course": "MTTC Iphitos",
+   "city": "Munich, Germany",
+   "location": "Munich, Germany",
+   "surface": "Clay",
+   "purse": "€2,561,110 (2026)",
+   "defending": "Ben Shelton",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€478,935, about $559,000 (2026)"
+  },
+  {
+   "date": "2027-04-21",
+   "endDate": "2027-05-02",
+   "name": "Madrid Open",
+   "course": "Caja Mágica",
+   "city": "Madrid, Spain",
+   "location": "Madrid, Spain",
+   "surface": "Clay",
+   "purse": "€8.2 million (2026)",
+   "defending": "Jannik Sinner",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€1,007,165 (2026)"
+  },
+  {
+   "date": "2027-05-05",
+   "endDate": "2027-05-16",
+   "name": "Italian Open",
+   "course": "Foro Italico",
+   "city": "Rome, Italy",
+   "location": "Rome, Italy",
+   "surface": "Clay",
+   "purse": "€8.2 million (2026)",
+   "defending": "Jannik Sinner",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€1,007,165, about $1.18 million (2026)"
+  },
+  {
+   "date": "2027-05-16",
+   "endDate": "2027-05-22",
+   "name": "Hamburg Open",
+   "course": "Am Rothenbaum",
+   "city": "Hamburg, Germany",
+   "location": "Hamburg, Germany",
+   "surface": "Clay",
+   "purse": "€2,219,670, about $2.5 million (2026)",
+   "defending": "Ignacio Buse",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€415,140, about $484,000 (2026)"
+  },
+  {
+   "date": "2027-05-23",
+   "endDate": "2027-06-06",
+   "name": "French Open",
+   "course": "Roland Garros",
+   "city": "Paris, France",
+   "location": "Paris, France",
+   "surface": "Clay",
+   "purse": "€61.7 million total, about $72 million (2026)",
+   "defending": "Alexander Zverev",
+   "kind": "Major",
+   "tv": "TNT, truTV",
+   "watch": [
+    {
+     "name": "TNT",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "truTV",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "HBO Max",
+     "kind": "Streaming",
+     "note": "Every match, subscription needed"
+    }
+   ],
+   "winnerPay": "€2.8 million, about $3.25 million (2026)"
+  },
+  {
+   "date": "2027-06-14",
+   "endDate": "2027-06-20",
+   "name": "Halle Open",
+   "course": "OWL Arena",
+   "city": "Halle, Germany",
+   "location": "Halle, Germany",
+   "surface": "Grass",
+   "purse": "€2,583,330 (2026)",
+   "defending": "Frances Tiafoe",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€483,145, about $560,000 (2026)"
+  },
+  {
+   "date": "2027-06-14",
+   "endDate": "2027-06-20",
+   "name": "Queen's Club Championships",
+   "course": "Queen's Club",
+   "city": "London, England",
+   "location": "London, England",
+   "surface": "Grass",
+   "purse": "€2,583,330 (2026)",
+   "defending": "Francisco Cerundolo",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€483,145, about $560,000 (2026)"
+  },
+  {
+   "date": "2027-06-28",
+   "endDate": "2027-07-11",
+   "name": "Wimbledon",
+   "course": "All England Club",
+   "city": "London, England",
+   "location": "London, England",
+   "surface": "Grass",
+   "purse": "£64.2 million total (2026)",
+   "defending": "Jannik Sinner",
+   "kind": "Major",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "£3.6 million, about $4.8 million (2026)"
+  },
+  {
+   "date": "2027-07-26",
+   "endDate": "2027-08-01",
+   "name": "DC Open",
+   "course": "William H.G. FitzGerald Tennis Center",
+   "city": "Washington, D.C.",
+   "location": "Washington, D.C.",
+   "surface": "Hard",
+   "purse": "$2,469,450 (2026)",
+   "defending": "Taylor Fritz",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$461,835 (2026)"
+  },
+  {
+   "date": "2027-08-01",
+   "endDate": "2027-08-12",
+   "name": "Canadian Open",
+   "course": "Sobeys Stadium",
+   "city": "Toronto, Canada",
+   "location": "Toronto, Canada",
+   "surface": "Hard",
+   "purse": "$9.4 million (2026)",
+   "defending": "Ben Shelton",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$1,151,420 (2026)"
+  },
+  {
+   "date": "2027-08-12",
+   "endDate": null,
+   "name": "Cincinnati Open",
+   "course": "Lindner Family Tennis Center",
+   "city": "Mason, Ohio",
+   "location": "Mason, Ohio",
+   "surface": "Hard",
+   "purse": "$9.4 million (2026)",
+   "defending": "Arthur Fils",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$1,151,380 (2026)"
+  },
+  {
+   "date": "2027-08-29",
+   "endDate": "2027-09-12",
+   "name": "U.S. Open",
+   "course": "USTA Billie Jean King National Tennis Center",
+   "city": "New York, New York",
+   "location": "New York, New York",
+   "surface": "Hard",
+   "purse": "$108 million total (2026)",
+   "defending": "Alexander Zverev",
+   "kind": "Major",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": null
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN subscription needed"
+    }
+   ],
+   "winnerPay": "$5.5 million (2026)"
+  },
+  {
+   "date": "2027-09-24",
+   "endDate": "2027-09-26",
+   "name": "Laver Cup",
+   "course": "Intuit Dome",
+   "city": "Inglewood, California",
+   "location": "Inglewood, California",
+   "surface": "Hard, indoor",
+   "purse": "$1.5 million (2026)",
+   "defending": null,
+   "kind": "Team",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    }
+   ],
+   "winnerPay": "$250,000 for each player on the winning team (2026)"
+  },
+  {
+   "date": "2027-09-29",
+   "endDate": "2027-10-05",
+   "name": "Japan Open",
+   "course": "Ariake Coliseum",
+   "city": "Tokyo, Japan",
+   "location": "Tokyo, Japan",
+   "surface": "Hard",
+   "purse": "$2,342,275 (2026)",
+   "defending": "Carlos Alcaraz",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$437,955 (2026)"
+  },
+  {
+   "date": "2027-09-29",
+   "endDate": "2027-10-05",
+   "name": "China Open",
+   "course": "National Tennis Center",
+   "city": "Beijing, China",
+   "location": "Beijing, China",
+   "surface": "Hard",
+   "purse": "$4,089,385 (2026)",
+   "defending": "Novak Djokovic",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$764,750 (2026)"
+  },
+  {
+   "date": "2027-10-06",
+   "endDate": "2027-10-17",
+   "name": "Shanghai Masters",
+   "course": "Qizhong Forest Sports City Arena",
+   "city": "Shanghai, China",
+   "location": "Shanghai, China",
+   "surface": "Hard",
+   "purse": "$9.4 million (2026)",
+   "defending": "Alejandro Davidovich Fokina",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$1,151,380 (2026)"
+  },
+  {
+   "date": "2027-10-25",
+   "endDate": "2027-10-31",
+   "name": "Swiss Indoors",
+   "course": "St. Jakobshalle",
+   "city": "Basel, Switzerland",
+   "location": "Basel, Switzerland",
+   "surface": "Hard, indoor",
+   "purse": "€2,584,155 (2026)",
+   "defending": "Valentin Vacherot",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€483,335, about $542,000 (2026)"
+  },
+  {
+   "date": "2027-10-25",
+   "endDate": "2027-10-31",
+   "name": "Vienna Open",
+   "course": "Wiener Stadthalle",
+   "city": "Vienna, Austria",
+   "location": "Vienna, Austria",
+   "surface": "Hard, indoor",
+   "purse": "€2,797,985 (2026)",
+   "defending": "Carlos Alcaraz",
+   "kind": "500",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€523,305 (2026)"
+  },
+  {
+   "date": "2027-11-01",
+   "endDate": null,
+   "name": "Paris Masters",
+   "course": "Paris La Défense Arena",
+   "city": "Nanterre, France",
+   "location": "Nanterre, France",
+   "surface": "Hard, indoor",
+   "purse": "€6.3 million (2026)",
+   "defending": "Carlos Alcaraz",
+   "kind": "1000",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "€974,370, about $1.09 million (2026)"
+  },
+  {
+   "date": "2027-11-14",
+   "endDate": null,
+   "name": "ATP Finals",
+   "course": "Inalpi Arena",
+   "city": "Turin, Italy",
+   "location": "Turin, Italy",
+   "surface": "Hard, indoor",
+   "purse": "$15.75 million (2026)",
+   "defending": "Carlos Alcaraz",
+   "kind": "Finals",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    },
+    {
+     "name": "Tennis TV",
+     "kind": "Streaming",
+     "note": "Separate ATP subscription. Check that your match is included"
+    }
+   ],
+   "winnerPay": "$5,171,000 for an undefeated champion (2026)"
+  },
+  {
+   "date": "2027-11-22",
+   "endDate": null,
+   "name": "Davis Cup Final 8",
+   "course": null,
+   "city": "Bologna, Italy",
+   "location": "Bologna, Italy",
+   "surface": null,
+   "purse": "$4.9 million (2026)",
+   "defending": "Italy",
+   "kind": "Team",
+   "tv": "Tennis Channel",
+   "watch": [
+    {
+     "name": "Tennis Channel",
+     "kind": "TV",
+     "note": "Current home of the men's tour; 2027 deal not confirmed"
+    },
+    {
+     "name": "Tennis Channel streaming",
+     "kind": "Streaming",
+     "note": "Tennis Channel subscription needed, also sold through Amazon"
+    }
+   ],
+   "winnerPay": "$1.5 million for the winning team (2026)"
+  }
+ ],
+ "players": [
+  {
+   "name": "Alexander Zverev",
+   "pos": "Germany",
+   "role": "World No. 1, French Open and U.S. Open champion",
+   "statline": "Won his first two Slams, lost the Wimbledon final and finished a season at No. 1 for the first time.",
+   "stats": [
+    {
+     "label": "World ranking",
+     "rank": null,
+     "value": "1st"
+    },
+    {
+     "label": "Ranking points",
+     "rank": "1st",
+     "value": "10,350"
+    },
+    {
+     "label": "Slam titles in 2026",
+     "rank": null,
+     "value": "2"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "Most prize money on the men's tour in 2026"
+    },
+    {
+     "scope": "all-time",
+     "text": "First German to finish a year at No. 1 in the ATP rankings"
+    },
+    {
+     "scope": "all-time",
+     "text": "First German man to win the French Open since 1937"
+    }
+   ],
+   "money": "About $18.2 million in 2026 prize money",
+   "sayThis": [
+    "Zverev spent years as the best player without a Slam, then won two in one year."
+   ],
+   "earned": "$18.2 million",
+   "careerEarned": "$68.4 million (July 2026)"
+  },
+  {
+   "name": "Jannik Sinner",
+   "pos": "Italy",
+   "role": "World No. 2, Wimbledon champion, out injured",
+   "statline": "Went 44-3 with six titles before a knee injury ended his season.",
+   "stats": [
+    {
+     "label": "Record",
+     "rank": null,
+     "value": "44-3"
+    },
+    {
+     "label": "Titles",
+     "rank": "Tied for 1st",
+     "value": "6"
+    },
+    {
+     "label": "World ranking",
+     "rank": null,
+     "value": "2nd"
+    },
+    {
+     "label": "Career Slams",
+     "rank": null,
+     "value": "5"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "all-time",
+     "text": "First man to win five Masters 1000 events in a row"
+    },
+    {
+     "scope": "league",
+     "text": "Voted fans' favorite for the fourth straight year"
+    }
+   ],
+   "money": "$11,607,775 in 2026 prize money",
+   "sayThis": [
+    "Sinner went 44-3 this year and still did not finish No. 1."
+   ],
+   "earned": "$11.6 million",
+   "careerEarned": "$69.6 million (July 2026)"
+  },
+  {
+   "name": "Carlos Alcaraz",
+   "pos": "Spain",
+   "role": "World No. 3, Australian Open and ATP Finals champion",
+   "statline": "Won six titles despite missing about four months with a wrist injury.",
+   "stats": [
+    {
+     "label": "Titles",
+     "rank": "Tied for 1st",
+     "value": "6"
+    },
+    {
+     "label": "World ranking",
+     "rank": null,
+     "value": "3rd"
+    },
+    {
+     "label": "Ranking points",
+     "rank": "3rd",
+     "value": "7,600"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "all-time",
+     "text": "Youngest man to win all four Slams"
+    },
+    {
+     "scope": "league",
+     "text": "Won the ATP Finals for the first time"
+    },
+    {
+     "scope": "league",
+     "text": "Three-time winner of the ATP sportsmanship award"
+    }
+   ],
+   "money": "$12,489,342 in 2026 prize money",
+   "sayThis": [],
+   "earned": "$12.5 million",
+   "careerEarned": "$65.0 million (July 2026)"
+  },
+  {
+   "name": "Ben Shelton",
+   "pos": "United States",
+   "role": "World No. 4 and top American",
+   "statline": "Won four titles and reached his first Slam final, losing to Zverev at the U.S. Open. He was born in Atlanta, where his father coached at Georgia Tech.",
+   "stats": [
+    {
+     "label": "World ranking",
+     "rank": "1st among Americans",
+     "value": "4th"
+    },
+    {
+     "label": "Titles",
+     "rank": null,
+     "value": "4"
+    },
+    {
+     "label": "Ranking points",
+     "rank": "4th",
+     "value": "5,570"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "career",
+     "text": "Career-high year-end ranking"
+    },
+    {
+     "scope": "career",
+     "text": "First Grand Slam final"
+    },
+    {
+     "scope": "league",
+     "text": "Won back-to-back Canadian Opens"
+    }
+   ],
+   "money": "$8,292,256 in 2026 prize money",
+   "sayThis": [
+    "Shelton just hired the coach who helped Alcaraz win six majors."
+   ],
+   "earned": "$8.3 million",
+   "careerEarned": "More than $15 million (Sept. 2026)"
+  },
+  {
+   "name": "Daniil Medvedev",
+   "pos": "Russia",
+   "role": "World No. 5 and defending Brisbane champion",
+   "statline": "Won Brisbane and Dubai, then reached the semifinals of the ATP Finals.",
+   "stats": [
+    {
+     "label": "World ranking",
+     "rank": null,
+     "value": "5th"
+    },
+    {
+     "label": "Ranking points",
+     "rank": "5th",
+     "value": "4,220"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "league",
+     "text": "First top seed to win Brisbane since Roger Federer in 2015"
+    }
+   ],
+   "money": null,
+   "sayThis": [
+    "Medvedev is quietly back in the top five, and he defends his Brisbane title first."
+   ],
+   "earned": "$5.7 million",
+   "careerEarned": null
+  },
+  {
+   "name": "Arthur Fils",
+   "pos": "France",
+   "role": "World No. 6 and Cincinnati champion",
+   "statline": "Won Cincinnati for his first Masters 1000 title and also took Barcelona.",
+   "stats": [
+    {
+     "label": "World ranking",
+     "rank": null,
+     "value": "6th"
+    },
+    {
+     "label": "Masters 1000 record",
+     "rank": null,
+     "value": "22-7"
+    },
+    {
+     "label": "Ranking points",
+     "rank": "6th",
+     "value": "3,825"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "career",
+     "text": "First Masters 1000 title"
+    },
+    {
+     "scope": "career",
+     "text": "First year-end top 10 finish"
+    }
+   ],
+   "money": null,
+   "sayThis": [
+    "Fils went 22-7 at the biggest events below the Slams."
+   ],
+   "earned": "$4.7 million",
+   "careerEarned": null
+  },
+  {
+   "name": "Frances Tiafoe",
+   "pos": "United States",
+   "role": "World No. 8 and Halle champion",
+   "statline": "Reached three finals, winning in Halle and losing to Fils in Cincinnati.",
+   "stats": [
+    {
+     "label": "World ranking",
+     "rank": "2nd among Americans",
+     "value": "8th"
+    },
+    {
+     "label": "Finals",
+     "rank": null,
+     "value": "3"
+    },
+    {
+     "label": "Record vs. top 10",
+     "rank": null,
+     "value": "6-7"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "career",
+     "text": "First title since 2023"
+    }
+   ],
+   "money": null,
+   "sayThis": [
+    "Tiafoe had not won a title since 2023. Now he is in the top 10."
+   ],
+   "earned": "$5.2 million",
+   "careerEarned": "At least $18.7 million"
+  },
+  {
+   "name": "Taylor Fritz",
+   "pos": "United States",
+   "role": "World No. 9 and Washington champion",
+   "statline": "Won Washington and Stockholm in a year slowed by knee tendinitis.",
+   "stats": [
+    {
+     "label": "World ranking",
+     "rank": "3rd among Americans",
+     "value": "9th"
+    },
+    {
+     "label": "Titles",
+     "rank": null,
+     "value": "2"
+    },
+    {
+     "label": "Ranking points",
+     "rank": "9th",
+     "value": "3,300"
+    }
+   ],
+   "ranks": [
+    {
+     "scope": "season",
+     "text": "Made his only Slam quarterfinal of the year at Wimbledon"
+    }
+   ],
+   "money": null,
+   "sayThis": [
+    "Fritz had a down year and still finished in the top 10. That is how good he is."
+   ],
+   "earned": "$3.7 million",
+   "careerEarned": "$32.0 million (Aug. 2026)"
+  }
+ ],
+ "alumni": [
+  {
+   "name": "Ethan Quinn",
+   "school": "Georgia",
+   "note": "Won the NCAA singles title as a Bulldog. Reached a career-high No. 45 in July and was No. 67 in mid-November.",
+   "earned": "About $983,000",
+   "kind": "college"
+  },
+  {
+   "name": "Jan Zielinski",
+   "school": "Georgia",
+   "note": "Doubles specialist with two Grand Slam mixed doubles titles. Part of the Poland team that won the 2026 United Cup.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Andreja Petrovic",
+   "school": "Florida State",
+   "note": "Reached a career-high No. 604 in singles in October.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "John Isner",
+   "school": "Georgia",
+   "note": "Retired. Led the undefeated 2007 Bulldogs to the NCAA team title before a long pro career.",
+   "earned": null,
+   "kind": "college"
+  },
+  {
+   "name": "Ben Shelton",
+   "school": "Atlanta",
+   "note": "Born in Atlanta while his father, Bryan, coached at Georgia Tech. He is now No. 4 in the world.",
+   "earned": "$8.3 million",
+   "kind": "atlanta"
+  },
+  {
+   "name": "Andres Martin",
+   "school": "Georgia Tech",
+   "note": "Reached a career-high No. 250 in singles in March and was No. 314 at the end of August.",
+   "earned": null,
+   "kind": "atlanta"
+  },
+  {
+   "name": "Keshav Chopra",
+   "school": "Georgia Tech",
+   "note": "Hit a career-high No. 641 in singles on November 30.",
+   "earned": null,
+   "kind": "atlanta"
+  }
+ ],
+ "money": {
+  "headline": "Zverev earned about $18.2 million in prize money in 2026, nearly $6 million more than anyone else.",
+  "items": [
+   {
+    "label": "U.S. Open total purse, 2026",
+    "value": "$108 million"
+   },
+   {
+    "label": "U.S. Open men's champion, 2026",
+    "value": "$5.5 million"
+   },
+   {
+    "label": "Wimbledon total purse, 2026",
+    "value": "£64.2 million"
+   },
+   {
+    "label": "Wimbledon men's champion, 2026",
+    "value": "£3.6 million, about $4.8 million"
+   },
+   {
+    "label": "ATP Finals total purse, 2026",
+    "value": "$15.75 million"
+   },
+   {
+    "label": "Miami Open men's champion, 2026",
+    "value": "$1,151,380"
+   },
+   {
+    "label": "ATP Finals champion's check, Alcaraz, 2026",
+    "value": "$5,171,000"
+   },
+   {
+    "label": "French Open men's champion's check, Zverev, 2026",
+    "value": "€2.8 million, about $3.25 million"
+   },
+   {
+    "label": "Australian Open men's champion's check, Alcaraz, 2026",
+    "value": "A$4.15 million, about $2.8 million"
+   },
+   {
+    "label": "Rome men's champion's check, Sinner, 2026",
+    "value": "€1,007,165, about $1.18 million"
+   }
+  ],
+  "topEarners": [
+   {
+    "name": "Alexander Zverev",
+    "value": "About $18.2 million",
+    "note": "French Open and U.S. Open champion"
+   },
+   {
+    "name": "Carlos Alcaraz",
+    "value": "$12,489,342",
+    "note": "41 percent of it came from the ATP Finals"
+   },
+   {
+    "name": "Jannik Sinner",
+    "value": "$11,607,775",
+    "note": "Season cut short by injury"
+   },
+   {
+    "name": "Ben Shelton",
+    "value": "$8,292,256",
+    "note": "Top American"
+   },
+   {
+    "name": "Daniil Medvedev",
+    "value": "$5,662,763",
+    "note": "Won Brisbane and Dubai"
+   },
+   {
+    "name": "Frances Tiafoe",
+    "value": "$5,206,987",
+    "note": "Halle champion and Cincinnati runner-up"
+   },
+   {
+    "name": "Flavio Cobolli",
+    "value": "About $5.06 million",
+    "note": "Acapulco champion and Munich runner-up"
+   },
+   {
+    "name": "Arthur Fils",
+    "value": "About $4.65 million",
+    "note": "Cincinnati and Barcelona champion"
+   },
+   {
+    "name": "Alex de Minaur",
+    "value": "About $4.20 million",
+    "note": "Rotterdam champion"
+   },
+   {
+    "name": "Novak Djokovic",
+    "value": "$4,070,490",
+    "note": "Beijing champion, 10th on the list"
+   }
+  ]
+ },
+ "history": [
+  {
+   "label": "Youngest man to win all four Slams",
+   "value": "Carlos Alcaraz, in 2026"
+  },
+  {
+   "label": "Straight Masters 1000 titles",
+   "value": "Jannik Sinner, first man to win five in a row"
+  },
+  {
+   "label": "Straight Davis Cup titles for Italy",
+   "value": "Four"
+  },
+  {
+   "label": "First German year-end No. 1 in the ATP rankings",
+   "value": "Alexander Zverev"
+  },
+  {
+   "label": "Last German man to win the French Open before Zverev",
+   "value": "Henner Henkel, 1937"
+  },
+  {
+   "label": "Novak Djokovic's career titles",
+   "value": "102"
+  }
+ ],
+ "teamGolf": "Italy won its fourth straight Davis Cup in November, beating Spain 2-1 in Bologna. The United States hosts Chinese Taipei in the first round of the 2027 Davis Cup February 5 to 7. The United Cup, for mixed teams, opens the season January 1.",
+ "dates": [
+  {
+   "date": "2027-01-01",
+   "label": "Tennis: United Cup mixed team event begins"
+  },
+  {
+   "date": "2027-01-17",
+   "label": "Tennis: Australian Open begins (men and women)"
+  },
+  {
+   "date": "2027-02-05",
+   "label": "Men's tennis: US hosts Chinese Taipei in the Davis Cup"
+  },
+  {
+   "date": "2027-03-03",
+   "label": "Men's tennis: Indian Wells begins"
+  },
+  {
+   "date": "2027-05-23",
+   "label": "Tennis: French Open begins (men and women)"
+  },
+  {
+   "date": "2027-06-28",
+   "label": "Tennis: Wimbledon begins (men and women)"
+  },
+  {
+   "date": "2027-08-29",
+   "label": "Tennis: U.S. Open begins (men and women)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Tennis Majors 2027 calendar",
+   "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+  },
+  {
+   "title": "Racquet Social 2027 ATP schedule",
+   "url": "https://racquetsocial.com/2027-atp-tournaments-schedule-the-full-calendar-of-tournaments-and-key-dates/"
+  },
+  {
+   "title": "Tennisrace 2027 ATP calendar",
+   "url": "https://www.tennisrace.ai/calendar/2027/atp"
+  },
+  {
+   "title": "ESPN rankings",
+   "url": "https://www.espn.com/tennis/rankings"
+  },
+  {
+   "title": "ATP year-end rankings",
+   "url": "https://www.atptour.com/en/news/year-end-pif-atp-rankings-2026-release"
+  },
+  {
+   "title": "ATP story of the season",
+   "url": "https://www.atptour.com/en/news/story-of-the-2026-season"
+  },
+  {
+   "title": "Vanguard on the ATP Finals",
+   "url": "https://www.vanguardngr.com/2026/11/alcaraz-downs-zverev-to-win-atp-finals-for-first-time/"
+  },
+  {
+   "title": "Tennis Watcher on prize money",
+   "url": "https://www.tenniswatcher.com/en/news/atp-2026-prize-money-how-much-alcaraz-sinner-and-zverev-earned"
+  },
+  {
+   "title": "Tennis365 on Sinner's withdrawal",
+   "url": "https://www.tennis365.com/tennis-news/jannik-sinners-withdrawal-2027-australian-open-confirmed-update"
+  },
+  {
+   "title": "ATP on Shelton and Ferrero",
+   "url": "https://www.atptour.com/en/news/shelton-ferrero-coaching-news-2026"
+  },
+  {
+   "title": "United Cup broadcasters",
+   "url": "https://www.unitedcup.com/en/about/broadcasters"
+  },
+  {
+   "title": "World Tennis Magazine on the Davis Cup draw",
+   "url": "https://worldtennismagazine.com/united-states-draws-chinese-taipei-at-home-in-first-round-of-2027-davis-cup-qualifiers/"
+  },
+  {
+   "title": "Yahoo Sports on the TNT French Open deal",
+   "url": "https://sports.yahoo.com/tnt-sports-reaches-10-deal-140042636.html"
+  },
+  {
+   "title": "MySports Australian Open odds",
+   "url": "https://mysports.ai/en/posts/betting-tips/australian-open-2027-favorites-odds/"
+  }
+ ]
+}

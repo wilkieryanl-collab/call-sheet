@@ -1,0 +1,1911 @@
+{
+ "coach": {
+  "buyout": "85% of remaining salary if fired without cause; he owes FSU $1.75M if he leaves before April 2027",
+  "contractThrough": "April 30, 2030",
+  "hotSeat": "Safe: year two of a rebuild",
+  "name": "Luke Loucks",
+  "note": "Former FSU point guard and NBA assistant. He went 18-15 last season, with an FSU rookie-coach record 10 ACC wins, and has a $1.7 million staff pool.",
+  "recordHere": "28-19",
+  "salary": "$2.175M in 2026-27",
+  "salaryRank": null,
+  "since": "2025",
+  "staff": [
+   {
+    "name": "Jim Moran",
+    "role": "Associate head coach",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "Second season; came from the NBA"
+   },
+   {
+    "name": "Michael Fly",
+    "role": "Assistant coach and general manager",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "Also runs personnel; hired in 2025"
+   },
+   {
+    "name": "Gerald Gillion",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "Hired in 2025 from LIU"
+   },
+   {
+    "name": "Derwin Kitchen",
+    "role": "Assistant coach, player development",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": null
+   },
+   {
+    "name": "Justin Lindner",
+    "role": "Assistant coach, player development",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "Promoted; first season as an assistant"
+   },
+   {
+    "name": "Kyle Washington",
+    "role": "Assistant coach",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "Promoted from director of video and scouting"
+   },
+   {
+    "name": "Ben O'Donnell",
+    "role": "Director of performance",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": null
+   },
+   {
+    "name": "Aiden Malone",
+    "role": "Director of basketball operations",
+    "salary": null,
+    "contract": null,
+    "source": "Seminoles.com",
+    "note": "Promoted from graduate assistant"
+   }
+  ],
+  "title": "Head coach",
+  "contract": "5 years, $2M in year one rising to $2.75M in 2029-30, signed 2025",
+  "salarySource": "On3"
+ },
+ "dates": [
+  {
+   "date": "2026-12-29",
+   "label": "ACC men's basketball: FSU opens conference play at home against Syracuse"
+  },
+  {
+   "date": "2027-03-06",
+   "label": "ACC men's basketball: FSU ends the regular season at home against Miami"
+  },
+  {
+   "date": "2027-03-09",
+   "label": "ACC men's basketball: conference tournament begins in Greensboro"
+  }
+ ],
+ "dontSay": "Do not call this a Leonard Hamilton team. Hamilton retired in 2025; former FSU point guard Luke Loucks is in year two and plays a faster, higher-scoring style.",
+ "fit": {
+  "playoffOdds": null,
+  "powerRank": "No. 77 NET (Dec. 21)",
+  "strengths": [
+   "Rancik, about 21 points a game",
+   "10-0 outside the four big tests",
+   "Ponder's rebounding inside"
+  ],
+  "summary": "Nearly the whole ACC has a good record: 17 of 18 teams are above .500. FSU's 10-4 sits in the lower middle, and without a win over a top opponent it enters league play outside the safe tournament picture.",
+  "titleOdds": null,
+  "weaknesses": [
+   "Turnovers that become easy points",
+   "No win over a top opponent",
+   "Two key players hurt"
+  ]
+ },
+ "history": [
+  {
+   "label": "Final Fours",
+   "value": "1 (1972, national runner-up)"
+  },
+  {
+   "label": "ACC tournament titles",
+   "value": "1 (2012, with Loucks at point guard)"
+  },
+  {
+   "label": "ACC regular-season titles",
+   "value": "1 (2020)"
+  },
+  {
+   "label": "Last NCAA Tournament",
+   "value": "2021 (Sweet 16)"
+  },
+  {
+   "label": "Coaching change",
+   "value": "Loucks replaced Leonard Hamilton, FSU's winningest coach, in 2025"
+  }
+ ],
+ "id": "fsu-bb",
+ "lastGame": {
+  "date": "2026-12-22",
+  "homeAway": "home",
+  "opponent": "Bethune-Cookman Wildcats",
+  "performers": [
+   {
+    "line": "30 pts, 11 reb, 13-16 FT",
+    "name": "Sebastian Rancik"
+   },
+   {
+    "line": "21 pts, game-winning three",
+    "name": "Kam Taylor"
+   }
+  ],
+  "result": "W",
+  "score": "76-73",
+  "summary": "FSU trailed by 10 in the second half before Kam Taylor's three with 0.9 seconds left. The Seminoles made 27 of 32 free throws."
+ },
+ "leagueTalk": [
+  "Pitt is the surprise of the ACC at 13-1, one season after going 13-20. Its last non-conference game was a 92-49 rout of Cleveland State.",
+  "Virginia is 12-1 and was No. 10 in the Dec. 14 AP poll, making it a real threat to Duke at the top.",
+  "Duke is 11-2 and has won eight straight, including a 74-63 win over Florida.",
+  "Clemson is the early disappointment at 7-7, the only ACC team without a winning record before league play."
+ ],
+ "log": [
+  {
+   "d": "2026-12-22",
+   "p": 60,
+   "r": "9-4"
+  },
+  {
+   "d": "2026-12-23",
+   "p": 54,
+   "r": "10-4"
+  }
+ ],
+ "money": {
+  "headline": "Loucks is on a five-year deal that started at $2 million. No reliable figures are public for player pay.",
+  "items": [
+   {
+    "label": "Loucks salary, 2025-26",
+    "value": "$2.0M"
+   },
+   {
+    "label": "Loucks salary, 2029-30",
+    "value": "$2.75M"
+   },
+   {
+    "label": "If FSU fires him",
+    "value": "85% of remaining salary owed"
+   },
+   {
+    "label": "If he leaves before April 2027",
+    "value": "He owes $1.75M (On3)"
+   },
+   {
+    "label": "Assistant coach pool",
+    "value": "$1.7M"
+   }
+  ],
+  "topEarners": []
+ },
+ "news": [
+  {
+   "date": "2026-12-22",
+   "headline": "Kam Taylor's last-second 3-pointer lifts FSU men to comeback win over Bethune-Cookman",
+   "source": "On3",
+   "summary": "Florida State escaped 2-11 Bethune-Cookman 76-73 when Kam Taylor hit a three-pointer with 0.9 seconds left. He had missed his first four threes. FSU trailed 53-45 with 9:42 to play, then Taylor and Sebastian Rancik scored the team's final 31 points. Rancik finished with 30 points and 11 rebounds, and Taylor had a season-high 21. Guard Anthony Robinson II sat out. FSU is 10-4 and opens ACC play against Syracuse on Dec. 29.",
+   "url": "https://www.on3.com/teams/florida-state-seminoles/news/kam-taylors-last-second-3-pointer-lifts-fsu-men-to-comeback-win-over-bethune-cookman/",
+   "why": "A loss would have badly hurt the NCAA Tournament case."
+  },
+  {
+   "date": "2026-12-20",
+   "headline": "FSU's Search for a Signature Win Continues After Houston Loss",
+   "source": "Yahoo Sports",
+   "summary": "No. 3 Houston beat Florida State 81-70 in Jacksonville. The Cougars won the rebounding battle 40-28 and grabbed 17 of their own misses, which became 15 extra points. They also scored 24 points off 15 FSU turnovers. Houston's Chase McCarty had a career-high 22 points, while Sebastian Rancik led FSU with 20. Coach Luke Loucks said his team has lost the battle for extra possessions in every game against a major opponent.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/fsus-search-signature-win-continues-222502832.html",
+   "why": "FSU is now 0-4 against top competition, which is the main hole in its resume."
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "Injury-riddled Florida State welcomes Jacksonville",
+   "source": "Field Level Media",
+   "summary": "Injuries have thinned Florida State's lineup. Shon Abaev is out for the season with an ankle injury. Lead guard Anthony Robinson II dislocated his shoulder against Dayton on Dec. 5, and freshman guard Martay Barnes hurt an ankle against Texas A&M a week later. Robinson returned to face Houston on Dec. 20 but sat out the next game, and coach Luke Loucks said he probably should not have played that weekend.",
+   "url": "https://fieldlevelmedia.com/ncaab/injury-riddled-florida-state-welcomes-jacksonville/",
+   "why": "Robinson's health is the biggest question before the ACC opener against Syracuse."
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "FSU men's basketball in the initial NCAA NET rankings",
+   "source": "247Sports",
+   "summary": "Florida State was No. 55 in the season's first NET rankings, the NCAA's own rating system, which helps decide who makes the NCAA Tournament. The Seminoles were marked down for a weak schedule. They have since lost to Texas A&M and Houston and slipped to No. 77 as of Dec. 21. League play, which begins Dec. 29 against 11-2 Syracuse, offers the best chance to climb back.",
+   "url": "https://247sports.com/college/florida-state/article/fsu-mens-basketball-in-the-initial-ncaa-net-rankings-294049898/",
+   "why": "This number shapes whether FSU gets a tournament invitation."
+  }
+ ],
+ "nextGame": {
+  "brief": "FSU opens ACC play at home against an 11-2 Syracuse team. The Seminoles have a week to fix the turnovers that nearly cost them against Bethune-Cookman. Robinson's availability is the big question, because the offense leaned entirely on Rancik and Taylor without him.",
+  "date": "2026-12-29",
+  "homeAway": "home",
+  "keysThem": [
+   "Send two defenders at Rancik and make other Seminoles shoot.",
+   "Pressure the ball, especially if Anthony Robinson II is still out.",
+   "Attack the paint, where Bethune-Cookman outscored FSU 36-26."
+  ],
+  "keysUs": [
+   "Protect the ball after giving up 47 points off turnovers in two games.",
+   "Get Rancik to the foul line, where he went 13 of 16 last time out.",
+   "Find a third scorer; only Rancik and Taylor reached double figures against Bethune-Cookman."
+  ],
+  "odds": null,
+  "opponent": "Syracuse Orange",
+  "opponentRecord": "11-2",
+  "stakes": "The ACC opener, and a chance to beat a team with a strong record.",
+  "time": "6:00 PM ET",
+  "tv": "ACC Network",
+  "venue": "Donald L. Tucker Center",
+  "city": "Tallahassee, FL",
+  "watch": [
+   {
+    "name": "ACC Network",
+    "kind": "TV",
+    "note": "Cable, satellite or live TV streaming package needed"
+   },
+   {
+    "name": "ESPN app",
+    "kind": "Streaming",
+    "note": "ESPN Unlimited plan or a participating TV provider login"
+   },
+   {
+    "name": "Fubo",
+    "kind": "Streaming",
+    "note": "Subscription needed; check that your plan has the channel"
+   },
+   {
+    "name": "Seminole Sports Network",
+    "kind": "Radio",
+    "note": "FSU team broadcast on affiliate stations across Florida"
+   },
+   {
+    "name": "Seminoles.com and FSU Gameday app",
+    "kind": "Radio",
+    "note": "Free live audio of the FSU radio call"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "in-season",
+ "pipeline": {
+  "classRank": {
+   "label": "2026 recruiting class (now freshmen)",
+   "names": [
+    {
+     "detail": "Leads FSU in rebounding",
+     "name": "Marcis Ponder",
+     "pos": "C"
+    },
+    {
+     "detail": "4-star, son of former NBA player",
+     "name": "Brandon Bass Jr.",
+     "pos": "G"
+    },
+    {
+     "detail": "Top-75 recruit (On3)",
+     "name": "Collin Paul",
+     "pos": null
+    },
+    {
+     "detail": "Skipped ahead from the 2027 class",
+     "name": "Martay Barnes",
+     "pos": "G"
+    }
+   ],
+   "rank": "Top 10 nationally in recruiting coverage"
+  },
+  "draftCapital": null,
+  "draftProspects": [
+   {
+    "name": "Sebastian Rancik",
+    "note": "Scoring at his size sells him; defense is the question",
+    "pos": "F",
+    "projection": "No. 33 overall (Bleacher Report)"
+   }
+  ],
+  "headline": "Rancik is the NBA name to know, and a highly rated freshman class is the foundation behind him.",
+  "portal": {
+   "in": [
+    "Sebastian Rancik, F (from Colorado)",
+    "Kam Taylor, G (from UNC Asheville)",
+    "Anthony Robinson II, G (from Missouri)",
+    "Shon Abaev, F (from Cincinnati)",
+    "Cooper Schwieger, F (from Wake Forest)"
+   ],
+   "out": [],
+   "summary": "Loucks added 13 newcomers before this season, mixing proven transfers with a deep freshman class."
+  }
+ },
+ "players": [
+  {
+   "money": null,
+   "name": "Sebastian Rancik",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "1st in ACC in scoring"
+    },
+    {
+     "scope": "league",
+     "text": "16th nationally in scoring"
+    },
+    {
+     "scope": "team",
+     "text": "Leads FSU in scoring"
+    }
+   ],
+   "role": "Colorado transfer and go-to scorer.",
+   "statline": "About 21.1 pts, 5.6 reb per game; career-high 31 vs Texas A&M",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "1st in ACC",
+     "value": "21.1"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "5.6"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Kam Taylor",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Scored 19 and 21 in his last two games"
+    }
+   ],
+   "role": "UNC Asheville transfer who hit the winner against Bethune-Cookman.",
+   "statline": "12.0 pts, 3.0 reb per game through 10 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "12.0"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "3.0"
+    },
+    {
+     "label": "SPG",
+     "rank": null,
+     "value": "1.1"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Anthony Robinson II",
+   "pos": "G",
+   "ranks": [],
+   "role": "Missouri transfer and lead guard; missed the Dec. 22 game.",
+   "statline": "12.3 pts, 4.1 reb, 1.7 stl in his first 9 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "12.3"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "4.1"
+    },
+    {
+     "label": "SPG",
+     "rank": null,
+     "value": "1.7"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Shon Abaev",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Was FSU's second-leading scorer when injured"
+    }
+   ],
+   "role": "Cincinnati transfer; out for the season with an ankle injury.",
+   "statline": "13.1 pts per game before injury",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "13.1"
+    },
+    {
+     "label": "Status",
+     "rank": null,
+     "value": "Out"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Marcis Ponder",
+   "pos": "C",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads FSU in rebounding"
+    }
+   ],
+   "role": "Freshman center and the team's best rebounder.",
+   "statline": "8.3 pts, 9.5 reb per game through 10 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "8.3"
+    },
+    {
+     "label": "RPG",
+     "rank": "1st on team",
+     "value": "9.5"
+    },
+    {
+     "label": "Blocks",
+     "rank": null,
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Alex Steen",
+   "pos": "F",
+   "ranks": [],
+   "role": "Frontcourt depth who rebounds and defends.",
+   "statline": "6.4 pts, 4.2 reb per game through 10 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "6.4"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "4.2"
+    }
+   ]
+  }
+ ],
+ "pulse": 54,
+ "pulseWord": "Shaky",
+ "quickHits": [
+  {
+   "tag": "RESULT",
+   "text": "Kam Taylor's three with 0.9 seconds left beat Bethune-Cookman 76-73 on Dec. 22, after FSU trailed by 10 in the second half."
+  },
+  {
+   "tag": "TREND",
+   "text": "Sebastian Rancik had 30 points and 11 rebounds in the escape, his first double-double at FSU. He was leading the ACC at about 21 points a game."
+  },
+  {
+   "tag": "INJURY",
+   "text": "Guard Anthony Robinson II, who dislocated his shoulder Dec. 5, returned against Houston but missed the Bethune-Cookman game. Shon Abaev (ankle) is out for the season."
+  },
+  {
+   "tag": "PLAYOFFS",
+   "text": "FSU has slid from 55th to 77th in the NCAA's NET rankings since Dec. 7. It has lost all four games against top competition."
+  },
+  {
+   "tag": "SCHEDULE",
+   "text": "ACC play opens Dec. 29 at home against 11-2 Syracuse, followed by January trips to California and Stanford."
+  },
+  {
+   "tag": "TREND",
+   "text": "Turnovers keep hurting. Bethune-Cookman scored 23 points off 16 FSU giveaways, two days after Houston scored 24 off 15."
+  }
+ ],
+ "ranking": "No. 77 NET (Dec. 21)",
+ "record": "10-4",
+ "recordDetail": "0-0 ACC; 0-4 against Florida, Tennessee, Texas A&M and Houston",
+ "rivals": [
+  {
+   "line": "You beat us and you beat Florida A&M by 61, so fair enough. But Duke showed the rest of the country how to do it, 74-63.",
+   "name": "Florida Gators",
+   "record": "11-2"
+  },
+  {
+   "line": "Eighteenth in the AP poll is nice, but we have the ACC's top scorer in Rancik. See you in league play.",
+   "name": "Miami Hurricanes",
+   "record": "11-3"
+  }
+ ],
+ "sayThis": [
+  "FSU is 10-0 against everyone else but 0-4 against Florida, Tennessee, Texas A&M and Houston. That gap is the whole story so far.",
+  "Free throws saved them against Bethune-Cookman. FSU made 27 of 32 and still needed a shot with 0.9 seconds left.",
+  "Rancik passed on the 2026 NBA Draft to come to Tallahassee. Bleacher Report's 2027 mock draft has him going 33rd.",
+  "Loucks won 10 ACC games last season, the most ever by a first-year FSU coach. A repeat would put this team back in the tournament talk."
+ ],
+ "schedule": [
+  {
+   "date": "2026-12-05",
+   "homeAway": "home",
+   "opponent": "Dayton",
+   "result": "W",
+   "score": "95-81",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL"
+  },
+  {
+   "date": "2026-12-12",
+   "homeAway": "neutral",
+   "opponent": "Texas A&M",
+   "result": "L",
+   "score": "90-95",
+   "venue": "Toyota Center",
+   "city": "Houston, TX"
+  },
+  {
+   "date": "2026-12-16",
+   "homeAway": "home",
+   "opponent": "Jacksonville",
+   "result": "W",
+   "score": "84-71",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL"
+  },
+  {
+   "date": "2026-12-20",
+   "homeAway": "neutral",
+   "opponent": "Houston (No. 3)",
+   "result": "L",
+   "score": "70-81",
+   "venue": null,
+   "city": "Jacksonville, FL"
+  },
+  {
+   "date": "2026-12-22",
+   "homeAway": "home",
+   "opponent": "Bethune-Cookman",
+   "result": "W",
+   "score": "76-73",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL"
+  },
+  {
+   "date": "2026-12-29",
+   "homeAway": "home",
+   "opponent": "Syracuse",
+   "result": null,
+   "score": null,
+   "time": "6:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "homeAway": "away",
+   "opponent": "California",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "venue": "Haas Pavilion",
+   "city": "Berkeley, CA",
+   "tv": "ESPNU",
+   "watch": [
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "homeAway": "away",
+   "opponent": "Stanford",
+   "result": null,
+   "score": null,
+   "time": "5:30 PM ET",
+   "venue": "Maples Pavilion",
+   "city": "Stanford, CA",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "opponent": "North Carolina",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "opponent": "Wake Forest",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "4:30 PM ET",
+   "venue": "Lawrence Joel Veterans Memorial Coliseum",
+   "city": "Winston-Salem, NC",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "opponent": "Virginia Tech",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "opponent": "Clemson",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "12:00 PM ET",
+   "venue": "Littlejohn Coliseum",
+   "city": "Clemson, SC",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "opponent": "Notre Dame",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "opponent": "Pitt",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "opponent": "NC State",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "6:00 PM ET",
+   "venue": "Lenovo Center",
+   "city": "Raleigh, NC",
+   "tv": "ESPN2 or ESPNU",
+   "watch": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "opponent": "Miami",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "opponent": "Clemson",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "3:15 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "The CW",
+   "watch": [
+    {
+     "name": "The CW",
+     "kind": "TV",
+     "note": "Free over the air"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan needed"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "opponent": "Duke",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Cameron Indoor Stadium",
+   "city": "Durham, NC",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "opponent": "Louisville",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "4:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "opponent": "Georgia Tech",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "6:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "opponent": "Virginia",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "venue": "John Paul Jones Arena",
+   "city": "Charlottesville, VA",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "opponent": "Boston College",
+   "homeAway": "away",
+   "result": null,
+   "score": null,
+   "time": "6:30 PM ET",
+   "venue": "Conte Forum",
+   "city": "Chestnut Hill, MA",
+   "tv": "ACC Network",
+   "watch": [
+    {
+     "name": "ACC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming package needed"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "opponent": "Miami",
+   "homeAway": "home",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "venue": "Donald L. Tucker Center",
+   "city": "Tallahassee, FL",
+   "tv": "ESPN or ESPNU",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Channel choice not final"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited plan or a participating TV provider login"
+    },
+    {
+     "name": "Fubo",
+     "kind": "Streaming",
+     "note": "Subscription needed; check that your plan has the channel"
+    },
+    {
+     "name": "Seminole Sports Network",
+     "kind": "Radio",
+     "note": "FSU team broadcast on affiliate stations across Florida"
+    },
+    {
+     "name": "Seminoles.com and FSU Gameday app",
+     "kind": "Radio",
+     "note": "Free live audio of the FSU radio call"
+    }
+   ]
+  }
+ ],
+ "seasonLabel": "2026-27 season, ACC play starts Dec. 29",
+ "sources": [
+  {
+   "title": "Seminoles fall to third-ranked Cougars (Seminoles.com)",
+   "url": "https://seminoles.com/news/2026/12/20/mens-basketball-seminoles-fall-to-third-ranked-cougars"
+  },
+  {
+   "title": "Florida State announces 2026-27 ACC schedule (Seminoles.com)",
+   "url": "https://seminoles.com/news/2026/9/9/mens-basketball-florida-state-announces-2026-27-acc-schedule"
+  },
+  {
+   "title": "FSU in the initial NET rankings (247Sports)",
+   "url": "https://247sports.com/college/florida-state/article/fsu-mens-basketball-in-the-initial-ncaa-net-rankings-294049898/"
+  },
+  {
+   "title": "FSU ranked No. 56 in KenPom (Tomahawk Nation)",
+   "url": "https://www.tomahawknation.com/florida-state-seminoles-mens-basketball/140909/rankings-latest-news-updates-sports"
+  },
+  {
+   "title": "2026-27 Florida State schedule and results (Sports Reference)",
+   "url": "https://www.sports-reference.com/cbb/schools/florida-state/men/2027-schedule.html"
+  },
+  {
+   "title": "Get to know FSU's 2026-27 roster (Tomahawk Nation)",
+   "url": "https://www.tomahawknation.com/florida-state-seminoles-mens-basketball/138522/get-to-know-fsu-mens-basketballs-2026-27-roster"
+  },
+  {
+   "title": "Clearwater native Luke Loucks hopes to lead FSU back to NCAA Tournament (Bay News 9)",
+   "url": "https://baynews9.com/fl/tampa/sports/2026/12/01/clearwater-native-luke-loucks-hopes-to-lead-florida-state-back-to-ncaa-tournament"
+  },
+  {
+   "title": "Taylor delivers game-winner (Seminoles.com)",
+   "url": "https://seminoles.com/news/2026/12/22/mens-basketball-taylor-delivers-game-winner-in-seminoles-comeback-victory"
+  },
+  {
+   "title": "2026-27 ACC men's basketball standings (theACC.com)",
+   "url": "https://theacc.com/standings.aspx?path=mbball"
+  },
+  {
+   "title": "Luke Loucks contract details (On3)",
+   "url": "https://www.on3.com/teams/florida-state-seminoles/news/fsu-contract-details-luke-loucks-letter-of-understanding"
+  }
+ ],
+ "standing": "0-0 in ACC, tied for 11th in overall record",
+ "standings": {
+  "columns": [
+   "CONF",
+   "ALL"
+  ],
+  "group": "ACC (by overall record, through Dec. 22)",
+  "rows": [
+   {
+    "team": "Pitt",
+    "us": false,
+    "values": [
+     "0-0",
+     "13-1"
+    ]
+   },
+   {
+    "team": "Virginia",
+    "us": false,
+    "values": [
+     "0-0",
+     "12-1"
+    ]
+   },
+   {
+    "team": "Duke",
+    "us": false,
+    "values": [
+     "0-0",
+     "11-2"
+    ]
+   },
+   {
+    "team": "SMU",
+    "us": false,
+    "values": [
+     "0-0",
+     "11-2"
+    ]
+   },
+   {
+    "team": "Syracuse",
+    "us": false,
+    "values": [
+     "0-0",
+     "11-2"
+    ]
+   },
+   {
+    "team": "California",
+    "us": false,
+    "values": [
+     "0-0",
+     "11-3"
+    ]
+   },
+   {
+    "team": "Miami",
+    "us": false,
+    "values": [
+     "0-0",
+     "11-3"
+    ]
+   },
+   {
+    "team": "Notre Dame",
+    "us": false,
+    "values": [
+     "0-0",
+     "11-3"
+    ]
+   },
+   {
+    "team": "Virginia Tech",
+    "us": false,
+    "values": [
+     "0-0",
+     "11-3"
+    ]
+   },
+   {
+    "team": "Boston College",
+    "us": false,
+    "values": [
+     "0-0",
+     "10-3"
+    ]
+   },
+   {
+    "team": "Florida State",
+    "us": true,
+    "values": [
+     "0-0",
+     "10-4"
+    ]
+   },
+   {
+    "team": "NC State",
+    "us": false,
+    "values": [
+     "0-0",
+     "10-4"
+    ]
+   },
+   {
+    "team": "Wake Forest",
+    "us": false,
+    "values": [
+     "0-0",
+     "10-4"
+    ]
+   },
+   {
+    "team": "Louisville",
+    "us": false,
+    "values": [
+     "0-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "North Carolina",
+    "us": false,
+    "values": [
+     "0-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Stanford",
+    "us": false,
+    "values": [
+     "0-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Georgia Tech",
+    "us": false,
+    "values": [
+     "0-0",
+     "8-6"
+    ]
+   },
+   {
+    "team": "Clemson",
+    "us": false,
+    "values": [
+     "0-0",
+     "7-7"
+    ]
+   }
+  ]
+ },
+ "streak": "W1",
+ "teamStats": [
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Points per game (10-game span)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "86.0"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Points allowed per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "73.8"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Rebounds per game (10-game span)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "36.3"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Assists per game (10-game span)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "15.2"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Steals per game (10-game span)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "8.2"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "NET ranking (Dec. 21)",
+   "of": null,
+   "rank": 77,
+   "scope": "D-I",
+   "value": "77"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ACC",
+   "label": "Average opponent NET rank (Dec. 7)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "253"
+  }
+ ],
+ "tier": "Bubble",
+ "tldr": "FSU is 10-4 with a star scorer in Sebastian Rancik, but it has no big win and needed a last-second three to beat 2-11 Bethune-Cookman.",
+ "updatedAt": "2026-12-23",
+ "contracts": {
+  "asOf": "2026-12-23",
+  "note": "FSU does not publish what it pays players, so the figures here are outside estimates of market value, not actual contracts.",
+  "rows": [
+   {
+    "name": "Kam Taylor",
+    "pos": "G",
+    "salary": "$1.75M (estimate)",
+    "contract": null,
+    "through": "Junior",
+    "note": "Transfer from UNC Asheville",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Anthony Robinson II",
+    "pos": "G",
+    "salary": "$1.59M (estimate)",
+    "contract": null,
+    "through": "Senior",
+    "note": "Transfer from Missouri; missed the last two games",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Sebastian Rancik",
+    "pos": "F",
+    "salary": "$1.19M (estimate)",
+    "contract": null,
+    "through": "Junior",
+    "note": "Transfer from Colorado; leading scorer",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Shon Abaev",
+    "pos": "F",
+    "salary": "$490K (estimate)",
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Transfer from Cincinnati; out for the season",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Marcis Ponder",
+    "pos": "C",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Starter and leading rebounder",
+    "source": "Sports Reference"
+   },
+   {
+    "name": "Cooper Schwieger",
+    "pos": "F/C",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Transfer from Wake Forest; started Dec. 22",
+    "source": "Yahoo Sports"
+   },
+   {
+    "name": "Martay Barnes",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Started Dec. 22",
+    "source": "Sports Reference"
+   },
+   {
+    "name": "Jasen Lopez",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Scored 18 against Houston in his first start",
+    "source": "ESPN"
+   },
+   {
+    "name": "Elisee Assui",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Started against Houston",
+    "source": "ESPN"
+   },
+   {
+    "name": "Alex Steen",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Frontcourt reserve",
+    "source": "Sports Reference"
+   },
+   {
+    "name": "Brandon Bass Jr.",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": null,
+    "note": "Rotation reserve",
+    "source": "ESPN"
+   },
+   {
+    "name": "Jalen Crawford",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Reserve",
+    "source": "Sports Reference"
+   },
+   {
+    "name": "Amare Robinson",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Reserve",
+    "source": "Seminoles.com"
+   },
+   {
+    "name": "JD Jones",
+    "pos": null,
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Reserve",
+    "source": "ESPN"
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-23",
+  "note": "Former Florida State players in the NBA and G League this season, plus some playing overseas.",
+  "rows": [
+   {
+    "name": "Scottie Barnes",
+    "pos": "F",
+    "team": "Toronto Raptors",
+    "league": "NBA",
+    "status": null,
+    "salary": "$41.8M",
+    "contract": null,
+    "note": "Drafted in 2021",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Devin Vassell",
+    "pos": "G",
+    "team": "San Antonio Spurs",
+    "league": "NBA",
+    "status": null,
+    "salary": "$27M",
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Patrick Williams",
+    "pos": "F",
+    "team": "Chicago Bulls",
+    "league": "NBA",
+    "status": null,
+    "salary": "$18M",
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Terance Mann",
+    "pos": "G",
+    "team": "New Orleans Pelicans",
+    "league": "NBA",
+    "status": null,
+    "salary": "$15.5M",
+    "contract": "$47M extension, $16M next season",
+    "note": "Drafted in 2019; traded from the Nets in December",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jonathan Isaac",
+    "pos": "F",
+    "team": "Orlando Magic",
+    "league": "NBA",
+    "status": null,
+    "salary": "$3.5M",
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Baba Miller",
+    "pos": "F/C",
+    "team": "LA Clippers",
+    "league": "NBA",
+    "status": null,
+    "salary": "$1.7M",
+    "contract": "4 years, $9.6M",
+    "note": "2026 second-round pick; first two years are guaranteed",
+    "years": null,
+    "source": "SalarySwish, HoopsHype"
+   },
+   {
+    "name": "Jamir Watkins",
+    "pos": "F",
+    "team": "Washington Wizards",
+    "league": "NBA",
+    "status": "Two-way contract",
+    "salary": null,
+    "contract": "Two-way deal signed July 2026",
+    "note": "2025 second-round pick",
+    "years": null,
+    "source": "Hoops Rumors"
+   },
+   {
+    "name": "John Butler Jr.",
+    "pos": "F/C",
+    "team": "Wisconsin Herd",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Cam Corhen",
+    "pos": "F",
+    "team": "College Park Skyhawks",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Robert McCray V",
+    "pos": "G",
+    "team": "Oklahoma City Blue",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Played for the Lakers in the 2026 Summer League",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Primo Spears",
+    "pos": "G",
+    "team": "Westchester Knicks",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Jalen Warley",
+    "pos": "G",
+    "team": "Noblesville Boom",
+    "league": "NBA G League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Lajae Jones",
+    "pos": "F",
+    "team": "Pallacanestro Trieste",
+    "league": "Italy",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Golden State took him No. 54 in the 2026 draft",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Alex Steen",
+    "pos": "F",
+    "team": "KK Borac Cacak",
+    "league": "Serbia",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Braian Angola-Rodas",
+    "pos": "G",
+    "team": "Toyama Grouses",
+    "league": "Japan B.League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Quincy Ballard",
+    "pos": "C",
+    "team": "Sabah BC",
+    "league": "Basketball Champions League",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   }
+  ]
+ }
+}
