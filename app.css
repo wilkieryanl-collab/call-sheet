@@ -498,3 +498,4 @@ h2{font:700 21px/1.2 var(--body);letter-spacing:-.01em}
 @supports (padding:max(0px)){.main{padding-top:env(safe-area-inset-top,0px)}}
 .hs.stick{top:env(safe-area-inset-top,0px)}
 .lvt b{white-space:nowrap}
+.logo{border-radius:22.5%}
