@@ -72,17 +72,24 @@
   const clean0 = clean; clean = x => { const d = clean0(x); if (d && MAP[d.id]) { raw[d.id] = d; return lay(d.id, d); } return d; };
 
   async function one(id) { // which game is next or on, then that game's full line
+    if (ev[id] && ev[id].state === "in") { const g = await game(id, ev[id].eid); if (g) ev[id] = g; if (ev[id].state === "in") return; if (ev[id].state === "post") (results[id] ||= {})[ev[id].eid] = ev[id]; }
     const [lg, n] = MAP[id], t = (await get(lg + "/teams/" + n)).team || {}, e = objs(t.nextEvent)[0];
     const g0 = e && read(id, e); if (!g0) { ev[id] = null; return; }
     const full = near(g0.date, iso()) || days(g0.date) < 8 ? await game(id, g0.eid).catch(() => null) : null;
     ev[id] = full || g0; if (!ev[id].rec && isO(t.record)) ev[id].rec = txt((objs(t.record.items)[0] || {}).summary);
   }
   const game = async (id, eid) => read(id, await get(MAP[id][0] + "/scoreboard/" + eid));
-  async function gaps(id) { // finals since the last daily update
-    const d = raw[id]; if (!d) return; const miss = x => x && x.date && days(x.date) <= 0 && days(x.date) >= -10 && !x.result && !Object.values(results[id] || {}).some(r => r.date === x.date);
-    const cur = ev[id]; if (![d.nextGame, ...d.schedule].some(x => miss(x) && !(cur && cur.date === x.date)) || (d.lastGame && d.nextGame && d.lastGame.date >= d.nextGame.date)) return;
-    const L = objs((await get(MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule")).events).map(e => read(id, e)).filter(g => g && g.state === "post" && days(g.date) >= -10 && !(d.lastGame && d.lastGame.date >= g.date));
-    for (const g of L) { const f = await game(id, g.eid).catch(() => null); (results[id] ||= {})[g.eid] = f && f.state === "post" ? f : g; }
+  /* The feed's "next game" skips ahead the moment a game starts, so one that is on now, or that ended since the
+     last daily update, has to be looked up in the schedule. */
+  async function gaps(id) {
+    const d = raw[id], cur = ev[id]; if (!d || (cur && cur.state === "in")) return;
+    const due = x => { if (!x || !x.date || x.result || days(x.date) > 0 || days(x.date) < -10) return false; const s = start(x); return !(s && s > Date.now()) && !(cur && cur.date === x.date) && !Object.values(results[id] || {}).some(r => r.date === x.date) && !(d.lastGame && d.lastGame.date >= x.date); };
+    if (![d.nextGame, ...d.schedule].some(due)) return;
+    const L = objs((await get(MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule")).events).map(e => read(id, e)).filter(g => g && g.state !== "off" && days(g.date) <= 0 && days(g.date) >= -10 && !(results[id] || {})[g.eid] && !(d.lastGame && d.lastGame.date >= g.date));
+    for (const g of L) {
+      const f = g.state === "pre" && days(g.date) < -1 ? null : await game(id, g.eid).catch(() => null) || g; if (!f) continue;
+      if (f.state === "in") ev[id] = f; else if (f.state === "post") (results[id] ||= {})[g.eid] = f;
+    }
   }
 
   /* Tournaments: only fetched while one is on, or just finished. */
