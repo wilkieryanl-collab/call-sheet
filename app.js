@@ -789,7 +789,7 @@ document.addEventListener("dragstart", e => { if (e.target.closest && e.target.c
 let lastR = null;
 addEventListener("hashchange", () => { const r = route(), same = lastR && r.v === "team" && lastR.v === "team" && r.id === lastR.id; for (const d of ["story", "drawer"]) if ($(d).open) $(d).close();
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, go = () => { render(true);
-  if (same) { const tb = document.querySelector(".hs.stick"); if (tb && scrollY > tb.offsetTop) scrollTo(0, document.querySelector(".hero").offsetTop + document.querySelector(".hero").offsetHeight); } else scrollTo(0, 0); lastR = r; }; if (document.startViewTransition && !calm && !same) document.startViewTransition(go); else go(); });
+  if (same) { const tb = document.querySelector(".hs.stick"); if (tb && scrollY > tb.offsetTop) scrollTo(0, document.querySelector(".hero").offsetTop + document.querySelector(".hero").offsetHeight); } else scrollTo(0, 0); lastR = r; }; if (document.startViewTransition && !calm && !same) { const v = document.startViewTransition(go); for (const k of ["ready", "finished"]) if (v[k]) v[k].catch(() => {}); } else go(); });
 addEventListener("claude:export", e => { if ($("news") && S.newsAll) e.detail.setRows("#news", S.newsAll.map(({ t, n }) => ({ Team: t.full, Headline: txt(n.headline), Summary: txt(n.summary || n.why), Source: txt(n.source), Date: txt(n.date), Link: txt(n.url) }))); });
 
 /* ================= events ================= */
