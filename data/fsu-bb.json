@@ -2475,5 +2475,605 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2025-26",
+   "games": [
+    {
+     "date": "2025-11-04",
+     "opponent": "Alcorn State",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "108-76"
+    },
+    {
+     "date": "2025-11-07",
+     "opponent": "Alabama State",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "101-64"
+    },
+    {
+     "date": "2025-11-11",
+     "opponent": "Florida",
+     "homeAway": "away",
+     "venue": "Tower Hill Arena",
+     "city": "Gainesville, FL",
+     "result": "L",
+     "score": "76-78"
+    },
+    {
+     "date": "2025-11-18",
+     "opponent": "UT Martin",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "87-73"
+    },
+    {
+     "date": "2025-11-21",
+     "opponent": "Georgia Southern",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "98-72"
+    },
+    {
+     "date": "2025-11-25",
+     "opponent": "Cal State Bakersfield",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "89-59"
+    },
+    {
+     "date": "2025-11-28",
+     "opponent": "Texas A&M",
+     "homeAway": "neutral",
+     "venue": "Benchmark International Arena",
+     "city": "Tampa, FL",
+     "result": "L",
+     "score": "59-95"
+    },
+    {
+     "date": "2025-12-02",
+     "opponent": "Georgia",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "note": "ACC/SEC Men's Challenge",
+     "result": "L",
+     "score": "73-107"
+    },
+    {
+     "date": "2025-12-06",
+     "opponent": "Houston",
+     "homeAway": "neutral",
+     "venue": "Toyota Center (Houston)",
+     "city": "Houston, TX",
+     "note": "Houston Hoops Showdown",
+     "result": "L",
+     "score": "67-82"
+    },
+    {
+     "date": "2025-12-13",
+     "opponent": "Massachusetts",
+     "homeAway": "neutral",
+     "venue": "Amerant Bank Arena",
+     "city": "Sunrise, FL",
+     "note": "AutoNation Orange Bowl Classic",
+     "result": "L",
+     "score": "95-103"
+    },
+    {
+     "date": "2025-12-16",
+     "opponent": "Dayton",
+     "homeAway": "away",
+     "venue": "UD Arena",
+     "city": "Dayton, OH",
+     "result": "L",
+     "score": "69-97"
+    },
+    {
+     "date": "2025-12-19",
+     "opponent": "Mississippi Valley State",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "96-49"
+    },
+    {
+     "date": "2025-12-22",
+     "opponent": "Jacksonville",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "87-63"
+    },
+    {
+     "date": "2025-12-30",
+     "opponent": "North Carolina",
+     "homeAway": "away",
+     "venue": "Dean E. Smith Center",
+     "city": "Chapel Hill, NC",
+     "result": "L",
+     "score": "66-79"
+    },
+    {
+     "date": "2026-01-03",
+     "opponent": "Duke",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "87-91"
+    },
+    {
+     "date": "2026-01-10",
+     "opponent": "NC State",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "69-113"
+    },
+    {
+     "date": "2026-01-13",
+     "opponent": "Syracuse",
+     "homeAway": "away",
+     "venue": "JMA Wireless Dome",
+     "city": "Syracuse, NY",
+     "result": "L",
+     "score": "86-94"
+    },
+    {
+     "date": "2026-01-17",
+     "opponent": "Wake Forest",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "68-69"
+    },
+    {
+     "date": "2026-01-20",
+     "opponent": "Miami",
+     "homeAway": "away",
+     "venue": "Watsco Center",
+     "city": "Coral Gables, FL",
+     "result": "W",
+     "score": "65-63"
+    },
+    {
+     "date": "2026-01-24",
+     "opponent": "SMU",
+     "homeAway": "away",
+     "venue": "Moody Coliseum (Dallas)",
+     "city": "Dallas, TX",
+     "result": "L",
+     "score": "80-83"
+    },
+    {
+     "date": "2026-01-28",
+     "opponent": "California",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "63-61"
+    },
+    {
+     "date": "2026-01-31",
+     "opponent": "Stanford",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "88-80"
+    },
+    {
+     "date": "2026-02-07",
+     "opponent": "Notre Dame",
+     "homeAway": "away",
+     "venue": "Purcell Pavilion",
+     "city": "South Bend, IN",
+     "result": "W",
+     "score": "82-79"
+    },
+    {
+     "date": "2026-02-10",
+     "opponent": "Virginia",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "58-61"
+    },
+    {
+     "date": "2026-02-14",
+     "opponent": "Virginia Tech",
+     "homeAway": "away",
+     "venue": "Cassell Coliseum",
+     "city": "Blacksburg, VA",
+     "result": "W",
+     "score": "92-69"
+    },
+    {
+     "date": "2026-02-17",
+     "opponent": "Boston College",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "80-72"
+    },
+    {
+     "date": "2026-02-21",
+     "opponent": "Clemson",
+     "homeAway": "away",
+     "venue": "Littlejohn Coliseum",
+     "city": "Clemson, SC",
+     "result": "W",
+     "score": "70-65"
+    },
+    {
+     "date": "2026-02-24",
+     "opponent": "Miami",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "73-83"
+    },
+    {
+     "date": "2026-02-28",
+     "opponent": "Georgia Tech",
+     "homeAway": "away",
+     "venue": "McCamish Pavilion",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "80-71"
+    },
+    {
+     "date": "2026-03-04",
+     "opponent": "Pittsburgh",
+     "homeAway": "away",
+     "venue": "Petersen Events Center",
+     "city": "Pittsburgh, PA",
+     "result": "W",
+     "score": "75-74"
+    },
+    {
+     "date": "2026-03-07",
+     "opponent": "SMU",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "91-78"
+    },
+    {
+     "date": "2026-03-11",
+     "opponent": "California",
+     "homeAway": "neutral",
+     "venue": "Spectrum Center",
+     "city": "Charlotte, NC",
+     "note": "ACC Tournament, 2nd Round",
+     "result": "W",
+     "score": "95-89"
+    },
+    {
+     "date": "2026-03-12",
+     "opponent": "Duke",
+     "homeAway": "neutral",
+     "venue": "Spectrum Center",
+     "city": "Charlotte, NC",
+     "note": "ACC Tournament, Quarterfinal",
+     "result": "L",
+     "score": "79-80"
+    }
+   ]
+  },
+  {
+   "label": "2026-27",
+   "games": [
+    {
+     "date": "2026-11-02",
+     "opponent": "Florida A&M",
+     "homeAway": "neutral",
+     "venue": "Benchmark International Arena",
+     "city": "Tampa, FL",
+     "note": "Orion180 Tipoff Classic",
+     "result": "W",
+     "score": "113-69"
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "Troy",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "91-68"
+    },
+    {
+     "date": "2026-11-10",
+     "opponent": "Florida",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "72-81"
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "Texas A&M-Corpus Christi",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "84-60"
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "Ball State",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "85-71"
+    },
+    {
+     "date": "2026-11-20",
+     "opponent": "Green Bay",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "87-63"
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "UNC Asheville",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "97-61"
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "West Florida",
+     "homeAway": "neutral",
+     "venue": "Pensacola Bay Center",
+     "city": "Pensacola, FL",
+     "note": "Battle at the Bay",
+     "result": "W",
+     "score": "93-72"
+    },
+    {
+     "date": "2026-12-01",
+     "opponent": "Tennessee",
+     "homeAway": "away",
+     "venue": "Food City Center",
+     "city": "Knoxville, TN",
+     "note": "SEC/ACC Men's Challenge",
+     "result": "L",
+     "score": "75-87"
+    },
+    {
+     "date": "2026-12-05",
+     "opponent": "Dayton",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "95-81"
+    },
+    {
+     "date": "2026-12-12",
+     "opponent": "Texas A&M",
+     "homeAway": "neutral",
+     "venue": "Toyota Center (Houston)",
+     "city": "Houston, TX",
+     "note": "Houston Hoopfest",
+     "result": "L",
+     "score": "90-95"
+    },
+    {
+     "date": "2026-12-16",
+     "opponent": "Jacksonville",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "84-71"
+    },
+    {
+     "date": "2026-12-20",
+     "opponent": "Houston",
+     "homeAway": "neutral",
+     "venue": "VyStar Veterans Memorial Arena",
+     "city": "Jacksonville, FL",
+     "note": "Jacksonville Hoops Showdown",
+     "result": "L",
+     "score": "70-81"
+    },
+    {
+     "date": "2026-12-22",
+     "opponent": "Bethune-Cookman",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "76-73"
+    },
+    {
+     "date": "2026-12-29",
+     "opponent": "Syracuse",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "6:00 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-01-06",
+     "opponent": "California",
+     "homeAway": "away",
+     "venue": "Haas Pavilion",
+     "city": "Berkeley, CA",
+     "time": "9:00 PM ET",
+     "tv": "ESPNU"
+    },
+    {
+     "date": "2027-01-09",
+     "opponent": "Stanford",
+     "homeAway": "away",
+     "venue": "Maples Pavilion",
+     "city": "Stanford, CA",
+     "time": "5:30 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-01-13",
+     "opponent": "North Carolina",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-01-16",
+     "opponent": "Wake Forest",
+     "homeAway": "away",
+     "venue": "LJVM Coliseum",
+     "city": "Winston-Salem, NC",
+     "time": "4:30 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-01-20",
+     "opponent": "Virginia Tech",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "7:00 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-01-23",
+     "opponent": "Clemson",
+     "homeAway": "away",
+     "venue": "Littlejohn Coliseum",
+     "city": "Clemson, SC",
+     "time": "12:00 PM ET"
+    },
+    {
+     "date": "2027-01-26",
+     "opponent": "Notre Dame",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "7:00 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-01-30",
+     "opponent": "Pittsburgh",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "3:00 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-02-03",
+     "opponent": "NC State",
+     "homeAway": "away",
+     "venue": "Lenovo Center",
+     "city": "Raleigh, NC",
+     "time": "6:00 PM ET",
+     "tv": "ESPNU"
+    },
+    {
+     "date": "2027-02-06",
+     "opponent": "Miami",
+     "homeAway": "away",
+     "venue": "Watsco Center",
+     "city": "Coral Gables, FL",
+     "time": "2:00 PM ET"
+    },
+    {
+     "date": "2027-02-13",
+     "opponent": "Clemson",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "3:15 PM ET",
+     "tv": "CW"
+    },
+    {
+     "date": "2027-02-16",
+     "opponent": "Duke",
+     "homeAway": "away",
+     "venue": "Cameron Indoor Stadium",
+     "city": "Durham, NC",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-02-21",
+     "opponent": "Louisville",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "4:00 PM ET"
+    },
+    {
+     "date": "2027-02-23",
+     "opponent": "Georgia Tech",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "6:00 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-02-27",
+     "opponent": "Virginia",
+     "homeAway": "away",
+     "venue": "John Paul Jones Arena",
+     "city": "Charlottesville, VA",
+     "time": "2:00 PM ET"
+    },
+    {
+     "date": "2027-03-03",
+     "opponent": "Boston College",
+     "homeAway": "away",
+     "venue": "Conte Forum",
+     "city": "Chestnut Hill, MA",
+     "time": "6:30 PM ET",
+     "tv": "ACC Network"
+    },
+    {
+     "date": "2027-03-06",
+     "opponent": "Miami",
+     "homeAway": "home",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "time": "2:00 PM ET"
+    }
+   ]
+  }
+ ]
 }

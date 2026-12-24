@@ -3168,5 +3168,1551 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2025-26",
+   "games": [
+    {
+     "date": "2025-10-22",
+     "opponent": "Toronto Raptors",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "118-138"
+    },
+    {
+     "date": "2025-10-24",
+     "opponent": "Orlando Magic",
+     "homeAway": "away",
+     "venue": "Kia Center",
+     "city": "Orlando, FL",
+     "result": "W",
+     "score": "111-107"
+    },
+    {
+     "date": "2025-10-25",
+     "opponent": "Oklahoma City Thunder",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "100-117"
+    },
+    {
+     "date": "2025-10-27",
+     "opponent": "Chicago Bulls",
+     "homeAway": "away",
+     "venue": "United Center",
+     "city": "Chicago, IL",
+     "result": "L",
+     "score": "123-128"
+    },
+    {
+     "date": "2025-10-29",
+     "opponent": "Brooklyn Nets",
+     "homeAway": "away",
+     "venue": "Barclays Center",
+     "city": "Brooklyn, NY",
+     "result": "W",
+     "score": "117-112"
+    },
+    {
+     "date": "2025-10-31",
+     "opponent": "Indiana Pacers",
+     "homeAway": "away",
+     "venue": "Gainbridge Fieldhouse",
+     "city": "Indianapolis, IN",
+     "note": "NBA Cup, Group Play",
+     "result": "W",
+     "score": "128-108"
+    },
+    {
+     "date": "2025-11-02",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "away",
+     "venue": "Rocket Arena",
+     "city": "Cleveland, OH",
+     "result": "L",
+     "score": "109-117"
+    },
+    {
+     "date": "2025-11-04",
+     "opponent": "Orlando Magic",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "127-112"
+    },
+    {
+     "date": "2025-11-07",
+     "opponent": "Toronto Raptors",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "NBA Cup, Group Play",
+     "result": "L",
+     "score": "97-109"
+    },
+    {
+     "date": "2025-11-08",
+     "opponent": "Los Angeles Lakers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "122-102"
+    },
+    {
+     "date": "2025-11-10",
+     "opponent": "LA Clippers",
+     "homeAway": "away",
+     "venue": "Intuit Dome",
+     "city": "Inglewood, CA",
+     "result": "W",
+     "score": "105-102"
+    },
+    {
+     "date": "2025-11-12",
+     "opponent": "Sacramento Kings",
+     "homeAway": "away",
+     "venue": "Golden 1 Center",
+     "city": "Sacramento, CA",
+     "result": "W",
+     "score": "133-100"
+    },
+    {
+     "date": "2025-11-13",
+     "opponent": "Utah Jazz",
+     "homeAway": "away",
+     "venue": "Delta Center",
+     "city": "Salt Lake City, UT",
+     "result": "W",
+     "score": "132-122"
+    },
+    {
+     "date": "2025-11-16",
+     "opponent": "Phoenix Suns",
+     "homeAway": "away",
+     "venue": "Mortgage Matchup Center",
+     "city": "Phoenix, AZ",
+     "result": "W",
+     "score": "124-122"
+    },
+    {
+     "date": "2025-11-18",
+     "opponent": "Detroit Pistons",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "112-120"
+    },
+    {
+     "date": "2025-11-20",
+     "opponent": "San Antonio Spurs",
+     "homeAway": "away",
+     "venue": "Frost Bank Center",
+     "city": "San Antonio, TX",
+     "result": "L",
+     "score": "126-135"
+    },
+    {
+     "date": "2025-11-22",
+     "opponent": "New Orleans Pelicans",
+     "homeAway": "away",
+     "venue": "Smoothie King Center",
+     "city": "New Orleans, LA",
+     "result": "W",
+     "score": "115-98"
+    },
+    {
+     "date": "2025-11-23",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "113-110"
+    },
+    {
+     "date": "2025-11-25",
+     "opponent": "Washington Wizards",
+     "homeAway": "away",
+     "venue": "Capital One Arena",
+     "city": "Washington, DC",
+     "note": "NBA Cup, Group Play",
+     "result": "L",
+     "score": "113-132"
+    },
+    {
+     "date": "2025-11-28",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "NBA Cup, Group Play",
+     "result": "W",
+     "score": "130-123"
+    },
+    {
+     "date": "2025-11-30",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "away",
+     "venue": "Xfinity Mobile Arena",
+     "city": "Philadelphia, PA",
+     "result": "W",
+     "score": "142-134 (2OT)"
+    },
+    {
+     "date": "2025-12-01",
+     "opponent": "Detroit Pistons",
+     "homeAway": "away",
+     "venue": "Little Caesars Arena",
+     "city": "Detroit, MI",
+     "result": "L",
+     "score": "98-99"
+    },
+    {
+     "date": "2025-12-03",
+     "opponent": "LA Clippers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "92-115"
+    },
+    {
+     "date": "2025-12-05",
+     "opponent": "Denver Nuggets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "133-134"
+    },
+    {
+     "date": "2025-12-06",
+     "opponent": "Washington Wizards",
+     "homeAway": "away",
+     "venue": "Capital One Arena",
+     "city": "Washington, DC",
+     "result": "W",
+     "score": "131-116"
+    },
+    {
+     "date": "2025-12-12",
+     "opponent": "Detroit Pistons",
+     "homeAway": "away",
+     "venue": "Little Caesars Arena",
+     "city": "Detroit, MI",
+     "result": "L",
+     "score": "115-142"
+    },
+    {
+     "date": "2025-12-14",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "120-117"
+    },
+    {
+     "date": "2025-12-18",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "away",
+     "venue": "Spectrum Center",
+     "city": "Charlotte, NC",
+     "result": "L",
+     "score": "126-133"
+    },
+    {
+     "date": "2025-12-19",
+     "opponent": "San Antonio Spurs",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "98-126"
+    },
+    {
+     "date": "2025-12-21",
+     "opponent": "Chicago Bulls",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "150-152"
+    },
+    {
+     "date": "2025-12-23",
+     "opponent": "Chicago Bulls",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "123-126"
+    },
+    {
+     "date": "2025-12-26",
+     "opponent": "Miami Heat",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "111-126"
+    },
+    {
+     "date": "2025-12-27",
+     "opponent": "New York Knicks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "125-128"
+    },
+    {
+     "date": "2025-12-29",
+     "opponent": "Oklahoma City Thunder",
+     "homeAway": "away",
+     "venue": "Paycom Center",
+     "city": "Oklahoma City, OK",
+     "result": "L",
+     "score": "129-140"
+    },
+    {
+     "date": "2025-12-31",
+     "opponent": "Minnesota Timberwolves",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "126-102"
+    },
+    {
+     "date": "2026-01-02",
+     "opponent": "New York Knicks",
+     "homeAway": "away",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "result": "W",
+     "score": "111-99"
+    },
+    {
+     "date": "2026-01-03",
+     "opponent": "Toronto Raptors",
+     "homeAway": "away",
+     "venue": "Scotiabank Arena",
+     "city": "Toronto, ON",
+     "result": "L",
+     "score": "117-134"
+    },
+    {
+     "date": "2026-01-05",
+     "opponent": "Toronto Raptors",
+     "homeAway": "away",
+     "venue": "Scotiabank Arena",
+     "city": "Toronto, ON",
+     "result": "L",
+     "score": "100-118"
+    },
+    {
+     "date": "2026-01-07",
+     "opponent": "New Orleans Pelicans",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "117-100"
+    },
+    {
+     "date": "2026-01-09",
+     "opponent": "Denver Nuggets",
+     "homeAway": "away",
+     "venue": "Ball Arena",
+     "city": "Denver, CO",
+     "result": "W",
+     "score": "110-87"
+    },
+    {
+     "date": "2026-01-11",
+     "opponent": "Golden State Warriors",
+     "homeAway": "away",
+     "venue": "Chase Center",
+     "city": "San Francisco, CA",
+     "result": "W",
+     "score": "124-111"
+    },
+    {
+     "date": "2026-01-13",
+     "opponent": "Los Angeles Lakers",
+     "homeAway": "away",
+     "venue": "crypto.com Arena",
+     "city": "Los Angeles, CA",
+     "result": "L",
+     "score": "116-141"
+    },
+    {
+     "date": "2026-01-15",
+     "opponent": "Portland Trail Blazers",
+     "homeAway": "away",
+     "venue": "Moda Center",
+     "city": "Portland, OR",
+     "result": "L",
+     "score": "101-117"
+    },
+    {
+     "date": "2026-01-17",
+     "opponent": "Boston Celtics",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "106-132"
+    },
+    {
+     "date": "2026-01-19",
+     "opponent": "Milwaukee Bucks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "110-112"
+    },
+    {
+     "date": "2026-01-21",
+     "opponent": "Memphis Grizzlies",
+     "homeAway": "away",
+     "venue": "FedExForum",
+     "city": "Memphis, TN",
+     "result": "W",
+     "score": "124-122"
+    },
+    {
+     "date": "2026-01-23",
+     "opponent": "Phoenix Suns",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "110-103"
+    },
+    {
+     "date": "2026-01-26",
+     "opponent": "Indiana Pacers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "132-116"
+    },
+    {
+     "date": "2026-01-28",
+     "opponent": "Boston Celtics",
+     "homeAway": "away",
+     "venue": "TD Garden",
+     "city": "Boston, MA",
+     "result": "W",
+     "score": "117-106"
+    },
+    {
+     "date": "2026-01-29",
+     "opponent": "Houston Rockets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "86-104"
+    },
+    {
+     "date": "2026-01-31",
+     "opponent": "Indiana Pacers",
+     "homeAway": "away",
+     "venue": "Gainbridge Fieldhouse",
+     "city": "Indianapolis, IN",
+     "result": "L",
+     "score": "124-129"
+    },
+    {
+     "date": "2026-02-03",
+     "opponent": "Miami Heat",
+     "homeAway": "away",
+     "venue": "Kaseya Center",
+     "city": "Miami, FL",
+     "result": "W",
+     "score": "127-115"
+    },
+    {
+     "date": "2026-02-05",
+     "opponent": "Utah Jazz",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "121-119"
+    },
+    {
+     "date": "2026-02-07",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "119-126"
+    },
+    {
+     "date": "2026-02-09",
+     "opponent": "Minnesota Timberwolves",
+     "homeAway": "away",
+     "venue": "Target Center",
+     "city": "Minneapolis, MN",
+     "result": "L",
+     "score": "116-138"
+    },
+    {
+     "date": "2026-02-11",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "away",
+     "venue": "Spectrum Center",
+     "city": "Charlotte, NC",
+     "result": "L",
+     "score": "107-110"
+    },
+    {
+     "date": "2026-02-19",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "away",
+     "venue": "Xfinity Mobile Arena",
+     "city": "Philadelphia, PA",
+     "result": "W",
+     "score": "117-107"
+    },
+    {
+     "date": "2026-02-20",
+     "opponent": "Miami Heat",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "97-128"
+    },
+    {
+     "date": "2026-02-22",
+     "opponent": "Brooklyn Nets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "115-104"
+    },
+    {
+     "date": "2026-02-24",
+     "opponent": "Washington Wizards",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "119-98"
+    },
+    {
+     "date": "2026-02-26",
+     "opponent": "Washington Wizards",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "126-96"
+    },
+    {
+     "date": "2026-03-01",
+     "opponent": "Portland Trail Blazers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "135-101"
+    },
+    {
+     "date": "2026-03-04",
+     "opponent": "Milwaukee Bucks",
+     "homeAway": "away",
+     "venue": "Fiserv Forum",
+     "city": "Milwaukee, WI",
+     "result": "W",
+     "score": "131-113"
+    },
+    {
+     "date": "2026-03-07",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "125-116"
+    },
+    {
+     "date": "2026-03-10",
+     "opponent": "Dallas Mavericks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "124-112"
+    },
+    {
+     "date": "2026-03-12",
+     "opponent": "Brooklyn Nets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "108-97"
+    },
+    {
+     "date": "2026-03-14",
+     "opponent": "Milwaukee Bucks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "122-99"
+    },
+    {
+     "date": "2026-03-16",
+     "opponent": "Orlando Magic",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "124-112"
+    },
+    {
+     "date": "2026-03-18",
+     "opponent": "Dallas Mavericks",
+     "homeAway": "away",
+     "venue": "American Airlines Center",
+     "city": "Dallas, TX",
+     "result": "W",
+     "score": "135-120"
+    },
+    {
+     "date": "2026-03-20",
+     "opponent": "Houston Rockets",
+     "homeAway": "away",
+     "venue": "Toyota Center (Houston)",
+     "city": "Houston, TX",
+     "result": "L",
+     "score": "95-117"
+    },
+    {
+     "date": "2026-03-21",
+     "opponent": "Golden State Warriors",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "126-110"
+    },
+    {
+     "date": "2026-03-23",
+     "opponent": "Memphis Grizzlies",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "146-107"
+    },
+    {
+     "date": "2026-03-25",
+     "opponent": "Detroit Pistons",
+     "homeAway": "away",
+     "venue": "Little Caesars Arena",
+     "city": "Detroit, MI",
+     "result": "W",
+     "score": "130-129 (OT)"
+    },
+    {
+     "date": "2026-03-27",
+     "opponent": "Boston Celtics",
+     "homeAway": "away",
+     "venue": "TD Garden",
+     "city": "Boston, MA",
+     "result": "L",
+     "score": "102-109"
+    },
+    {
+     "date": "2026-03-28",
+     "opponent": "Sacramento Kings",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "123-113"
+    },
+    {
+     "date": "2026-03-30",
+     "opponent": "Boston Celtics",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "112-102"
+    },
+    {
+     "date": "2026-04-01",
+     "opponent": "Orlando Magic",
+     "homeAway": "away",
+     "venue": "Kia Center",
+     "city": "Orlando, FL",
+     "result": "W",
+     "score": "130-101"
+    },
+    {
+     "date": "2026-04-03",
+     "opponent": "Brooklyn Nets",
+     "homeAway": "away",
+     "venue": "Barclays Center",
+     "city": "Brooklyn, NY",
+     "result": "W",
+     "score": "141-107"
+    },
+    {
+     "date": "2026-04-06",
+     "opponent": "New York Knicks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "105-108"
+    },
+    {
+     "date": "2026-04-08",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "away",
+     "venue": "Rocket Arena",
+     "city": "Cleveland, OH",
+     "result": "L",
+     "score": "116-122"
+    },
+    {
+     "date": "2026-04-10",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "124-102"
+    },
+    {
+     "date": "2026-04-12",
+     "opponent": "Miami Heat",
+     "homeAway": "away",
+     "venue": "Kaseya Center",
+     "city": "Miami, FL",
+     "result": "L",
+     "score": "117-143"
+    },
+    {
+     "date": "2026-04-18",
+     "opponent": "New York Knicks",
+     "homeAway": "away",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "note": "East 1st Round, Game 1",
+     "post": true,
+     "result": "L",
+     "score": "102-113"
+    },
+    {
+     "date": "2026-04-20",
+     "opponent": "New York Knicks",
+     "homeAway": "away",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "note": "East 1st Round, Game 2",
+     "post": true,
+     "result": "W",
+     "score": "107-106"
+    },
+    {
+     "date": "2026-04-23",
+     "opponent": "New York Knicks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "East 1st Round, Game 3",
+     "post": true,
+     "result": "W",
+     "score": "109-108"
+    },
+    {
+     "date": "2026-04-25",
+     "opponent": "New York Knicks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "East 1st Round, Game 4",
+     "post": true,
+     "result": "L",
+     "score": "98-114"
+    },
+    {
+     "date": "2026-04-28",
+     "opponent": "New York Knicks",
+     "homeAway": "away",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "note": "East 1st Round, Game 5",
+     "post": true,
+     "result": "L",
+     "score": "97-126"
+    },
+    {
+     "date": "2026-04-30",
+     "opponent": "New York Knicks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "East 1st Round, Game 6",
+     "post": true,
+     "result": "L",
+     "score": "89-140"
+    }
+   ]
+  },
+  {
+   "label": "2026-27",
+   "games": [
+    {
+     "date": "2026-10-21",
+     "opponent": "Orlando Magic",
+     "homeAway": "away",
+     "venue": "Kia Center",
+     "city": "Orlando, FL",
+     "result": "W",
+     "score": "132-125"
+    },
+    {
+     "date": "2026-10-23",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "away",
+     "venue": "Spectrum Center",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "128-81"
+    },
+    {
+     "date": "2026-10-24",
+     "opponent": "Houston Rockets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "114-121"
+    },
+    {
+     "date": "2026-10-26",
+     "opponent": "Houston Rockets",
+     "homeAway": "away",
+     "venue": "Toyota Center (Houston)",
+     "city": "Houston, TX",
+     "result": "L",
+     "score": "110-120"
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "Miami Heat",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "117-129"
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "114-111"
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "New Orleans Pelicans",
+     "homeAway": "away",
+     "venue": "Smoothie King Center",
+     "city": "New Orleans, LA",
+     "result": "L",
+     "score": "99-121"
+    },
+    {
+     "date": "2026-11-02",
+     "opponent": "Indiana Pacers",
+     "homeAway": "away",
+     "venue": "Gainbridge Fieldhouse",
+     "city": "Indianapolis, IN",
+     "result": "W",
+     "score": "108-104"
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Washington Wizards",
+     "homeAway": "away",
+     "venue": "Capital One Arena",
+     "city": "Washington, DC",
+     "result": "W",
+     "score": "120-105"
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "Washington Wizards",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "NBA Cup, Group Play",
+     "result": "W",
+     "score": "139-132"
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "Brooklyn Nets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "124-121"
+    },
+    {
+     "date": "2026-11-09",
+     "opponent": "Los Angeles Lakers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "114-124"
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "Chicago Bulls",
+     "homeAway": "away",
+     "venue": "United Center",
+     "city": "Chicago, IL",
+     "note": "NBA Cup, Group Play",
+     "result": "L",
+     "score": "117-125 (OT)"
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "Milwaukee Bucks",
+     "homeAway": "away",
+     "venue": "Fiserv Forum",
+     "city": "Milwaukee, WI",
+     "result": "W",
+     "score": "113-106"
+    },
+    {
+     "date": "2026-11-18",
+     "opponent": "Oklahoma City Thunder",
+     "homeAway": "away",
+     "venue": "Paycom Center",
+     "city": "Oklahoma City, OK",
+     "result": "W",
+     "score": "117-112"
+    },
+    {
+     "date": "2026-11-20",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "NBA Cup, Group Play",
+     "result": "W",
+     "score": "111-97"
+    },
+    {
+     "date": "2026-11-22",
+     "opponent": "Detroit Pistons",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "107-97"
+    },
+    {
+     "date": "2026-11-27",
+     "opponent": "Boston Celtics",
+     "homeAway": "away",
+     "venue": "TD Garden",
+     "city": "Boston, MA",
+     "note": "NBA Cup, Group Play",
+     "result": "W",
+     "score": "87-86"
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "New York Knicks",
+     "homeAway": "away",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "result": "W",
+     "score": "132-108"
+    },
+    {
+     "date": "2026-12-01",
+     "opponent": "Miami Heat",
+     "homeAway": "away",
+     "venue": "Kaseya Center",
+     "city": "Miami, FL",
+     "result": "L",
+     "score": "100-105"
+    },
+    {
+     "date": "2026-12-02",
+     "opponent": "Indiana Pacers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "119-127"
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "NBA Cup, Quarterfinals",
+     "result": "W",
+     "score": "107-98"
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "Boston Celtics",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "NBA Cup, Semifinals",
+     "result": "L",
+     "score": "97-111"
+    },
+    {
+     "date": "2026-12-12",
+     "opponent": "Portland Trail Blazers",
+     "homeAway": "away",
+     "venue": "Moda Center",
+     "city": "Portland, OR",
+     "result": "W",
+     "score": "121-114"
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "Phoenix Suns",
+     "homeAway": "away",
+     "venue": "Mortgage Matchup Center",
+     "city": "Phoenix, AZ",
+     "result": "L",
+     "score": "106-124"
+    },
+    {
+     "date": "2026-12-17",
+     "opponent": "Denver Nuggets",
+     "homeAway": "away",
+     "venue": "Ball Arena",
+     "city": "Denver, CO",
+     "result": "W",
+     "score": "122-115"
+    },
+    {
+     "date": "2026-12-19",
+     "opponent": "Orlando Magic",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "99-91"
+    },
+    {
+     "date": "2026-12-20",
+     "opponent": "Oklahoma City Thunder",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "110-120"
+    },
+    {
+     "date": "2026-12-23",
+     "opponent": "Detroit Pistons",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "129-102"
+    },
+    {
+     "date": "2026-12-26",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "3:30 PM ET",
+     "tv": "NBA League Pass"
+    },
+    {
+     "date": "2026-12-27",
+     "opponent": "San Antonio Spurs",
+     "homeAway": "away",
+     "venue": "Frost Bank Center",
+     "city": "San Antonio, TX",
+     "time": "7:00 PM ET",
+     "tv": "NBA League Pass, DAZN SAS"
+    },
+    {
+     "date": "2026-12-29",
+     "opponent": "Chicago Bulls",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "NBA League Pass"
+    },
+    {
+     "date": "2026-12-31",
+     "opponent": "Milwaukee Bucks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "3:00 PM ET",
+     "tv": "NBA League Pass, MyMi, Bucks App"
+    },
+    {
+     "date": "2027-01-02",
+     "opponent": "Dallas Mavericks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:30 PM ET",
+     "tv": "NBA TV, KFAA-TV, MavsTV"
+    },
+    {
+     "date": "2027-01-04",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "away",
+     "venue": "Xfinity Mobile Arena",
+     "city": "Philadelphia, PA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-01-05",
+     "opponent": "Charlotte Hornets",
+     "homeAway": "away",
+     "venue": "Spectrum Center",
+     "city": "Charlotte, NC",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-01-07",
+     "opponent": "Indiana Pacers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-01-10",
+     "opponent": "San Antonio Spurs",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "3:00 PM ET",
+     "tv": "DAZN SAS"
+    },
+    {
+     "date": "2027-01-11",
+     "opponent": "Washington Wizards",
+     "homeAway": "away",
+     "venue": "Capital One Arena",
+     "city": "Washington, DC",
+     "time": "7:00 PM ET",
+     "tv": "MNMT"
+    },
+    {
+     "date": "2027-01-13",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "DAZN CLE"
+    },
+    {
+     "date": "2027-01-15",
+     "opponent": "Golden State Warriors",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-01-18",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "2:30 PM ET",
+     "tv": "NBC"
+    },
+    {
+     "date": "2027-01-20",
+     "opponent": "Portland Trail Blazers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "KUNP 16, BlazerVision"
+    },
+    {
+     "date": "2027-01-22",
+     "opponent": "New York Knicks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "ESPN"
+    },
+    {
+     "date": "2027-01-23",
+     "opponent": "Miami Heat",
+     "homeAway": "away",
+     "venue": "Kaseya Center",
+     "city": "Miami, FL",
+     "time": "8:00 PM ET"
+    },
+    {
+     "date": "2027-01-26",
+     "opponent": "Detroit Pistons",
+     "homeAway": "away",
+     "venue": "Little Caesars Arena",
+     "city": "Detroit, MI",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-01-28",
+     "opponent": "New York Knicks",
+     "homeAway": "away",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "time": "7:00 PM ET",
+     "tv": "Prime Video"
+    },
+    {
+     "date": "2027-01-30",
+     "opponent": "Milwaukee Bucks",
+     "homeAway": "away",
+     "venue": "Fiserv Forum",
+     "city": "Milwaukee, WI",
+     "time": "8:00 PM ET",
+     "tv": "MyMi, Bucks App"
+    },
+    {
+     "date": "2027-02-01",
+     "opponent": "Washington Wizards",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "MNMT"
+    },
+    {
+     "date": "2027-02-03",
+     "opponent": "Indiana Pacers",
+     "homeAway": "away",
+     "venue": "Gainbridge Fieldhouse",
+     "city": "Indianapolis, IN",
+     "time": "7:00 PM ET",
+     "tv": "DAZN IND"
+    },
+    {
+     "date": "2027-02-05",
+     "opponent": "Boston Celtics",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-02-07",
+     "opponent": "Denver Nuggets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "3:00 PM ET"
+    },
+    {
+     "date": "2027-02-08",
+     "opponent": "Miami Heat",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "NBCSN"
+    },
+    {
+     "date": "2027-02-10",
+     "opponent": "New Orleans Pelicans",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "GCSEN, Pelicans.com"
+    },
+    {
+     "date": "2027-02-12",
+     "opponent": "Phoenix Suns",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "Suns Live, Arizona's Family 3TV"
+    },
+    {
+     "date": "2027-02-14",
+     "opponent": "Sacramento Kings",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "1:00 PM ET"
+    },
+    {
+     "date": "2027-02-16",
+     "opponent": "Toronto Raptors",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "8:00 PM ET",
+     "tv": "NBC"
+    },
+    {
+     "date": "2027-02-17",
+     "opponent": "Brooklyn Nets",
+     "homeAway": "away",
+     "venue": "Barclays Center",
+     "city": "Brooklyn, NY",
+     "time": "7:30 PM ET",
+     "tv": "DAZN (YES)"
+    },
+    {
+     "date": "2027-02-25",
+     "opponent": "Chicago Bulls",
+     "homeAway": "away",
+     "venue": "United Center",
+     "city": "Chicago, IL",
+     "time": "8:00 PM ET"
+    },
+    {
+     "date": "2027-02-26",
+     "opponent": "Toronto Raptors",
+     "homeAway": "away",
+     "venue": "Scotiabank Arena",
+     "city": "Toronto, ON",
+     "time": "7:30 PM ET"
+    },
+    {
+     "date": "2027-02-28",
+     "opponent": "Orlando Magic",
+     "homeAway": "away",
+     "venue": "Kia Center",
+     "city": "Orlando, FL",
+     "time": "4:30 PM ET"
+    },
+    {
+     "date": "2027-03-03",
+     "opponent": "Chicago Bulls",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-03-04",
+     "opponent": "Memphis Grizzlies",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:30 PM ET",
+     "tv": "DAZN MEM"
+    },
+    {
+     "date": "2027-03-06",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "away",
+     "venue": "Rocket Arena",
+     "city": "Cleveland, OH",
+     "time": "5:30 PM ET",
+     "tv": "Prime Video"
+    },
+    {
+     "date": "2027-03-08",
+     "opponent": "Memphis Grizzlies",
+     "homeAway": "away",
+     "venue": "FedExForum",
+     "city": "Memphis, TN",
+     "time": "8:00 PM ET",
+     "tv": "DAZN MEM"
+    },
+    {
+     "date": "2027-03-10",
+     "opponent": "Minnesota Timberwolves",
+     "homeAway": "away",
+     "venue": "Target Center",
+     "city": "Minneapolis, MN",
+     "time": "9:30 PM ET",
+     "tv": "ESPN, DAZN MIN"
+    },
+    {
+     "date": "2027-03-11",
+     "opponent": "Brooklyn Nets",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "8:00 PM ET",
+     "tv": "DAZN (YES)"
+    },
+    {
+     "date": "2027-03-13",
+     "opponent": "Orlando Magic",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "3:00 PM ET",
+     "tv": "Prime Video"
+    },
+    {
+     "date": "2027-03-15",
+     "opponent": "Dallas Mavericks",
+     "homeAway": "away",
+     "venue": "American Airlines Center",
+     "city": "Dallas, TX",
+     "time": "9:30 PM ET",
+     "tv": "NBCSN, KFAA-TV, MavsTV"
+    },
+    {
+     "date": "2027-03-17",
+     "opponent": "Utah Jazz",
+     "homeAway": "away",
+     "venue": "Delta Center",
+     "city": "Salt Lake City, UT",
+     "time": "9:00 PM ET",
+     "tv": "KJZZ-TV, Jazz+"
+    },
+    {
+     "date": "2027-03-19",
+     "opponent": "Los Angeles Lakers",
+     "homeAway": "away",
+     "venue": "crypto.com Arena",
+     "city": "Los Angeles, CA",
+     "time": "10:00 PM ET",
+     "tv": "Spectrum Sports Net, Spectrum Sports Net +"
+    },
+    {
+     "date": "2027-03-20",
+     "opponent": "LA Clippers",
+     "homeAway": "away",
+     "venue": "Intuit Dome",
+     "city": "Inglewood, CA",
+     "time": "10:30 PM ET",
+     "tv": "ClipperVision"
+    },
+    {
+     "date": "2027-03-22",
+     "opponent": "Golden State Warriors",
+     "homeAway": "away",
+     "venue": "Chase Center",
+     "city": "San Francisco, CA",
+     "time": "10:00 PM ET"
+    },
+    {
+     "date": "2027-03-24",
+     "opponent": "Sacramento Kings",
+     "homeAway": "away",
+     "venue": "Golden 1 Center",
+     "city": "Sacramento, CA",
+     "time": "10:00 PM ET"
+    },
+    {
+     "date": "2027-03-27",
+     "opponent": "Utah Jazz",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "KJZZ-TV, Jazz+"
+    },
+    {
+     "date": "2027-03-29",
+     "opponent": "Minnesota Timberwolves",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "DAZN MIN"
+    },
+    {
+     "date": "2027-03-31",
+     "opponent": "LA Clippers",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET",
+     "tv": "ClipperVision"
+    },
+    {
+     "date": "2027-04-02",
+     "opponent": "Toronto Raptors",
+     "homeAway": "away",
+     "venue": "Scotiabank Arena",
+     "city": "Toronto, ON",
+     "time": "8:30 PM ET"
+    },
+    {
+     "date": "2027-04-04",
+     "opponent": "Philadelphia 76ers",
+     "homeAway": "away",
+     "venue": "Xfinity Mobile Arena",
+     "city": "Philadelphia, PA",
+     "time": "1:00 PM ET"
+    },
+    {
+     "date": "2027-04-06",
+     "opponent": "New York Knicks",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "8:00 PM ET",
+     "tv": "NBC"
+    },
+    {
+     "date": "2027-04-09",
+     "opponent": "Boston Celtics",
+     "homeAway": "home",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-04-11",
+     "opponent": "Cleveland Cavaliers",
+     "homeAway": "away",
+     "venue": "Rocket Arena",
+     "city": "Cleveland, OH",
+     "time": "6:00 PM ET",
+     "tv": "DAZN CLE"
+    }
+   ]
+  }
+ ]
 }

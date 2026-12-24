@@ -3024,5 +3024,360 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2025",
+   "games": [
+    {
+     "date": "2025-08-30",
+     "opponent": "Marshall",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "45-7"
+    },
+    {
+     "date": "2025-09-06",
+     "opponent": "Austin Peay",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "28-6"
+    },
+    {
+     "date": "2025-09-13",
+     "opponent": "Tennessee",
+     "homeAway": "away",
+     "venue": "Neyland Stadium",
+     "city": "Knoxville, TN",
+     "result": "W",
+     "score": "44-41 (OT)"
+    },
+    {
+     "date": "2025-09-27",
+     "opponent": "Alabama",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "L",
+     "score": "21-24"
+    },
+    {
+     "date": "2025-10-04",
+     "opponent": "Kentucky",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "35-14"
+    },
+    {
+     "date": "2025-10-11",
+     "opponent": "Auburn",
+     "homeAway": "away",
+     "venue": "Jordan-Hare Stadium",
+     "city": "Auburn, AL",
+     "result": "W",
+     "score": "20-10"
+    },
+    {
+     "date": "2025-10-18",
+     "opponent": "Ole Miss",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "43-35"
+    },
+    {
+     "date": "2025-11-01",
+     "opponent": "Florida",
+     "homeAway": "neutral",
+     "venue": "EverBank Stadium",
+     "city": "Jacksonville, FL",
+     "result": "W",
+     "score": "24-20"
+    },
+    {
+     "date": "2025-11-08",
+     "opponent": "Mississippi State",
+     "homeAway": "away",
+     "venue": "Davis Wade Stadium",
+     "city": "Starkville, MS",
+     "result": "W",
+     "score": "41-21"
+    },
+    {
+     "date": "2025-11-15",
+     "opponent": "Texas",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "35-10"
+    },
+    {
+     "date": "2025-11-22",
+     "opponent": "Charlotte",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "35-3"
+    },
+    {
+     "date": "2025-11-28",
+     "opponent": "Georgia Tech",
+     "homeAway": "neutral",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "16-9"
+    },
+    {
+     "date": "2025-12-06",
+     "opponent": "Alabama",
+     "homeAway": "neutral",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "note": "SEC Championship",
+     "result": "W",
+     "score": "28-7"
+    },
+    {
+     "date": "2026-01-01",
+     "opponent": "Ole Miss",
+     "homeAway": "neutral",
+     "venue": "Caesars Superdome",
+     "city": "New Orleans, LA",
+     "note": "Playoff Quarterfinal at the Allstate Sugar Bowl",
+     "post": true,
+     "result": "L",
+     "score": "34-39"
+    }
+   ]
+  },
+  {
+   "label": "2026",
+   "games": [
+    {
+     "date": "2026-09-05",
+     "opponent": "Tennessee State",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "63-3"
+    },
+    {
+     "date": "2026-09-12",
+     "opponent": "Western Kentucky",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "70-20"
+    },
+    {
+     "date": "2026-09-19",
+     "opponent": "Arkansas",
+     "homeAway": "away",
+     "venue": "Donald W. Reynolds Razorback Stadium",
+     "city": "Fayetteville, AR",
+     "result": "W",
+     "score": "45-17"
+    },
+    {
+     "date": "2026-09-26",
+     "opponent": "Oklahoma",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "41-13"
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "Vanderbilt",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "38-14"
+    },
+    {
+     "date": "2026-10-10",
+     "opponent": "Alabama",
+     "homeAway": "away",
+     "venue": "Bryant-Denny Stadium",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "20-17"
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "Auburn",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "L",
+     "score": "24-27"
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "Florida",
+     "homeAway": "neutral",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "27-8"
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "Ole Miss",
+     "homeAway": "away",
+     "venue": "Vaught-Hemingway Stadium",
+     "city": "Oxford, MS",
+     "result": "W",
+     "score": "42-7"
+    },
+    {
+     "date": "2026-11-14",
+     "opponent": "Missouri",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "48-21"
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "South Carolina",
+     "homeAway": "away",
+     "venue": "Williams-Brice Stadium",
+     "city": "Columbia, SC",
+     "result": "W",
+     "score": "34-6"
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "Georgia Tech",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "63-0"
+    },
+    {
+     "date": "2026-12-05",
+     "opponent": "Texas",
+     "homeAway": "neutral",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "note": "SEC Championship",
+     "result": "W",
+     "score": "34-17"
+    },
+    {
+     "date": "2027-01-01",
+     "opponent": "BYU",
+     "homeAway": "neutral",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "note": "Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+     "post": true,
+     "time": "4:00 PM ET",
+     "tv": "ABC, ESPN"
+    }
+   ]
+  },
+  {
+   "label": "2027",
+   "note": "Kickoff times come later. Open dates are September 18 and October 23.",
+   "source": "georgiadogs.com",
+   "games": [
+    {
+     "date": "2027-08-28",
+     "opponent": "UAB",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA"
+    },
+    {
+     "date": "2027-09-04",
+     "opponent": "McNeese",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA"
+    },
+    {
+     "date": "2027-09-11",
+     "opponent": "Auburn",
+     "homeAway": "away",
+     "city": "Auburn, AL"
+    },
+    {
+     "date": "2027-09-25",
+     "opponent": "Texas A&M",
+     "homeAway": "away",
+     "city": "College Station, TX"
+    },
+    {
+     "date": "2027-10-02",
+     "opponent": "South Carolina",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA"
+    },
+    {
+     "date": "2027-10-09",
+     "opponent": "Kentucky",
+     "homeAway": "away",
+     "city": "Lexington, KY"
+    },
+    {
+     "date": "2027-10-16",
+     "opponent": "LSU",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA"
+    },
+    {
+     "date": "2027-10-30",
+     "opponent": "Florida",
+     "homeAway": "neutral",
+     "city": "Tampa, FL"
+    },
+    {
+     "date": "2027-11-06",
+     "opponent": "Mississippi State",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA"
+    },
+    {
+     "date": "2027-11-13",
+     "opponent": "Texas",
+     "homeAway": "away",
+     "city": "Austin, TX"
+    },
+    {
+     "date": "2027-11-20",
+     "opponent": "Tennessee",
+     "homeAway": "home",
+     "venue": "Sanford Stadium",
+     "city": "Athens, GA"
+    },
+    {
+     "date": "2027-11-27",
+     "opponent": "Georgia Tech",
+     "homeAway": "away",
+     "city": "Atlanta, GA"
+    }
+   ]
+  }
+ ]
 }

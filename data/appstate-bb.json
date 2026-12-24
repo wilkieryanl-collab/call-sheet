@@ -2019,5 +2019,583 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2025-26",
+   "games": [
+    {
+     "date": "2025-11-03",
+     "opponent": "Central Michigan",
+     "homeAway": "away",
+     "venue": "McGuirk Arena",
+     "city": "Mount Pleasant, MI",
+     "note": "MAC-SBC Challenge",
+     "result": "L",
+     "score": "66-82"
+    },
+    {
+     "date": "2025-11-05",
+     "opponent": "Carolina University",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "92-46"
+    },
+    {
+     "date": "2025-11-09",
+     "opponent": "North Carolina Central",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "76-54"
+    },
+    {
+     "date": "2025-11-11",
+     "opponent": "Ohio State",
+     "homeAway": "away",
+     "venue": "Schottenstein Center",
+     "city": "Columbus, OH",
+     "result": "L",
+     "score": "53-75"
+    },
+    {
+     "date": "2025-11-16",
+     "opponent": "Dartmouth",
+     "homeAway": "away",
+     "venue": "Leede Arena",
+     "city": "Hanover, NH",
+     "result": "W",
+     "score": "85-77"
+    },
+    {
+     "date": "2025-11-21",
+     "opponent": "Charlotte",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "65-63"
+    },
+    {
+     "date": "2025-11-24",
+     "opponent": "Elon",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "L",
+     "score": "53-88"
+    },
+    {
+     "date": "2025-11-26",
+     "opponent": "Mercer",
+     "homeAway": "away",
+     "venue": "Hawkins Arena",
+     "city": "Macon, GA",
+     "result": "L",
+     "score": "67-75"
+    },
+    {
+     "date": "2025-11-30",
+     "opponent": "UNC Asheville",
+     "homeAway": "neutral",
+     "venue": "Harrah's Cherokee Center",
+     "city": "Asheville, NC",
+     "result": "L",
+     "score": "55-67"
+    },
+    {
+     "date": "2025-12-03",
+     "opponent": "Virginia Lynchburg",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "133-45"
+    },
+    {
+     "date": "2025-12-11",
+     "opponent": "East Carolina",
+     "homeAway": "away",
+     "venue": "Williams Arena at Minges Coliseum",
+     "city": "Greenville, NC",
+     "result": "W",
+     "score": "67-54"
+    },
+    {
+     "date": "2025-12-14",
+     "opponent": "High Point",
+     "homeAway": "neutral",
+     "venue": "Tarlton Complex",
+     "city": "Hickory, NC",
+     "note": "Hickory Hoops Classic",
+     "result": "W",
+     "score": "86-78 (OT)"
+    },
+    {
+     "date": "2025-12-18",
+     "opponent": "Coastal Carolina",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "67-49"
+    },
+    {
+     "date": "2025-12-20",
+     "opponent": "Georgia State",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "L",
+     "score": "63-70"
+    },
+    {
+     "date": "2025-12-31",
+     "opponent": "Old Dominion",
+     "homeAway": "away",
+     "venue": "Chartway Arena",
+     "city": "Norfolk, VA",
+     "result": "W",
+     "score": "81-73"
+    },
+    {
+     "date": "2026-01-03",
+     "opponent": "Marshall",
+     "homeAway": "away",
+     "venue": "Cam Henderson Center",
+     "city": "Huntington, WV",
+     "result": "L",
+     "score": "81-88"
+    },
+    {
+     "date": "2026-01-08",
+     "opponent": "Georgia State",
+     "homeAway": "away",
+     "venue": "GSU Convocation Center",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "52-50"
+    },
+    {
+     "date": "2026-01-10",
+     "opponent": "Coastal Carolina",
+     "homeAway": "away",
+     "venue": "The HTC Center",
+     "city": "Conway, SC",
+     "result": "L",
+     "score": "62-67"
+    },
+    {
+     "date": "2026-01-15",
+     "opponent": "James Madison",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "80-65"
+    },
+    {
+     "date": "2026-01-17",
+     "opponent": "Old Dominion",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "L",
+     "score": "73-75"
+    },
+    {
+     "date": "2026-01-22",
+     "opponent": "Louisiana",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "72-58"
+    },
+    {
+     "date": "2026-01-23",
+     "opponent": "Louisiana-Monroe",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "59-43"
+    },
+    {
+     "date": "2026-01-29",
+     "opponent": "Southern Miss",
+     "homeAway": "away",
+     "venue": "Reed Green Coliseum",
+     "city": "Hattiesburg, MS",
+     "result": "W",
+     "score": "70-63"
+    },
+    {
+     "date": "2026-01-31",
+     "opponent": "Troy",
+     "homeAway": "away",
+     "venue": "Trojan Arena",
+     "city": "Troy, AL",
+     "result": "W",
+     "score": "66-44"
+    },
+    {
+     "date": "2026-02-04",
+     "opponent": "South Alabama",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "65-57"
+    },
+    {
+     "date": "2026-02-07",
+     "opponent": "Eastern Michigan",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "note": "MAC-SBC Challenge",
+     "result": "W",
+     "score": "65-60"
+    },
+    {
+     "date": "2026-02-11",
+     "opponent": "Georgia Southern",
+     "homeAway": "away",
+     "venue": "Jack and Ruth Ann Hill Convocation Center",
+     "city": "Statesboro, GA",
+     "result": "W",
+     "score": "81-65"
+    },
+    {
+     "date": "2026-02-14",
+     "opponent": "James Madison",
+     "homeAway": "away",
+     "venue": "Atlantic Union Bank Center",
+     "city": "Harrisonburg, VA",
+     "result": "L",
+     "score": "58-69"
+    },
+    {
+     "date": "2026-02-19",
+     "opponent": "Marshall",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "L",
+     "score": "93-94"
+    },
+    {
+     "date": "2026-02-21",
+     "opponent": "Georgia Southern",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "89-74"
+    },
+    {
+     "date": "2026-02-27",
+     "opponent": "Texas State",
+     "homeAway": "away",
+     "venue": "Strahan Arena at the University Events Center",
+     "city": "San Marcos, TX",
+     "result": "L",
+     "score": "57-60"
+    },
+    {
+     "date": "2026-03-07",
+     "opponent": "Southern Miss",
+     "homeAway": "neutral",
+     "venue": "Pensacola Bay Center",
+     "city": "Pensacola, FL",
+     "note": "Sun Belt Championship, Quarterfinal",
+     "result": "L",
+     "score": "73-86"
+    }
+   ]
+  },
+  {
+   "label": "2026-27",
+   "games": [
+    {
+     "date": "2026-11-02",
+     "opponent": "Merrimack",
+     "homeAway": "neutral",
+     "venue": "Rock Hill Sports & Event Center",
+     "city": "Rock Hill, SC",
+     "note": "Field of 68 Opening Day Marathon",
+     "result": "W",
+     "score": "63-49"
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Christendom",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "108-43"
+    },
+    {
+     "date": "2026-11-09",
+     "opponent": "Auburn",
+     "homeAway": "away",
+     "venue": "Neville Arena",
+     "city": "Auburn, AL",
+     "result": "L",
+     "score": "53-75"
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "Charlotte",
+     "homeAway": "away",
+     "venue": "Halton Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "66-60"
+    },
+    {
+     "date": "2026-11-20",
+     "opponent": "North Texas",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "81-75"
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "St. Bonaventure",
+     "homeAway": "neutral",
+     "venue": "State Farm Field House",
+     "city": "Kissimmee, FL",
+     "note": "ESPN Events Invitational, Adventure Bracket",
+     "result": "L",
+     "score": "65-71"
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Yale",
+     "homeAway": "neutral",
+     "venue": "State Farm Field House",
+     "city": "Kissimmee, FL",
+     "note": "ESPN Events Invitational, Adventure Bracket",
+     "result": "L",
+     "score": "50-57"
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "Akron",
+     "homeAway": "neutral",
+     "venue": "State Farm Field House",
+     "city": "Kissimmee, FL",
+     "note": "ESPN Events Invitational, Adventure Bracket",
+     "result": "W",
+     "score": "76-66"
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "Dartmouth",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "85-84 (OT)"
+    },
+    {
+     "date": "2026-12-01",
+     "opponent": "Carolina University",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "98-47"
+    },
+    {
+     "date": "2026-12-05",
+     "opponent": "Kentucky",
+     "homeAway": "away",
+     "venue": "Rupp Arena",
+     "city": "Lexington, KY",
+     "result": "L",
+     "score": "65-76"
+    },
+    {
+     "date": "2026-12-13",
+     "opponent": "East Carolina",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "89-62"
+    },
+    {
+     "date": "2026-12-19",
+     "opponent": "Louisiana Tech",
+     "homeAway": "away",
+     "venue": "Thomas Assembly Center",
+     "city": "Ruston, LA",
+     "result": "W",
+     "score": "51-47"
+    },
+    {
+     "date": "2026-12-21",
+     "opponent": "Grambling",
+     "homeAway": "away",
+     "venue": "Fredrick C. Hobdy Assembly Center",
+     "city": "Grambling, LA",
+     "result": "L",
+     "score": "62-68"
+    },
+    {
+     "date": "2026-12-31",
+     "opponent": "Troy",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "1:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-02",
+     "opponent": "South Alabama",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "1:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-07",
+     "opponent": "Arkansas State",
+     "homeAway": "away",
+     "venue": "First National Bank Arena",
+     "city": "Jonesboro, AR",
+     "time": "8:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-09",
+     "opponent": "Louisiana-Monroe",
+     "homeAway": "away",
+     "venue": "b1Bank Fant Coliseum",
+     "city": "Monroe, LA",
+     "time": "3:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-13",
+     "opponent": "Old Dominion",
+     "homeAway": "away",
+     "venue": "Chartway Arena",
+     "city": "Norfolk, VA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-01-16",
+     "opponent": "Georgia State",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "1:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-20",
+     "opponent": "Coastal Carolina",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "6:30 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-23",
+     "opponent": "Georgia Southern",
+     "homeAway": "away",
+     "venue": "Jack and Ruth Ann Hill Convocation Center",
+     "city": "Statesboro, GA",
+     "time": "5:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-27",
+     "opponent": "Old Dominion",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "6:30 PM ET"
+    },
+    {
+     "date": "2027-01-30",
+     "opponent": "Marshall",
+     "homeAway": "away",
+     "venue": "Cam Henderson Center",
+     "city": "Huntington, WV",
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-02-06",
+     "opponent": "Southern Miss",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "1:00 PM ET"
+    },
+    {
+     "date": "2027-02-10",
+     "opponent": "James Madison",
+     "homeAway": "away",
+     "venue": "Atlantic Union Bank Center",
+     "city": "Harrisonburg, VA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-02-13",
+     "opponent": "Georgia Southern",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "1:00 PM ET"
+    },
+    {
+     "date": "2027-02-18",
+     "opponent": "Marshall",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "6:30 PM ET"
+    },
+    {
+     "date": "2027-02-20",
+     "opponent": "Georgia State",
+     "homeAway": "away",
+     "venue": "GSU Convocation Center",
+     "city": "Atlanta, GA",
+     "time": "3:00 PM ET"
+    },
+    {
+     "date": "2027-02-23",
+     "opponent": "Coastal Carolina",
+     "homeAway": "away",
+     "venue": "The HTC Center",
+     "city": "Conway, SC",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-02-26",
+     "opponent": "James Madison",
+     "homeAway": "home",
+     "venue": "Holmes Convocation Center",
+     "city": "Boone, NC",
+     "time": "6:30 PM ET"
+    }
+   ]
+  }
+ ]
 }

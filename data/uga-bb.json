@@ -2122,5 +2122,609 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2025-26",
+   "games": [
+    {
+     "date": "2025-11-03",
+     "opponent": "Bellarmine",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "104-59"
+    },
+    {
+     "date": "2025-11-05",
+     "opponent": "Maryland Eastern Shore",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "94-29"
+    },
+    {
+     "date": "2025-11-09",
+     "opponent": "Morehead State",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "120-81"
+    },
+    {
+     "date": "2025-11-14",
+     "opponent": "Georgia Tech",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "92-87"
+    },
+    {
+     "date": "2025-11-17",
+     "opponent": "Florida A&M",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "87-57"
+    },
+    {
+     "date": "2025-11-21",
+     "opponent": "Xavier",
+     "homeAway": "neutral",
+     "venue": "TD Arena",
+     "city": "Charleston, SC",
+     "note": "Shriners Children's Charleston Classic, Palmetto Bracket",
+     "result": "W",
+     "score": "78-77"
+    },
+    {
+     "date": "2025-11-23",
+     "opponent": "Clemson",
+     "homeAway": "neutral",
+     "venue": "TD Arena",
+     "city": "Charleston, SC",
+     "note": "Shriners Children's Charleston Classic, Palmetto Bracket",
+     "result": "L",
+     "score": "94-97 (OT)"
+    },
+    {
+     "date": "2025-11-29",
+     "opponent": "Tennessee Tech",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "123-81"
+    },
+    {
+     "date": "2025-12-02",
+     "opponent": "Florida State",
+     "homeAway": "away",
+     "venue": "Donald L. Tucker Center",
+     "city": "Tallahassee, FL",
+     "note": "ACC/SEC Men's Challenge",
+     "result": "W",
+     "score": "107-73"
+    },
+    {
+     "date": "2025-12-13",
+     "opponent": "Cincinnati",
+     "homeAway": "neutral",
+     "venue": "State Farm Arena",
+     "city": "Atlanta, GA",
+     "note": "Holiday Hoopsgiving",
+     "result": "W",
+     "score": "84-65"
+    },
+    {
+     "date": "2025-12-18",
+     "opponent": "Western Carolina",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "112-82"
+    },
+    {
+     "date": "2025-12-22",
+     "opponent": "West Georgia",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "103-74"
+    },
+    {
+     "date": "2025-12-29",
+     "opponent": "Long Island University",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "89-74"
+    },
+    {
+     "date": "2026-01-03",
+     "opponent": "Auburn",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "104-100 (OT)"
+    },
+    {
+     "date": "2026-01-06",
+     "opponent": "Florida",
+     "homeAway": "away",
+     "venue": "Tower Hill Arena",
+     "city": "Gainesville, FL",
+     "result": "L",
+     "score": "77-92"
+    },
+    {
+     "date": "2026-01-10",
+     "opponent": "South Carolina",
+     "homeAway": "away",
+     "venue": "Colonial Life Arena",
+     "city": "Columbia, SC",
+     "result": "W",
+     "score": "75-70"
+    },
+    {
+     "date": "2026-01-14",
+     "opponent": "Ole Miss",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "L",
+     "score": "95-97 (OT)"
+    },
+    {
+     "date": "2026-01-17",
+     "opponent": "Arkansas",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "90-76"
+    },
+    {
+     "date": "2026-01-20",
+     "opponent": "Missouri",
+     "homeAway": "away",
+     "venue": "Mizzou Arena",
+     "city": "Columbia, MO",
+     "result": "W",
+     "score": "74-72"
+    },
+    {
+     "date": "2026-01-24",
+     "opponent": "Texas",
+     "homeAway": "away",
+     "venue": "Moody Center",
+     "city": "Austin, TX",
+     "result": "L",
+     "score": "67-87"
+    },
+    {
+     "date": "2026-01-28",
+     "opponent": "Tennessee",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "L",
+     "score": "85-86 (OT)"
+    },
+    {
+     "date": "2026-01-31",
+     "opponent": "Texas A&M",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "L",
+     "score": "77-92"
+    },
+    {
+     "date": "2026-02-07",
+     "opponent": "LSU",
+     "homeAway": "away",
+     "venue": "Pete Maravich Assembly Center",
+     "city": "Baton Rouge, LA",
+     "result": "W",
+     "score": "83-71"
+    },
+    {
+     "date": "2026-02-11",
+     "opponent": "Florida",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "L",
+     "score": "66-86"
+    },
+    {
+     "date": "2026-02-14",
+     "opponent": "Oklahoma",
+     "homeAway": "away",
+     "venue": "Lloyd Noble Center",
+     "city": "Norman, OK",
+     "result": "L",
+     "score": "78-94"
+    },
+    {
+     "date": "2026-02-17",
+     "opponent": "Kentucky",
+     "homeAway": "away",
+     "venue": "Rupp Arena",
+     "city": "Lexington, KY",
+     "result": "W",
+     "score": "86-78"
+    },
+    {
+     "date": "2026-02-21",
+     "opponent": "Texas",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "91-80"
+    },
+    {
+     "date": "2026-02-25",
+     "opponent": "Vanderbilt",
+     "homeAway": "away",
+     "venue": "Memorial Gymnasium (TN)",
+     "city": "Nashville, TN",
+     "result": "L",
+     "score": "80-88"
+    },
+    {
+     "date": "2026-02-28",
+     "opponent": "South Carolina",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "87-68"
+    },
+    {
+     "date": "2026-03-03",
+     "opponent": "Alabama",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "98-88"
+    },
+    {
+     "date": "2026-03-07",
+     "opponent": "Mississippi State",
+     "homeAway": "away",
+     "venue": "Humphrey Coliseum",
+     "city": "Starkville, MS",
+     "result": "W",
+     "score": "102-96"
+    },
+    {
+     "date": "2026-03-12",
+     "opponent": "Ole Miss",
+     "homeAway": "neutral",
+     "venue": "Bridgestone Arena",
+     "city": "Nashville, TN",
+     "note": "SEC Tournament, 2nd Round",
+     "result": "L",
+     "score": "72-76"
+    },
+    {
+     "date": "2026-03-19",
+     "opponent": "Saint Louis",
+     "homeAway": "neutral",
+     "venue": "KeyBank Center",
+     "city": "Buffalo, NY",
+     "note": "NCAA Tournament, Midwest Region, 1st Round",
+     "post": true,
+     "result": "L",
+     "score": "77-102"
+    }
+   ]
+  },
+  {
+   "label": "2026-27",
+   "games": [
+    {
+     "date": "2026-11-02",
+     "opponent": "North Carolina Central",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "78-62"
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "Presbyterian",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "91-77"
+    },
+    {
+     "date": "2026-11-09",
+     "opponent": "Florida Gulf Coast",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "80-72"
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "North Carolina",
+     "homeAway": "away",
+     "venue": "Dean E. Smith Center",
+     "city": "Chapel Hill, NC",
+     "result": "W",
+     "score": "78-70"
+    },
+    {
+     "date": "2026-11-16",
+     "opponent": "Jacksonville",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "107-62"
+    },
+    {
+     "date": "2026-11-20",
+     "opponent": "Georgia Tech",
+     "homeAway": "away",
+     "venue": "McCamish Pavilion",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "88-82"
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "Cincinnati",
+     "homeAway": "neutral",
+     "venue": "State Farm Field House",
+     "city": "Kissimmee, FL",
+     "note": "ESPN Events Invitational, Magic Bracket",
+     "result": "L",
+     "score": "81-83"
+    },
+    {
+     "date": "2026-11-27",
+     "opponent": "UCF",
+     "homeAway": "neutral",
+     "venue": "State Farm Field House",
+     "city": "Kissimmee, FL",
+     "note": "ESPN Events Invitational, Magic Bracket",
+     "result": "L",
+     "score": "76-88"
+    },
+    {
+     "date": "2026-12-01",
+     "opponent": "Boston College",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "note": "SEC/ACC Men's Challenge",
+     "result": "W",
+     "score": "68-61 (OT)"
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "Duke",
+     "homeAway": "neutral",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "note": "Jimmy V Classic",
+     "result": "L",
+     "score": "63-74"
+    },
+    {
+     "date": "2026-12-13",
+     "opponent": "Alabama A&M",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "92-56"
+    },
+    {
+     "date": "2026-12-16",
+     "opponent": "West Georgia",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "90-71"
+    },
+    {
+     "date": "2026-12-20",
+     "opponent": "Gardner-Webb",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "W",
+     "score": "71-50"
+    },
+    {
+     "date": "2026-12-29",
+     "opponent": "North Florida",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "7:00 PM ET",
+     "tv": "SECN+"
+    },
+    {
+     "date": "2027-01-02",
+     "opponent": "Ole Miss",
+     "homeAway": "away",
+     "venue": "The Sandy and John Black Pavilion at Ole Miss",
+     "city": "Oxford, MS",
+     "time": "1:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-05",
+     "opponent": "Texas",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "9:00 PM ET"
+    },
+    {
+     "date": "2027-01-09",
+     "opponent": "Auburn",
+     "homeAway": "away",
+     "venue": "Neville Arena",
+     "city": "Auburn, AL",
+     "time": "1:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-12",
+     "opponent": "Oklahoma",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "7:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-16",
+     "opponent": "Mississippi State",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "3:30 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-19",
+     "opponent": "Arkansas",
+     "homeAway": "away",
+     "venue": "Bud Walton Arena",
+     "city": "Fayetteville, AR",
+     "time": "9:00 PM ET",
+     "tv": "ESPNU"
+    },
+    {
+     "date": "2027-01-23",
+     "opponent": "Florida",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "4:00 PM ET"
+    },
+    {
+     "date": "2027-01-30",
+     "opponent": "LSU",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "3:30 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-03",
+     "opponent": "Tennessee",
+     "homeAway": "away",
+     "venue": "Food City Center",
+     "city": "Knoxville, TN",
+     "time": "7:00 PM ET",
+     "tv": "ESPN2"
+    },
+    {
+     "date": "2027-02-06",
+     "opponent": "South Carolina",
+     "homeAway": "away",
+     "venue": "Colonial Life Arena",
+     "city": "Columbia, SC",
+     "time": "8:30 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-09",
+     "opponent": "Vanderbilt",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "7:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-13",
+     "opponent": "Texas A&M",
+     "homeAway": "away",
+     "venue": "Reed Arena",
+     "city": "College Station, TX",
+     "time": "3:30 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-16",
+     "opponent": "Kentucky",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-02-20",
+     "opponent": "Florida",
+     "homeAway": "away",
+     "venue": "Tower Hill Arena",
+     "city": "Gainesville, FL",
+     "time": "8:30 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-24",
+     "opponent": "Oklahoma",
+     "homeAway": "away",
+     "venue": "Lloyd Noble Center",
+     "city": "Norman, OK",
+     "time": "9:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-27",
+     "opponent": "Missouri",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "6:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-03-03",
+     "opponent": "Alabama",
+     "homeAway": "away",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-03-06",
+     "opponent": "South Carolina",
+     "homeAway": "home",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "time": "12:00 PM ET",
+     "tv": "SEC Network"
+    }
+   ]
+  }
+ ]
 }

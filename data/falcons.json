@@ -4301,5 +4301,324 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2025",
+   "games": [
+    {
+     "date": "2025-09-07",
+     "opponent": "Tampa Bay Buccaneers",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "20-23"
+    },
+    {
+     "date": "2025-09-14",
+     "opponent": "Minnesota Vikings",
+     "homeAway": "away",
+     "venue": "U.S. Bank Stadium",
+     "city": "Minneapolis, MN",
+     "result": "W",
+     "score": "22-6"
+    },
+    {
+     "date": "2025-09-21",
+     "opponent": "Carolina Panthers",
+     "homeAway": "away",
+     "venue": "Bank of America Stadium",
+     "city": "Charlotte, NC",
+     "result": "L",
+     "score": "0-30"
+    },
+    {
+     "date": "2025-09-28",
+     "opponent": "Washington Commanders",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "34-27"
+    },
+    {
+     "date": "2025-10-13",
+     "opponent": "Buffalo Bills",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "24-14"
+    },
+    {
+     "date": "2025-10-19",
+     "opponent": "San Francisco 49ers",
+     "homeAway": "away",
+     "venue": "Levi's Stadium",
+     "city": "Santa Clara, CA",
+     "result": "L",
+     "score": "10-20"
+    },
+    {
+     "date": "2025-10-26",
+     "opponent": "Miami Dolphins",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "10-34"
+    },
+    {
+     "date": "2025-11-02",
+     "opponent": "New England Patriots",
+     "homeAway": "away",
+     "venue": "Gillette Stadium",
+     "city": "Foxborough, MA",
+     "result": "L",
+     "score": "23-24"
+    },
+    {
+     "date": "2025-11-09",
+     "opponent": "Indianapolis Colts",
+     "homeAway": "neutral",
+     "venue": "Olympic Stadium Berlin",
+     "city": "Berlin, Germany",
+     "note": "NFL Berlin Game",
+     "result": "L",
+     "score": "25-31 (OT)"
+    },
+    {
+     "date": "2025-11-16",
+     "opponent": "Carolina Panthers",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "27-30 (OT)"
+    },
+    {
+     "date": "2025-11-23",
+     "opponent": "New Orleans Saints",
+     "homeAway": "away",
+     "venue": "Caesars Superdome",
+     "city": "New Orleans, LA",
+     "result": "W",
+     "score": "24-10"
+    },
+    {
+     "date": "2025-11-30",
+     "opponent": "New York Jets",
+     "homeAway": "away",
+     "venue": "MetLife Stadium",
+     "city": "East Rutherford, NJ",
+     "result": "L",
+     "score": "24-27"
+    },
+    {
+     "date": "2025-12-07",
+     "opponent": "Seattle Seahawks",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "9-37"
+    },
+    {
+     "date": "2025-12-11",
+     "opponent": "Tampa Bay Buccaneers",
+     "homeAway": "away",
+     "venue": "Raymond James Stadium",
+     "city": "Tampa, FL",
+     "result": "W",
+     "score": "29-28"
+    },
+    {
+     "date": "2025-12-21",
+     "opponent": "Arizona Cardinals",
+     "homeAway": "away",
+     "venue": "State Farm Stadium",
+     "city": "Glendale, AZ",
+     "result": "W",
+     "score": "26-19"
+    },
+    {
+     "date": "2025-12-29",
+     "opponent": "Los Angeles Rams",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "27-24"
+    },
+    {
+     "date": "2026-01-04",
+     "opponent": "New Orleans Saints",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "19-17"
+    }
+   ]
+  },
+  {
+   "label": "2026",
+   "games": [
+    {
+     "date": "2026-09-13",
+     "opponent": "Pittsburgh Steelers",
+     "homeAway": "away",
+     "venue": "Acrisure Stadium",
+     "city": "Pittsburgh, PA",
+     "result": "L",
+     "score": "13-20"
+    },
+    {
+     "date": "2026-09-20",
+     "opponent": "Carolina Panthers",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "3-34"
+    },
+    {
+     "date": "2026-09-24",
+     "opponent": "Green Bay Packers",
+     "homeAway": "away",
+     "venue": "Lambeau Field",
+     "city": "Green Bay, WI",
+     "result": "W",
+     "score": "35-14"
+    },
+    {
+     "date": "2026-10-05",
+     "opponent": "New Orleans Saints",
+     "homeAway": "away",
+     "venue": "Caesars Superdome",
+     "city": "New Orleans, LA",
+     "result": "W",
+     "score": "45-24"
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "Baltimore Ravens",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "23-30 (OT)"
+    },
+    {
+     "date": "2026-10-18",
+     "opponent": "Chicago Bears",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "23-31"
+    },
+    {
+     "date": "2026-10-25",
+     "opponent": "San Francisco 49ers",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "W",
+     "score": "29-20"
+    },
+    {
+     "date": "2026-11-01",
+     "opponent": "Tampa Bay Buccaneers",
+     "homeAway": "away",
+     "venue": "Raymond James Stadium",
+     "city": "Tampa, FL",
+     "result": "L",
+     "score": "0-16"
+    },
+    {
+     "date": "2026-11-08",
+     "opponent": "Cincinnati Bengals",
+     "homeAway": "neutral",
+     "venue": "Santiago Bernab\u00e9u",
+     "city": "Madrid, Spain",
+     "note": "NFL Madrid Game",
+     "result": "L",
+     "score": "17-34"
+    },
+    {
+     "date": "2026-11-15",
+     "opponent": "Kansas City Chiefs",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "13-35"
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "Minnesota Vikings",
+     "homeAway": "away",
+     "venue": "U.S. Bank Stadium",
+     "city": "Minneapolis, MN",
+     "result": "L",
+     "score": "14-28"
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "Detroit Lions",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "result": "L",
+     "score": "12-20"
+    },
+    {
+     "date": "2026-12-13",
+     "opponent": "Cleveland Browns",
+     "homeAway": "away",
+     "venue": "Huntington Bank Field",
+     "city": "Cleveland, OH",
+     "result": "L",
+     "score": "13-27"
+    },
+    {
+     "date": "2026-12-20",
+     "opponent": "Washington Commanders",
+     "homeAway": "away",
+     "venue": "Northwest Stadium",
+     "city": "Landover, MD",
+     "result": "W",
+     "score": "22-21"
+    },
+    {
+     "date": "2026-12-27",
+     "opponent": "Tampa Bay Buccaneers",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "time": "1:00 PM ET",
+     "tv": "CBS"
+    },
+    {
+     "date": "2027-01-03",
+     "opponent": "New Orleans Saints",
+     "homeAway": "home",
+     "venue": "Mercedes-Benz Stadium",
+     "city": "Atlanta, GA",
+     "time": "1:00 PM ET",
+     "tv": "Fox"
+    },
+    {
+     "date": "2027-01-10",
+     "opponent": "Carolina Panthers",
+     "homeAway": "away",
+     "venue": "Bank of America Stadium",
+     "city": "Charlotte, NC",
+     "note": "Flex Game: 1/9 or 1/10"
+    }
+   ]
+  }
+ ]
 }

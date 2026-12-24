@@ -531,3 +531,8 @@ h2{font:700 21px/1.2 var(--body);letter-spacing:-.01em}
 .story .card1:not([data-fit="0"],[data-fit="1"]) .sayit{padding:10px 13px;line-height:1.33}
 .story .card1:is([data-fit="4"],[data-fit="5"],[data-fit="6"]) .nav .opent{min-height:50px}
 .story .card1:is([data-fit="5"],[data-fit="6"]) .body li:nth-child(2):not(:last-child){display:none}.story .card1[data-fit="6"]{--b:14.5px;--h:.7}
+/* Full season schedules */
+.yrs{margin-bottom:16px}.yrs .muted{font-weight:500;font-variant-numeric:tabular-nums}.sums{margin:0 0 14px;display:flex;flex-wrap:wrap;gap:10px 28px}.sums dd{font-variant-numeric:tabular-nums}
+.mons{margin-bottom:10px}.mh{display:flex;justify-content:space-between;align-items:baseline}.mh .muted{font-weight:600;font-variant-numeric:tabular-nums}.sn{margin-top:14px}.fullsch{margin:18px 0 26px}.fullsch .btn{width:100%;justify-content:center}
+.tagk.nxt{background:var(--flag);color:var(--flagink)}.gt b .tagk{white-space:normal}
+.tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:12px 0;align-items:start}.won{display:grid;justify-items:end;text-align:right;max-width:150px;font-variant-numeric:tabular-nums}

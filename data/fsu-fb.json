@@ -2878,5 +2878,203 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2026",
+   "games": [
+    {
+     "date": "2026-08-29",
+     "opponent": "New Mexico State",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "34-17"
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "SMU",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "24-27"
+    },
+    {
+     "date": "2026-09-19",
+     "opponent": "Alabama",
+     "homeAway": "away",
+     "venue": "Bryant-Denny Stadium",
+     "city": "Tuscaloosa, AL",
+     "result": "L",
+     "score": "36-50"
+    },
+    {
+     "date": "2026-09-26",
+     "opponent": "Central Arkansas",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "34-7"
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "Virginia",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "result": "W",
+     "score": "38-7"
+    },
+    {
+     "date": "2026-10-09",
+     "opponent": "Louisville",
+     "homeAway": "away",
+     "venue": "L&N Federal Credit Union Stadium",
+     "city": "Louisville, KY",
+     "result": "L",
+     "score": "20-44"
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "Miami",
+     "homeAway": "away",
+     "venue": "Hard Rock Stadium",
+     "city": "Miami Gardens, FL",
+     "result": "L",
+     "score": "35-43 (2OT)"
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "Clemson",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "24-36"
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "Boston College",
+     "homeAway": "away",
+     "venue": "Alumni Stadium (Chestnut Hill, MA)",
+     "city": "Chestnut Hill, MA",
+     "result": "W",
+     "score": "31-24"
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "Pittsburgh",
+     "homeAway": "away",
+     "venue": "Acrisure Stadium",
+     "city": "Pittsburgh, PA",
+     "result": "W",
+     "score": "16-10"
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "NC State",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "10-28"
+    },
+    {
+     "date": "2026-11-27",
+     "opponent": "Florida",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "result": "L",
+     "score": "10-26"
+    }
+   ]
+  },
+  {
+   "label": "2027",
+   "note": "The ACC opponents are set. The conference will announce those dates early in 2027.",
+   "source": "seminoles.com",
+   "games": [
+    {
+     "date": "2027-08-28",
+     "opponent": "Louisiana-Monroe",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL"
+    },
+    {
+     "date": "2027-11-20",
+     "opponent": "East Tennessee State",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL"
+    },
+    {
+     "date": "2027-11-27",
+     "opponent": "Florida",
+     "homeAway": "away",
+     "venue": "Ben Hill Griffin Stadium",
+     "city": "Gainesville, FL"
+    },
+    {
+     "opponent": "Duke",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "note": "ACC"
+    },
+    {
+     "opponent": "Georgia Tech",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "note": "ACC"
+    },
+    {
+     "opponent": "Louisville",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "note": "ACC"
+    },
+    {
+     "opponent": "Miami",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "note": "ACC"
+    },
+    {
+     "opponent": "Stanford",
+     "homeAway": "home",
+     "venue": "Doak Campbell Stadium",
+     "city": "Tallahassee, FL",
+     "note": "ACC"
+    },
+    {
+     "opponent": "California",
+     "homeAway": "away",
+     "note": "ACC"
+    },
+    {
+     "opponent": "Clemson",
+     "homeAway": "away",
+     "note": "ACC"
+    },
+    {
+     "opponent": "North Carolina",
+     "homeAway": "away",
+     "note": "ACC"
+    },
+    {
+     "opponent": "Syracuse",
+     "homeAway": "away",
+     "note": "ACC"
+    }
+   ]
+  }
+ ]
 }

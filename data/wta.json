@@ -309,8 +309,8 @@
     }
    ],
    "surface": "Clay",
-   "purse": "€61.7 million total (2026)",
-   "winnerPay": "€2.8 million, about $3.25 million (2026)"
+   "purse": "\u20ac61.7 million total (2026)",
+   "winnerPay": "\u20ac2.8 million, about $3.25 million (2026)"
   },
   {
    "course": "All England Club",
@@ -339,8 +339,8 @@
     }
    ],
    "surface": "Grass",
-   "purse": "£64.2 million total (2026)",
-   "winnerPay": "£3.6 million, about $4.8 million (2026)"
+   "purse": "\u00a364.2 million total (2026)",
+   "winnerPay": "\u00a33.6 million, about $4.8 million (2026)"
   },
   {
    "course": "USTA Billie Jean King National Tennis Center",
@@ -720,7 +720,7 @@
    "city": "Linz, Austria",
    "location": "Linz, Austria",
    "surface": "Clay, indoor",
-   "purse": "€1.05 million, about $1.2 million (2026)",
+   "purse": "\u20ac1.05 million, about $1.2 million (2026)",
    "defending": "Mirra Andreeva",
    "kind": "500",
    "tv": "Tennis Channel",
@@ -736,7 +736,7 @@
      "note": "Subscription needed; has WTA rights through 2032"
     }
    ],
-   "winnerPay": "€161,310, about $188,000 (2026)"
+   "winnerPay": "\u20ac161,310, about $188,000 (2026)"
   },
   {
    "date": "2027-04-12",
@@ -746,7 +746,7 @@
    "city": "Stuttgart, Germany",
    "location": "Stuttgart, Germany",
    "surface": "Clay, indoor",
-   "purse": "€1.05 million, about $1.2 million (2026)",
+   "purse": "\u20ac1.05 million, about $1.2 million (2026)",
    "defending": "Elena Rybakina",
    "kind": "500",
    "tv": "Tennis Channel",
@@ -762,17 +762,17 @@
      "note": "Subscription needed; has WTA rights through 2032"
     }
    ],
-   "winnerPay": "€161,310, about $188,000 (2026)"
+   "winnerPay": "\u20ac161,310, about $188,000 (2026)"
   },
   {
    "date": "2027-04-20",
    "endDate": "2027-05-02",
    "name": "Madrid Open",
-   "course": "Caja Mágica",
+   "course": "Caja M\u00e1gica",
    "city": "Madrid, Spain",
    "location": "Madrid, Spain",
    "surface": "Clay, outdoor",
-   "purse": "€8.2 million (2026)",
+   "purse": "\u20ac8.2 million (2026)",
    "defending": "Marta Kostyuk",
    "kind": "1000",
    "tv": "Tennis Channel",
@@ -788,7 +788,7 @@
      "note": "Subscription needed; has WTA rights through 2032"
     }
    ],
-   "winnerPay": "€1,007,165, about $1.19 million (2026)"
+   "winnerPay": "\u20ac1,007,165, about $1.19 million (2026)"
   },
   {
    "date": "2027-05-04",
@@ -824,7 +824,7 @@
    "city": "Strasbourg, France",
    "location": "Strasbourg, France",
    "surface": "Clay, outdoor",
-   "purse": "€1.05 million, about $1.2 million (2026)",
+   "purse": "\u20ac1.05 million, about $1.2 million (2026)",
    "defending": "Emma Navarro",
    "kind": "500",
    "tv": "Tennis Channel",
@@ -850,7 +850,7 @@
    "city": "Paris, France",
    "location": "Paris, France",
    "surface": "Clay, outdoor",
-   "purse": "€61.7 million total (2026)",
+   "purse": "\u20ac61.7 million total (2026)",
    "defending": "Mirra Andreeva",
    "kind": "Major",
    "tv": "TNT, truTV",
@@ -871,7 +871,7 @@
      "note": "Subscription needed"
     }
    ],
-   "winnerPay": "€2.8 million, about $3.25 million (2026)"
+   "winnerPay": "\u20ac2.8 million, about $3.25 million (2026)"
   },
   {
    "date": "2027-06-07",
@@ -959,7 +959,7 @@
    "city": "London, England",
    "location": "London, England",
    "surface": "Grass, outdoor",
-   "purse": "£64.2 million total (2026)",
+   "purse": "\u00a364.2 million total (2026)",
    "defending": "Linda Noskova",
    "kind": "Major",
    "tv": "ESPN, ABC",
@@ -980,7 +980,7 @@
      "note": "ESPN subscription needed"
     }
    ],
-   "winnerPay": "£3.6 million, about $4.8 million (2026)"
+   "winnerPay": "\u00a33.6 million, about $4.8 million (2026)"
   },
   {
    "date": "2027-07-26",
@@ -1685,11 +1685,11 @@
    },
    {
     "label": "Noskova's Wimbledon winner's check",
-    "value": "£3.6 million, about $4.8 million"
+    "value": "\u00a33.6 million, about $4.8 million"
    },
    {
     "label": "Andreeva's French Open winner's check",
-    "value": "€2.8 million, about $3.25 million"
+    "value": "\u20ac2.8 million, about $3.25 million"
    },
    {
     "label": "Sabalenka's Indian Wells winner's check",
@@ -1945,5 +1945,501 @@
    }
   },
   "coaches": {}
- }
+ },
+ "seasons": [
+  {
+   "label": "2026",
+   "games": [
+    {
+     "date": "2026-01-02",
+     "endDate": "2026-01-10",
+     "name": "ASB Classic",
+     "city": "Auckland, New Zealand",
+     "winner": "Elina Svitolina",
+     "over": "Wang Xinyu",
+     "score": "6-3 7-6"
+    },
+    {
+     "date": "2026-01-01",
+     "endDate": "2026-01-11",
+     "name": "Brisbane International",
+     "city": "Brisbane, Australia",
+     "winner": "Aryna Sabalenka",
+     "over": "Marta Kostyuk",
+     "score": "6-4 6-3"
+    },
+    {
+     "date": "2026-01-09",
+     "endDate": "2026-01-16",
+     "name": "Adelaide International",
+     "city": "Adelaide, Australia",
+     "winner": "Mirra Andreeva",
+     "over": "Victoria Mboko",
+     "score": "6-3 6-1"
+    },
+    {
+     "date": "2026-01-09",
+     "endDate": "2026-01-16",
+     "name": "Hobart International",
+     "city": "Hobart, Australia",
+     "winner": "Elisabetta Cocciaretto",
+     "over": "Iva Jovic",
+     "score": "6-4 6-4"
+    },
+    {
+     "date": "2026-01-11",
+     "endDate": "2026-01-31",
+     "name": "Australian Open",
+     "city": "Melbourne, Australia",
+     "winner": "Elena Rybakina",
+     "over": "Aryna Sabalenka",
+     "score": "6-4 4-6 6-4",
+     "kind": "Major"
+    },
+    {
+     "date": "2026-01-31",
+     "endDate": "2026-02-07",
+     "name": "Mubadala Abu Dhabi Open",
+     "city": "Abu Dhabi, United Arab Emirates",
+     "winner": "Sara Bejlek",
+     "over": "Ekaterina Alexandrova",
+     "score": "7-6 6-1"
+    },
+    {
+     "date": "2026-01-31",
+     "endDate": "2026-02-07",
+     "name": "Ostrava Open",
+     "city": "Ostrava, Czechia",
+     "winner": "Katie Boulter",
+     "over": "Tamara Korpatsch",
+     "score": "5-7 6-2 6-1"
+    },
+    {
+     "date": "2026-01-31",
+     "endDate": "2026-02-07",
+     "name": "Transylvania Open",
+     "city": "Cluj-Napoca, Romania",
+     "winner": "Sorana Cirstea",
+     "over": "Emma Raducanu",
+     "score": "6-0 6-2"
+    },
+    {
+     "date": "2026-02-06",
+     "endDate": "2026-02-14",
+     "name": "Qatar Doha Bank Open",
+     "city": "Doha, Qatar",
+     "winner": "Karolina Muchova",
+     "over": "Victoria Mboko",
+     "score": "6-4 7-5"
+    },
+    {
+     "date": "2026-02-13",
+     "endDate": "2026-02-21",
+     "name": "Dubai Duty Free Tennis Championships",
+     "city": "Dubai, United Arab Emirates",
+     "winner": "Jessica Pegula",
+     "over": "Elina Svitolina",
+     "score": "6-2 6-4"
+    },
+    {
+     "date": "2026-02-21",
+     "endDate": "2026-03-01",
+     "name": "ATX Open",
+     "city": "Austin, USA",
+     "winner": "Peyton Stearns",
+     "over": "Taylor Townsend",
+     "score": "7-6 7-5"
+    },
+    {
+     "date": "2026-02-21",
+     "endDate": "2026-03-01",
+     "name": "M\u00e9rida Open",
+     "city": "M\u00e9rida, Mexico",
+     "winner": "Cristina Bucsa",
+     "over": "Magdalena Frech",
+     "score": "6-1 4-6 6-4"
+    },
+    {
+     "date": "2026-03-01",
+     "endDate": "2026-03-15",
+     "name": "BNP Paribas Open (Indian Wells)",
+     "city": "Indian Wells, USA",
+     "winner": "Aryna Sabalenka",
+     "over": "Elena Rybakina",
+     "score": "3-6 6-3 7-6"
+    },
+    {
+     "date": "2026-03-16",
+     "endDate": "2026-03-28",
+     "name": "Miami Open",
+     "city": "Miami, USA",
+     "winner": "Aryna Sabalenka",
+     "over": "Coco Gauff",
+     "score": "6-2 4-6 6-3"
+    },
+    {
+     "date": "2026-03-28",
+     "endDate": "2026-04-05",
+     "name": "Copa Colsanitas Colsubsidio",
+     "city": "Bogot\u00e1, Colombia",
+     "winner": "Marie Bouzkova",
+     "over": "Panna Udvardy",
+     "score": "6-7 6-2 6-2"
+    },
+    {
+     "date": "2026-03-28",
+     "endDate": "2026-04-05",
+     "name": "Credit One Charleston Open",
+     "city": "Charleston, USA",
+     "winner": "Jessica Pegula",
+     "over": "Yuliia Starodubtseva",
+     "score": "6-2 6-2"
+    },
+    {
+     "date": "2026-04-05",
+     "endDate": "2026-04-12",
+     "name": "Upper Austria Ladies Linz",
+     "city": "Linz, Austria",
+     "winner": "Mirra Andreeva",
+     "over": "Anastasia Potapova",
+     "score": "1-6 6-4 6-3"
+    },
+    {
+     "date": "2026-04-11",
+     "endDate": "2026-04-19",
+     "name": "Open Capfinances Rouen M\u00e9tropole",
+     "city": "Rouen, France",
+     "winner": "Marta Kostyuk",
+     "over": "Veronika Podrez",
+     "score": "6-3 6-4"
+    },
+    {
+     "date": "2026-04-11",
+     "endDate": "2026-04-19",
+     "name": "Porsche Tennis Grand Prix",
+     "city": "Stuttgart, Germany",
+     "winner": "Elena Rybakina",
+     "over": "Karolina Muchova",
+     "score": "7-5 6-1"
+    },
+    {
+     "date": "2026-04-20",
+     "endDate": "2026-05-02",
+     "name": "Mutua Madrid Open",
+     "city": "Madrid, Spain",
+     "winner": "Marta Kostyuk",
+     "over": "Mirra Andreeva",
+     "score": "6-3 7-5"
+    },
+    {
+     "date": "2026-05-01",
+     "endDate": "2026-05-10",
+     "name": "Jiangxi Open",
+     "city": "Jiangxi, China PR",
+     "winner": "En-Shuo Liang",
+     "over": "You Xiaodi",
+     "score": "3-6 6-4 6-1"
+    },
+    {
+     "date": "2026-05-04",
+     "endDate": "2026-05-16",
+     "name": "Italian Open",
+     "city": "Rome, Italy",
+     "winner": "Elina Svitolina",
+     "over": "Coco Gauff",
+     "score": "6-4 6-7 6-2"
+    },
+    {
+     "date": "2026-05-16",
+     "endDate": "2026-05-23",
+     "name": "Grand Prix Son Altesse Royale  La Princesse Lalla Meryem",
+     "city": "Rabat, Morocco",
+     "winner": "Petra Marcinko",
+     "over": "Anhelina Kalinina",
+     "score": "6-2 3-0"
+    },
+    {
+     "date": "2026-05-16",
+     "endDate": "2026-05-23",
+     "name": "Internationaux de Strasbourg",
+     "city": "Strasbourg, France",
+     "winner": "Emma Navarro",
+     "over": "Victoria Mboko",
+     "score": "6-0 5-7 6-2"
+    },
+    {
+     "date": "2026-05-18",
+     "endDate": "2026-06-06",
+     "name": "French Open",
+     "city": "Paris, France",
+     "winner": "Mirra Andreeva",
+     "over": "Maja Chwalinska",
+     "score": "6-3 6-2",
+     "kind": "Major"
+    },
+    {
+     "date": "2026-06-06",
+     "endDate": "2026-06-14",
+     "name": "Lib\u00e9ma Open",
+     "city": "'s-Hertogenbosch, Netherlands",
+     "winner": "Robin Montgomery",
+     "over": "Barbora Krejcikova"
+    },
+    {
+     "date": "2026-06-07",
+     "endDate": "2026-06-14",
+     "name": "Queen's Club Championships",
+     "city": "London, Great Britain",
+     "winner": "Donna Vekic",
+     "over": "Emma Raducanu",
+     "score": "6-0 7-6"
+    },
+    {
+     "date": "2026-06-13",
+     "endDate": "2026-06-21",
+     "name": "Lexus Nottingham Open",
+     "city": "Nottingham, Great Britain",
+     "winner": "Marie Bouzkova",
+     "over": "Emma Navarro",
+     "score": "7-6 4-6 6-2"
+    },
+    {
+     "date": "2026-06-13",
+     "endDate": "2026-06-21",
+     "name": "VANDA Pharmaceuticals Berlin Tennis Open",
+     "city": "Berlin, Germany",
+     "winner": "Linda Noskova",
+     "over": "Jessica Pegula",
+     "score": "6-4 4-6 6-3"
+    },
+    {
+     "date": "2026-06-20",
+     "endDate": "2026-06-27",
+     "name": "Bad Homburg Open",
+     "city": "Bad Homburg, Germany",
+     "winner": "Karolina Muchova",
+     "over": "Naomi Osaka",
+     "score": "6-1 1-0"
+    },
+    {
+     "date": "2026-06-20",
+     "endDate": "2026-06-27",
+     "name": "Lexus Eastbourne Open",
+     "city": "Eastbourne, Great Britain",
+     "winner": "Madison Keys",
+     "over": "Tatjana Maria",
+     "score": "7-5 6-4"
+    },
+    {
+     "date": "2026-06-22",
+     "endDate": "2026-07-11",
+     "name": "Wimbledon",
+     "city": "London, Great Britain",
+     "winner": "Linda Noskova",
+     "over": "Karolina Muchova",
+     "score": "6-2 5-7 6-3",
+     "kind": "Major"
+    },
+    {
+     "date": "2026-07-11",
+     "endDate": "2026-07-19",
+     "name": "Vanda Pharmaceuticals Athens Open",
+     "city": "Athens, Greece",
+     "winner": "Barbora Krejcikova",
+     "over": "Maria Sakkari",
+     "score": "7-6 6-3"
+    },
+    {
+     "date": "2026-07-12",
+     "endDate": "2026-07-20",
+     "name": "Unicredit Iasi Open",
+     "city": "Iasi, Romania",
+     "winner": "Mayar Sherif",
+     "over": "Paula Badosa",
+     "score": "6-4 4-0"
+    },
+    {
+     "date": "2026-07-18",
+     "endDate": "2026-07-26",
+     "name": "Livesport Prague Open",
+     "city": "Prague, Czechia",
+     "winner": "Lilli Tagger",
+     "over": "Daria Snigur",
+     "score": "7-6 6-2"
+    },
+    {
+     "date": "2026-07-19",
+     "endDate": "2026-07-26",
+     "name": "MSC Hamburg Ladies Open",
+     "city": "Hamburg, Germany",
+     "winner": "Tamara Korpatsch",
+     "over": "Anna Bondar",
+     "score": "6-3 6-3"
+    },
+    {
+     "date": "2026-07-25",
+     "endDate": "2026-08-03",
+     "name": "Mubadala Citi DC Open",
+     "city": "Washington, USA",
+     "winner": "Alexandra Eala",
+     "over": "Jessica Pegula",
+     "score": "4-6 6-4 6-0"
+    },
+    {
+     "date": "2026-08-01",
+     "endDate": "2026-08-13",
+     "name": "National Bank Open (Canada)",
+     "city": "Toronto, Canada",
+     "winner": "Iga Swiatek",
+     "over": "Elena Rybakina",
+     "score": "6-2 6-3"
+    },
+    {
+     "date": "2026-08-11",
+     "endDate": "2026-08-23",
+     "name": "Cincinnati Open",
+     "city": "Cincinnati, USA",
+     "winner": "Coco Gauff",
+     "over": "Jessica Pegula",
+     "score": "6-2 6-4"
+    },
+    {
+     "date": "2026-08-22",
+     "endDate": "2026-08-29",
+     "name": "Monterrey Open",
+     "city": "Monterrey, Mexico",
+     "winner": "Diane Parry",
+     "over": "Elise Mertens",
+     "score": "6-4 0-6 6-3"
+    },
+    {
+     "date": "2026-08-24",
+     "endDate": "2026-09-12",
+     "name": "U.S. Open",
+     "city": "New York, USA",
+     "winner": "Elena Rybakina",
+     "over": "Aryna Sabalenka",
+     "score": "6-4 5-7 6-2",
+     "kind": "Major"
+    },
+    {
+     "date": "2026-09-12",
+     "endDate": "2026-09-19",
+     "name": "Guadalajara Open",
+     "city": "Guadalajara, Mexico",
+     "winner": "Iva Jovic",
+     "over": "Peyton Stearns",
+     "score": "6-4 6-2"
+    },
+    {
+     "date": "2026-09-12",
+     "endDate": "2026-09-21",
+     "name": "SP Open",
+     "city": "S\u00e3o Paulo, Brazil",
+     "winner": "Kaitlin Quevedo",
+     "over": "Nadia Podoroska",
+     "score": "4-6 6-4 6-2"
+    },
+    {
+     "date": "2026-09-18",
+     "endDate": "2026-09-27",
+     "name": "Korea Open",
+     "city": "Seoul, Korea Republic",
+     "winner": "Kimberly Birrell",
+     "over": "Maya Joint",
+     "score": "6-4 6-2"
+    },
+    {
+     "date": "2026-09-18",
+     "endDate": "2026-09-27",
+     "name": "Singapore Tennis Open",
+     "city": "Singapore, Singapore",
+     "winner": "Leylah Fernandez",
+     "over": "Talia Gibson",
+     "score": "7-5 6-0"
+    },
+    {
+     "date": "2026-09-27",
+     "endDate": "2026-10-11",
+     "name": "China Open",
+     "city": "Beijing, China PR",
+     "winner": "Zheng Qinwen",
+     "over": "Mirra Andreeva",
+     "score": "7-5 6-4"
+    },
+    {
+     "date": "2026-10-09",
+     "endDate": "2026-10-18",
+     "name": "Wuhan Open",
+     "city": "Wuhan, China PR",
+     "winner": "Maja Chwalinska",
+     "over": "Sonay Kartal",
+     "score": "2-6 6-4 6-2"
+    },
+    {
+     "date": "2026-10-16",
+     "endDate": "2026-10-25",
+     "name": "Kinoshita Group Japan Open",
+     "city": "Osaka, Japan",
+     "winner": "Katerina Siniakova",
+     "over": "Ashlyn Krueger",
+     "score": "6-1 6-0"
+    },
+    {
+     "date": "2026-10-16",
+     "endDate": "2026-10-25",
+     "name": "Ningbo Open",
+     "city": "Ningbo, China PR",
+     "winner": "Elena Rybakina",
+     "over": "Leylah Fernandez",
+     "score": "6-2 6-2"
+    },
+    {
+     "date": "2026-10-23",
+     "endDate": "2026-10-31",
+     "name": "Toray Pan Pacific Open Tennis",
+     "city": "Tokyo, Japan",
+     "winner": "Diana Shnaider",
+     "over": "Leylah Fernandez",
+     "score": "6-4 5-7 6-2"
+    },
+    {
+     "date": "2026-10-23",
+     "endDate": "2026-11-01",
+     "name": "Guangzhou Open",
+     "city": "Guangzhou, China PR",
+     "winner": "Harriet Dart",
+     "over": "Lilli Tagger",
+     "score": "4-6 6-3 6-4"
+    },
+    {
+     "date": "2026-10-30",
+     "endDate": "2026-11-08",
+     "name": "Prudential Hong Kong Tennis Open",
+     "city": "Hong Kong, Hong Kong, China",
+     "winner": "Claire Liu",
+     "over": "Alexandra Eala",
+     "score": "6-3 6-0"
+    },
+    {
+     "date": "2026-10-31",
+     "endDate": "2026-11-09",
+     "name": "Chennai Open",
+     "city": "Chennai, India",
+     "winner": "Magda Linette",
+     "over": "Janice Tjen",
+     "score": "5-7 6-1 6-4"
+    },
+    {
+     "date": "2026-11-08",
+     "endDate": "2026-11-15",
+     "name": "FAGE WTA Finals Indian Wells",
+     "city": "Indian Wells Tennis Garden, Indian Wells, USA",
+     "winner": "Mirra Andreeva",
+     "over": "Elina Svitolina",
+     "score": "7-5 6-3"
+    }
+   ]
+  }
+ ]
 }

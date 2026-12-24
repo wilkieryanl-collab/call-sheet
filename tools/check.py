@@ -49,5 +49,10 @@ for n in TEAMS:
     have = {re.sub("[^a-z]", "", x.lower()) for x in (p.get("coaches") or {})}
     c = (d or {}).get("coach") or {}
     if c.get("name") and re.sub("[^a-z]", "", c["name"].lower()) not in have: bad.append(f"{n}: the head coach {c['name']} has no profile in people.coaches")
+for n in TEAMS:
+    d, o = load(n) or {}, old(n) or {}; S = {s["label"]: s["games"] for s in d.get("seasons") or []}
+    if o.get("seasons") and not S: bad.append(f"{n}: the season schedules were lost")
+    for s in o.get("seasons") or []:
+        if s["label"] in S and len(S[s["label"]]) < .9 * len(s["games"]): bad.append(f"{n}: the {s['label']} schedule shrank from {len(s['games'])} to {len(S[s['label']])}")
 print("\n".join(bad) if bad else "All sheets look right.")
 sys.exit(bool(bad))

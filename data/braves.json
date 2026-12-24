@@ -83,7 +83,7 @@
     "note": "Expected back for 2027, per The Athletic"
    },
    {
-    "name": "Eddie Pérez",
+    "name": "Eddie P\u00e9rez",
     "role": "Major league coach",
     "salary": null,
     "contract": null,
@@ -265,9 +265,9 @@
   },
   {
    "date": "2026-12-19",
-   "headline": "Braves re-sign Elieser Hernández to minors pact",
+   "headline": "Braves re-sign Elieser Hern\u00e1ndez to minors pact",
    "source": "NBC Sports",
-   "summary": "The Braves brought back right-handed pitcher Elieser Hernández on a minor league contract, the kind of small move teams can still make during the lockout. He had a 2.25 ERA in five appearances for Atlanta in 2026. The team dropped him from the roster just before the playoffs, and he chose free agency. He is expected to begin as Triple-A depth, one step below the majors.",
+   "summary": "The Braves brought back right-handed pitcher Elieser Hern\u00e1ndez on a minor league contract, the kind of small move teams can still make during the lockout. He had a 2.25 ERA in five appearances for Atlanta in 2026. The team dropped him from the roster just before the playoffs, and he chose free agency. He is expected to begin as Triple-A depth, one step below the majors.",
    "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-19/braves-re-sign-elieser-hernandez-to-minors-pact",
    "why": "Minor league deals are the only way Atlanta can add pitching right now."
   },
@@ -1208,7 +1208,7 @@
     "source": "MLB Trade Rumors"
    },
    {
-    "name": "Ronald Acuña Jr.",
+    "name": "Ronald Acu\u00f1a Jr.",
     "pos": "RF",
     "salary": "$17M",
     "contract": "8 years, $100M, plus club options",
@@ -1280,7 +1280,7 @@
     "source": "Spotrac"
    },
    {
-    "name": "Reynaldo López",
+    "name": "Reynaldo L\u00f3pez",
     "pos": "RHP",
     "salary": "$8M",
     "contract": "3 years, $30M",
@@ -1725,7 +1725,7 @@
     "size": "5' 10\", 180 lbs",
     "age": "36"
    },
-   "Reynaldo López": {
+   "Reynaldo L\u00f3pez": {
     "hometown": "San Pedro de Macoris, Dominican Republic",
     "blurb": "Signed with Washington for a $17,000 bonus. Worked up through the Nationals' farm system, retired all three batters he faced at the 2016 Futures Game and reached the majors that summer.",
     "entered": "International signing out of the Dominican Republic, 2012, Nationals",
@@ -2624,7 +2624,7 @@
      "url": "https://www.mlb.com/news/braves-finalize-2026-mlb-coaching-staff"
     }
    },
-   "Eddie Pérez": {
+   "Eddie P\u00e9rez": {
     "hometown": "Ciudad Ojeda, Venezuela",
     "recordHere": null,
     "careerPro": null,
@@ -2725,5 +2725,3000 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2026",
+   "games": [
+    {
+     "date": "2026-03-27",
+     "opponent": "Kansas City Royals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-0"
+    },
+    {
+     "date": "2026-03-28",
+     "opponent": "Kansas City Royals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-2"
+    },
+    {
+     "date": "2026-03-29",
+     "opponent": "Kansas City Royals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "1-4"
+    },
+    {
+     "date": "2026-03-30",
+     "opponent": "Athletics",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-0"
+    },
+    {
+     "date": "2026-03-31",
+     "opponent": "Athletics",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "2-5"
+    },
+    {
+     "date": "2026-04-01",
+     "opponent": "Athletics",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-1"
+    },
+    {
+     "date": "2026-04-02",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "away",
+     "venue": "Chase Field",
+     "city": "Phoenix, Arizona",
+     "result": "W",
+     "score": "17-2"
+    },
+    {
+     "date": "2026-04-03",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "away",
+     "venue": "Chase Field",
+     "city": "Phoenix, Arizona",
+     "result": "W",
+     "score": "2-0"
+    },
+    {
+     "date": "2026-04-04",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "away",
+     "venue": "Chase Field",
+     "city": "Phoenix, Arizona",
+     "result": "L",
+     "score": "1-2"
+    },
+    {
+     "date": "2026-04-05",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "away",
+     "venue": "Chase Field",
+     "city": "Phoenix, Arizona",
+     "result": "L",
+     "score": "5-6 (10)"
+    },
+    {
+     "date": "2026-04-06",
+     "opponent": "Los Angeles Angels",
+     "homeAway": "away",
+     "venue": "Angel Stadium",
+     "city": "Anaheim, California",
+     "result": "L",
+     "score": "2-6"
+    },
+    {
+     "date": "2026-04-07",
+     "opponent": "Los Angeles Angels",
+     "homeAway": "away",
+     "venue": "Angel Stadium",
+     "city": "Anaheim, California",
+     "result": "W",
+     "score": "7-2"
+    },
+    {
+     "date": "2026-04-08",
+     "opponent": "Los Angeles Angels",
+     "homeAway": "away",
+     "venue": "Angel Stadium",
+     "city": "Anaheim, California",
+     "result": "W",
+     "score": "8-2"
+    },
+    {
+     "date": "2026-04-10",
+     "opponent": "Cleveland Guardians",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "11-5"
+    },
+    {
+     "date": "2026-04-11",
+     "opponent": "Cleveland Guardians",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "0-6"
+    },
+    {
+     "date": "2026-04-12",
+     "opponent": "Cleveland Guardians",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "13-1"
+    },
+    {
+     "date": "2026-04-13",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "4-10"
+    },
+    {
+     "date": "2026-04-14",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-5"
+    },
+    {
+     "date": "2026-04-15",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-3"
+    },
+    {
+     "date": "2026-04-17",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "result": "W",
+     "score": "9-0"
+    },
+    {
+     "date": "2026-04-18",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "result": "W",
+     "score": "3-1"
+    },
+    {
+     "date": "2026-04-19",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "result": "W",
+     "score": "4-2"
+    },
+    {
+     "date": "2026-04-20",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "result": "W",
+     "score": "9-4"
+    },
+    {
+     "date": "2026-04-21",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "result": "L",
+     "score": "4-11"
+    },
+    {
+     "date": "2026-04-22",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "result": "W",
+     "score": "8-6"
+    },
+    {
+     "date": "2026-04-23",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "result": "W",
+     "score": "7-2"
+    },
+    {
+     "date": "2026-04-24",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-3"
+    },
+    {
+     "date": "2026-04-25",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "5-8 (10)"
+    },
+    {
+     "date": "2026-04-26",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-2"
+    },
+    {
+     "date": "2026-04-28",
+     "opponent": "Detroit Tigers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-2"
+    },
+    {
+     "date": "2026-04-29",
+     "opponent": "Detroit Tigers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-3"
+    },
+    {
+     "date": "2026-04-30",
+     "opponent": "Detroit Tigers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "2-5"
+    },
+    {
+     "date": "2026-05-01",
+     "opponent": "Colorado Rockies",
+     "homeAway": "away",
+     "venue": "Coors Field",
+     "city": "Denver, Colorado",
+     "result": "W",
+     "score": "8-6"
+    },
+    {
+     "date": "2026-05-02",
+     "opponent": "Colorado Rockies",
+     "homeAway": "away",
+     "venue": "Coors Field",
+     "city": "Denver, Colorado",
+     "result": "W",
+     "score": "9-1"
+    },
+    {
+     "date": "2026-05-03",
+     "opponent": "Colorado Rockies",
+     "homeAway": "away",
+     "venue": "Coors Field",
+     "city": "Denver, Colorado",
+     "result": "W",
+     "score": "11-6"
+    },
+    {
+     "date": "2026-05-04",
+     "opponent": "Seattle Mariners",
+     "homeAway": "away",
+     "venue": "T-Mobile Park",
+     "city": "Seattle, Washington",
+     "result": "L",
+     "score": "4-5"
+    },
+    {
+     "date": "2026-05-05",
+     "opponent": "Seattle Mariners",
+     "homeAway": "away",
+     "venue": "T-Mobile Park",
+     "city": "Seattle, Washington",
+     "result": "W",
+     "score": "3-2"
+    },
+    {
+     "date": "2026-05-06",
+     "opponent": "Seattle Mariners",
+     "homeAway": "away",
+     "venue": "T-Mobile Park",
+     "city": "Seattle, Washington",
+     "result": "L",
+     "score": "1-3"
+    },
+    {
+     "date": "2026-05-08",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "result": "L",
+     "score": "1-3"
+    },
+    {
+     "date": "2026-05-09",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "result": "W",
+     "score": "7-2"
+    },
+    {
+     "date": "2026-05-10",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "result": "W",
+     "score": "7-2"
+    },
+    {
+     "date": "2026-05-12",
+     "opponent": "Chicago Cubs",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-2"
+    },
+    {
+     "date": "2026-05-13",
+     "opponent": "Chicago Cubs",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-1"
+    },
+    {
+     "date": "2026-05-14",
+     "opponent": "Chicago Cubs",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "0-2"
+    },
+    {
+     "date": "2026-05-15",
+     "opponent": "Boston Red Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "3-2 (10)"
+    },
+    {
+     "date": "2026-05-16",
+     "opponent": "Boston Red Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "2-3"
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "Boston Red Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "8-1"
+    },
+    {
+     "date": "2026-05-18",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "result": "L",
+     "score": "0-12"
+    },
+    {
+     "date": "2026-05-19",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "result": "W",
+     "score": "8-4"
+    },
+    {
+     "date": "2026-05-20",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "result": "W",
+     "score": "9-1"
+    },
+    {
+     "date": "2026-05-21",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "result": "W",
+     "score": "9-3"
+    },
+    {
+     "date": "2026-05-22",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-4 (11)"
+    },
+    {
+     "date": "2026-05-23",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "0-2"
+    },
+    {
+     "date": "2026-05-24",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "1-2"
+    },
+    {
+     "date": "2026-05-26",
+     "opponent": "Boston Red Sox",
+     "homeAway": "away",
+     "venue": "Fenway Park",
+     "city": "Boston, Massachusetts",
+     "result": "W",
+     "score": "7-6"
+    },
+    {
+     "date": "2026-05-27",
+     "opponent": "Boston Red Sox",
+     "homeAway": "away",
+     "venue": "Fenway Park",
+     "city": "Boston, Massachusetts",
+     "result": "L",
+     "score": "0-8"
+    },
+    {
+     "date": "2026-05-28",
+     "opponent": "Boston Red Sox",
+     "homeAway": "away",
+     "venue": "Fenway Park",
+     "city": "Boston, Massachusetts",
+     "result": "W",
+     "score": "10-2"
+    },
+    {
+     "date": "2026-05-29",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "away",
+     "venue": "Great American Ball Park",
+     "city": "Cincinnati, Ohio",
+     "result": "W",
+     "score": "8-3"
+    },
+    {
+     "date": "2026-05-30",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "away",
+     "venue": "Great American Ball Park",
+     "city": "Cincinnati, Ohio",
+     "result": "W",
+     "score": "5-2"
+    },
+    {
+     "date": "2026-05-31",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "away",
+     "venue": "Great American Ball Park",
+     "city": "Cincinnati, Ohio",
+     "result": "L",
+     "score": "4-6"
+    },
+    {
+     "date": "2026-06-02",
+     "opponent": "Toronto Blue Jays",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-3"
+    },
+    {
+     "date": "2026-06-03",
+     "opponent": "Toronto Blue Jays",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "7-3"
+    },
+    {
+     "date": "2026-06-04",
+     "opponent": "Toronto Blue Jays",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "2-7"
+    },
+    {
+     "date": "2026-06-05",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-3"
+    },
+    {
+     "date": "2026-06-06",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-3"
+    },
+    {
+     "date": "2026-06-07",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "3-2"
+    },
+    {
+     "date": "2026-06-09",
+     "opponent": "Chicago White Sox",
+     "homeAway": "away",
+     "venue": "Rate Field",
+     "city": "Chicago, Illinois",
+     "result": "L",
+     "score": "5-6 (10)"
+    },
+    {
+     "date": "2026-06-10",
+     "opponent": "Chicago White Sox",
+     "homeAway": "away",
+     "venue": "Rate Field",
+     "city": "Chicago, Illinois",
+     "result": "L",
+     "score": "1-2"
+    },
+    {
+     "date": "2026-06-12",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "result": "L",
+     "score": "5-7"
+    },
+    {
+     "date": "2026-06-13",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "result": "W",
+     "score": "3-1"
+    },
+    {
+     "date": "2026-06-14",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "result": "L",
+     "score": "1-8"
+    },
+    {
+     "date": "2026-06-16",
+     "opponent": "San Francisco Giants",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "2-7"
+    },
+    {
+     "date": "2026-06-17",
+     "opponent": "San Francisco Giants",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "5-7"
+    },
+    {
+     "date": "2026-06-19",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "3-2"
+    },
+    {
+     "date": "2026-06-20",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-3"
+    },
+    {
+     "date": "2026-06-21",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "4-9"
+    },
+    {
+     "date": "2026-06-22",
+     "opponent": "San Diego Padres",
+     "homeAway": "away",
+     "venue": "Petco Park",
+     "city": "San Diego, California",
+     "result": "L",
+     "score": "0-1"
+    },
+    {
+     "date": "2026-06-23",
+     "opponent": "San Diego Padres",
+     "homeAway": "away",
+     "venue": "Petco Park",
+     "city": "San Diego, California",
+     "result": "L",
+     "score": "6-7 (10)"
+    },
+    {
+     "date": "2026-06-24",
+     "opponent": "San Diego Padres",
+     "homeAway": "away",
+     "venue": "Petco Park",
+     "city": "San Diego, California",
+     "result": "L",
+     "score": "2-5"
+    },
+    {
+     "date": "2026-06-26",
+     "opponent": "San Francisco Giants",
+     "homeAway": "away",
+     "venue": "Oracle Park",
+     "city": "San Francisco, California",
+     "result": "W",
+     "score": "3-1"
+    },
+    {
+     "date": "2026-06-27",
+     "opponent": "San Francisco Giants",
+     "homeAway": "away",
+     "venue": "Oracle Park",
+     "city": "San Francisco, California",
+     "result": "L",
+     "score": "0-5"
+    },
+    {
+     "date": "2026-06-28",
+     "opponent": "San Francisco Giants",
+     "homeAway": "away",
+     "venue": "Oracle Park",
+     "city": "San Francisco, California",
+     "result": "L",
+     "score": "2-3"
+    },
+    {
+     "date": "2026-06-30",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "3-5"
+    },
+    {
+     "date": "2026-07-01",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-1"
+    },
+    {
+     "date": "2026-07-02",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "5-11"
+    },
+    {
+     "date": "2026-07-03",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-3"
+    },
+    {
+     "date": "2026-07-04",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "14-3"
+    },
+    {
+     "date": "2026-07-05",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "9-10"
+    },
+    {
+     "date": "2026-07-06",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "6-7 (10)"
+    },
+    {
+     "date": "2026-07-07",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "away",
+     "venue": "PNC Park",
+     "city": "Pittsburgh, Pennsylvania",
+     "result": "L",
+     "score": "4-12"
+    },
+    {
+     "date": "2026-07-08",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "away",
+     "venue": "PNC Park",
+     "city": "Pittsburgh, Pennsylvania",
+     "result": "W",
+     "score": "3-0"
+    },
+    {
+     "date": "2026-07-09",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "away",
+     "venue": "PNC Park",
+     "city": "Pittsburgh, Pennsylvania",
+     "result": "W",
+     "score": "10-5"
+    },
+    {
+     "date": "2026-07-10",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "away",
+     "venue": "Busch Stadium",
+     "city": "St. Louis, Missouri",
+     "result": "L",
+     "score": "1-2"
+    },
+    {
+     "date": "2026-07-11",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "away",
+     "venue": "Busch Stadium",
+     "city": "St. Louis, Missouri",
+     "result": "L",
+     "score": "1-4"
+    },
+    {
+     "date": "2026-07-12",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "away",
+     "venue": "Busch Stadium",
+     "city": "St. Louis, Missouri",
+     "result": "W",
+     "score": "4-3"
+    },
+    {
+     "date": "2026-07-17",
+     "opponent": "Texas Rangers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "15-1"
+    },
+    {
+     "date": "2026-07-18",
+     "opponent": "Texas Rangers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "6-7"
+    },
+    {
+     "date": "2026-07-19",
+     "opponent": "Texas Rangers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "8-5"
+    },
+    {
+     "date": "2026-07-20",
+     "opponent": "San Diego Padres",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "3-2"
+    },
+    {
+     "date": "2026-07-21",
+     "opponent": "San Diego Padres",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "3-8"
+    },
+    {
+     "date": "2026-07-22",
+     "opponent": "San Diego Padres",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "7-6"
+    },
+    {
+     "date": "2026-07-23",
+     "opponent": "San Diego Padres",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-5"
+    },
+    {
+     "date": "2026-07-24",
+     "opponent": "Baltimore Orioles",
+     "homeAway": "away",
+     "venue": "Oriole Park at Camden Yards",
+     "city": "Baltimore, Maryland",
+     "result": "W",
+     "score": "7-6 (10)"
+    },
+    {
+     "date": "2026-07-25",
+     "opponent": "Baltimore Orioles",
+     "homeAway": "away",
+     "venue": "Oriole Park at Camden Yards",
+     "city": "Baltimore, Maryland",
+     "result": "L",
+     "score": "2-3"
+    },
+    {
+     "date": "2026-07-26",
+     "opponent": "Baltimore Orioles",
+     "homeAway": "away",
+     "venue": "Oriole Park at Camden Yards",
+     "city": "Baltimore, Maryland",
+     "result": "W",
+     "score": "3-2 (11)"
+    },
+    {
+     "date": "2026-07-27",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "result": "L",
+     "score": "3-14"
+    },
+    {
+     "date": "2026-07-29",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "note": "Doubleheader, Game 1",
+     "result": "L",
+     "score": "2-3"
+    },
+    {
+     "date": "2026-07-29",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "note": "Doubleheader, Game 2, Makeup from July 28",
+     "result": "W",
+     "score": "1-0"
+    },
+    {
+     "date": "2026-07-30",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-4"
+    },
+    {
+     "date": "2026-07-31",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-2"
+    },
+    {
+     "date": "2026-08-01",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "8-3"
+    },
+    {
+     "date": "2026-08-02",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-2"
+    },
+    {
+     "date": "2026-08-04",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-2"
+    },
+    {
+     "date": "2026-08-05",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-1"
+    },
+    {
+     "date": "2026-08-06",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "11-3"
+    },
+    {
+     "date": "2026-08-07",
+     "opponent": "New York Yankees",
+     "homeAway": "away",
+     "venue": "Yankee Stadium",
+     "city": "Bronx, New York",
+     "result": "L",
+     "score": "2-3 (10)"
+    },
+    {
+     "date": "2026-08-08",
+     "opponent": "New York Yankees",
+     "homeAway": "away",
+     "venue": "Yankee Stadium",
+     "city": "Bronx, New York",
+     "result": "L",
+     "score": "4-5"
+    },
+    {
+     "date": "2026-08-09",
+     "opponent": "New York Yankees",
+     "homeAway": "away",
+     "venue": "Yankee Stadium",
+     "city": "Bronx, New York",
+     "result": "W",
+     "score": "2-1 (10)"
+    },
+    {
+     "date": "2026-08-10",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "5-8"
+    },
+    {
+     "date": "2026-08-11",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-0"
+    },
+    {
+     "date": "2026-08-12",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-3"
+    },
+    {
+     "date": "2026-08-14",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "0-2"
+    },
+    {
+     "date": "2026-08-15",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "3-10"
+    },
+    {
+     "date": "2026-08-16",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "5-3"
+    },
+    {
+     "date": "2026-08-17",
+     "opponent": "Minnesota Twins",
+     "homeAway": "away",
+     "venue": "Target Field",
+     "city": "Minneapolis, Minnesota",
+     "result": "L",
+     "score": "2-4"
+    },
+    {
+     "date": "2026-08-18",
+     "opponent": "Minnesota Twins",
+     "homeAway": "away",
+     "venue": "Target Field",
+     "city": "Minneapolis, Minnesota",
+     "result": "L",
+     "score": "1-4"
+    },
+    {
+     "date": "2026-08-19",
+     "opponent": "Minnesota Twins",
+     "homeAway": "away",
+     "venue": "Target Field",
+     "city": "Minneapolis, Minnesota",
+     "result": "L",
+     "score": "4-6"
+    },
+    {
+     "date": "2026-08-20",
+     "opponent": "Chicago White Sox",
+     "homeAway": "away",
+     "venue": "Rate Field",
+     "city": "Chicago, Illinois",
+     "note": "Makeup from June 11",
+     "result": "W",
+     "score": "2-0"
+    },
+    {
+     "date": "2026-08-21",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "away",
+     "venue": "American Family Field",
+     "city": "Milwaukee, Wisconsin",
+     "result": "L",
+     "score": "1-2"
+    },
+    {
+     "date": "2026-08-22",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "away",
+     "venue": "American Family Field",
+     "city": "Milwaukee, Wisconsin",
+     "result": "L",
+     "score": "1-4"
+    },
+    {
+     "date": "2026-08-23",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "neutral",
+     "venue": "Journey Bank Ballpark at Historic Bowman Field",
+     "city": "Williamsport, Pennsylvania",
+     "note": "Little League Classic",
+     "result": "W",
+     "score": "4-2"
+    },
+    {
+     "date": "2026-08-25",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "4-3"
+    },
+    {
+     "date": "2026-08-26",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-5"
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "1-0"
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "Colorado Rockies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-4"
+    },
+    {
+     "date": "2026-08-29",
+     "opponent": "Colorado Rockies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "2-1"
+    },
+    {
+     "date": "2026-08-30",
+     "opponent": "Colorado Rockies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "3-2 (10)"
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "San Francisco Giants",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "note": "Makeup from June 18",
+     "result": "L",
+     "score": "3-7"
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "result": "L",
+     "score": "5-9"
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "result": "W",
+     "score": "9-0"
+    },
+    {
+     "date": "2026-09-04",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "result": "W",
+     "score": "5-2"
+    },
+    {
+     "date": "2026-09-05",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "result": "L",
+     "score": "2-4"
+    },
+    {
+     "date": "2026-09-06",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "result": "W",
+     "score": "5-4"
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "result": "L",
+     "score": "0-1"
+    },
+    {
+     "date": "2026-09-08",
+     "opponent": "Tampa Bay Rays",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "1-7"
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "Tampa Bay Rays",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "2-7"
+    },
+    {
+     "date": "2026-09-10",
+     "opponent": "Tampa Bay Rays",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "3-1"
+    },
+    {
+     "date": "2026-09-11",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "6-5 (11)"
+    },
+    {
+     "date": "2026-09-12",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "12-2"
+    },
+    {
+     "date": "2026-09-13",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "4-9"
+    },
+    {
+     "date": "2026-09-14",
+     "opponent": "Chicago Cubs",
+     "homeAway": "away",
+     "venue": "Wrigley Field",
+     "city": "Chicago, Illinois",
+     "result": "L",
+     "score": "3-7"
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "Chicago Cubs",
+     "homeAway": "away",
+     "venue": "Wrigley Field",
+     "city": "Chicago, Illinois",
+     "result": "W",
+     "score": "6-3"
+    },
+    {
+     "date": "2026-09-16",
+     "opponent": "Chicago Cubs",
+     "homeAway": "away",
+     "venue": "Wrigley Field",
+     "city": "Chicago, Illinois",
+     "result": "L",
+     "score": "4-8"
+    },
+    {
+     "date": "2026-09-18",
+     "opponent": "Houston Astros",
+     "homeAway": "away",
+     "venue": "Daikin Park",
+     "city": "Houston, Texas",
+     "result": "W",
+     "score": "6-2"
+    },
+    {
+     "date": "2026-09-19",
+     "opponent": "Houston Astros",
+     "homeAway": "away",
+     "venue": "Daikin Park",
+     "city": "Houston, Texas",
+     "result": "W",
+     "score": "6-3"
+    },
+    {
+     "date": "2026-09-20",
+     "opponent": "Houston Astros",
+     "homeAway": "away",
+     "venue": "Daikin Park",
+     "city": "Houston, Texas",
+     "result": "W",
+     "score": "4-2"
+    },
+    {
+     "date": "2026-09-22",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "0-4"
+    },
+    {
+     "date": "2026-09-23",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "W",
+     "score": "3-2 (10)"
+    },
+    {
+     "date": "2026-09-24",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "result": "L",
+     "score": "6-7"
+    },
+    {
+     "date": "2026-09-25",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "result": "L",
+     "score": "0-3"
+    },
+    {
+     "date": "2026-09-26",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "result": "W",
+     "score": "8-3"
+    },
+    {
+     "date": "2026-09-27",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "result": "L",
+     "score": "3-5"
+    },
+    {
+     "date": "2026-09-29",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "note": "NLWC, Game 1",
+     "post": true,
+     "result": "W",
+     "score": "5-3"
+    },
+    {
+     "date": "2026-09-30",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "note": "NLWC, Game 2",
+     "post": true,
+     "result": "L",
+     "score": "3-4 (10)"
+    },
+    {
+     "date": "2026-10-01",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "note": "NLWC, Game 3",
+     "post": true,
+     "result": "W",
+     "score": "6-2"
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "note": "NLDS, Game 1",
+     "post": true,
+     "result": "L",
+     "score": "3-5"
+    },
+    {
+     "date": "2026-10-04",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "note": "NLDS, Game 2",
+     "post": true,
+     "result": "W",
+     "score": "3-2"
+    },
+    {
+     "date": "2026-10-06",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "note": "NLDS, Game 3",
+     "post": true,
+     "result": "L",
+     "score": "1-3"
+    },
+    {
+     "date": "2026-10-07",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "note": "NLDS, Game 4",
+     "post": true,
+     "result": "L",
+     "score": "1-4"
+    }
+   ]
+  },
+  {
+   "label": "2027",
+   "games": [
+    {
+     "date": "2027-03-25",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-03-26",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-03-27",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "away",
+     "venue": "Dodger Stadium",
+     "city": "Los Angeles, California",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-03-29",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "away",
+     "venue": "American Family Field",
+     "city": "Milwaukee, Wisconsin",
+     "time": "7:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-03-30",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "away",
+     "venue": "American Family Field",
+     "city": "Milwaukee, Wisconsin",
+     "time": "7:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-03-31",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "away",
+     "venue": "American Family Field",
+     "city": "Milwaukee, Wisconsin",
+     "time": "1:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-02",
+     "opponent": "Houston Astros",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-03",
+     "opponent": "Houston Astros",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-04",
+     "opponent": "Houston Astros",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-05",
+     "opponent": "San Francisco Giants",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-06",
+     "opponent": "San Francisco Giants",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-07",
+     "opponent": "San Francisco Giants",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-08",
+     "opponent": "San Francisco Giants",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "12:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-09",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "time": "7:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-10",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-11",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "time": "1:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-13",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "time": "6:45 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-14",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "time": "6:45 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-15",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "time": "1:05 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-16",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-17",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-18",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-20",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-21",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-22",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "12:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-23",
+     "opponent": "Tampa Bay Rays",
+     "homeAway": "away",
+     "venue": "Tropicana Field",
+     "city": "St. Petersburg, Florida",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-24",
+     "opponent": "Tampa Bay Rays",
+     "homeAway": "away",
+     "venue": "Tropicana Field",
+     "city": "St. Petersburg, Florida",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-25",
+     "opponent": "Tampa Bay Rays",
+     "homeAway": "away",
+     "venue": "Tropicana Field",
+     "city": "St. Petersburg, Florida",
+     "time": "1:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-26",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "away",
+     "venue": "Busch Stadium",
+     "city": "St. Louis, Missouri",
+     "time": "7:45 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-27",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "away",
+     "venue": "Busch Stadium",
+     "city": "St. Louis, Missouri",
+     "time": "7:45 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-28",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "away",
+     "venue": "Busch Stadium",
+     "city": "St. Louis, Missouri",
+     "time": "1:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-29",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-04-30",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-01",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-02",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-04",
+     "opponent": "San Diego Padres",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-05",
+     "opponent": "San Diego Padres",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-06",
+     "opponent": "San Diego Padres",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-07",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-08",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-09",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-11",
+     "opponent": "Detroit Tigers",
+     "homeAway": "away",
+     "venue": "Comerica Park",
+     "city": "Detroit, Michigan",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-12",
+     "opponent": "Detroit Tigers",
+     "homeAway": "away",
+     "venue": "Comerica Park",
+     "city": "Detroit, Michigan",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-13",
+     "opponent": "Detroit Tigers",
+     "homeAway": "away",
+     "venue": "Comerica Park",
+     "city": "Detroit, Michigan",
+     "time": "1:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-14",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-15",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-16",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-18",
+     "opponent": "Boston Red Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-19",
+     "opponent": "Boston Red Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-20",
+     "opponent": "Boston Red Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-21",
+     "opponent": "Kansas City Royals",
+     "homeAway": "away",
+     "venue": "Kauffman Stadium",
+     "city": "Kansas City, Missouri",
+     "time": "7:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-22",
+     "opponent": "Kansas City Royals",
+     "homeAway": "away",
+     "venue": "Kauffman Stadium",
+     "city": "Kansas City, Missouri",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-23",
+     "opponent": "Kansas City Royals",
+     "homeAway": "away",
+     "venue": "Kauffman Stadium",
+     "city": "Kansas City, Missouri",
+     "time": "2:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-24",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "time": "7:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-25",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "time": "7:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-26",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "time": "12:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-28",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-29",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-30",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-05-31",
+     "opponent": "Colorado Rockies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-01",
+     "opponent": "Colorado Rockies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-02",
+     "opponent": "Colorado Rockies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-04",
+     "opponent": "Minnesota Twins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-05",
+     "opponent": "Minnesota Twins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-06",
+     "opponent": "Minnesota Twins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-07",
+     "opponent": "Colorado Rockies",
+     "homeAway": "away",
+     "venue": "Coors Field",
+     "city": "Denver, Colorado",
+     "time": "8:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-08",
+     "opponent": "Colorado Rockies",
+     "homeAway": "away",
+     "venue": "Coors Field",
+     "city": "Denver, Colorado",
+     "time": "8:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-09",
+     "opponent": "Colorado Rockies",
+     "homeAway": "away",
+     "venue": "Coors Field",
+     "city": "Denver, Colorado",
+     "time": "3:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-11",
+     "opponent": "Athletics",
+     "homeAway": "away",
+     "venue": "Sutter Health Park",
+     "city": "Sacramento, California",
+     "time": "9:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-12",
+     "opponent": "Athletics",
+     "homeAway": "away",
+     "venue": "Sutter Health Park",
+     "city": "Sacramento, California",
+     "time": "10:05 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-13",
+     "opponent": "Athletics",
+     "homeAway": "away",
+     "venue": "Sutter Health Park",
+     "city": "Sacramento, California",
+     "time": "4:05 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-14",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "away",
+     "venue": "Chase Field",
+     "city": "Phoenix, Arizona",
+     "time": "9:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-15",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "away",
+     "venue": "Chase Field",
+     "city": "Phoenix, Arizona",
+     "time": "9:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-16",
+     "opponent": "Arizona Diamondbacks",
+     "homeAway": "away",
+     "venue": "Chase Field",
+     "city": "Phoenix, Arizona",
+     "time": "3:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-18",
+     "opponent": "New York Yankees",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-19",
+     "opponent": "New York Yankees",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-20",
+     "opponent": "New York Yankees",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-21",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-22",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-23",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-24",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-25",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "away",
+     "venue": "Great American Ball Park",
+     "city": "Cincinnati, Ohio",
+     "time": "7:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-26",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "away",
+     "venue": "Great American Ball Park",
+     "city": "Cincinnati, Ohio",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-27",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "away",
+     "venue": "Great American Ball Park",
+     "city": "Cincinnati, Ohio",
+     "time": "1:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-28",
+     "opponent": "Texas Rangers",
+     "homeAway": "away",
+     "venue": "Globe Life Field",
+     "city": "Arlington, Texas",
+     "time": "8:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-29",
+     "opponent": "Texas Rangers",
+     "homeAway": "away",
+     "venue": "Globe Life Field",
+     "city": "Arlington, Texas",
+     "time": "8:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-06-30",
+     "opponent": "Texas Rangers",
+     "homeAway": "away",
+     "venue": "Globe Life Field",
+     "city": "Arlington, Texas",
+     "time": "8:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-02",
+     "opponent": "Los Angeles Angels",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-03",
+     "opponent": "Los Angeles Angels",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-04",
+     "opponent": "Los Angeles Angels",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-06",
+     "opponent": "Chicago Cubs",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-07",
+     "opponent": "Chicago Cubs",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-08",
+     "opponent": "Chicago Cubs",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-09",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-10",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-11",
+     "opponent": "Cincinnati Reds",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-15",
+     "opponent": "Boston Red Sox",
+     "homeAway": "away",
+     "venue": "Fenway Park",
+     "city": "Boston, Massachusetts",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-17",
+     "opponent": "Boston Red Sox",
+     "homeAway": "away",
+     "venue": "Fenway Park",
+     "city": "Boston, Massachusetts",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-18",
+     "opponent": "Boston Red Sox",
+     "homeAway": "away",
+     "venue": "Fenway Park",
+     "city": "Boston, Massachusetts",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-19",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-20",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-21",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "12:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-22",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "time": "6:45 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-23",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "time": "7:05 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-24",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "time": "6:05 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-25",
+     "opponent": "Washington Nationals",
+     "homeAway": "away",
+     "venue": "Nationals Park",
+     "city": "Washington, District of Columbia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-26",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "away",
+     "venue": "PNC Park",
+     "city": "Pittsburgh, Pennsylvania",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-27",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "away",
+     "venue": "PNC Park",
+     "city": "Pittsburgh, Pennsylvania",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-28",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "away",
+     "venue": "PNC Park",
+     "city": "Pittsburgh, Pennsylvania",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-29",
+     "opponent": "Pittsburgh Pirates",
+     "homeAway": "away",
+     "venue": "PNC Park",
+     "city": "Pittsburgh, Pennsylvania",
+     "time": "12:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-30",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-07-31",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-01",
+     "opponent": "St. Louis Cardinals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-03",
+     "opponent": "Seattle Mariners",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-04",
+     "opponent": "Seattle Mariners",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-05",
+     "opponent": "Seattle Mariners",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-06",
+     "opponent": "Toronto Blue Jays",
+     "homeAway": "away",
+     "venue": "Rogers Centre",
+     "city": "Toronto, Ontario",
+     "time": "7:07 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-07",
+     "opponent": "Toronto Blue Jays",
+     "homeAway": "away",
+     "venue": "Rogers Centre",
+     "city": "Toronto, Ontario",
+     "time": "3:07 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-08",
+     "opponent": "Toronto Blue Jays",
+     "homeAway": "away",
+     "venue": "Rogers Centre",
+     "city": "Toronto, Ontario",
+     "time": "1:37 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-09",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "time": "7:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-10",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "time": "7:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-11",
+     "opponent": "New York Mets",
+     "homeAway": "away",
+     "venue": "Citi Field",
+     "city": "Queens, New York",
+     "time": "1:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-13",
+     "opponent": "Baltimore Orioles",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-14",
+     "opponent": "Baltimore Orioles",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-15",
+     "opponent": "Baltimore Orioles",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-16",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-17",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-18",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-19",
+     "opponent": "Miami Marlins",
+     "homeAway": "away",
+     "venue": "loanDepot park",
+     "city": "Miami, Florida",
+     "time": "1:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-20",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-21",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-22",
+     "opponent": "New York Mets",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-23",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-24",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-25",
+     "opponent": "Milwaukee Brewers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-27",
+     "opponent": "Chicago Cubs",
+     "homeAway": "away",
+     "venue": "Wrigley Field",
+     "city": "Chicago, Illinois",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-28",
+     "opponent": "Chicago Cubs",
+     "homeAway": "away",
+     "venue": "Wrigley Field",
+     "city": "Chicago, Illinois",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-29",
+     "opponent": "Chicago Cubs",
+     "homeAway": "away",
+     "venue": "Wrigley Field",
+     "city": "Chicago, Illinois",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-08-31",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-01",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-02",
+     "opponent": "Philadelphia Phillies",
+     "homeAway": "away",
+     "venue": "Citizens Bank Park",
+     "city": "Philadelphia, Pennsylvania",
+     "time": "6:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-03",
+     "opponent": "Cleveland Guardians",
+     "homeAway": "away",
+     "venue": "Progressive Field",
+     "city": "Cleveland, Ohio",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-04",
+     "opponent": "Cleveland Guardians",
+     "homeAway": "away",
+     "venue": "Progressive Field",
+     "city": "Cleveland, Ohio",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-05",
+     "opponent": "Cleveland Guardians",
+     "homeAway": "away",
+     "venue": "Progressive Field",
+     "city": "Cleveland, Ohio",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-06",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "4:10 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-07",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-08",
+     "opponent": "Los Angeles Dodgers",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "12:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-10",
+     "opponent": "Chicago White Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-11",
+     "opponent": "Chicago White Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-12",
+     "opponent": "Chicago White Sox",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "1:35 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-14",
+     "opponent": "San Diego Padres",
+     "homeAway": "away",
+     "venue": "Petco Park",
+     "city": "San Diego, California",
+     "time": "9:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-15",
+     "opponent": "San Diego Padres",
+     "homeAway": "away",
+     "venue": "Petco Park",
+     "city": "San Diego, California",
+     "time": "9:40 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-16",
+     "opponent": "San Diego Padres",
+     "homeAway": "away",
+     "venue": "Petco Park",
+     "city": "San Diego, California",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-17",
+     "opponent": "San Francisco Giants",
+     "homeAway": "away",
+     "venue": "Oracle Park",
+     "city": "San Francisco, California",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-18",
+     "opponent": "San Francisco Giants",
+     "homeAway": "away",
+     "venue": "Oracle Park",
+     "city": "San Francisco, California",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-19",
+     "opponent": "San Francisco Giants",
+     "homeAway": "away",
+     "venue": "Oracle Park",
+     "city": "San Francisco, California",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-21",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-22",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-23",
+     "opponent": "Washington Nationals",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-24",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-25",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "7:15 PM ET",
+     "tv": "MLB.TV"
+    },
+    {
+     "date": "2027-09-26",
+     "opponent": "Miami Marlins",
+     "homeAway": "home",
+     "venue": "Truist Park",
+     "city": "Atlanta, Georgia",
+     "time": "3:10 PM ET",
+     "tv": "MLB.TV"
+    }
+   ]
+  }
+ ]
 }

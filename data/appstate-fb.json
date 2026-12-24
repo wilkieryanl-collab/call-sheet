@@ -2602,5 +2602,165 @@
     }
    }
   }
- }
+ },
+ "seasons": [
+  {
+   "label": "2026",
+   "games": [
+    {
+     "date": "2026-09-05",
+     "opponent": "Maine",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "55-3"
+    },
+    {
+     "date": "2026-09-12",
+     "opponent": "East Carolina",
+     "homeAway": "away",
+     "venue": "Dowdy-Ficklen Stadium",
+     "city": "Greenville, NC",
+     "result": "W",
+     "score": "27-24"
+    },
+    {
+     "date": "2026-09-19",
+     "opponent": "Charlotte",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "26-21"
+    },
+    {
+     "date": "2026-09-26",
+     "opponent": "NC State",
+     "homeAway": "away",
+     "venue": "Carter-Finley Stadium",
+     "city": "Raleigh, NC",
+     "result": "L",
+     "score": "31-41"
+    },
+    {
+     "date": "2026-10-10",
+     "opponent": "Old Dominion",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC",
+     "result": "L",
+     "score": "3-10"
+    },
+    {
+     "date": "2026-10-16",
+     "opponent": "Coastal Carolina",
+     "homeAway": "away",
+     "venue": "Brooks Stadium (SC)",
+     "city": "Conway, SC",
+     "result": "W",
+     "score": "35-32"
+    },
+    {
+     "date": "2026-10-22",
+     "opponent": "James Madison",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "34-31 (OT)"
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "Georgia Southern",
+     "homeAway": "away",
+     "venue": "Allen E. Paulson Stadium",
+     "city": "Statesboro, GA",
+     "result": "L",
+     "score": "3-19"
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "Georgia State",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC",
+     "result": "L",
+     "score": "23-39"
+    },
+    {
+     "date": "2026-11-14",
+     "opponent": "Marshall",
+     "homeAway": "away",
+     "venue": "Joan C. Edwards Stadium",
+     "city": "Huntington, WV",
+     "result": "W",
+     "score": "20-16"
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Louisiana-Monroe",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC",
+     "result": "W",
+     "score": "17-16 (OT)"
+    },
+    {
+     "date": "2026-11-27",
+     "opponent": "South Alabama",
+     "homeAway": "away",
+     "venue": "Hancock Whitney Stadium",
+     "city": "Mobile, AL",
+     "result": "L",
+     "score": "13-20"
+    },
+    {
+     "date": "2026-12-21",
+     "opponent": "Middle Tennessee",
+     "homeAway": "neutral",
+     "venue": "Brooks Stadium (SC)",
+     "city": "Conway, SC",
+     "note": "Myrtle Beach Bowl",
+     "post": true,
+     "result": "W",
+     "score": "45-10"
+    }
+   ]
+  },
+  {
+   "label": "2027",
+   "note": "The Sun Belt hasn't announced the conference games yet.",
+   "source": "FBSchedules",
+   "games": [
+    {
+     "date": "2027-08-28",
+     "opponent": "Charlotte",
+     "homeAway": "away",
+     "city": "Charlotte, NC"
+    },
+    {
+     "date": "2027-09-04",
+     "opponent": "Boise State",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC"
+    },
+    {
+     "date": "2027-09-11",
+     "opponent": "South Carolina",
+     "homeAway": "away",
+     "venue": "Williams-Brice Stadium",
+     "city": "Columbia, SC"
+    },
+    {
+     "date": "2027-09-18",
+     "opponent": "Gardner-Webb",
+     "homeAway": "home",
+     "venue": "Kidd Brewer Stadium",
+     "city": "Boone, NC"
+    }
+   ]
+  }
+ ]
 }
