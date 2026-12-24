@@ -18,15 +18,15 @@ const I = {
   play: svg('<path d="M7 4.500v15l12-7.500z"/>'), refresh: svg('<path d="M20 11a8 8 0 10-2 6M20 5v6h-6"/>')
 };
 const TEAMS = [
+  { id: "fsu-fb", code: "FSU", lk: "cfb", nm: "FSU", full: "Florida State football", lg: "ACC", sport: "football", c: "#6B2737", f: "#F6EBCF", t: "#CEB888", grp: "Florida State", college: 1 },
+  { id: "appstate-fb", code: "APP", lk: "cfb", nm: "App St", full: "App State football", lg: "Sun Belt", sport: "football", c: "#222222", f: "#FFD23B", t: "#FFCC00", grp: "App State", college: 1 },
+  { id: "uga-fb", code: "UGA", lk: "cfb", nm: "Georgia", full: "Georgia football", lg: "SEC", sport: "football", c: "#A30B28", f: "#FFFFFF", t: "#111111", grp: "Georgia", college: 1 },
+  { id: "fsu-bb", code: "FSU", lk: "cbb", nm: "FSU", full: "Florida State basketball", lg: "ACC", sport: "basketball", c: "#6B2737", f: "#F6EBCF", t: "#CEB888", grp: "Florida State", college: 1 },
+  { id: "appstate-bb", code: "APP", lk: "cbb", nm: "App St", full: "App State basketball", lg: "Sun Belt", sport: "basketball", c: "#222222", f: "#FFD23B", t: "#FFCC00", grp: "App State", college: 1 },
+  { id: "uga-bb", code: "UGA", lk: "cbb", nm: "Georgia", full: "Georgia basketball", lg: "SEC", sport: "basketball", c: "#A30B28", f: "#FFFFFF", t: "#111111", grp: "Georgia", college: 1 },
   { id: "braves", code: "ATL", lk: "mlb", nm: "Braves", full: "Atlanta Braves", lg: "MLB", sport: "baseball", c: "#13274F", f: "#FFFFFF", t: "#CE1141", grp: "Atlanta" },
   { id: "falcons", code: "ATL", lk: "nfl", nm: "Falcons", full: "Atlanta Falcons", lg: "NFL", sport: "football", c: "#1C1D20", f: "#FFFFFF", t: "#C4203B", grp: "Atlanta" },
   { id: "hawks", code: "ATL", lk: "nba", nm: "Hawks", full: "Atlanta Hawks", lg: "NBA", sport: "basketball", c: "#C8102E", f: "#FFFFFF", t: "#FDB927", grp: "Atlanta" },
-  { id: "fsu-fb", code: "FSU", lk: "cfb", nm: "FSU", full: "Florida State football", lg: "ACC", sport: "football", c: "#6B2737", f: "#F6EBCF", t: "#CEB888", grp: "Florida State", college: 1 },
-  { id: "fsu-bb", code: "FSU", lk: "cbb", nm: "FSU", full: "Florida State basketball", lg: "ACC", sport: "basketball", c: "#6B2737", f: "#F6EBCF", t: "#CEB888", grp: "Florida State", college: 1 },
-  { id: "appstate-fb", code: "APP", lk: "cfb", nm: "App St", full: "App State football", lg: "Sun Belt", sport: "football", c: "#222222", f: "#FFD23B", t: "#FFCC00", grp: "App State", college: 1 },
-  { id: "appstate-bb", code: "APP", lk: "cbb", nm: "App St", full: "App State basketball", lg: "Sun Belt", sport: "basketball", c: "#222222", f: "#FFD23B", t: "#FFCC00", grp: "App State", college: 1 },
-  { id: "uga-fb", code: "UGA", lk: "cfb", nm: "Georgia", full: "Georgia football", lg: "SEC", sport: "football", c: "#A30B28", f: "#FFFFFF", t: "#111111", grp: "Georgia", college: 1 },
-  { id: "uga-bb", code: "UGA", lk: "cbb", nm: "Georgia", full: "Georgia basketball", lg: "SEC", sport: "basketball", c: "#A30B28", f: "#FFFFFF", t: "#111111", grp: "Georgia", college: 1 },
   { id: "pga", code: "PGA", lk: "pga", nm: "PGA Tour", full: "PGA Tour", lg: "Golf", sport: "golf", c: "#0B2A4A", f: "#FFFFFF", t: "#C9A24B", grp: "Golf", tour: 1 },
   { id: "atp", code: "ATP", lk: "tennis", nm: "Men's tennis", full: "Men's tennis", lg: "ATP Tour", sport: "tennis", c: "#CFE23A", f: "#12210F", t: "#0B6E99", grp: "Tennis", tour: 1 },
   { id: "wta", code: "WTA", lk: "tennis", nm: "Women's tennis", full: "Women's tennis", lg: "WTA Tour", sport: "tennis", c: "#CFE23A", f: "#12210F", t: "#8A4FBF", grp: "Tennis", tour: 1 }
@@ -176,7 +176,7 @@ function clean(x) {
   for (const k of ["sayThis", "leagueTalk"]) d[k] = strs(d[k]);
   for (const k of ["fit", "lastGame", "nextGame", "standings", "coach", "money", "pipeline", "lastEvent", "nextEvent"]) d[k] = O(k);
   d.pulse = num(d.pulse);
-  d.contracts = O("contracts"); d.proAlumni = O("proAlumni");
+  d.people = O("people"); d.contracts = O("contracts"); d.proAlumni = O("proAlumni");
   if (d.nextGame && !d.nextGame.opponent) d.nextGame = null;
   { const g = d.nextGame || d.nextEvent, m = g && d.schedule.find(x => x.date === (g.date || g.startDate)); // the preview and the schedule row share what each is missing
     if (m) { const f = ["time", "venue", "city", "tv", "watch", "purse", "winnerPay"], n = Object.assign({}, g), q = Object.assign({}, m); for (const k of f) { if (blank(n[k]) && !blank(m[k])) n[k] = m[k]; if (blank(q[k]) && !blank(g[k])) q[k] = g[k]; } if (d.nextGame) d.nextGame = n; else d.nextEvent = n; d.schedule = d.schedule.map(x => x === m ? q : x); } }
@@ -367,13 +367,39 @@ function vExplore() {
   return '<div class="ttl"><h1>Explore</h1></div><div class="seg">' + EX.map(([i, n]) => '<button data-act="ex" data-k="' + i + '" aria-pressed="' + (k === i) + '">' + (i === "quiz" ? "Quiz" : i === "lg" ? "Leagues" : i === "dates" ? "Dates" : n) + "</button>").join("") + "</div>" + sec(EX.find(x => x[0] === k)[1], k === "news" ? vNews() : k === "lg" ? vLeague() : k === "quiz" ? vQuiz() : kd.length ? '<ul class="list">' + kd.map(dateRow).join("") + "</ul>" : '<p class="muted">No dates saved yet.</p>');
 }
 function sayings() { const a = []; for (let i = 0; i < 4; i++) for (const t of TEAMS) { const s = S.d[t.id] && S.d[t.id].sayThis[i]; if (s) a.push({ t, s }); } return a; }
+/* The teams this person wants first. Kept on their own device, so everyone in the family can pick their own. */
+const firstIds = () => { const a = store.get("first"); return Array.isArray(a) ? TEAMS.filter(t => a.includes(t.id) && S.d[t.id]).map(t => t.id) : []; };
+const wonL = (t, g) => t.full + (/^W/.test(txt(g.result)) ? " beat " : /^L/.test(txt(g.result)) ? " lost to " : " tied ") + txt(g.opponent) + " " + txt(g.score).replace(/-/g, "\u2011");
+function firstL() {
+  const F = firstIds(), pick = '<button class="more" data-act="pickfirst">Change</button>';
+  if (!F.length) return '<button class="pickbar" data-act="pickfirst">' + I.star + "<span><b>Pick your teams</b><br><span class=\"muted small\">Their news will always be first on this page.</span></span>" + I.chev + "</button>";
+  const used = S.firstUsed = new Set(), n = F.length > 3 ? 2 : 3;
+  return sec("Your teams first", F.map(id => { const t = T[id], d = S.d[id], g = nextOf(d), l = d.lastGame, v = liveOf(g), N = d.news.filter(x => txt(x.headline)).slice(0, n); N.forEach(x => used.add(txt(x.headline)));
+    const now = v ? "On now: " + v.us + "-" + v.them + " against " + txt(g.opponent) + ", " + v.detail : l && l.opponent && l.result && days(l.date) >= -7 ? wonL(t, l) + ", " + rel(l.date) : "", nx = v ? "" : t.tour ? (d.nextEvent ? "Next: " + joinDot([d.nextEvent.name, fd(d.nextEvent.startDate, 1)]) : "") : g ? "Next: " + joinDot([vs(g), whenL(g)]) : txt(d.nextUp);
+    return '<div class="ft" style="' + css(t) + '"><a class="fth" href="#' + id + '">' + badge(t) + "<b>" + esc(t.full) + '</b><span class="muted">' + esc(d.record) + "</span>" + I.chev + "</a>" + (now ? '<p class="ftn' + (v ? " good" : "") + '">' + esc(now) + "</p>" : "") + (nx ? '<p class="muted small">' + esc(nx) + "</p>" : "") + '<ul class="nws">' + (N.map(x => newsItem(x)).join("") || d.quickHits.slice(0, 2).map(q => '<li class="qh">' + rich(q.text) + "</li>").join("")) + "</ul></div>"; }).join(""), pick);
+}
+/* Every team's recent results, then what else is new. */
+function sinceL() {
+  const since = S.lastVisit, R = [], used = S.firstUsed || new Set();
+  for (const t of TEAMS) { const d = S.d[t.id]; if (!d) continue; const lo = since ? Math.max(-7, Math.min(-2, days(since))) : -3;
+    if (t.tour) { const e = d.lastEvent, w = e && (e.winner || (objs(e.leaderboard)[0] || {}).name), x = e && (e.endDate || e.startDate); if (w && x && days(x) >= lo && days(x) <= 0) R.push({ t, date: x, s: w + " won the " + txt(e.name).replace(/^the /i, "") + (e.score ? ", " + e.score : ""), r: "" }); }
+    else { const got = new Set(); for (const g of [d.lastGame, ...d.schedule]) if (g && g.date && !got.has(g.date) && /^[WLT]/.test(txt(g.result)) && txt(g.score) && days(g.date) >= lo && days(g.date) <= 0) { got.add(g.date); R.push({ t, date: g.date, s: wonL(t, g), r: txt(g.result)[0] }); } } }
+  R.sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
+  const C = (S.changes || []).filter(c => !c.res).slice(0, 4), H = newsAll("all").filter(x => !used.has(txt(x.n.headline))).slice(0, 5);
+  return sec(since ? "New since your last visit" : "What's new", (R.length ? '<h3 class="sub">Results</h3><ul class="resl">' + R.slice(0, 10).map(x => '<li><a href="' + href(x.t.id, "game") + '">' + badge(x.t) + '<span>' + esc(x.s) + '<br><span class="muted small">' + esc(Cap(rel(x.date))) + "</span></span>" + (x.r ? '<b class="wl ' + x.r + '">' + x.r + "</b>" : "<i></i>") + "</a></li>").join("") + "</ul>" : "")
+    + (C.length ? '<h3 class="sub">Also new</h3><ul class="resl">' + C.map(c => '<li><a href="#' + c.id + '">' + badge(T[c.id]) + "<span>" + esc(c.s) + "</span>" + I.chev + "</a></li>").join("") + "</ul>" : "")
+    + (H.length ? '<h3 class="sub">Headlines</h3><ul class="nws">' + H.map(x => newsItem(x.n, x.t)).join("") + "</ul>" : ""), '<button class="more" data-act="ex" data-k="news">All headlines</button>');
+}
+function drawPick() {
+  const on = new Set(firstIds()); $("drawer").dataset.k = "";
+  $("drawer").innerHTML = '<div class="bar1"><b>Your teams first</b><button class="btn go sm" data-act="closed">Done</button></div><p class="muted">Pick as many as you like. Their news will always be at the top of Today on this device.</p><ul class="pickl">' + TEAMS.filter(t => S.d[t.id]).map(t => '<li><label>' + badge(t) + "<span>" + esc(t.full) + '</span><input type="checkbox" data-act="first" data-id="' + t.id + '"' + (on.has(t.id) ? " checked" : "") + "></label></li>").join("") + "</ul>";
+}
 function vToday() {
   const old = staleAll(), sy = sayings(), q = sy[(S.sayN + Math.floor(Date.now() / 864e5)) % (sy.length || 1)], dates = TEAMS.map(t => S.d[t.id] && S.d[t.id].updatedAt).filter(Boolean).sort(), nd = keyDates()[0], sv = store.get("quiz") || {};
   let h = '<div class="ttl day"><h1>' + esc(new Date().toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" })) + "</h1>" + (canUp() ? '<button class="btn sm" data-act="refresh"' + (S.job ? " disabled" : "") + ">" + I.refresh + (S.job ? "Updating" : old.length ? "Update " + old.length : "Update") + "</button>" : "") + "</div>" + rings();
-  h += '<div class="tdg"><div>' + lead() + "</div><div>" + '<section class="sec first"><h2 class="vh">Your teams</h2>' + board(TEAMS) + "</section></div></div>";
-  if (S.changes && S.changes.length) h += sec("New since your last visit", '<ul class="list">' + S.changes.slice(0, 6).map(c => '<li><a class="withbadge" href="#' + c.id + '">' + badge(T[c.id]) + "<span>" + esc(c.s) + "</span>" + I.chev + "</a></li>").join("") + "</ul>");
-  h += '<div class="tdg"><div>' + sec("Headlines", '<ul class="nws">' + newsAll("all").slice(0, 3).map(x => newsItem(x.n, x.t)).join("") + "</ul>", '<button class="more" data-act="ex" data-k="news">See all</button>') + "</div><div>"
-    + (q ? sec(SAYT, '<div class="quote"><p>' + esc(q.s) + '</p><div class="row">' + badge(q.t) + '<span class="who">' + esc(q.t.full) + '</span><button class="btn sm" data-act="copy" data-s="' + esc(q.s) + '" aria-label="Copy">' + I.copy + '</button><button class="btn sm" data-act="nextsay">Next' + I.chev + "</button></div></div>") : "") + "</div></div>";
+  S.firstUsed = null; const lp = leadPick(), hot1 = lp && lp.live;
+  h += '<div class="tdg"><div>' + (hot1 ? lead() : "") + firstL() + sinceL() + "</div><div>" + (hot1 ? "" : lead()) + '<section class="sec first"><h2 class="vh">Your teams</h2>' + board(TEAMS) + "</section></div></div>";
+  h += q ? sec(SAYT, '<div class="quote"><p>' + esc(q.s) + '</p><div class="row">' + badge(q.t) + '<span class="who">' + esc(q.t.full) + '</span><button class="btn sm" data-act="copy" data-s="' + esc(q.s) + '" aria-label="Copy">' + I.copy + '</button><button class="btn sm" data-act="nextsay">Next' + I.chev + "</button></div></div>") : "";
   h += sec("Got a few more minutes?", '<ul class="list golist">' + [["lg", "Around the leagues", "NFL, NBA, MLB, college, golf and tennis"], ["quiz", "Do you know your squads?", sv.day === iso() && sv.i >= 5 ? "Done for today: " + sv.right + " of 5" : "Five quick questions" + ((sv.streak || 0) > 1 ? ", " + sv.streak + " days in a row" : "")], ["dates", "Dates to know", nd ? "Next: " + nd.label + (/^[^:]{3,40}: /.test(nd.label) ? "" : " (" + sportName(nd.t) + ")") + ", " + rel(nd.date) : ""]].map(x => '<li><button class="withbadge" data-act="ex" data-k="' + x[0] + '"><span><b>' + x[1] + '</b><br><span class="muted small">' + esc(x[2]) + "</span></span>" + I.chev + "</button></li>").join("") + "</ul>");
   return h + '<div class="setrow"><span class="muted small">' + (dates.length ? "Last updated " + esc(rel(dates[dates.length - 1])) + ". " : "") + (S.web ? "Scores, times and lines are live from ESPN" + (S.liveAt ? ", last checked at " + new Date(S.liveAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : S.liveBad ? ", but it isn't answering right now" : "") + ". Everything else updates once a day." : S.guest ? "New scores and news appear here whenever the person who shared this app updates it." : S.sample && !S.search ? "Web search isn't available in this view, so updates are off. Open the app on claude.ai to update." : "") + "</span>" + (canUp() ? '<label for="auto"><input type="checkbox" id="auto" data-act="auto"' + (store.get("auto") ? " checked" : "") + '><span><b>Get the latest automatically</b><br><span class="muted small">When you open the app, Claude looks up scores and news for any team that hasn\'t been updated in 2 days (5 in the offseason). Uses your Claude usage.</span></span></label>' : "") + "</div>";
 }
@@ -471,10 +497,23 @@ function tabRanks(t, d) {
 }
 
 /* players */
+/* Backgrounds and contracts. Names differ slightly between sources, so match without accents, nicknames and suffixes. */
+const nkey = s => txt(s).replace(/"[^"]*"/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\b(jr|sr|ii|iii|iv|v)\b\.?/g, "").replace(/[^a-z]/g, "");
+const inMap = (m, name) => { if (!isO(m)) return null; if (isO(m[name])) return m[name]; const k = nkey(name), f = Object.keys(m).find(x => nkey(x) === k); return f && isO(m[f]) ? m[f] : null; };
+const ppl = t => (t && S.d[t.id] && S.d[t.id].people) || {};
+const bioOf = (t, name) => inMap(ppl(t).players, name) || {};
+const coachOf = (t, name) => inMap(ppl(t).coaches, name) || {};
+function dealOf(t, name) { // [label, value] pairs: years, contract, per year; or what a college player's deal is known to be
+  if (!t || t.tour) return []; const c = contractOf(t, name) || {}, D = bioOf(t, name).deal, d = isO(D) ? D : {};
+  if (t.college) return [["Year in school", c.through], ["NIL value", c.salary ? txt(c.salary).replace(/ NIL valuation/i, "") : "Not public"]].filter(x => txt(x[1]));
+  if (!d.years && !d.total && !d.perYear && !d.kind && !c.contract && !c.salary) return [];
+  return [["Years", d.years || d.kind || "Not found"], ["Contract", d.total || (d.years ? "" : c.contract) || (d.kind && d.kind !== d.years ? d.kind : "") || "Not found"], ["Per year", d.perYear || (c.salary ? txt(c.salary) : "Not set yet")]];
+}
+const dealL = a => a.length ? '<span class="deal">' + a.map(x => "<span><i>" + esc(x[0]) + "</i><b>" + esc(x[1]) + "</b></span>").join("") + "</span>" : "";
 function pkey(t, p) { return t.id + "|" + txt(p.name); }
 function plCard(t, p) {
   const best = objs(p.ranks).find(r => /all-time|league|national/i.test(r.scope)) || objs(p.ranks)[0];
-  return '<button class="pl" style="--c:' + (t ? edge(t) : "var(--flag)") + '" data-act="player" data-k="' + esc(t ? pkey(t, p) : "|" + p.name) + '"><span class="hd"><span class="nm">' + esc(p.name) + '</span><span class="muted small">' + esc(p.pos) + "</span></span>" + (p.statline ? '<span class="stat">' + esc(p.statline) + "</span>" : "") + (p.role ? '<span class="muted small">' + esc(p.role) + "</span>" : "") + (p.earned ? '<span class="small prz">' + esc(p.earned) + " won in 2026</span>" : "") + (best ? '<span class="rkb">' + esc(best.text) + "</span>" : "") + "</button>";
+  return '<button class="pl" style="--c:' + (t ? edge(t) : "var(--flag)") + '" data-act="player" data-k="' + esc(t ? pkey(t, p) : "|" + p.name) + '"><span class="hd"><span class="nm">' + esc(p.name) + '</span><span class="muted small">' + esc(p.pos) + "</span></span>" + (p.statline ? '<span class="stat">' + esc(p.statline) + "</span>" : "") + (p.role ? '<span class="muted small">' + esc(p.role) + "</span>" : "") + dealL(t ? dealOf(t, p.name) : []) + (p.earned ? '<span class="small prz">' + esc(p.earned) + " won in 2026</span>" : "") + (best ? '<span class="rkb">' + esc(best.text) + "</span>" : "") + "</button>";
 }
 /* College teams: former players now in the pros. */
 function proAlumL(t, d) {
@@ -489,7 +528,11 @@ function prosL(t, d) {
   const c = d.alumni.filter(a => a.kind !== "atlanta"), l = d.alumni.filter(a => a.kind === "atlanta");
   return (c.length ? sec("Pros who played at your schools", li(c)) : "") + (l.length ? sec("Pros with Atlanta connections", li(l)) : "");
 }
-function tabPlayers(t, d) { return sec(t.tour ? TW(t).many + " to know" : "Players to know", d.players.length ? '<div class="pls">' + d.players.map(p => plCard(t, p)).join("") + "</div>" : gapNote(t, "No players saved yet.")) + (t.tour ? prosL(t, d) : proAlumL(t, d)) + (d.players.length && d.players.length < 4 ? '<div class="sec">' + gapNote(t, "Only a few players here so far.") + "</div>" : "") + '' + (t.tour ? "" : '<p class="sec"><a class="btn sm" href="' + href(t.id, "money") + '">See everyone\'s contract' + I.chev + "</a></p>") + '<p class="sec muted">Looking for someone else? <a class="more" href="#players">Track any player</a></p>'; }
+function rosterL(t, d) {
+  const know = new Set(d.players.map(p => nkey(p.name))), R = t.tour || !d.contracts ? [] : objs(d.contracts.rows).filter(x => txt(x.name) && !know.has(nkey(x.name))), k = "ro:" + t.id, all = S.open.has(k); if (!R.length) return "";
+  return sec("More players", '<ul class="nws ros">' + (all ? R : R.slice(0, ROWS)).map(x => '<li><button data-act="player" data-k="' + esc(pkey(t, x)) + '"><span class="hd"><b>' + esc(x.name) + '</b> <span class="muted">' + esc(x.pos) + "</span>" + I.chev + "</span>" + dealL(dealOf(t, x.name)) + "</button></li>").join("") + "</ul>" + (R.length > ROWS ? '<button class="btn wide" data-act="ctall" data-k="' + k + '">' + (all ? "Show fewer" : "Show all " + R.length) + "</button>" : "") + (d.contracts.note ? '<p class="muted small" style="margin-top:12px">' + esc(d.contracts.note) + "</p>" : ""));
+}
+function tabPlayers(t, d) { return sec(t.tour ? TW(t).many + " to know" : "Players to know", d.players.length ? '<div class="pls">' + d.players.map(p => plCard(t, p)).join("") + "</div>" : gapNote(t, "No players saved yet.")) + rosterL(t, d) + (t.tour ? prosL(t, d) : proAlumL(t, d)) + (d.players.length && d.players.length < 4 ? '<div class="sec">' + gapNote(t, "Only a few players here so far.") + "</div>" : "") + '' + '<p class="sec muted">Looking for someone else? <a class="more" href="#players">Track any player</a></p>'; }
 function vPlayers() {
   const tr = Object.values(S.pl).filter(p => p && p.name), f = S.pf;
   let h = '<div class="ttl"><h1>Players</h1></div>';
@@ -499,20 +542,39 @@ function vPlayers() {
   for (const t of TEAMS) if (S.d[t.id] && S.d[t.id].players.length && (f === "all" || f === t.id)) h += sec(t.full, '<div class="pls">' + S.d[t.id].players.slice(0, f === "all" ? 3 : 20).map(p => plCard(t, p)).join("") + "</div>", f === "all" && S.d[t.id].players.length > 3 ? '<button class="more" data-act="pf" data-k="' + t.id + '">All ' + S.d[t.id].players.length + "</button>" : "");
   return h;
 }
-function findPlayer(k) { const [id, ...n] = k.split("|"), name = n.join("|"), base = S.d[id] && S.d[id].players.find(p => p.name === name), tr = S.pl[slug(name)]; return { t: T[id] || (tr && T[tr.team]), p: Object.assign({}, base, tr ? Object.fromEntries(Object.entries(tr).filter(([, v]) => !blank(v))) : null), tr, name }; }
+function findPlayer(k) { const [id, ...n] = k.split("|"), name = n.join("|"), base = S.d[id] && (S.d[id].players.find(p => nkey(p.name) === nkey(name)) || (row => row && { name: row.name, pos: row.pos })(S.d[id].contracts && objs(S.d[id].contracts.rows).find(p => nkey(p.name) === nkey(name)))), tr = S.pl[slug(name)]; return { t: T[id] || (tr && T[tr.team]), p: Object.assign({}, base, tr ? Object.fromEntries(Object.entries(tr).filter(([, v]) => !blank(v))) : null), tr, name }; }
 function playerPay(t, p, name) {
-  const c = contractOf(t, name), b = c ? kv([["This season", c.salary || "Not found"], ["Contract", c.contract], [t.college ? "Class" : "Signed through", c.through], ["Notes", c.note], ["Source", c.source]]) : p.earned || p.careerEarned ? kv([["Prize money in 2026", p.earned], ["Career prize money", p.careerEarned]]) : "";
+  const c = contractOf(t, name), b = c ? kv([["This season", c.salary || (t.college ? "Not public" : "Not found")], ["Contract", c.contract], [t.college ? "Class" : "Signed through", c.through], ["Notes", c.note], ["Source", c.source]]) : p.earned || p.careerEarned ? kv([["Prize money in 2026", p.earned], ["Career prize money", p.careerEarned]]) : "";
   return p.money || b ? sec(t && t.tour ? "Prize money" : t && t.college ? "NIL and status" : "Pay and contract", (p.money && !p.earned ? "<p>" + rich(p.money) + "</p>" : "") + b) : "";
+}
+const stopsL = a => '<ol class="stops">' + a.map(x => '<li><span class="yr">' + esc(x.years) + "</span><span><b>" + esc(x.team) + "</b>" + (x.role ? "<br>" + esc(x.role) : "") + (x.record ? ' <span class="rcd">' + esc(x.record) + "</span>" : "") + (x.note ? '<br><span class="muted small">' + esc(x.note) + "</span>" : "") + "</span></li>").join("") + "</ol>";
+const srcOf = x => isO(x.source) && url(x.source.url) ? '<p class="small" style="margin-top:10px"><a class="more" href="' + esc(x.source.url) + '" target="_blank" rel="noopener">Source: ' + esc(x.source.title || "read more") + "</a></p>" : "";
+function backL(t, name) { // where they came from
+  const b = bioOf(t, name), pre = objs(b.before).filter(x => txt(x.team)), pro = t && !t.college; if (!b.hometown && !b.blurb && !pre.length) return "";
+  return sec(pro ? (t.tour ? "Before turning pro" : pre.some(x => !/high school|academy/i.test(x.team)) && t.sport !== "baseball" ? "College days" : "Before the pros") : "Background", (b.blurb ? '<p style="margin-bottom:12px">' + rich(b.blurb) + "</p>" : "") + kv([["Hometown", b.hometown], [pro ? "Played at" : "Before this", pre.map(x => txt(x.team) + (x.years ? " (" + x.years + ")" : "") + (x.note ? ", " + x.note : "")).join("; ")], [t && t.tour ? "Turned pro" : "Joined the pros", pro ? b.entered : ""], ["Size", b.size], ["Age", b.age]]) + srcOf(b));
+}
+/* A coach's or executive's page. */
+function drawCoach(k) {
+  const [id, ...n] = k.slice(2).split("|"), name = n.join("|"), t = T[id], d = S.d[id], c = (d && d.coach) || {}, head = nkey(c.name) === nkey(name), row = head ? c : objs(c.staff).find(x => nkey(x.name) === nkey(name)) || {}, p = coachOf(t, name), pay = isO(p.pay) ? p.pay : {}; seen = new Set();
+  const rec = kv([["With " + (t.college ? t.full : the(t)), p.recordHere || (head && c.recordHere ? c.recordHere + (c.since ? " since " + c.since : "") : "")], ["All-time, pro", p.careerPro], ["All-time, college", p.careerCollege], ["Postseason", p.postseason]]), stops = objs(p.stops).filter(x => txt(x.team)), pl = objs(p.played).filter(x => txt(x.team)), hi = strs(p.highlights);
+  const sal = row.salary || pay.salary, why = pay.note || (sal ? "" : row.note);
+  $("drawer").dataset.k = k;
+  $("drawer").innerHTML = '<div class="bar1"><span style="display:flex;gap:10px;align-items:center;font-weight:600">' + badge(t) + esc(t.full) + '</span><button class="star" data-act="closed" aria-label="Close">' + I.close + "</button></div><h2>" + esc(name) + '</h2><p class="muted" style="margin-top:6px">' + esc(head ? (t.sport === "baseball" ? "Manager" : "Head coach") + (c.since ? " since " + c.since : "") : row.role) + "</p>"
+    + (row.note && row.note !== why ? '<p class="lede" style="margin-top:14px">' + rich(row.note) + "</p>" : "")
+    + (rec ? sec("Head coaching record", rec) : "") + (head && (c.hotSeat) ? sec("Job security", "<p>" + rich(c.hotSeat) + "</p>") : "")
+    + sec("Pay and contract", kv([["Salary", sal || "Not public"], ["Where that ranks", row.salaryRank], ["Contract", pay.contract || row.contract], ["Signed through", row.contractThrough || pay.through], ["Buyout", row.buyout || pay.buyout], ["Good to know", why], ["Source", row.salarySource || pay.source || (sal ? row.source : "")]]))
+    + (hi.length ? sec("Highlights", '<ul class="say pln">' + hi.map(x => "<li><span>" + rich(x) + "</span></li>").join("") + "</ul>") : "")
+    + (stops.length ? sec("Coaching career", stopsL(stops)) : "") + (pl.length ? sec("As a player", stopsL(pl.map(x => ({ years: x.years, team: x.team, role: x.level === "Pro" ? "Pro" : x.level, note: x.note })))) : "") + (p.hometown ? sec("From", "<p>" + esc(p.hometown) + "</p>") : "") + srcOf(p);
 }
 function drawPlayer(k) {
   const { t, p, tr, name } = findPlayer(k), order = { team: 0, conference: 1, league: 2, national: 2, "all-time": 3 }; seen = new Set();
   const rk = objs(p.ranks).slice().sort((a, b) => (order[a.scope] ?? 2) - (order[b.scope] ?? 2)), nm = { team: "On the team", conference: "In the " + (t && t.college ? t.lg : "conference"), league: t && t.college ? "Nationally" : "In the league", national: "Nationally", "all-time": "All-time" }, b = S.busy["p:" + slug(name)];
   $("drawer").dataset.k = k;
-  $("drawer").innerHTML = '<div class="bar1"><span style="display:flex;gap:10px;align-items:center;font-weight:600">' + (t ? badge(t) + esc(t.full) : "") + '</span><span style="display:flex;gap:8px"><button class="star" data-act="star" data-k="' + esc(k) + '" aria-pressed="' + !!tr + '" aria-label="' + (tr ? "Stop tracking " : "Track ") + esc(name) + '">' + I.star + '</button><button class="star" data-act="closed" aria-label="Close">' + I.close + '</button></span></div><h2>' + esc(name) + '</h2><p class="muted" style="margin-top:6px">' + esc(joinDot([p.pos, p.role])) + "</p>"
+  $("drawer").innerHTML = '<div class="bar1"><span style="display:flex;gap:10px;align-items:center;font-weight:600">' + (t ? badge(t) + esc(t.full) : "") + '</span><span style="display:flex;gap:8px"><button class="star" data-act="star" data-k="' + esc(k) + '" aria-pressed="' + !!tr + '" aria-label="' + (tr ? "Stop tracking " : "Track ") + esc(name) + '">' + I.star + '</button><button class="star" data-act="closed" aria-label="Close">' + I.close + '</button></span></div><h2>' + esc(name) + '</h2><p class="muted" style="margin-top:6px">' + esc(joinDot([p.pos, p.role])) + "</p>" + (t && !t.tour ? dealL(dealOf(t, name)) : "")
     + (p.summary ? '<p class="lede" style="margin-top:14px">' + rich(p.summary) + "</p>" : "") + (p.statline && !objs(p.stats).length ? sec("This season", "<p><b>" + esc(p.statline) + "</b></p>") : "")
     + (objs(p.stats).length ? sec("This season", '<div class="scroll"><table><tbody>' + objs(p.stats).map(s => "<tr><td>" + rich(s.label) + '</td><td class="n"><b>' + esc(s.value) + '</b></td><td class="n muted">' + esc(s.rank) + "</td></tr>").join("") + "</tbody></table></div>") : "")
     + (rk.length ? sec("Where that ranks", rk.map(r => '<div class="scope"><b>' + esc(nm[r.scope] || Cap(txt(r.scope))) + "</b><span>" + rich(r.text) + "</span></div>").join("")) : "")
-    + playerPay(t, p, name) + (strs(p.sayThis).length ? sec(SAYT, '<ul class="say">' + strs(p.sayThis).map(s => "<li><span>" + rich(s) + "</span>" + copyBtn(s) + "</li>").join("") + "</ul>") : "")
+    + playerPay(t, p, name) + backL(t, name) + (strs(p.sayThis).length ? sec(SAYT, '<ul class="say">' + strs(p.sayThis).map(s => "<li><span>" + rich(s) + "</span>" + copyBtn(s) + "</li>").join("") + "</ul>") : "")
     + (S.search ? '<p class="sec"><button class="btn go" data-act="dossier" data-k="' + esc(k) + '"' + (b ? " disabled" : "") + ">" + (b ? "Looking it up" : tr && tr.updatedAt ? "Refresh these numbers" : "Dig deeper on " + esc(name.split(" ").pop())) + "</button></p>" : "") + (tr && tr.updatedAt ? '<p class="muted small" style="margin-top:10px">Looked up ' + esc(rel(tr.updatedAt)) + "</p>" : "")
     + (objs(p.sources).length ? '<div class="srcs">' + objs(p.sources).filter(x => url(x.url)).map(x => '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.title || x.url) + "</a>").join("") + "</div>" : "");
 }
@@ -523,12 +585,14 @@ const ROWS = 12;
 function contractsL(t, d) {
   const c = d.contracts, R = c ? objs(c.rows).filter(x => txt(x.name)) : []; if (!R.length) return gapNote(t, "No player contracts saved yet.");
   const all = S.open.has("ct:" + t.id), pub = R.filter(x => txt(x.salary)).length;
-  return '<p class="muted small">' + esc(joinDot([R.length + " players", pub < R.length ? pub + " with published pay" : "", c.asOf ? "as of " + fd(c.asOf) : ""])) + "</p>" + (c.note ? '<p class="small" style="margin-top:6px">' + esc(c.note) + "</p>" : "") + '<ul class="nws ct">' + (all ? R : R.slice(0, ROWS)).map(x => payRow(x.name, x.pos, x.salary, [x.contract, x.through && (t.college ? x.through : "through " + txt(x.through).replace(/^through /i, "")), x.note], x.source)).join("") + "</ul>" + (R.length > ROWS ? '<button class="btn wide" data-act="ctall" data-k="ct:' + t.id + '">' + (all ? "Show fewer" : "Show all " + R.length + " players") + "</button>" : "");
+  return '<p class="muted small">' + esc(joinDot([R.length + " players", pub < R.length ? pub + " with published pay" : "", c.asOf ? "as of " + fd(c.asOf) : ""])) + "</p>" + (c.note ? '<p class="small" style="margin-top:6px">' + esc(c.note) + "</p>" : "") + '<ul class="nws ct">' + (all ? R : R.slice(0, ROWS)).map(x => openRow("player", pkey(t, x), payRow(x.name, x.pos, x.salary, [x.contract, x.through && (t.college ? x.through : "through " + txt(x.through).replace(/^through /i, "")), x.note], x.source))).join("") + "</ul>" + (R.length > ROWS ? '<button class="btn wide" data-act="ctall" data-k="ct:' + t.id + '">' + (all ? "Show fewer" : "Show all " + R.length + " players") + "</button>" : "");
 }
-const contractOf = (t, name) => t && S.d[t.id] && S.d[t.id].contracts && objs(S.d[t.id].contracts.rows).find(x => slug(x.name) === slug(name));
+const contractOf = (t, name) => t && S.d[t.id] && S.d[t.id].contracts && objs(S.d[t.id].contracts.rows).find(x => nkey(x.name) === nkey(name));
+const openRow = (act, k, li) => li.replace('<li class="py">', '<li><button class="py opn" data-act="' + act + '" data-k="' + esc(k) + '">').replace(/<\/li>$/, I.chev + "</button></li>");
+function coachRow(t, s) { const p = coachOf(t, s.name).pay || {}, sal = s.salary || p.salary; return openRow("coach", "c:" + t.id + "|" + s.name, payRow(s.name, s.role, sal || "", [s.contract || p.contract, s.note], sal ? s.source || p.source : "Pay not public", 1)); }
 function tabMoney(t, d) {
   const c = d.coach, m = d.money; let L = "", R = "";
-  if (c) L += sec(t.sport === "baseball" ? "Manager" : "Head coach", card('<div class="stack"><h3 class="vshead" style="font-size:40px">' + esc(c.name) + "</h3>" + (c.note ? "<p>" + rich(c.note) + "</p>" : "") + kv([["Pay", c.salary || "Not found"], ["Where that ranks", c.salaryRank], ["Contract", c.contract], ["Signed through", c.contractThrough], ["Buyout", c.buyout], ["Record here", c.recordHere && c.recordHere + (c.since ? " since " + c.since : "")], ["Job security", c.hotSeat], ["Source", c.salarySource]]) + "</div>")) + (objs(c.staff).length ? sec("Coaching staff", '<ul class="nws ct">' + objs(c.staff).map(s => payRow(s.name, s.role, s.salary, [s.contract, s.note], s.source)).join("") + "</ul>") : "");
+  if (c) L += sec(t.sport === "baseball" ? "Manager" : "Head coach", card('<div class="stack"><h3 class="vshead" style="font-size:40px">' + esc(c.name) + "</h3>" + (c.note ? "<p>" + rich(c.note) + "</p>" : "") + kv([["Pay", c.salary || (coachOf(t, c.name).pay || {}).salary || "Not public"], ["Where that ranks", c.salaryRank], ["Contract", c.contract], ["Signed through", c.contractThrough], ["Buyout", c.buyout], ["Record here", c.recordHere && c.recordHere + (c.since ? " since " + c.since : "")], ["Job security", c.hotSeat], ["Source", c.salarySource]]) + '<p><button class="btn go" data-act="coach" data-k="' + esc("c:" + t.id + "|" + c.name) + '">Full coaching profile' + I.chev + "</button></p></div>")) + (objs(c.staff).length ? sec("Coaching staff", '<ul class="nws ct">' + objs(c.staff).map(s => coachRow(t, s)).join("") + "</ul>") : "");
   if (m) { R += sec(t.college ? "NIL and the budget" : "Payroll", card('<div class="stack">' + (m.headline ? '<p class="lede">' + rich(m.headline) + "</p>" : "") + kv(objs(m.items).map(i => [i.label, i.value])) + "</div>")); if (objs(m.topEarners).length) R += sec(t.college ? "Top NIL valuations" : "Biggest paychecks", card('<ul class="list">' + objs(m.topEarners).map(e => "<li><b>" + esc(e.name) + "</b>" + (e.pos ? ' <span class="muted">' + esc(e.pos) + "</span>" : "") + "<br>" + rich(e.value) + (e.note ? '<br><span class="muted small">' + esc(e.note) + "</span>" : "") + "</li>").join("") + "</ul>")); else if (t.college && !(d.contracts && objs(d.contracts.rows).some(x => txt(x.salary)))) R += '<div class="sec">' + gapNote(t, "No player NIL valuations have been published that we could find.") + "</div>"; }
   if (!t.tour) L += sec(t.college ? "Player NIL and status" : "Player contracts", contractsL(t, d));
   return '<div class="cols"><div>' + L + "</div><div>" + R + "</div></div>";
@@ -612,15 +676,15 @@ async function ask(q) {
 /* ================= stories ================= */
 const storyList = () => TEAMS.filter(t => S.d[t.id]);
 function drawStory() {
-  const L = storyList(), i = S.story, end = i >= L.length, t = end ? TEAMS[3] : L[i], d = S.d[t.id], el = $("story"), prog = '<div class="prog" aria-hidden="true">' + L.map((_, k) => '<i class="' + (k <= i ? "on" : "") + '"></i>').join("") + "</div>";
+  const L = storyList(), i = S.story, end = i >= L.length, t = end ? TEAMS[0] : L[i], d = S.d[t.id], el = $("story"), prog = '<div class="prog" aria-hidden="true">' + L.map((_, k) => '<i class="' + (k <= i ? "on" : "") + '"></i>').join("") + "</div>";
   const cl = '<button data-act="closes" aria-label="Close">' + I.close + "</button>";
-  if (end) { el.innerHTML = '<div class="card1" style="--c:var(--field);--f:#F4F7F2;--t:#FFC83D">' + prog + '<div class="ctl"><span></span>' + cl + '</div><div class="body" style="justify-content:center"><p class="rec" style="font-size:76px">You\'re caught up.</p><p class="big">Now prove it. Five quick questions, all from what you just read.</p></div><div class="nav"><button class="btn" data-act="sprev">Back</button><button class="btn go" data-act="squiz">Take the quiz</button></div></div>'; return; }
+  if (end) { el.innerHTML = '<div class="card1" style="--c:var(--field);--f:#F4F7F2;--t:#FFC83D">' + prog + '<div class="ctl"><span></span>' + cl + '</div><div class="body" style="justify-content:center"><p class="rec" style="font-size:76px">You\'re caught up.</p><p class="big">Now prove it. Five quick questions, all from what you just read.</p></div><div class="nav"><button class="btn go opent" data-act="squiz">Take the quiz</button><button class="btn" data-act="sprev">Back</button><button class="btn" data-act="closes">Done</button></div></div>'; return; }
   { const sn = store.get("stories") || {}; sn[t.id] = storySig(d); store.set("stories", sn); }
   const g = nextOf(d), ev = d.nextEvent, nx = t.tour ? (ev ? "Next: " + ev.name + ", " + fd(ev.startDate) : "") : g ? "Next: " + vs(g) + ", " + (days(g.date) < 2 ? rel(g.date) : fd(g.date)) + (g.time ? " at " + g.time : "") : txt(d.nextUp);
-  el.innerHTML = '<div class="card1" style="' + css(t) + '"><div class="marks">' + MARKS[t.sport] + "</div>" + prog + '<div class="ctl"><span>' + I[t.sport] + esc(t.full) + "</span>" + (S.tts ? '<button data-act="slisten" aria-label="' + (S.speaking ? "Stop reading" : "Read these aloud") + '">' + (S.speaking ? I.stop : I.sound) + "</button>" : "") + cl + '</div><div class="body">' + (d.record ? '<p class="rec">' + esc(d.record) + "</p>" : "") + '<p class="big">' + esc(d.tldr) + "</p><ul>" + d.quickHits.slice(0, 2).map(q => "<li>" + esc(q.text) + "</li>").join("") + (nx ? "<li><b>" + esc(nx) + "</b></li>" : "") + "</ul>" + (d.sayThis[0] ? '<p class="sayit"><b>' + SAYT + ".</b> " + esc(d.sayThis[0]) + "</p>" : "") + '</div><div class="nav">' + (i ? '<button class="btn" data-act="sprev">Back</button>' : '<button class="btn" data-act="sopen" data-id="' + t.id + '">Open team</button>') + '<button class="btn go" data-act="snext">' + (i + 1 < L.length ? "Next: " + esc(L[i + 1].college ? L[i + 1].nm + " " + L[i + 1].sport : L[i + 1].nm) : "Finish") + "</button></div></div>";
+  el.innerHTML = '<div class="card1" style="' + css(t) + '"><div class="marks">' + MARKS[t.sport] + "</div>" + prog + '<div class="ctl"><span>' + I[t.sport] + esc(t.full) + "</span>" + (S.tts ? '<button data-act="slisten" aria-label="' + (S.speaking ? "Stop reading" : "Read these aloud") + '">' + (S.speaking ? I.stop : I.sound) + "</button>" : "") + cl + '</div><div class="body">' + (d.record ? '<p class="rec">' + esc(d.record) + "</p>" : "") + '<p class="big">' + esc(d.tldr) + "</p><ul>" + d.quickHits.slice(0, 2).map(q => "<li>" + esc(q.text) + "</li>").join("") + (nx ? "<li><b>" + esc(nx) + "</b></li>" : "") + "</ul>" + (d.sayThis[0] ? '<p class="sayit"><b>' + SAYT + ".</b> " + esc(d.sayThis[0]) + "</p>" : "") + '</div><div class="nav"><button class="btn go opent" data-act="sopen" data-id="' + t.id + '">Open Team Page' + I.chev + '</button><button class="btn" data-act="sprev"' + (i ? "" : " disabled") + '>Back</button><button class="btn" data-act="snext">' + (i + 1 < L.length ? "Next: " + esc(L[i + 1].college ? L[i + 1].nm + " " + L[i + 1].sport : L[i + 1].nm) : "Finish") + "</button></div></div>";
 }
 function openD(el) { if (!el.open) { el.showModal(); document.documentElement.style.overflow = "hidden"; } }
-function step(n) { const L = storyList().length; if (S.speaking && S.tts) S.tts.stop(); S.story = Math.max(0, Math.min(L, S.story + n)); drawStory(); const b = $("story").querySelector(".btn.go"); if (b) b.focus({ preventScroll: true }); }
+function step(n) { const L = storyList().length; if (S.speaking && S.tts) S.tts.stop(); S.story = Math.max(0, Math.min(L, S.story + n)); drawStory(); const b = $("story").querySelector("[data-act=snext],[data-act=closes]"); if (b) b.focus({ preventScroll: true }); }
 
 /* ================= listening ================= */
 const spoken = id => { const d = S.d[id], t = T[id]; return [t.full + ". " + (d.record ? "Record, " + d.record.replace(/-/g, " and ") + ". " : "") + txt(d.tldr), ...d.quickHits.slice(0, 3).map(q => q.text), ...(d.sayThis[0] ? ["Tailgate talk. " + d.sayThis[0]] : [])]; };
@@ -662,7 +726,7 @@ async function updateLeague(k, sig) {
   const l = cleanLg(Object.assign({}, j, { id: k, name: LN[k], updatedAt: iso(), sources: src.slice(0, 8).map(s => ({ title: txt(s.title), url: txt(s.url) })) })); if (!l) throw new Error("Nothing usable came back. Try again.");
   await save("leagues/" + k, l); S.lgs[k] = l;
 }
-function diff(id, a, b) { const o = [], t = T[id]; if (!a) return o; if (b.lastGame && (!a.lastGame || a.lastGame.date !== b.lastGame.date)) o.push({ id, s: t.full + (/^W/.test(b.lastGame.result) ? " beat " : /^L/.test(b.lastGame.result) ? " lost to " : " played ") + txt(b.lastGame.opponent) + " " + txt(b.lastGame.score) + ". " + (b.record ? "They're " + b.record + "." : "") }); const h = new Set(a.quickHits.map(q => q.text)); const n = b.quickHits.find(q => q.text && !h.has(q.text) && !(o.length && /result/i.test(q.tag))); if (n) o.push({ id, s: txt(n.text) }); return o; }
+function diff(id, a, b) { const o = [], t = T[id]; if (!a) return o; if (b.lastGame && (!a.lastGame || a.lastGame.date !== b.lastGame.date)) o.push({ id, s: t.full + (/^W/.test(b.lastGame.result) ? " beat " : /^L/.test(b.lastGame.result) ? " lost to " : " played ") + txt(b.lastGame.opponent) + " " + txt(b.lastGame.score) + ". " + (b.record ? "They're " + b.record + "." : ""), res: 1 }); const h = new Set(a.quickHits.map(q => q.text)); const n = b.quickHits.find(q => q.text && !h.has(q.text) && !(o.length && /result/i.test(q.tag))); if (n) o.push({ id, s: txt(n.text) }); return o; }
 function note(id, s) { if (S.job) { S.job.now[id] = s; drawJob(); } }
 function drawJob() { const j = S.job, el = $("job"); el.hidden = !j; if (!j) return; const n = Object.entries(j.now).map(([k, v]) => nameOf(k) + (v ? " (" + v + ")" : "")).join(", "); el.innerHTML = "<div>" + esc(j.title) + (j.total > 1 ? ", " + j.done + " of " + j.total + " done" : "") + "<small>" + esc(n || "Finishing") + '</small></div><button class="btn sm" data-act="stopjob">Stop</button><div class="pb"><i style="width:' + Math.max(6, 100 * j.done / j.total) + '%"></i></div>'; }
 async function refresh(ids, deep) {
@@ -686,7 +750,7 @@ async function dossier(name, team) {
     S.job = null; drawJob(); delete S.busy["p:" + k]; render(true); const kk = (p.team || "") + "|" + p.name; if (!$("drawer").open || $("drawer").dataset.k.endsWith("|" + name)) { drawPlayer(kk); openD($("drawer")); }
   } catch (e) { toast(e && e.code === "cancelled" ? "Stopped." : oops(e), 6000); } finally { S.job = null; drawJob(); delete S.busy["p:" + k]; render(); redrawDrawer(); }
 }
-const redrawDrawer = () => { const d = $("drawer"); if (d.open && d.dataset.k) drawPlayer(d.dataset.k); };
+const redrawDrawer = () => { const d = $("drawer"); if (d.open && d.dataset.k) (d.dataset.k.startsWith("c:") ? drawCoach : drawPlayer)(d.dataset.k); };
 
 /* ================= drawing ================= */
 let toastT; function toast(s, ms) { const el = $("toast"); el.textContent = s; el.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove("on"), ms || 2600); }
@@ -729,6 +793,7 @@ addEventListener("claude:export", e => { if ($("news") && S.newsAll) e.detail.se
 const ACT = {
   skip(b, e) { e.preventDefault(); $("view").focus(); }, story() { S.story = 0; drawStory(); openD($("story")); }, storyat(b) { S.story = +b.dataset.i; drawStory(); openD($("story")); }, snext() { step(1); if (S.story > storyList().length) $("story").close(); }, sprev() { step(-1); }, closes() { $("story").close(); }, closed() { $("drawer").close(); },
   lg(b) { S.lg = b.dataset.k; render(); }, lgup(b) { refresh(["lg:" + b.dataset.k]); }, nf(b) { S.nf = b.dataset.k; S.nn = 10; render(); }, nmore() { S.nn += 10; render(); }, ex(b) { S.ex = b.dataset.k; if (route().v === "explore") render(); else location.hash = "explore"; },
+  pickfirst() { drawPick(); openD($("drawer")); $("drawer").scrollTop = 0; }, first(b) { const a = new Set(firstIds()); a[b.checked ? "add" : "delete"](b.dataset.id); store.set("first", [...a]); render(); },
   dmore() { S.nd += 14; render(); },
   ctall(b) { const k = b.dataset.k; if (S.open.has(k)) S.open.delete(k); else S.open.add(k); render(); },
   fold(b) { const k = b.dataset.k, f = b.parentNode, o = !f.classList.contains("open"); S.open[o ? "add" : "delete"](k); f.classList.toggle("open", o); b.setAttribute("aria-expanded", o); f.querySelector(".fb").inert = !o; },
@@ -740,6 +805,7 @@ const ACT = {
   nextsay() { S.sayN++; render(); }, gseg(b) { S.nd = 7; S.games = b.dataset.k; render(); }, pf(b) { S.pf = b.dataset.k; render(); },
   gloss(b, e) { e.preventDefault(); const k = b.dataset.k; $("drawer").dataset.k = ""; $("drawer").innerHTML = '<div class="bar1"><span class="muted">What it means</span><button class="star" data-act="closed" aria-label="Close">' + I.close + "</button></div><h2>" + esc(k) + '</h2><p class="lede" style="margin-top:12px">' + esc(GLOSS[k]) + "</p>"; openD($("drawer")); },
   player(b, e) { e.preventDefault(); drawPlayer(b.dataset.k); openD($("drawer")); $("drawer").scrollTop = 0; },
+  coach(b, e) { e.preventDefault(); drawCoach(b.dataset.k); openD($("drawer")); $("drawer").scrollTop = 0; },
   async star(b) { const { p, tr, name, t } = findPlayer(b.dataset.k), k = slug(name); try { if (tr) { await savePl(k, null); delete S.pl[k]; toast("Stopped tracking " + name); } else { const x = { name, team: t ? t.id : null }; await savePl(k, x); S.pl[k] = x; toast("Tracking " + name); } } catch (_) { toast("Couldn't save that. Try again."); } if (Object.keys(p).length > 1 && (T[b.dataset.k.split("|")[0]] || S.pl[k])) redrawDrawer(); else $("drawer").close(); render(); },
   dossier(b) { const { t, name } = findPlayer(b.dataset.k); dossier(name, t && t.id); },
   pick(b) { const z = S.quiz, q = z.qs[z.i]; z.pick = +b.dataset.i; if (q.o[z.pick] === q.a) z.right++; render(); }, quiznext() { const z = S.quiz; z.i++; z.pick = null; const sv = store.get("quiz") || {}, n = { day: z.day, qs: z.qs, i: z.i, right: z.right, streak: sv.streak || 0, last: sv.last }; if (z.i >= z.qs.length && sv.last !== iso()) { const y = new Date(); y.setDate(y.getDate() - 1); n.streak = sv.last === iso(y) ? (sv.streak || 0) + 1 : 1; n.last = iso(); } store.set("quiz", n); render(); },
@@ -751,13 +817,28 @@ document.addEventListener("submit", e => { e.preventDefault(); const f = e.targe
 document.addEventListener("input", e => { if (e.target.id === "askInput") { S.draft = e.target.value; seen = new Set(); $("look").innerHTML = lookupHtml(); } if (e.target.id === "trackInput") S.trackDraft = e.target.value; snap(); });
 document.addEventListener("focusout", () => setTimeout(() => { if (S.dirty && !(document.activeElement && document.activeElement.matches("#view input"))) render(); }, 150));
 for (const d of ["story", "drawer"]) $(d).addEventListener("close", () => { document.documentElement.style.overflow = ""; if (d === "story") { if (S.speaking && S.tts) S.tts.stop(); render(); } });
-$("story").addEventListener("keydown", e => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
-let tx = null; $("story").addEventListener("pointerdown", e => { tx = [e.clientX, e.clientY]; }); $("story").addEventListener("pointerup", e => { if (!tx) return; const dx = e.clientX - tx[0], dy = e.clientY - tx[1]; tx = null; if (Math.abs(dx) > 55 && Math.abs(dx) > 1.5 * Math.abs(dy)) step(dx < 0 ? 1 : -1); });
+$("story").addEventListener("keydown", e => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowDown") { const b = $("story").querySelector(".body"); if (b.scrollHeight - b.clientHeight < 4) $("story").close(); } });
+/* Swipe left for the next team, right for the last one, down to close. The card follows the finger (or the mouse). */
+{
+  const st = $("story"), calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches; let g = null, moving = false;
+  const card1 = () => st.querySelector(".card1"), put = (x, y) => { const c = card1(); if (c) { c.style.transition = "none"; c.style.transform = y ? "translateY(" + y + "px) scale(" + Math.max(.86, 1 - y / 2600) + ")" : x ? "translateX(" + x + "px) rotate(" + x / 60 + "deg)" : ""; c.style.opacity = y ? Math.max(.35, 1 - y / 620) : 1; } };
+  const glide = (x, y, then) => { const c = card1(); if (!c || calm()) { then && then(); return; } moving = true; c.style.transition = "transform .17s ease-out,opacity .17s"; c.style.transform = "translate(" + x + "px," + y + "px)"; if (x || y) c.style.opacity = ".2"; else c.style.opacity = 1; setTimeout(() => { moving = false; then && then(); }, 170); };
+  const arrive = dir => { const c = card1(); if (!c || calm()) return; c.style.transition = "none"; c.style.transform = "translateX(" + dir * 90 + "px)"; c.style.opacity = ".3"; c.offsetWidth; glide(0, 0); };
+  const down = (x, y, el) => { const b = st.querySelector(".body"); g = moving ? null : { x, y, t: Date.now(), ax: "", top: !b || !b.contains(el) || b.scrollTop <= 4 || b.scrollHeight - b.clientHeight < 90 }; };
+  const move = (x, y) => { if (!g) return false; const dx = x - g.x, dy = y - g.y; if (!g.ax) { if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return false; g.ax = Math.abs(dx) > Math.abs(dy) ? "x" : dy > 0 && g.top ? "y" : "no"; } if (g.ax === "no") return false; if (g.ax === "x") put(S.story === 0 && dx > 0 ? dx / 4 : dx, 0); else put(0, Math.max(0, dy)); return true; };
+  const up = (x, y) => { if (!g) return; const dx = x - g.x, dy = y - g.y, ax = g.ax, fast = Date.now() - g.t < 260; g = null; if (ax === "y") { if (dy > 110 || (fast && dy > 45)) glide(0, 500, () => st.close()); else glide(0, 0); } else if (ax === "x") { const n = dx < 0 ? 1 : -1, go = Math.abs(dx) > 70 || (fast && Math.abs(dx) > 35); if (!go || (n < 0 && S.story === 0)) glide(0, 0); else glide(-n * 380, 0, () => { if (n > 0 && S.story >= storyList().length) { st.close(); return; } step(n); arrive(n); }); } return ax === "x" || ax === "y"; };
+  st.addEventListener("touchstart", e => { if (e.touches.length === 1) down(e.touches[0].clientX, e.touches[0].clientY, e.target); else g = null; }, { passive: true });
+  st.addEventListener("touchmove", e => { if (move(e.touches[0].clientX, e.touches[0].clientY) && e.cancelable) e.preventDefault(); }, { passive: false });
+  st.addEventListener("touchend", e => { const p = e.changedTouches[0]; if (up(p.clientX, p.clientY) && e.cancelable) e.preventDefault(); }); st.addEventListener("touchcancel", () => { if (g) { g = null; glide(0, 0); } });
+  let held = false; st.addEventListener("pointerdown", e => { if (e.pointerType === "mouse" && e.button === 0) { held = true; down(e.clientX, e.clientY, e.target); } });
+  addEventListener("pointermove", e => { if (held && e.pointerType === "mouse" && move(e.clientX, e.clientY)) getSelection().removeAllRanges(); });
+  addEventListener("pointerup", e => { if (held && e.pointerType === "mouse") { held = false; if (up(e.clientX, e.clientY)) dragged = true; } });
+}
 document.addEventListener("keydown", e => { if (e.key === "/" && !e.metaKey && !e.ctrlKey && !/INPUT|TEXTAREA/.test((document.activeElement || {}).tagName)) { e.preventDefault(); location.hash = "ask"; setTimeout(() => $("askInput") && $("askInput").focus(), 60); } });
 
 /* ================= what changed since the last visit ================= */
 function sinceLast() {
-  if (S.changes) return; const old = store.get("seen"), now = {}, out = [];
+  if (S.changes) return; const old = store.get("seen"), now = { _at: iso() }, out = []; if (old) S.lastVisit = typeof old._at === "string" ? old._at : iso();
   for (const t of TEAMS) { const d = S.d[t.id]; if (!d) continue; now[t.id] = { g: d.lastGame && d.lastGame.date, r: d.record, h: d.quickHits.map(q => slug(q.text)) }; const o = old && old[t.id]; if (o) out.push(...diff(t.id, { lastGame: { date: o.g }, quickHits: d.quickHits.filter(q => o.h.includes(slug(q.text))) }, d)); }
   S.changes = out; const put = () => store.set("seen", now); setTimeout(put, 15000); addEventListener("pagehide", put);
 }

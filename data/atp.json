@@ -2072,5 +2072,131 @@
    "title": "MySports Australian Open odds",
    "url": "https://mysports.ai/en/posts/betting-tips/australian-open-2027-favorites-odds/"
   }
- ]
+ ],
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Alexander Zverev": {
+    "hometown": "Hamburg, Germany",
+    "before": [
+     {
+      "team": "Junior tennis",
+      "note": "Turned pro at 16"
+     }
+    ],
+    "blurb": "Was the ITF junior world champion for 2013, ranked No. 1. He won the Australian Open boys' title in 2014. He then moved full time to the pro tour.",
+    "entered": "Turned pro in 2013",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Alexander_Zverev"
+    }
+   },
+   "Jannik Sinner": {
+    "hometown": "Sexten, Italy",
+    "before": [
+     {
+      "team": "Piatti Tennis Center, Bordighera (academy)",
+      "note": "Left home at 13 to train there"
+     }
+    ],
+    "blurb": "Was a junior ski champion who won a national giant slalom title at 8. He switched his focus to tennis at 13 and moved across Italy to train with coach Riccardo Piatti. He went to the pro events early instead of building a long junior career.",
+    "entered": "Turned pro in 2018",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jannik_Sinner"
+    }
+   },
+   "Carlos Alcaraz": {
+    "hometown": "El Palmar, Murcia, Spain",
+    "before": [
+     {
+      "team": "Juan Carlos Ferrero's Equelite academy, Villena",
+      "note": "Turned pro at 15"
+     }
+    ],
+    "blurb": "Started at a local club where his father coached. He joined the academy of former world No. 1 Juan Carlos Ferrero as a young teenager. He reached No. 22 in the junior rankings before moving to the pros.",
+    "entered": "Turned pro in 2018",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Carlos_Alcaraz"
+    }
+   },
+   "Ben Shelton": {
+    "hometown": "Gainesville, Florida",
+    "before": [
+     {
+      "team": "Florida",
+      "years": "2020-22"
+     }
+    ],
+    "blurb": "Won the 2022 NCAA singles title and was SEC Player of the Year. As a freshman in 2021 he clinched Florida's first national team title. The Gators also won SEC titles in 2022.",
+    "entered": "Turned pro in 2022",
+    "source": {
+     "title": "Florida Gators",
+     "url": "https://floridagators.com/news/2022/8/23/mens-tennis-ben-shelton-turning-pro"
+    }
+   },
+   "Daniil Medvedev": {
+    "hometown": "Moscow, Russia",
+    "before": [
+     {
+      "team": "Junior tennis in Russia, then France",
+      "note": "Turned pro at 18"
+     }
+    ],
+    "blurb": "Reached No. 13 in the world junior rankings and won six junior titles in less than a year. He moved to France to train in 2014, the year he turned pro.",
+    "entered": "Turned pro in 2014",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Daniil_Medvedev"
+    }
+   },
+   "Arthur Fils": {
+    "hometown": "Bondoufle, France",
+    "before": [
+     {
+      "team": "French Tennis Federation training center",
+      "note": "Turned pro at 17"
+     }
+    ],
+    "blurb": "Won the junior Orange Bowl in 2020 and reached No. 3 in the junior rankings. In 2021 he lost the French Open boys' singles final and won the boys' doubles title.",
+    "entered": "Turned pro in 2021",
+    "source": {
+     "title": "Roland-Garros",
+     "url": "https://www.rolandgarros.com/en-us/players/47762-a.fils"
+    }
+   },
+   "Frances Tiafoe": {
+    "hometown": "College Park, Maryland",
+    "before": [
+     {
+      "team": "Junior Tennis Champions Center, College Park",
+      "note": "Turned pro at 17"
+     }
+    ],
+    "blurb": "Won the Orange Bowl boys' title in 2013 at 15, the youngest champion in its history. He finished 2015 as the youngest man in the pro top 200.",
+    "entered": "Turned pro in 2015",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Frances_Tiafoe"
+    }
+   },
+   "Taylor Fritz": {
+    "hometown": "Rancho Santa Fe, California",
+    "before": [
+     {
+      "team": "Junior tennis",
+      "note": "Turned pro at 17"
+     }
+    ],
+    "blurb": "Won the 2015 US Open boys' title and was the No. 1 junior in the world that year. He passed up a scholarship to USC to turn pro.",
+    "entered": "Turned pro in 2015",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Taylor_Fritz"
+    }
+   }
+  },
+  "coaches": {}
+ }
 }

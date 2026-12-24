@@ -6,7 +6,7 @@
   "name": "Kevin Stefanski",
   "note": "Hired January 2026 on a five-year deal after six seasons with Cleveland. Ryan, Cunningham and Stefanski are all in year one together.",
   "recordHere": "4-10",
-  "salary": "About $15M per year (estimate)",
+  "salary": "About $14M a year (reported)",
   "salaryRank": null,
   "since": "2026",
   "staff": [
@@ -37,9 +37,9 @@
    {
     "name": "Jeff Ulbrich",
     "role": "Defensive coordinator",
-    "salary": null,
+    "salary": "$1.6M a year (2025, reported estimate)",
     "contract": "3 years, signed January 2026",
-    "source": "NBC Sports",
+    "source": "Front Office Sports",
     "note": "Front Office Sports reported $1.6M a year in 2025"
    },
    {
@@ -171,14 +171,6 @@
     "note": null
    },
    {
-    "name": "LaTroy Lewis",
-    "role": "Assistant defensive line coach",
-    "salary": null,
-    "contract": null,
-    "source": null,
-    "note": null
-   },
-   {
     "name": "Ricky Manning",
     "role": "Assistant defensive backs and nickels coach",
     "salary": null,
@@ -221,7 +213,7 @@
   ],
   "title": "Head coach",
   "contract": "5 years, signed January 2026",
-  "salarySource": "Sports Illustrated"
+  "salarySource": "Sportico"
  },
  "dates": [
   {
@@ -1280,7 +1272,7 @@
     "name": "Jake Matthews",
     "pos": "OT",
     "salary": "$16.8M cap hit",
-    "contract": null,
+    "contract": "2-year extension, $45M",
     "through": "2028",
     "note": "Restructured in March 2026, turning $14M of salary into a bonus.",
     "source": "Spotrac"
@@ -1388,7 +1380,7 @@
     "name": "Kyle Hinton",
     "pos": "G",
     "salary": "$3.3M cap hit",
-    "contract": null,
+    "contract": "2 years, $5.75M",
     "through": "2026",
     "note": "Free agent after the season.",
     "source": "Spotrac"
@@ -1410,15 +1402,6 @@
     "through": "2026",
     "note": "$1.5M guaranteed. Free agent after the season.",
     "source": "Spotrac"
-   },
-   {
-    "name": "Christian Harris",
-    "pos": "LB",
-    "salary": null,
-    "contract": "1 year, up to $3M",
-    "through": "2026",
-    "note": "Free agent after the season.",
-    "source": "Sports Illustrated"
    },
    {
     "name": "Jake Moody",
@@ -1487,8 +1470,8 @@
     "name": "Sydney Brown",
     "pos": "S",
     "salary": "$1.8M cap hit",
-    "contract": null,
-    "through": "2026",
+    "contract": "2-year extension, Up to $10.15M",
+    "through": "2028",
     "note": "Free agent after the season.",
     "source": "Spotrac"
    },
@@ -1532,7 +1515,7 @@
     "name": "Brandon Dorlus",
     "pos": "DE",
     "salary": "$1.3M cap hit",
-    "contract": null,
+    "contract": "4 years, $4.8M",
     "through": null,
     "note": null,
     "source": "Spotrac"
@@ -1559,7 +1542,7 @@
     "name": "Michael Jerrell",
     "pos": "OT",
     "salary": "$1.1M cap hit",
-    "contract": null,
+    "contract": "4 years, $4.2M",
     "through": null,
     "note": null,
     "source": "Spotrac"
@@ -1568,7 +1551,7 @@
     "name": "Ethan Onianwa",
     "pos": "G",
     "salary": "$929,000 cap hit",
-    "contract": null,
+    "contract": "4 years, $4.5M",
     "through": null,
     "note": "Rookie from the 2026 draft class.",
     "source": "Spotrac"
@@ -1604,7 +1587,7 @@
     "name": "Maason Smith",
     "pos": "DL",
     "salary": null,
-    "contract": null,
+    "contract": "4 years, $8.0M",
     "through": null,
     "note": "Came from Jacksonville in the April trade for Ruke Orhorhoro.",
     "source": null
@@ -1637,5 +1620,2686 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Bijan Robinson": {
+    "hometown": "Tucson, Arizona",
+    "before": [
+     {
+      "team": "Texas",
+      "years": "2020-22"
+     }
+    ],
+    "blurb": "Ran for 1,580 yards and 18 touchdowns in 2022. Won the Doak Walker Award as the top running back in college and was a unanimous All-American. Texas went 8-5 and lost the Alamo Bowl.",
+    "entered": "2023 draft, round 1, pick 8, Falcons",
+    "deal": {
+     "years": "3 years",
+     "total": "$66.75M, up to $75M",
+     "perYear": "$22.3M"
+    },
+    "source": {
+     "title": "Texas Athletics",
+     "url": "https://texaslonghorns.com/news/2022/12/14/football-robinson-earns-unanimous-all-american-honors"
+    },
+    "size": "5' 11\", 215 lbs",
+    "age": "24"
+   },
+   "Drake London": {
+    "hometown": "Moorpark, California",
+    "before": [
+     {
+      "team": "USC",
+      "years": "2019-21"
+     }
+    ],
+    "blurb": "Caught 88 passes for 1,084 yards in just eight games in 2021. Was named Pac-12 Offensive Player of the Year. USC went 4-8 that season.",
+    "entered": "2022 draft, round 1, pick 8, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$141M",
+     "perYear": "$35.3M"
+    },
+    "source": {
+     "title": "USC Athletics",
+     "url": "https://usctrojans.com/news/2021/12/7/usc-trojans-football-drake-london-pac-12-offensive-player-of-the-year-tuli-tuipulotu-first-team-conference-awards"
+    },
+    "size": "6' 4\", 215 lbs",
+    "age": "25"
+   },
+   "Daniel Jones": {
+    "hometown": "Charlotte, North Carolina",
+    "before": [
+     {
+      "team": "Duke",
+      "years": "2015-18"
+     }
+    ],
+    "blurb": "Threw for 8,201 yards and 52 touchdowns at Duke. Was MVP of the 2017 Quick Lane Bowl. Threw five touchdown passes as Duke beat Temple in the 2018 Independence Bowl.",
+    "entered": "2019 draft, round 1, pick 6, Giants",
+    "deal": {
+     "years": "1 year",
+     "kind": "Practice squad deal, terms not reported"
+    },
+    "source": {
+     "title": "Duke Athletics",
+     "url": "https://goduke.com/sports/football/roster/daniel-jones/10363"
+    },
+    "size": "6' 5\", 230 lbs",
+    "age": "29"
+   },
+   "Michael Penix Jr.": {
+    "hometown": "Tampa, Florida",
+    "before": [
+     {
+      "team": "Indiana",
+      "years": "2018-21"
+     },
+     {
+      "team": "Washington",
+      "years": "2022-23"
+     }
+    ],
+    "blurb": "Threw for 4,903 yards in 2023, won the Maxwell Award and was the Heisman runner-up. Was MVP of the Sugar Bowl win over Texas. Washington went 14-1 and lost the national title game to Michigan.",
+    "entered": "2024 draft, round 1, pick 8, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$22.9M",
+     "perYear": "$5.7M"
+    },
+    "source": {
+     "title": "Washington Athletics",
+     "url": "https://gohuskies.com/sports/2023/12/6/2023-washington-football-postseason-honors"
+    },
+    "size": "6' 3\", 220 lbs",
+    "age": "26"
+   },
+   "Kyle Pitts Sr.": {
+    "hometown": "Philadelphia, Pennsylvania",
+    "before": [
+     {
+      "team": "Florida",
+      "years": "2018-20"
+     }
+    ],
+    "blurb": "Caught 43 passes for 770 yards and 12 touchdowns in eight games in 2020. Won the Mackey Award as the top tight end and was a unanimous All-American. Florida won the SEC East and finished 8-4.",
+    "entered": "2021 draft, round 1, pick 4, Falcons",
+    "deal": {
+     "years": "3 years",
+     "total": "$54M",
+     "perYear": "$18M"
+    },
+    "source": {
+     "title": "Florida Gators",
+     "url": "https://floridagators.com/sports/football/roster/kyle-pitts/13782"
+    },
+    "size": "6' 6\", 250 lbs",
+    "age": "26"
+   },
+   "James Pearce Jr.": {
+    "hometown": "Charlotte, North Carolina",
+    "before": [
+     {
+      "team": "Tennessee",
+      "years": "2022-24"
+     }
+    ],
+    "blurb": "Led Tennessee with 7.5 sacks and 13 tackles for loss in 2024 and made first-team All-SEC. Had 10 sacks the year before. The Vols went 10-3 and reached the College Football Playoff for the first time.",
+    "entered": "2025 draft, round 1, pick 26, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$16.8M",
+     "perYear": "$4.2M"
+    },
+    "source": {
+     "title": "Tennessee Athletics",
+     "url": "https://utsports.com/sports/football/roster/james-pearce-jr/19032"
+    },
+    "size": "6' 5\", 243 lbs",
+    "age": "23"
+   },
+   "Matthew Bergeron": {
+    "hometown": "Victoriaville, Quebec, Canada",
+    "before": [
+     {
+      "team": "Syracuse",
+      "years": "2019-22"
+     }
+    ],
+    "blurb": "Was a team captain and made second-team All-ACC at tackle in 2022. Syracuse went 7-6 and played in the Pinstripe Bowl.",
+    "entered": "2023 draft, round 2, pick 38, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$96M",
+     "perYear": "$24M"
+    },
+    "source": {
+     "title": "Syracuse Athletics",
+     "url": "https://cuse.com/sports/football/roster/matthew-bergeron/19192"
+    },
+    "size": "6' 5\", 315 lbs",
+    "age": "26"
+   },
+   "Chris Lindstrom": {
+    "hometown": "Dudley, Massachusetts",
+    "before": [
+     {
+      "team": "Boston College",
+      "years": "2015-18"
+     }
+    ],
+    "blurb": "Made first-team All-ACC at guard in 2018 and earned All-America honors. Boston College went 7-5 that season.",
+    "entered": "2019 draft, round 1, pick 14, Falcons",
+    "deal": {
+     "years": "5 years",
+     "total": "$102.5M",
+     "perYear": "$20.5M"
+    },
+    "source": {
+     "title": "Boston College Athletics",
+     "url": "https://bceagles.com/news/2018/12/10/football-cheevers-lindstrom-named-ap-all-americans"
+    },
+    "size": "6' 4\", 310 lbs",
+    "age": "29"
+   },
+   "A.J. Terrell Jr.": {
+    "hometown": "Atlanta, Georgia",
+    "before": [
+     {
+      "team": "Clemson",
+      "years": "2017-19"
+     }
+    ],
+    "blurb": "Returned an interception 44 yards for a touchdown against Alabama in the national title game after the 2018 season. Clemson won it and finished 15-0. Made first-team All-ACC in 2019.",
+    "entered": "2020 draft, round 1, pick 16, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$81M",
+     "perYear": "$20.3M"
+    },
+    "source": {
+     "title": "Clemson Athletics",
+     "url": "https://clemsontigers.com/sports/football/roster/player/a-j-terrell"
+    },
+    "size": "6' 1\", 200 lbs",
+    "age": "28"
+   },
+   "Gervon Dexter Sr.": {
+    "hometown": "Lake Wales, Florida",
+    "before": [
+     {
+      "team": "Florida",
+      "years": "2020-22"
+     }
+    ],
+    "blurb": "Started all 13 games in 2022 with more than 50 tackles, two sacks and an interception. Florida went 6-7 and lost the Las Vegas Bowl.",
+    "entered": "2023 draft, round 2, pick 53, Bears",
+    "deal": {
+     "years": "4 years",
+     "total": "$78M",
+     "perYear": "$19.5M"
+    },
+    "source": {
+     "title": "Florida Gators",
+     "url": "https://floridagators.com/news/2023/4/28/football-gervon-dexter-sr-drafted-by-chicago-in-second-round.aspx"
+    },
+    "size": "6' 6\", 326 lbs",
+    "age": "26"
+   },
+   "Jake Matthews": {
+    "hometown": "Missouri City, Texas",
+    "before": [
+     {
+      "team": "Texas A&M",
+      "years": "2010-13"
+     }
+    ],
+    "blurb": "Started 46 straight games and was a two-time first-team All-American. Won the SEC's top blocking award in 2013. The Aggies went 36-16 in those four years and won three bowls.",
+    "entered": "2014 draft, round 1, pick 6, Falcons",
+    "deal": {
+     "years": "2-year extension",
+     "total": "$45M",
+     "perYear": "$22.5M"
+    },
+    "source": {
+     "title": "Texas A&M Athletics",
+     "url": "https://12thman.com/honors/texas-am-athletic-hall-of-fame/jake-matthews/335"
+    },
+    "size": "6' 5\", 310 lbs",
+    "age": "34"
+   },
+   "Cameron Thomas": {
+    "hometown": "Carlsbad, California",
+    "before": [
+     {
+      "team": "San Diego State",
+      "years": "2019-21"
+     }
+    ],
+    "blurb": "Had 11.5 sacks and about 20 tackles for loss in 2021. Was Mountain West Defensive Player of the Year and an All-American. San Diego State went a school-best 12-2 and won the Frisco Bowl.",
+    "entered": "2022 draft, round 3, pick 87, Cardinals",
+    "deal": {
+     "years": "3-year extension",
+     "total": "Up to $33M",
+     "perYear": "Up to $11M"
+    },
+    "source": {
+     "title": "San Diego State Athletics",
+     "url": "https://goaztecs.com/news/2021/11/30/aztec-football-dominates-mountain-west-awards"
+    },
+    "size": "6' 4\", 265 lbs",
+    "age": "26"
+   },
+   "C.J. Henderson": {
+    "hometown": "Miami, Florida",
+    "before": [
+     {
+      "team": "Florida",
+      "years": "2017-19"
+     }
+    ],
+    "blurb": "Had six interceptions in three seasons at Florida, returning two for touchdowns as a freshman. Made first-team All-SEC in 2019. Florida won the Orange Bowl that season.",
+    "entered": "2020 draft, round 1, pick 9, Jaguars",
+    "deal": {
+     "years": "2-year extension",
+     "total": "Up to $20M",
+     "perYear": "Up to $10M"
+    },
+    "source": {
+     "title": "Florida Gators",
+     "url": "https://floridagators.com/sports/football/roster/cj-henderson/10343"
+    },
+    "size": "6' 1\", 205 lbs",
+    "age": "28"
+   },
+   "Jahan Dotson": {
+    "hometown": "Nazareth, Pennsylvania",
+    "before": [
+     {
+      "team": "Penn State",
+      "years": "2018-21"
+     }
+    ],
+    "blurb": "Caught 91 passes for 1,182 yards and 12 touchdowns in 2021 and made first-team All-Big Ten. Penn State lost the Outback Bowl to Arkansas.",
+    "entered": "2022 draft, round 1, pick 16, Commanders",
+    "deal": {
+     "years": "2 years",
+     "total": "$15M",
+     "perYear": "$7.5M"
+    },
+    "source": {
+     "title": "Penn State Athletics",
+     "url": "https://gopsusports.com/news/2021/12/1/dotson-leads-way-for-offense-with-all-big-ten-first-team-honors"
+    },
+    "size": "5' 11\", 184 lbs",
+    "age": "26"
+   },
+   "Divine Deablo": {
+    "hometown": "Winston-Salem, North Carolina",
+    "before": [
+     {
+      "team": "Virginia Tech",
+      "years": "2016-20",
+      "note": "Moved from wide receiver to safety."
+     }
+    ],
+    "blurb": "Made first-team All-ACC at safety in 2020. Finished college with 206 tackles and six interceptions. Virginia Tech went 5-6 in that last season.",
+    "entered": "2021 draft, round 3, pick 80, Raiders",
+    "deal": {
+     "years": "2 years",
+     "total": "$14M",
+     "perYear": "$7M"
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Divine_Deablo"
+    },
+    "size": "6' 3\", 223 lbs",
+    "age": "28"
+   },
+   "Za'Darius Smith": {
+    "hometown": "Greenville, Alabama",
+    "before": [
+     {
+      "team": "East Mississippi Community College",
+      "years": "2011-12"
+     },
+     {
+      "team": "Kentucky",
+      "years": "2013-14"
+     }
+    ],
+    "blurb": "Won a junior college national title at East Mississippi as a freshman. Had six sacks in 2013 and 4.5 in 2014 at Kentucky. The Wildcats went 5-7 his senior year.",
+    "entered": "2015 draft, round 4, pick 122, Ravens",
+    "deal": {
+     "years": "1 year",
+     "total": "$6M, up to $8M",
+     "perYear": "$6M"
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Za%27Darius_Smith"
+    },
+    "size": "6' 4\", 270 lbs",
+    "age": "34"
+   },
+   "Mike Hughes": {
+    "hometown": "New Bern, North Carolina",
+    "before": [
+     {
+      "team": "North Carolina",
+      "years": "2015"
+     },
+     {
+      "team": "Garden City Community College",
+      "years": "2016"
+     },
+     {
+      "team": "UCF",
+      "years": "2017"
+     }
+    ],
+    "blurb": "Scored four touchdowns on returns in 2017: two kickoffs, one punt and one interception. UCF went 13-0 and beat Auburn in the Peach Bowl. The year before, Garden City won the junior college national title.",
+    "entered": "2018 draft, round 1, pick 30, Vikings",
+    "deal": {
+     "years": "3 years",
+     "total": "$18M",
+     "perYear": "$6M"
+    },
+    "source": {
+     "title": "UCF Athletics",
+     "url": "https://ucfknights.com/sports/football/roster/player/mike-hughes"
+    },
+    "size": "5' 10\", 190 lbs",
+    "age": "29"
+   },
+   "Jalon Walker": {
+    "hometown": "Salisbury, North Carolina",
+    "before": [
+     {
+      "team": "Georgia",
+      "years": "2022-24"
+     }
+    ],
+    "blurb": "Won the 2024 Butkus Award as the top linebacker in college. Had 6.5 sacks and 10.5 tackles for loss that season. Georgia won the SEC and played in the Sugar Bowl.",
+    "entered": "2025 draft, round 1, pick 15, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$20.6M",
+     "perYear": "$5.1M"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/news/2024/12/30/football-walker-hoping-special-moments-continue"
+    },
+    "size": "6' 2\", 245 lbs",
+    "age": "22"
+   },
+   "Jawaan Taylor": {
+    "hometown": "Cocoa, Florida",
+    "before": [
+     {
+      "team": "Florida",
+      "years": "2016-18"
+     }
+    ],
+    "blurb": "Started 12 games at right tackle in 2018 and earned All-America mention from several outlets. Florida went 10-3 that season.",
+    "entered": "2019 draft, round 2, pick 35, Jaguars",
+    "deal": {
+     "years": "1 year",
+     "total": "$5M",
+     "perYear": "$5M"
+    },
+    "source": {
+     "title": "Florida Gators",
+     "url": "https://floridagators.com/sports/football/roster/jawaan-taylor/6395"
+    },
+    "size": "6' 5\", 312 lbs",
+    "age": "29"
+   },
+   "Charlie Woerner": {
+    "hometown": "Tiger, Georgia",
+    "before": [
+     {
+      "team": "Georgia",
+      "years": "2016-19",
+      "note": "Switched from wide receiver to tight end."
+     }
+    ],
+    "blurb": "Caught 34 passes for 376 yards in four seasons, mostly working as a blocker. Was a game captain as Georgia beat Baylor in the Sugar Bowl to finish 12-2 in 2019.",
+    "entered": "2020 draft, round 6, pick 190, 49ers",
+    "deal": {
+     "years": "3 years",
+     "total": "$12M",
+     "perYear": "$4M"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/news/2020/1/2/football-bulldogs-best-baylor-in-sugar-bowl-26-14"
+    },
+    "size": "6' 5\", 250 lbs",
+    "age": "29"
+   },
+   "Kyle Hinton": {
+    "hometown": "Peoria, Arizona",
+    "before": [
+     {
+      "team": "Washburn",
+      "years": "2016-19",
+      "note": "Division II school in Topeka, Kansas."
+     }
+    ],
+    "blurb": "Was a four-time All-MIAA pick on the offensive line. Earned All-America honors as a senior in 2019. Washburn went 6-5 that season.",
+    "entered": "2020 draft, round 7, pick 253, Vikings",
+    "deal": {
+     "years": "2 years",
+     "total": "$5.75M",
+     "perYear": "$2.9M"
+    },
+    "source": {
+     "title": "Washburn Athletics",
+     "url": "https://wusports.com/news/2020/4/24/football-kyle-hinton-tabbed-in-nfl-draft.aspx"
+    },
+    "size": "6' 2\", 315 lbs",
+    "age": "28"
+   },
+   "Austin Hooper": {
+    "hometown": "San Ramon, California",
+    "before": [
+     {
+      "team": "Stanford",
+      "years": "2013-15"
+     }
+    ],
+    "blurb": "Caught 34 passes for 438 yards and six touchdowns in 2015 and was a Mackey Award finalist. Stanford won the Pac-12, routed Iowa in the Rose Bowl and finished 12-2.",
+    "entered": "2016 draft, round 3, pick 81, Falcons",
+    "deal": {
+     "years": "1 year",
+     "total": "$3.25M",
+     "perYear": "$3.25M"
+    },
+    "source": {
+     "title": "Stanford Athletics",
+     "url": "https://gostanford.com/news/2016/04/29/hooper-hears-name-called"
+    },
+    "size": "6' 4\", 254 lbs",
+    "age": "32"
+   },
+   "Da'Shawn Hand": {
+    "hometown": "Woodbridge, Virginia",
+    "before": [
+     {
+      "team": "Alabama",
+      "years": "2014-17"
+     }
+    ],
+    "blurb": "Arrived as one of the top recruits in the country and played four seasons on the defensive line. Alabama won two national titles and three SEC championships in that time.",
+    "entered": "2018 draft, round 4, pick 114, Lions",
+    "deal": {
+     "years": "1 year",
+     "total": "$3M",
+     "perYear": "$3M"
+    },
+    "source": {
+     "title": "Alabama Athletics",
+     "url": "https://rolltide.com/sports/football/roster/dashawn-hand/3907"
+    },
+    "size": "6' 3\", 302 lbs",
+    "age": "31"
+   },
+   "Jake Moody": {
+    "hometown": "Northville, Michigan",
+    "before": [
+     {
+      "team": "Michigan",
+      "years": "through 2022"
+     }
+    ],
+    "blurb": "Won the 2021 Lou Groza Award as the best kicker in college football. Set Michigan's career scoring record with 355 points. Michigan won the Big Ten in both 2021 and 2022.",
+    "entered": "2023 draft, round 3, pick 99, 49ers",
+    "deal": {
+     "years": "2-year extension",
+     "total": "$6M",
+     "perYear": "$3M"
+    },
+    "source": {
+     "title": "Atlanta News First",
+     "url": "https://www.atlantanewsfirst.com/2026/12/11/falcons-announce-new-2-year-deal-with-kicker-jake-moody-adding-wave-contract-extensions/"
+    },
+    "size": "6' 1\", 210 lbs",
+    "age": "27"
+   },
+   "Jake Bailey": {
+    "hometown": "Solana Beach, California",
+    "before": [
+     {
+      "team": "Stanford",
+      "years": "2015-18"
+     }
+    ],
+    "blurb": "Set Stanford's career punting average record at 43.8 yards. Made an All-Pac-12 team three times. His punt pinned Pitt deep late in Stanford's 14-13 Sun Bowl win to end the 2018 season.",
+    "entered": "2019 draft, round 5, pick 163, Patriots",
+    "deal": {
+     "years": "3 years",
+     "total": "$9M",
+     "perYear": "$3M"
+    },
+    "source": {
+     "title": "Patriots.com draft profile",
+     "url": "https://www.patriots.com/news/patriots-com-draft-profile-p-jake-bailey"
+    },
+    "size": "6' 2\", 212 lbs",
+    "age": "29"
+   },
+   "Samson Ebukam": {
+    "hometown": "Portland, Oregon",
+    "before": [
+     {
+      "team": "Eastern Washington",
+      "years": "through 2016"
+     }
+    ],
+    "blurb": "Had 9.5 sacks and 14.5 tackles for loss in 2016 and was an FCS All-American. Eastern Washington went 12-2, shared the Big Sky title and reached the FCS semifinals.",
+    "entered": "2017 draft, round 4, pick 125, Rams",
+    "deal": {
+     "years": "1 year",
+     "total": "$2.8M",
+     "perYear": "$2.8M"
+    },
+    "source": {
+     "title": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2016/dec/19/eagles-kupp-ebukam-are-first-team-all-americans"
+    },
+    "size": "6' 3\", 245 lbs",
+    "age": "31"
+   },
+   "LaCale London": {
+    "hometown": "Peoria, Illinois",
+    "before": [
+     {
+      "team": "Iowa Central (junior college)",
+      "years": "2016"
+     },
+     {
+      "team": "Western Illinois",
+      "years": "2018-19"
+     }
+    ],
+    "blurb": "Played two seasons at Western Illinois after starting out in junior college. Had 17 tackles for loss and 7.5 sacks in 23 games there.",
+    "entered": "Undrafted, 2020, Bears",
+    "deal": {
+     "years": "1 year",
+     "total": "$2.75M",
+     "perYear": "$2.75M"
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/players-roster/lacale-london/"
+    },
+    "size": "6' 3\", 297 lbs",
+    "age": "29"
+   },
+   "Avieon Terrell": {
+    "hometown": "Atlanta, Georgia",
+    "before": [
+     {
+      "team": "Clemson",
+      "years": "through 2025"
+     }
+    ],
+    "blurb": "Made first-team All-ACC in 2025 with 48 tackles, three sacks and five forced fumbles. His eight career forced fumbles are a Clemson record for a defensive back. Clemson won the ACC in 2024 and went 7-6 in 2025.",
+    "entered": "2026 draft, round 2, pick 48, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$10.3M",
+     "perYear": "$2.6M"
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/2026-nfl-draft-falcons-select-avieon-terrell-second-round"
+    },
+    "size": "5' 11\", 180 lbs",
+    "age": "21"
+   },
+   "Brian Robinson Jr.": {
+    "hometown": "Tuscaloosa, Alabama",
+    "before": [
+     {
+      "team": "Alabama",
+      "years": "through 2021"
+     }
+    ],
+    "blurb": "Ran for 1,343 yards and 14 touchdowns in 2021. Ran for 204 yards in the Cotton Bowl playoff win. Alabama won the SEC and finished as national runner-up.",
+    "entered": "2022 draft, round 3, pick 98, Commanders",
+    "deal": {
+     "years": "1 year",
+     "total": "$2.5M",
+     "perYear": "$2.5M"
+    },
+    "source": {
+     "title": "Commanders.com",
+     "url": "https://commanders.com/news/commanders-select-brian-robinson-nfl-draft-third-round"
+    },
+    "size": "6' 1\", 225 lbs",
+    "age": "27"
+   },
+   "Olamide Zaccheaus": {
+    "hometown": "Plainfield, New Jersey",
+    "before": [
+     {
+      "team": "Virginia",
+      "years": "2015-18"
+     }
+    ],
+    "blurb": "Left as Virginia's career leader with 250 catches, including a record 93 in 2018. Was named MVP of the Belk Bowl with 12 catches and three touchdowns. Virginia won that game 28-0 to finish 8-5.",
+    "entered": "Undrafted, 2019, Falcons",
+    "deal": {
+     "years": "2 years",
+     "total": "$4.5M",
+     "perYear": "$2.3M"
+    },
+    "source": {
+     "title": "Virginia Athletics",
+     "url": "https://virginiasports.com/news/2018/12/29/football-virginia-wins-2018-belk-bowl/"
+    },
+    "size": "5' 8\", 194 lbs",
+    "age": "29"
+   },
+   "Sydney Brown": {
+    "hometown": "London, Ontario, Canada",
+    "before": [
+     {
+      "team": "Illinois",
+      "years": "2018-22"
+     }
+    ],
+    "blurb": "Had six interceptions in 2022 and made first-team All-Big Ten. Finished his Illinois career with 320 tackles and 10 interceptions. Illinois went 8-5 that season and played in the ReliaQuest Bowl.",
+    "entered": "2023 draft, round 3, pick 66, Eagles",
+    "deal": {
+     "years": "2-year extension",
+     "total": "Up to $10.15M",
+     "perYear": "Up to $5.1M"
+    },
+    "source": {
+     "title": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/sports/2026/12/atlanta-falcons-sydney-brown-two-year-extension/"
+    },
+    "size": "5' 10\", 211 lbs",
+    "age": "26"
+   },
+   "Zachariah Branch": {
+    "hometown": "Las Vegas, Nevada",
+    "before": [
+     {
+      "team": "USC",
+      "years": "2023-24"
+     },
+     {
+      "team": "Georgia",
+      "years": "2025"
+     }
+    ],
+    "blurb": "Was a first-team All-American as a USC freshman in 2023. Caught a Georgia-record 81 passes for 811 yards and six touchdowns in 2025. Georgia won the SEC title that season.",
+    "entered": "2026 draft, round 3, pick 79, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$7.1M",
+     "perYear": "$1.8M"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/sports/football/roster/Zachariah-Branch/9615"
+    },
+    "size": "5' 10\", 180 lbs",
+    "age": "22"
+   },
+   "Xavier Watts": {
+    "hometown": "Omaha, Nebraska",
+    "before": [
+     {
+      "team": "Notre Dame",
+      "years": "through 2024"
+     }
+    ],
+    "blurb": "Led the country with seven interceptions in 2023 and won the Nagurski Trophy as the top defensive player. Was a consensus All-American twice. Notre Dame reached the national title game in his last season and lost to Ohio State.",
+    "entered": "2025 draft, round 3, pick 96, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$6.2M",
+     "perYear": "$1.5M"
+    },
+    "source": {
+     "title": "Notre Dame Athletics",
+     "url": "https://fightingirish.com/xavier-watts-drafted-96th-overall-in-nfl-draft-by-atlanta"
+    },
+    "size": "6' 0\", 203 lbs",
+    "age": "25"
+   },
+   "Corey Levin": {
+    "hometown": "Dacula, Georgia",
+    "before": [
+     {
+      "team": "Chattanooga",
+      "years": "2013-16"
+     }
+    ],
+    "blurb": "Was a three-time All-American on the offensive line. Twice won the Southern Conference's top blocking award. His last team went 9-4 and reached the second round of the FCS playoffs.",
+    "entered": "2017 draft, round 6, pick 217, Titans",
+    "deal": {
+     "years": "1 year",
+     "total": "$1.5M",
+     "perYear": "$1.5M"
+    },
+    "source": {
+     "title": "Chattanooga Athletics",
+     "url": "https://gomocs.com/sports/football/roster/corey-levin/5498"
+    },
+    "size": "6' 4\", 307 lbs",
+    "age": "32"
+   },
+   "Andy Dalton": {
+    "hometown": "Katy, Texas",
+    "before": [
+     {
+      "team": "TCU",
+      "years": "through 2010"
+     }
+    ],
+    "blurb": "Threw for 2,857 yards, 27 touchdowns and only six interceptions in 2010. TCU finished unbeaten and beat Wisconsin 21-19 in the Rose Bowl.",
+    "entered": "2011 draft, round 2, pick 35, Bengals",
+    "deal": {
+     "years": "1 year",
+     "total": "$1.3M",
+     "perYear": "$1.3M"
+    },
+    "source": {
+     "title": "TCU Athletics",
+     "url": "https://gofrogs.com/news/2011/4/29/Dalton_Drafted_By_Cincinnati_With_35th_Selection"
+    },
+    "size": "6' 2\", 220 lbs",
+    "age": "39"
+   },
+   "Brandon Dorlus": {
+    "hometown": "Fort Lauderdale, Florida",
+    "before": [
+     {
+      "team": "Oregon",
+      "years": "2019-23"
+     }
+    ],
+    "blurb": "Made first-team All-Pac-12 in 2023 and led Oregon with five sacks. Oregon went 12-2 and routed Liberty 45-6 in the Fiesta Bowl.",
+    "entered": "2024 draft, round 4, pick 109, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$4.8M",
+     "perYear": "$1.2M"
+    },
+    "source": {
+     "title": "Oregon Athletics",
+     "url": "https://goducks.com/sports/football/roster/brandon-dorlus/8688"
+    },
+    "size": "6' 3\", 295 lbs",
+    "age": "25"
+   },
+   "DeMarcco Hellams": {
+    "hometown": "Washington, D.C.",
+    "before": [
+     {
+      "team": "Alabama",
+      "years": "through 2022"
+     }
+    ],
+    "blurb": "Led Alabama with 108 tackles in 2022. Alabama won the SEC in 2021 and finished as national runner-up.",
+    "entered": "2023 draft, round 7, pick 224, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$3.9M",
+     "perYear": "$990K"
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/demarcco-hellams-alabama-2023-nfl-draft-signed"
+    },
+    "size": "6' 1\", 203 lbs",
+    "age": "26"
+   },
+   "Harold Perkins Jr.": {
+    "hometown": "New Orleans, Louisiana",
+    "before": [
+     {
+      "team": "LSU",
+      "years": "2022-25"
+     }
+    ],
+    "blurb": "Had 7.5 sacks as a freshman in 2022 and made first-team All-SEC. Finished with 17 sacks and five interceptions at LSU. The 2022 team went 10-4 and won the SEC West.",
+    "entered": "2026 draft, round 6, pick 215, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$4.6M",
+     "perYear": "$1.15M"
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/2026-nfl-draft-falcons-select-harold-perkins-jr"
+    },
+    "size": "6' 0\", 223 lbs",
+    "age": "22"
+   },
+   "Michael Jerrell": {
+    "hometown": "Indianapolis, Indiana",
+    "before": [
+     {
+      "team": "Findlay"
+     }
+    ],
+    "blurb": "Was the Great Midwest Conference's Offensive Lineman of the Year in 2023 at this Division II school. Findlay had a winning season that year.",
+    "entered": "2024 draft, round 6, pick 207, Seahawks",
+    "deal": {
+     "years": "4 years",
+     "total": "$4.2M",
+     "perYear": "$1.0M"
+    },
+    "source": {
+     "title": "Findlay Athletics",
+     "url": "https://findlayoilers.com/news/2023/11/16/football-jerrell-and-rigerman-headline-oilers-14-all-conference-selections.aspx"
+    },
+    "size": "6' 5\", 309 lbs",
+    "age": "27"
+   },
+   "Ethan Onianwa": {
+    "hometown": "Katy, Texas",
+    "before": [
+     {
+      "team": "Rice",
+      "years": "2021-24"
+     },
+     {
+      "team": "Ohio State",
+      "years": "2025"
+     }
+    ],
+    "blurb": "Started 34 games at tackle for Rice before moving to Ohio State for his final season. Ohio State made the College Football Playoff in 2025 and lost to Miami in the Cotton Bowl.",
+    "entered": "2026 draft, round 7, pick 231, Falcons",
+    "deal": {
+     "years": "4 years",
+     "total": "$4.5M",
+     "perYear": "$1.1M"
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/2026-nfl-draft-falcons-select-ethan-onianwa"
+    },
+    "size": "6' 7\", 331 lbs",
+    "age": "23"
+   },
+   "Storm Norton": {
+    "hometown": "Toledo, Ohio",
+    "before": [
+     {
+      "team": "Toledo"
+     }
+    ],
+    "blurb": "Made first-team All-MAC at left tackle in both 2015 and 2016. He led a Toledo line that allowed only 14 sacks in 2016.",
+    "entered": "Undrafted, 2017, Lions",
+    "deal": {
+     "years": "2 years",
+     "kind": "Re-signed in 2025; dollar terms not released"
+    },
+    "source": {
+     "title": "Toledo Athletics",
+     "url": "https://utrockets.com/news/2017/4/29/football-storm-norton-signs-with-lions-as-undrafted-free-agent"
+    },
+    "size": "6' 7\", 310 lbs",
+    "age": "32"
+   },
+   "Kendal Daniels": {
+    "hometown": "Beggs, Oklahoma",
+    "before": [
+     {
+      "team": "Oklahoma State",
+      "years": "2022-24"
+     },
+     {
+      "team": "Oklahoma",
+      "years": "2025"
+     }
+    ],
+    "blurb": "Played safety at Oklahoma State, then moved to linebacker at Oklahoma. Had 53 tackles and nine for loss in 13 starts in 2025. Oklahoma made the College Football Playoff and lost to Alabama in the first round.",
+    "entered": "2026 draft, round 4, pick 134, Falcons",
+    "deal": {
+     "years": "4 years",
+     "kind": "Rookie contract"
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/2026-nfl-draft-falcons-select-kendal-daniels"
+    },
+    "size": "6' 5\", 242 lbs",
+    "age": "24"
+   },
+   "Maason Smith": {
+    "hometown": "Houma, Louisiana",
+    "before": [
+     {
+      "team": "LSU",
+      "years": "2021-23"
+     }
+    ],
+    "blurb": "Made the SEC All-Freshman team in 2021 with four sacks. Finished with 6.5 career sacks at LSU.",
+    "entered": "2024 draft, round 2, Jaguars",
+    "deal": {
+     "years": "4 years",
+     "total": "$8.0M",
+     "perYear": "$2.0M"
+    },
+    "source": {
+     "title": "LSU Athletics",
+     "url": "https://lsusports.net/news/2021/12/09/nabers-smith-named-to-freshman-all-sec-team/"
+    },
+    "size": "6' 5\", 306 lbs",
+    "age": "24"
+   },
+   "Jammie Robinson": {
+    "hometown": "Cordele, Georgia",
+    "before": [
+     {
+      "team": "South Carolina",
+      "years": "through 2020"
+     },
+     {
+      "team": "Florida State",
+      "years": "2021-22"
+     }
+    ],
+    "blurb": "Led Florida State in tackles in 2021 and 2022 and made first-team All-ACC both years. Florida State won 10 games in 2022 and beat Oklahoma in the Cheez-It Bowl.",
+    "entered": "2023 draft, round 5, pick 145, Panthers",
+    "deal": {
+     "kind": "Promoted from the practice squad in November"
+    },
+    "source": {
+     "title": "Florida State Athletics",
+     "url": "https://seminoles.com/news/2023/4/29/jammie-robinson-drafted-by-carolina-panthers"
+    },
+    "size": "5' 11\", 195 lbs",
+    "age": "25"
+   },
+   "Jack Strand": {
+    "hometown": "Bloomer, Wisconsin",
+    "before": [
+     {
+      "team": "Minnesota State Moorhead",
+      "years": "2022-25"
+     }
+    ],
+    "blurb": "Threw for 13,161 yards and 126 touchdowns, both school records at this Division II program. Had 3,546 passing yards in 2025, when the Dragons went 8-3.",
+    "entered": "Undrafted, 2026, Falcons",
+    "deal": {
+     "kind": "Undrafted rookie contract"
+    },
+    "source": {
+     "title": "NCAA.com",
+     "url": "https://www.ncaa.com/news/football/article/2026-08-07/everything-know-about-jack-strand-dii-star-minnesota-state-moorhead-now-atlanta"
+    },
+    "size": "6' 5\", 240 lbs",
+    "age": "22"
+   },
+   "Liam McCullough": {
+    "hometown": "Columbus, Ohio",
+    "before": [
+     {
+      "team": "Ohio State"
+     }
+    ],
+    "blurb": "Was a finalist for the Patrick Mannelly Award for the nation's top long snapper and a three-time Academic All-Big Ten pick. Ohio State went 13-1 and won the Big Ten in 2019.",
+    "entered": "Undrafted, 2020, Raiders",
+    "deal": {
+     "years": "4 years",
+     "kind": "Extension signed in 2025; dollar terms not released"
+    },
+    "source": {
+     "title": "Ohio State Athletics",
+     "url": "https://ohiostatebuckeyes.com/liam-mccullough-a-finalist-for-the-patrick-mannelly-award"
+    },
+    "size": "6' 2\", 245 lbs",
+    "age": "29"
+   }
+  },
+  "coaches": {
+   "Kevin Stefanski": {
+    "hometown": "Philadelphia, Pennsylvania",
+    "recordHere": "4-10 since 2026",
+    "careerPro": "49-66 as an NFL head coach",
+    "careerCollege": null,
+    "postseason": "1-2 in the playoffs with Cleveland",
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Head coach",
+      "record": "4-10",
+      "note": null
+     },
+     {
+      "years": "2020-25",
+      "team": "Cleveland Browns",
+      "role": "Head coach",
+      "record": "45-56",
+      "note": "Two playoff trips and two AP Coach of the Year awards"
+     },
+     {
+      "years": "2019",
+      "team": "Minnesota Vikings",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2006-18",
+      "team": "Minnesota Vikings",
+      "role": "Assistant, then quarterbacks, tight ends and running backs coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005",
+      "team": "Penn",
+      "role": "Football operations",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Penn",
+      "years": "2000-04",
+      "note": "Defensive back. All-Ivy League in 2002."
+     }
+    ],
+    "highlights": [
+     "Two-time AP NFL Coach of the Year, in 2020 and 2023.",
+     "His 2020 Browns won the franchise's first playoff game since the 1994 season.",
+     "Spent 14 seasons with the Vikings and worked up to offensive coordinator."
+    ],
+    "pay": {
+     "salary": "About $14M a year (reported by Sportico)",
+     "contract": "5 years, signed January 2026",
+     "through": "2030",
+     "buyout": null,
+     "note": null,
+     "source": "Sportico"
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kevin_Stefanski"
+    }
+   },
+   "Matt Ryan": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "President of football",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-25",
+      "team": "CBS Sports",
+      "role": "TV analyst",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Boston College",
+      "years": "2003-07",
+      "note": "Quarterback. Won the Johnny Unitas Golden Arm and Manning awards as a senior."
+     },
+     {
+      "level": "Pro",
+      "team": "Atlanta Falcons",
+      "years": "2008-21",
+      "note": "Third pick of the 2008 draft. NFL MVP in 2016."
+     },
+     {
+      "level": "Pro",
+      "team": "Indianapolis Colts",
+      "years": "2022",
+      "note": "Final season."
+     }
+    ],
+    "highlights": [
+     "NFL MVP in 2016, when he threw for 4,944 yards and 38 touchdowns.",
+     "The Falcons' all-time passing leader."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/front-office-roster/matt-ryan"
+    }
+   },
+   "Ian Cunningham": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "General manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-25",
+      "team": "Chicago Bears",
+      "role": "Assistant general manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-21",
+      "team": "Philadelphia Eagles",
+      "role": "Director of college scouting, then director of player personnel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2008-16",
+      "team": "Baltimore Ravens",
+      "role": "Personnel assistant, then area scout",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Virginia",
+      "years": null,
+      "note": "Offensive lineman."
+     }
+    ],
+    "highlights": [
+     "Was the first assistant general manager in Bears history.",
+     "Learned the job in the Ravens' front office under Ozzie Newsome."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "ESPN",
+     "url": "https://www.espn.com/nfl/story?id=47772446"
+    }
+   },
+   "Tommy Rees": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Cleveland Browns",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Cleveland Browns",
+      "role": "Tight ends coach and pass game specialist",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "Alabama",
+      "role": "Offensive coordinator and quarterbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-22",
+      "team": "Notre Dame",
+      "role": "Quarterbacks coach, then offensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Notre Dame",
+      "years": "2010-13",
+      "note": "Quarterback."
+     }
+    ],
+    "highlights": [
+     "Became Notre Dame's offensive coordinator in 2020.",
+     "Hired by Nick Saban to run Alabama's offense in 2023."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "His Falcons pay has not been reported. Alabama paid him $1.9M in 2023.",
+     "source": "ESPN"
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/coaches-roster/tommy-rees"
+    }
+   },
+   "Jeff Ulbrich": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": "3-9 as an NFL interim head coach",
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-now",
+      "team": "Atlanta Falcons",
+      "role": "Defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "New York Jets",
+      "role": "Interim head coach",
+      "record": "3-9",
+      "note": null
+     },
+     {
+      "years": "2021-24",
+      "team": "New York Jets",
+      "role": "Defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-20",
+      "team": "Atlanta Falcons",
+      "role": "Linebackers coach, then assistant head coach and interim defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012-14",
+      "team": "UCLA",
+      "role": "Linebackers and special teams coach, then defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-11",
+      "team": "Seattle Seahawks",
+      "role": "Special teams assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Hawaii",
+      "years": "1997-99",
+      "note": "Linebacker. Team captain and all-conference."
+     },
+     {
+      "level": "Pro",
+      "team": "San Francisco 49ers",
+      "years": "2000-09",
+      "note": "Linebacker. Third-round pick."
+     }
+    ],
+    "highlights": [
+     "Played 10 seasons at linebacker for the 49ers.",
+     "Stayed on as Falcons defensive coordinator when the head coach changed in 2026."
+    ],
+    "pay": {
+     "salary": "$1.6M a year (2025, reported estimate)",
+     "contract": "3 years, signed January 2026",
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "Front Office Sports"
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Ulbrich"
+    }
+   },
+   "Craig Aukerman": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Miami Dolphins",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-23",
+      "team": "Tennessee Titans",
+      "role": "Assistant, then special teams coordinator and assistant head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-16",
+      "team": "San Diego Chargers",
+      "role": "Assistant special teams coach, then coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Findlay",
+      "years": "1995-98",
+      "note": "Defensive back and wide receiver."
+     }
+    ],
+    "highlights": [
+     "Played on two NAIA national title teams at Findlay and is in its Hall of Fame."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Craig_Aukerman"
+    }
+   },
+   "Tanner Engstrand": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Passing game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "New York Jets",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-24",
+      "team": "Detroit Lions",
+      "role": "Offensive assistant, then tight ends coach and passing game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020",
+      "team": "DC Defenders",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018",
+      "team": "Michigan",
+      "role": "Offensive analyst",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005-17",
+      "team": "San Diego",
+      "role": "Graduate assistant up to offensive coordinator and assistant head coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Grossmont College",
+      "years": null,
+      "note": "Quarterback. All-conference in 2002."
+     },
+     {
+      "level": "College",
+      "team": "San Diego State",
+      "years": "2003-04",
+      "note": "Quarterback."
+     }
+    ],
+    "highlights": [
+     "Helped run the Lions' passing game in 2023 and 2024."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tanner_Engstrand"
+    }
+   },
+   "Patrick Toney": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Defensive passing game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2026",
+      "team": "Ole Miss",
+      "role": "Defensive coordinator, briefly",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-25",
+      "team": "Arizona Cardinals",
+      "role": "Defensive backs coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Florida",
+      "role": "Co-defensive coordinator and safeties coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-21",
+      "team": "Louisiana",
+      "role": "Defensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was running college defenses at Louisiana and Florida before moving to the NFL."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "His Falcons pay has not been reported. Florida paid him $1M a year in 2022.",
+     "source": "On3"
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Patrick_Toney"
+    }
+   },
+   "Bill Callahan": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": "18-25 as an NFL head coach",
+    "careerCollege": "27-22 as a college head coach",
+    "postseason": "Lost the Super Bowl with the Raiders after the 2002 season",
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Offensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "Tennessee Titans",
+      "role": "Offensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-23",
+      "team": "Cleveland Browns",
+      "role": "Offensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019",
+      "team": "Washington",
+      "role": "Interim head coach",
+      "record": "3-8",
+      "note": null
+     },
+     {
+      "years": "2004-07",
+      "team": "Nebraska",
+      "role": "Head coach",
+      "record": "27-22",
+      "note": null
+     },
+     {
+      "years": "2002-03",
+      "team": "Oakland Raiders",
+      "role": "Head coach",
+      "record": "15-17",
+      "note": "Reached the Super Bowl in 2002"
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Illinois Benedictine",
+      "years": "1975-77",
+      "note": "Quarterback. Honorable mention All-American."
+     }
+    ],
+    "highlights": [
+     "Took the Raiders to the Super Bowl in his first season as head coach.",
+     "One of the most respected offensive line coaches in the NFL."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bill_Callahan_(American_football_coach)"
+    }
+   },
+   "Alex Van Pelt": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Quarterbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Los Angeles Rams",
+      "role": "Senior offensive assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "New England Patriots",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-23",
+      "team": "Cleveland Browns",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Pittsburgh",
+      "years": "1989-92",
+      "note": "Quarterback. Set school records for passing yards and completions."
+     },
+     {
+      "level": "Pro",
+      "team": "Buffalo Bills",
+      "years": "1994-2003",
+      "note": "Quarterback."
+     }
+    ],
+    "highlights": [
+     "Spent about a decade as an NFL quarterback before coaching."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/coaches-roster/alex-van-pelt"
+    }
+   },
+   "Robert Prince": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Miami Dolphins",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-24",
+      "team": "Dallas Cowboys",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "Houston Texans",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-20",
+      "team": "Detroit Lions",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Humboldt State",
+      "years": null,
+      "note": "Walk-on wide receiver. Also ran track."
+     }
+    ],
+    "highlights": [
+     "Filled in as the Lions' interim head coach in December 2020."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Robert_Prince_(American_football)"
+    }
+   },
+   "Michael Pitre": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2022-now",
+      "team": "Atlanta Falcons",
+      "role": "Running backs coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "Chicago Bears",
+      "role": "Running backs coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-20",
+      "team": "Oregon State",
+      "role": "Running backs coach and recruiting coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-17",
+      "team": "Montana State",
+      "role": "Running backs coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "UCLA",
+      "years": null,
+      "note": "Fullback. Three-year starter and a captain in 2006."
+     }
+    ],
+    "highlights": [
+     "Has coached Bijan Robinson since Robinson entered the NFL."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/coaches-roster/michael-pitre"
+    }
+   },
+   "Kevin Koger": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2024-now",
+      "team": "Atlanta Falcons",
+      "role": "Tight ends coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-23",
+      "team": "Los Angeles Chargers",
+      "role": "Tight ends coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Green Bay Packers",
+      "role": "Offensive quality control",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Michigan",
+      "years": "2008-11",
+      "note": "Tight end. 59 catches, 756 yards, 9 touchdowns."
+     }
+    ],
+    "highlights": [
+     "Was a three-year starter and a captain at Michigan."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kevin_Koger"
+    }
+   },
+   "Nate Ollie": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-now",
+      "team": "Atlanta Falcons",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Houston Texans",
+      "role": "Assistant defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Indianapolis Colts",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "New York Jets",
+      "role": "Defensive assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Philadelphia Eagles",
+      "role": "Defensive assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Ball State",
+      "years": "2010-13",
+      "note": "Defensive tackle."
+     }
+    ],
+    "highlights": [
+     "Was leading an NFL defensive line with the Colts by age 30."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nate_Ollie"
+    }
+   },
+   "Barrett Ruud": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2024-now",
+      "team": "Atlanta Falcons",
+      "role": "Inside linebackers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-22",
+      "team": "Nebraska",
+      "role": "Inside linebackers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-17",
+      "team": "UCF",
+      "role": "Quality control",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Nebraska",
+      "years": null,
+      "note": "Linebacker."
+     },
+     {
+      "level": "Pro",
+      "team": "Tampa Bay Buccaneers",
+      "years": null,
+      "note": "Second-round pick in 2005. Played eight NFL seasons in all."
+     }
+    ],
+    "highlights": [
+     "Coached Kaden Elliss to a 151-tackle season with the Falcons."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "His Falcons pay has not been reported. Nebraska paid him about $250,000 in the early 2020s.",
+     "source": "Rivals"
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Barrett_Ruud"
+    }
+   },
+   "John Timu": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Outside linebackers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "Atlanta Falcons",
+      "role": "Defensive assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Los Angeles Chargers",
+      "role": "Defensive assistant, then assistant defensive line coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Washington",
+      "years": null,
+      "note": "Linebacker."
+     },
+     {
+      "level": "Pro",
+      "team": "Chicago Bears",
+      "years": null,
+      "note": "Linebacker. Signed in 2015."
+     }
+    ],
+    "highlights": [
+     "Promoted to run the Falcons' outside linebackers in 2026."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/John_Timu_(American_football)"
+    }
+   },
+   "Justin Hood": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2024-now",
+      "team": "Atlanta Falcons",
+      "role": "Secondary coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-23",
+      "team": "Green Bay Packers",
+      "role": "Defensive quality control",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Kent State",
+      "role": "Defensive pass game coordinator and secondary coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Ashland",
+      "years": null,
+      "note": "Cornerback."
+     }
+    ],
+    "highlights": [
+     "Ran the pass defense at Kent State before moving to the NFL."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/coaches-roster/justin-hood"
+    }
+   },
+   "Dave Huxtable": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Falcons",
+      "role": "Senior defensive assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "Alabama",
+      "role": "Analyst",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-19",
+      "team": "NC State",
+      "role": "Defensive coordinator and linebackers coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "A college coach for more than 40 years, including seven as NC State's defensive coordinator."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dave_Huxtable"
+    }
+   },
+   "Bob Quinn": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Senior adviser to the head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-25",
+      "team": "Cleveland Browns",
+      "role": "Senior consultant, then senior personnel and coaching executive",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-20",
+      "team": "Detroit Lions",
+      "role": "General manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2000-15",
+      "team": "New England Patriots",
+      "role": "Personnel assistant up to director of pro scouting",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Spent 16 seasons in the Patriots' front office, then ran the Lions for five."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bob_Quinn_(American_football)"
+    }
+   },
+   "Nick Jones": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2024-now",
+      "team": "Atlanta Falcons",
+      "role": "Assistant offensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-23",
+      "team": "Los Angeles Rams",
+      "role": "Offensive assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Colorado State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018",
+      "team": "Air Force",
+      "role": "Tight ends coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012-17",
+      "team": "Coastal Carolina",
+      "role": "Tight ends and tackles coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Georgia",
+      "years": null,
+      "note": "Center."
+     }
+    ],
+    "highlights": [
+     "Won a Super Bowl ring on the Rams staff in his first season there."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Nick_Jones_(offensive_lineman,_born_1985)"
+    }
+   },
+   "Jordan Reid": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Assistant quarterbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Wisconsin",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-24",
+      "team": "Western Michigan",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Wake Forest",
+      "role": "Quality assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Ohio",
+      "years": "2013-16",
+      "note": "Wide receiver."
+     }
+    ],
+    "highlights": [
+     "Moved from coaching college receivers to working with NFL quarterbacks in 2026."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wisconsin Badgers",
+     "url": "https://uwbadgers.com/news/2025/1/8/football-badgers-add-jordan-reid-as-wide-receivers-coach"
+    }
+   },
+   "Ricky Manning": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Assistant defensive backs and nickels coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Las Vegas Raiders",
+      "role": "Cornerbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-23",
+      "team": "New York Jets",
+      "role": "Defensive assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-20",
+      "team": "Clovis North High School",
+      "role": "Defensive backs coach, then defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-17",
+      "team": "Seattle Seahawks",
+      "role": "Assistant defensive backs coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "UCLA",
+      "years": null,
+      "note": "Cornerback."
+     },
+     {
+      "level": "Pro",
+      "team": "Carolina Panthers",
+      "years": null,
+      "note": "Cornerback. Drafted in 2003."
+     },
+     {
+      "level": "Pro",
+      "team": "Chicago Bears",
+      "years": null,
+      "note": "Cornerback."
+     }
+    ],
+    "highlights": [
+     "Played cornerback in the NFL before coaching the position."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/coaches-roster/ricky-manning"
+    }
+   },
+   "Chase Blackburn": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Assistant special teams coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-25",
+      "team": "Los Angeles Rams",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Tennessee Titans",
+      "role": "Assistant special teams coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-21",
+      "team": "Carolina Panthers",
+      "role": "Assistant, then special teams coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Akron",
+      "years": null,
+      "note": "Linebacker."
+     },
+     {
+      "level": "Pro",
+      "team": "New York Giants and Carolina Panthers",
+      "years": null,
+      "note": "Went undrafted in 2005 and played about 10 seasons."
+     }
+    ],
+    "highlights": [
+     "Went from undrafted player to NFL special teams coordinator."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Chase_Blackburn"
+    }
+   },
+   "Michael Bearden": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Offensive assistant and coaching fellow",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Cleveland Browns",
+      "role": "Coaching fellow with the quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Notre Dame",
+      "role": "Assistant wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "UCLA",
+      "role": "Graduate assistant and quality control",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was the Falcons' first Ollie Wilson Coaching Fellow."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/news/michael-bearden-ollie-wilson-coaching-fellowship-kevin-stefanski"
+    }
+   },
+   "Troy Kruchten": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Falcons",
+      "role": "Defensive quality control coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025-26",
+      "team": "Georgia State",
+      "role": "Outside linebackers coach, then nickels and special teams",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Florida",
+      "role": "Graduate assistant, linebackers",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Jumped to the NFL after one season as a position coach at Georgia State."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Georgia State Athletics",
+     "url": "https://georgiastatesports.com/news/2026/2/12/georgia-state-football-announces-additions-elevations-to-coaching-staff.aspx"
+    }
+   },
+   "Frank Wintrich": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": null,
+      "team": "Atlanta Falcons",
+      "role": "Assistant director of strength and conditioning",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-21",
+      "team": "UCLA",
+      "role": "Director of football performance",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-18",
+      "team": "Virginia",
+      "role": "Director of football performance",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015",
+      "team": "BYU",
+      "role": "Director of football performance",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-15",
+      "team": "North Texas",
+      "role": "Director of football performance",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Kentucky Wesleyan",
+      "years": null,
+      "note": "Linebacker. Two-time All-American and two-year captain."
+     }
+    ],
+    "highlights": [
+     "Ran strength programs at four major college football schools."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Falcons have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Falcons",
+     "url": "https://www.atlantafalcons.com/team/coaches-roster/frank-wintrich"
+    }
+   }
+  }
  }
 }

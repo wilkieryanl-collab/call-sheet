@@ -41,6 +41,13 @@ for n in TEAMS + ["league-" + k for k in LEAGUES]:
         for k, v in o.items():
             w = d.get(k)
             if isinstance(v, list) and len(v) >= 6 and k not in ("news", "sources", "quickHits", "dates") and len(w or []) < len(v) * .7: bad.append(f"{n}: {k} shrank from {len(v)} to {len(w or [])}")
-            if v and k in ("coach", "contracts", "proAlumni", "players", "money", "teamStats", "standings") and not w: bad.append(f"{n}: {k} was lost")
+            if v and k in ("coach", "contracts", "proAlumni", "players", "money", "teamStats", "standings", "people") and not w: bad.append(f"{n}: {k} was lost")
+for n in TEAMS:
+    d, o = load(n), old(n); p = (d or {}).get("people") or {}; q = (o or {}).get("people") or {}
+    for k in ("players", "coaches"):
+        if len(p.get(k) or {}) < .85 * len(q.get(k) or {}): bad.append(f"{n}: people.{k} shrank from {len(q[k])} to {len(p.get(k) or {})}")
+    have = {re.sub("[^a-z]", "", x.lower()) for x in (p.get("coaches") or {})}
+    c = (d or {}).get("coach") or {}
+    if c.get("name") and re.sub("[^a-z]", "", c["name"].lower()) not in have: bad.append(f"{n}: the head coach {c['name']} has no profile in people.coaches")
 print("\n".join(bad) if bad else "All sheets look right.")
 sys.exit(bool(bad))

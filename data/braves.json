@@ -1229,7 +1229,7 @@
     "name": "Jurickson Profar",
     "pos": "OF",
     "salary": "$15M",
-    "contract": null,
+    "contract": "3 years, $42M",
     "through": "2027",
     "note": "Suspended for all of 2026, back on the roster",
     "source": "Spotrac"
@@ -1283,7 +1283,7 @@
     "name": "Reynaldo López",
     "pos": "RHP",
     "salary": "$8M",
-    "contract": null,
+    "contract": "3 years, $30M",
     "through": "2027",
     "note": "Free agent after 2027",
     "source": "Spotrac"
@@ -1415,5 +1415,1315 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Chris Sale": {
+    "hometown": "Lakeland, Florida",
+    "before": [
+     {
+      "team": "Florida Gulf Coast",
+      "years": "2008-10"
+     }
+    ],
+    "blurb": "Went 11-0 with a 2.01 ERA and 146 strikeouts as a junior in 2010. Was named a national player of the year and Atlantic Sun Pitcher of the Year. Florida Gulf Coast won its third straight conference regular-season title, going 25-5 in league play.",
+    "entered": "2010 draft, round 1, pick 13, White Sox",
+    "deal": {
+     "years": "1 year",
+     "total": "$27M",
+     "perYear": "$27M"
+    },
+    "source": {
+     "title": "FGCU Athletics",
+     "url": "https://fgcuathletics.com/honors/hall-of-fame/chris-sale/5"
+    },
+    "size": "6' 6\", 180 lbs",
+    "age": "37"
+   },
+   "Matt Olson": {
+    "hometown": "Lilburn, Georgia",
+    "before": [
+     {
+      "team": "Parkview High School",
+      "years": "2009-12",
+      "note": "Lilburn, Georgia"
+     }
+    ],
+    "blurb": "Was Georgia's Gatorade Player of the Year in high school. Helped Parkview win back-to-back state championships in 2011 and 2012.",
+    "entered": "2012 draft, round 1, pick 47, Athletics",
+    "deal": {
+     "years": "8 years",
+     "total": "$168M",
+     "perYear": "$21M"
+    },
+    "source": {
+     "title": "Patch",
+     "url": "https://patch.com/georgia/lilburn/parkview-state-champs-again"
+    },
+    "size": "6' 4\", 225 lbs",
+    "age": "32"
+   },
+   "Michael Harris II": {
+    "hometown": "Stockbridge, Georgia",
+    "before": [
+     {
+      "team": "Stockbridge High School",
+      "years": "Class of 2019"
+     }
+    ],
+    "blurb": "Starred as both an outfielder and a pitcher in high school. Hit .432 with four home runs and four triples as a senior. Many scouts liked him as a pitcher, but his hometown Braves drafted him to play outfield.",
+    "entered": "2019 draft, round 3, pick 98, Braves",
+    "deal": {
+     "years": "8 years",
+     "total": "$72M",
+     "perYear": "$9M"
+    },
+    "source": {
+     "title": "11Alive",
+     "url": "https://www.11alive.com/article/news/dream-come-true-stockbridge-baseball-player-gets-drafted-by-hometown-braves/85-a2560fb1-e9e4-4ce1-9475-d710b446b8f8"
+    },
+    "size": "5' 11\", 195 lbs",
+    "age": "25"
+   },
+   "Drake Baldwin": {
+    "hometown": "Madison, Wisconsin",
+    "before": [
+     {
+      "team": "Missouri State",
+      "years": "2020-22"
+     }
+    ],
+    "blurb": "Hit .341 with 19 home runs and 70 RBI in 2022. Missouri State won the Missouri Valley tournament and reached the NCAA regionals, where it went 1-2 and finished 31-29.",
+    "entered": "2022 draft, round 3, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Pre-arbitration"
+    },
+    "source": {
+     "title": "Missouri State Athletics",
+     "url": "https://missouristatebears.com/news/2022/6/5/baseball-ends-season-with-regional-loss-at-osu"
+    },
+    "size": "6' 0\", 225 lbs",
+    "age": "25"
+   },
+   "Ronald Acuna Jr.": {
+    "hometown": "La Guaira, Venezuela",
+    "blurb": "Signed out of La Sabana, Venezuela, as a small teenager for $100,000. Rose so fast that he was Baseball America's Minor League Player of the Year in 2017.",
+    "entered": "International signing out of Venezuela, 2014, Braves",
+    "deal": {
+     "years": "1 year",
+     "total": "$17M",
+     "perYear": "$17M",
+     "kind": "2027 club option, exercised"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/how-the-atlanta-braves-signed-ronald-acuna-jr-c283634544"
+    },
+    "size": "6' 0\", 205 lbs",
+    "age": "29"
+   },
+   "Mauricio Dubon": {
+    "hometown": "San Pedro Sula, Honduras",
+    "before": [
+     {
+      "team": "Capital Christian High School",
+      "years": "Class of 2013",
+      "note": "Sacramento, California"
+     }
+    ],
+    "blurb": "Moved from Honduras to California as a teenager to chase a baseball career. Hit .477 with three home runs and 33 RBI in 31 games as a high school senior.",
+    "entered": "2013 draft, round 26, Red Sox",
+    "deal": {
+     "years": "3 years",
+     "total": "$30M",
+     "perYear": "$10M"
+    },
+    "source": {
+     "title": "SoxProspects",
+     "url": "https://news.soxprospects.com/2015/03/dubon-taking-journey-from-honduras-to.html"
+    },
+    "size": "5' 11\", 173 lbs",
+    "age": "32"
+   },
+   "Austin Riley": {
+    "hometown": "Southaven, Mississippi",
+    "before": [
+     {
+      "team": "DeSoto Central High School",
+      "years": "Class of 2015",
+      "note": "Southaven, Mississippi"
+     }
+    ],
+    "blurb": "Was Mississippi's Gatorade Player of the Year as a junior. Hit .486 with nine home runs and 35 RBI that season and earned all-state honors.",
+    "entered": "2015 draft, round 1, pick 41, Braves",
+    "deal": {
+     "years": "10 years",
+     "total": "$212M",
+     "perYear": "$21.2M"
+    },
+    "source": {
+     "title": "Gatorade Player of the Year",
+     "url": "https://playeroftheyear.gatorade.com/winner/austin-riley/32806"
+    },
+    "size": "6' 1\", 225 lbs",
+    "age": "29"
+   },
+   "Spencer Strider": {
+    "hometown": "Knoxville, Tennessee",
+    "before": [
+     {
+      "team": "Clemson",
+      "years": "2018-20"
+     }
+    ],
+    "blurb": "Led Clemson with 70 strikeouts as a freshman in 2018 and was a freshman All-American. That team went 47-16, shared the ACC regular-season title and hosted an NCAA regional.",
+    "entered": "2020 draft, round 4, pick 126, Braves",
+    "deal": {
+     "years": "6 years",
+     "total": "$75M",
+     "perYear": "$12.5M"
+    },
+    "source": {
+     "title": "Clemson Athletics",
+     "url": "https://clemsontigers.com/news/2018/07/11/2018-season-review"
+    },
+    "size": "6' 0\", 195 lbs",
+    "age": "28"
+   },
+   "Tyler Mahle": {
+    "hometown": "Newport Beach, California",
+    "before": [
+     {
+      "team": "Westminster High School",
+      "years": "Class of 2013",
+      "note": "Westminster, California"
+     }
+    ],
+    "blurb": "Signed out of high school instead of going to UC Santa Barbara. Climbed the Reds' farm system and threw a perfect game in Double-A in 2017. Reached the majors later that season.",
+    "entered": "2013 draft, round 7, Reds",
+    "deal": {
+     "years": "2 years",
+     "total": "$40M",
+     "perYear": "$20M"
+    },
+    "source": {
+     "title": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/news/2026/11/braves-bolster-rotation-by-signing-mahle-to-2-year-40-million-deal-after-strong-9-game-audition/"
+    },
+    "size": "6' 3\", 212 lbs",
+    "age": "32"
+   },
+   "Robert Suarez": {
+    "hometown": "Ciudad Bolivar, Venezuela",
+    "before": [
+     {
+      "team": "Saraperos de Saltillo",
+      "years": "2015",
+      "note": "Mexican League"
+     },
+     {
+      "team": "Fukuoka SoftBank Hawks and Hanshin Tigers",
+      "years": "2016-21",
+      "note": "Japan"
+     }
+    ],
+    "blurb": "Took the long road, pitching in Mexico and then in Japan. Did not reach the major leagues until 2022 with the Padres, and later led the National League with 40 saves in a season.",
+    "entered": "Signed in the Mexican League in 2015; joined the majors with the Padres for 2022",
+    "deal": {
+     "years": "3 years",
+     "total": "$45M",
+     "perYear": "$15M"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/robert-suarez-dominating-as-padres-closer"
+    },
+    "size": "6' 2\", 210 lbs",
+    "age": "35"
+   },
+   "Jurickson Profar": {
+    "hometown": "Willemstad, Curacao",
+    "blurb": "Played on the Curacao team that won the 2004 Little League World Series. Signed with Texas as a teenager and was ranked the top prospect in all of baseball before the 2013 season.",
+    "entered": "International signing out of Curacao, 2009, Rangers",
+    "deal": {
+     "years": "3 years",
+     "total": "$42M",
+     "perYear": "$14M"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/press-release/press-release-braves-sign-jurickson-profar"
+    },
+    "size": "5' 11\", 184 lbs",
+    "age": "33"
+   },
+   "Sean Murphy": {
+    "hometown": "Centerville, Ohio",
+    "before": [
+     {
+      "team": "Wright State",
+      "years": "2014-16"
+     }
+    ],
+    "blurb": "Walked on and was Horizon League Freshman of the Year. Hit .329 as a sophomore in 2015. That team made the first NCAA regional final in Horizon League history, and Wright State returned to the tournament in 2016.",
+    "entered": "2016 draft, round 3, pick 83, Athletics",
+    "deal": {
+     "years": "6 years",
+     "total": "$73M",
+     "perYear": "$12.2M"
+    },
+    "source": {
+     "title": "Wright State Newsroom",
+     "url": "https://webapp2.wright.edu/web1/newsroom/2019/09/06/former-wright-state-catcher-sean-murphy-homers-in-major-league-debut/"
+    },
+    "size": "6' 3\", 228 lbs",
+    "age": "32"
+   },
+   "Evan Phillips": {
+    "hometown": "Salisbury, Maryland",
+    "before": [
+     {
+      "team": "UNC Wilmington",
+      "years": "2013-15"
+     }
+    ],
+    "blurb": "Made the Colonial conference all-tournament team in 2015. UNC Wilmington won the conference tournament, reached an NCAA regional final and finished 41-18.",
+    "entered": "2015 draft, round 17, Braves",
+    "deal": {
+     "years": "3 years",
+     "total": "$35M",
+     "perYear": "$11.7M"
+    },
+    "source": {
+     "title": "UNCW Athletics",
+     "url": "https://uncwsports.com/news/2015/6/10/BB_0610150405"
+    },
+    "size": "6' 2\", 215 lbs",
+    "age": "32"
+   },
+   "Mike Yastrzemski": {
+    "hometown": "Andover, Massachusetts",
+    "before": [
+     {
+      "team": "Vanderbilt",
+      "years": "2010-13"
+     }
+    ],
+    "blurb": "Was first-team All-SEC and made the league's all-defensive team as a senior in 2013. Vanderbilt won the SEC title with a record 26 league wins, then fell to Louisville in the super regional.",
+    "entered": "2013 draft, round 14, Orioles",
+    "deal": {
+     "years": "2 years",
+     "total": "$23M",
+     "perYear": "$11.5M"
+    },
+    "source": {
+     "title": "Vanderbilt Athletics",
+     "url": "https://vucommodores.com/roster/mike-yastrzemski"
+    },
+    "size": "5' 10\", 180 lbs",
+    "age": "36"
+   },
+   "Reynaldo López": {
+    "hometown": "San Pedro de Macoris, Dominican Republic",
+    "blurb": "Signed with Washington for a $17,000 bonus. Worked up through the Nationals' farm system, retired all three batters he faced at the 2016 Futures Game and reached the majors that summer.",
+    "entered": "International signing out of the Dominican Republic, 2012, Nationals",
+    "deal": {
+     "years": "3 years",
+     "total": "$30M",
+     "perYear": "$10M"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/lopez-to-represent-nationals-in-futures-game-c186728694"
+    },
+    "size": "6' 1\", 225 lbs",
+    "age": "32"
+   },
+   "Ozzie Albies": {
+    "hometown": "Willemstad, Curacao",
+    "blurb": "Signed with the Braves as a teenager for $350,000. Climbed quickly through the minors and was in the big leagues by age 20.",
+    "entered": "International signing out of Curacao, 2013, Braves",
+    "deal": {
+     "years": "1 year",
+     "total": "$7M",
+     "perYear": "$7M",
+     "kind": "2027 club option, exercised"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/ronald-acuna-jr-ozzie-albies-club-options-exercised-by-braves"
+    },
+    "size": "5' 7\", 165 lbs",
+    "age": "29"
+   },
+   "Dylan Lee": {
+    "hometown": "Dinuba, California",
+    "before": [
+     {
+      "team": "College of the Sequoias",
+      "note": "Junior college in Visalia, California"
+     },
+     {
+      "team": "Fresno State",
+      "years": "2015-16"
+     }
+    ],
+    "blurb": "Pitched two seasons at junior college before moving to Fresno State. The Bulldogs won their second straight Mountain West championship in 2016.",
+    "entered": "2016 draft, round 10, Marlins",
+    "deal": {
+     "years": "1 year",
+     "kind": "Arbitration, salary not set yet"
+    },
+    "source": {
+     "title": "Fresno State Athletics",
+     "url": "https://gobulldogs.com/news/2016/5/27/_Dogs_close_out_championship_season_at_MW_Tournament"
+    },
+    "size": "6' 3\", 214 lbs",
+    "age": "32"
+   },
+   "Bryce Elder": {
+    "hometown": "Decatur, Texas",
+    "before": [
+     {
+      "team": "Texas",
+      "years": "2018-20"
+     }
+    ],
+    "blurb": "Had a 2.93 ERA and led Texas with 86 strikeouts in 2019, then was a Collegiate Baseball All-American in the shortened 2020 season. As a freshman in 2018, he pitched for a Texas team that won the Big 12 and reached the College World Series.",
+    "entered": "2020 draft, round 5, pick 156, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Arbitration, salary not set yet"
+    },
+    "source": {
+     "title": "Texas Athletics",
+     "url": "https://texaslonghorns.com/news/2020/6/11/baseballs-elder-drafted-by-the-atlanta-braves-in-2020-mlb-draft"
+    },
+    "size": "6' 2\", 220 lbs",
+    "age": "27"
+   },
+   "Joey Wentz": {
+    "hometown": "Lawrence, Kansas",
+    "before": [
+     {
+      "team": "Shawnee Mission East High School",
+      "years": "Class of 2016"
+     }
+    ],
+    "blurb": "Went 9-0 without allowing an earned run in 51 innings as a high school senior. His team won the Kansas Class 6A state championship.",
+    "entered": "2016 draft, pick 40, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Arbitration, salary not set yet"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/player/joey-wentz-666214"
+    },
+    "size": "6' 5\", 220 lbs",
+    "age": "29"
+   },
+   "Grant Holmes": {
+    "hometown": "Conway, South Carolina",
+    "before": [
+     {
+      "team": "Conway High School",
+      "years": "Class of 2014"
+     }
+    ],
+    "blurb": "Had a 0.35 ERA with 82 strikeouts in 40 innings as a high school senior. Was South Carolina's Gatorade Player of the Year.",
+    "entered": "2014 draft, round 1, pick 22, Dodgers",
+    "deal": {
+     "years": "1 year",
+     "kind": "Pre-arbitration"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/dodgers-select-rhp-grant-holmes-with-first-round-pick-of-2014-mlb-draft/c-78446192"
+    },
+    "size": "6' 0\", 226 lbs",
+    "age": "30"
+   },
+   "Spencer Schwellenbach": {
+    "hometown": "Saginaw, Michigan",
+    "before": [
+     {
+      "team": "Nebraska",
+      "years": "2019-21"
+     }
+    ],
+    "blurb": "Batted third, played shortstop and closed games in 2021. Won the John Olerud Award as the best two-way player in college and was Big Ten Player of the Year. Nebraska went 34-14, won the Big Ten and reached a regional final.",
+    "entered": "2021 draft, round 2, pick 59, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Pre-arbitration"
+    },
+    "source": {
+     "title": "Nebraska Athletics",
+     "url": "https://huskers.com/news/2021/06/16/schwellenbach-named-john-olerud-two-way-player-of-the-year"
+    },
+    "size": "6' 1\", 200 lbs",
+    "age": "26"
+   },
+   "Dylan Dodd": {
+    "hometown": "Danville, Illinois",
+    "before": [
+     {
+      "team": "Kankakee Community College",
+      "years": "2017-18"
+     },
+     {
+      "team": "Southeast Missouri State",
+      "years": "2019-21"
+     }
+    ],
+    "blurb": "Went 9-2 with 120 strikeouts in 2021 and was Ohio Valley Conference Pitcher of the Year. Southeast Missouri won the conference tournament and played in an NCAA regional.",
+    "entered": "2021 draft, round 3, pick 96, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Pre-arbitration"
+    },
+    "source": {
+     "title": "SEMO Athletics",
+     "url": "https://semoredhawks.com/news/2021/7/12/baseball-dodd-drafted-in-third-round-by-atlanta-braves-becomes-highest-draft-pick-in-school-history.aspx"
+    },
+    "size": "6' 2\", 210 lbs",
+    "age": "28"
+   },
+   "Hurston Waldrep": {
+    "hometown": "Cairo, Georgia",
+    "before": [
+     {
+      "team": "Southern Miss",
+      "years": "2021-22"
+     },
+     {
+      "team": "Florida",
+      "years": "2023"
+     }
+    ],
+    "blurb": "Struck out 140 for Southern Miss in 2022, when it reached its first super regional. Went 10-3 with 156 strikeouts for Florida in 2023. The Gators finished second at the College World Series.",
+    "entered": "2023 draft, round 1, pick 24, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Under team control, salary not set"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/braves/news/hurston-waldrep-drafted-no-24-by-braves-in-2023-mlb-draft"
+    },
+    "size": "6' 2\", 210 lbs",
+    "age": "24"
+   },
+   "AJ Smith-Shawver": {
+    "hometown": "Fort Worth, Texas",
+    "before": [
+     {
+      "team": "Colleyville Heritage High School",
+      "years": "Class of 2021"
+     }
+    ],
+    "blurb": "Was also a star quarterback, throwing for 2,616 yards and 25 touchdowns as a senior. Passed up college football at Texas Tech to sign, then reached the majors in 2023.",
+    "entered": "2021 draft, round 7, pick 217, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Under team control, salary not set"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/aj-smith-shawver-signs-over-slot-with-braves"
+    },
+    "size": "6' 3\", 205 lbs",
+    "age": "24"
+   },
+   "JR Ritchie": {
+    "hometown": "Bainbridge Island, Washington",
+    "before": [
+     {
+      "team": "Bainbridge High School",
+      "years": "Class of 2022"
+     }
+    ],
+    "blurb": "Had a 0.30 ERA with 84 strikeouts and four walks in 39 innings as a senior. Was Washington's Gatorade Player of the Year and signed instead of going to UCLA.",
+    "entered": "2022 draft, pick 35, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Under team control, salary not set"
+    },
+    "source": {
+     "title": "Sports Illustrated",
+     "url": "https://www.si.com/high-school/washington/2022/07/18/bainbridge-pitcher-jr-ritchie-selected-no-35-overall-by-the-atlanta-braves"
+    },
+    "size": "6' 2\", 185 lbs",
+    "age": "23"
+   },
+   "Didier Fuentes": {
+    "hometown": "Tolu, Colombia",
+    "blurb": "Signed at 16 and climbed from the Dominican Summer League through the Braves' farm system. Made his major league debut in June 2025, just after turning 20.",
+    "entered": "International signing out of Colombia, 2022, Braves",
+    "deal": {
+     "years": "1 year",
+     "kind": "Under team control, salary not set"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/player/didier-fuentes-800311"
+    },
+    "size": "6' 0\", 170 lbs",
+    "age": "21"
+   },
+   "Ray Kerr": {
+    "hometown": "Sacramento, California",
+    "before": [
+     {
+      "team": "Lassen College",
+      "note": "Junior college in California"
+     }
+    ],
+    "blurb": "Signed with Seattle as a free agent after junior college. Worked up through the minors, was traded to San Diego and made his major league debut in 2022.",
+    "entered": "Signed as a free agent, 2017, Mariners",
+    "deal": {
+     "years": "1 year",
+     "kind": "Under team control, salary not set"
+    },
+    "source": {
+     "title": "MiLB.com",
+     "url": "https://www.milb.com/player/ray-kerr-678061"
+    },
+    "size": "6' 3\", 185 lbs",
+    "age": "32"
+   },
+   "Mitchell Parker": {
+    "hometown": "Albuquerque, New Mexico",
+    "before": [
+     {
+      "team": "San Jacinto College",
+      "years": "2019-20",
+      "note": "Junior college in Texas"
+     }
+    ],
+    "blurb": "Went 6-0 with 111 strikeouts in 64 innings as a freshman. Was 5-0 with a 1.19 ERA in the shortened 2020 season and led junior college pitchers in strikeouts.",
+    "entered": "2020 draft, round 5, pick 153, Nationals",
+    "deal": {
+     "years": "1 year",
+     "kind": "Contract tendered for 2027, salary not reported"
+    },
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mitchell_Parker"
+    },
+    "size": "6' 4\", 239 lbs",
+    "age": "27"
+   }
+  },
+  "coaches": {
+   "Walt Weiss": {
+    "hometown": "Suffern, New York",
+    "recordHere": "94-68 since 2026",
+    "careerPro": "377-433 as an MLB manager",
+    "careerCollege": null,
+    "postseason": "3-4 in the 2026 playoffs: beat the Phillies, then lost to the Dodgers in the NL Division Series",
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Manager",
+      "record": "94-68",
+      "note": "Won the NL East and finished second for NL Manager of the Year"
+     },
+     {
+      "years": "2018-25",
+      "team": "Atlanta Braves",
+      "role": "Bench coach",
+      "record": null,
+      "note": "Earned a World Series ring in 2021"
+     },
+     {
+      "years": "2013-16",
+      "team": "Colorado Rockies",
+      "role": "Manager",
+      "record": "283-365",
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "North Carolina",
+      "years": null,
+      "note": "Three all-conference seasons."
+     },
+     {
+      "level": "Pro",
+      "team": "Athletics, Marlins, Rockies and Braves",
+      "years": "1987-2000",
+      "note": "Shortstop. 1988 AL Rookie of the Year, 1989 World Series champion, 1998 All-Star."
+     }
+    ],
+    "highlights": [
+     "Led the Braves to a 94-68 record and the NL East title in his first season.",
+     "Beat the Phillies in the 2026 Wild Card Series, the team's first playoff series win since 2021.",
+     "Won the 1988 AL Rookie of the Year award as a player."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": "3 years, signed November 2025, with a club option for 2029",
+     "through": "2028",
+     "buyout": null,
+     "note": "The Braves have not released his salary, and no outlet has reported it.",
+     "source": "MLB.com"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/walt-weiss-finishes-2nd-in-nl-manager-of-the-year"
+    }
+   },
+   "Alex Anthopoulos": {
+    "hometown": "Montreal, Quebec, Canada",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2017-now",
+      "team": "Atlanta Braves",
+      "role": "President of baseball operations and GM",
+      "record": null,
+      "note": "Won the 2021 World Series"
+     },
+     {
+      "years": "2016-17",
+      "team": "Los Angeles Dodgers",
+      "role": "Vice president of baseball operations",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2009-15",
+      "team": "Toronto Blue Jays",
+      "role": "General manager",
+      "record": null,
+      "note": "Executive of the Year in 2015"
+     },
+     {
+      "years": "2003-09",
+      "team": "Toronto Blue Jays",
+      "role": "Scouting coordinator, then assistant GM",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2000-03",
+      "team": "Montreal Expos",
+      "role": "Scouting and front office",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Built the Braves team that won the 2021 World Series.",
+     "Was the first Canadian general manager to win a World Series.",
+     "Was named Executive of the Year in 2015 with Toronto."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": "Extended in January 2024",
+     "through": "2031",
+     "buyout": null,
+     "note": "The Braves did not disclose the salary.",
+     "source": "ESPN"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://mlb.com/news/alex-anthopoulos-signs-extension-with-braves-through-2031"
+    }
+   },
+   "Tony Mansolino": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": "60-59 as an MLB interim manager",
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Bench coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Baltimore Orioles",
+      "role": "Interim manager",
+      "record": "60-59",
+      "note": null
+     },
+     {
+      "years": "2021-25",
+      "team": "Baltimore Orioles",
+      "role": "Third base coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020",
+      "team": "Cleveland",
+      "role": "Third base coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Vanderbilt",
+      "years": null,
+      "note": "Infielder."
+     },
+     {
+      "level": "Pro",
+      "team": "Minor and independent leagues",
+      "years": "2005-10",
+      "note": "Drafted by the Pirates."
+     }
+    ],
+    "highlights": [
+     "Went 60-59 as Baltimore's interim manager in 2025."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/braves-hire-tony-mansolino-j-p-martinez-as-coaches"
+    }
+   },
+   "Jeremy Hefner": {
+    "hometown": "Perkins, Oklahoma",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Pitching coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-25",
+      "team": "New York Mets",
+      "role": "Pitching coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Seminole State College",
+      "years": null,
+      "note": "Two seasons."
+     },
+     {
+      "level": "College",
+      "team": "Oral Roberts",
+      "years": null,
+      "note": "Pitcher. Went 9-2 with a 3.03 ERA as a junior."
+     },
+     {
+      "level": "Pro",
+      "team": "New York Mets",
+      "years": "2012-13",
+      "note": "Pitcher."
+     }
+    ],
+    "highlights": [
+     "Ran the Mets pitching staff for six seasons."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/braves-hire-jeremy-hefner-as-pitching-coach"
+    }
+   },
+   "Tim Hyers": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-now",
+      "team": "Atlanta Braves",
+      "role": "Hitting coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-24",
+      "team": "Texas Rangers",
+      "role": "Hitting coach",
+      "record": null,
+      "note": "Won the 2023 World Series"
+     },
+     {
+      "years": "2018-21",
+      "team": "Boston Red Sox",
+      "role": "Hitting coach",
+      "record": null,
+      "note": "Won the 2018 World Series"
+     },
+     {
+      "years": "2016-17",
+      "team": "Los Angeles Dodgers",
+      "role": "Assistant hitting coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "Pro",
+      "team": "Padres, Tigers and Marlins",
+      "years": "1994-99",
+      "note": "First baseman."
+     }
+    ],
+    "highlights": [
+     "Won World Series rings with Boston in 2018 and Texas in 2023."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "ESPN",
+     "url": "https://www.espn.com/mlb/story/_/id/41983355/braves-hire-tim-hyers-hitting-coach-replacing-kevin-seitzer"
+    }
+   },
+   "Darnell Coles": {
+    "hometown": "Rialto, California",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Assistant hitting coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-25",
+      "team": "Washington Nationals",
+      "role": "Hitting coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-21",
+      "team": "Arizona Diamondbacks",
+      "role": "Hitting coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-18",
+      "team": "Milwaukee Brewers",
+      "role": "Hitting coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014",
+      "team": "Detroit Tigers",
+      "role": "Assistant hitting coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "Pro",
+      "team": "Mariners, Tigers, Pirates, Blue Jays, Rockies and others",
+      "years": "1983-97",
+      "note": "Third baseman and outfielder. First-round pick in 1980."
+     }
+    ],
+    "highlights": [
+     "Has been a big league hitting coach since 2014."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/braves-finalize-2026-mlb-coaching-staff"
+    }
+   },
+   "J.P. Martinez": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Bullpen coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "San Francisco Giants",
+      "role": "Pitching coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-24",
+      "team": "San Francisco Giants",
+      "role": "Assistant pitching coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-20",
+      "team": "Minnesota Twins",
+      "role": "Minor league pitching coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was the Giants' head pitching coach in 2025."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/braves-hire-tony-mansolino-j-p-martinez-as-coaches"
+    }
+   },
+   "Antoan Richardson": {
+    "hometown": "Bahamas",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "First base coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "New York Mets",
+      "role": "First base coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-23",
+      "team": "San Francisco Giants",
+      "role": "First base coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Vanderbilt",
+      "years": "2004-05",
+      "note": "Outfielder."
+     },
+     {
+      "level": "Pro",
+      "team": "Braves and Yankees, among others",
+      "years": null,
+      "note": "Reached the majors in 2011."
+     }
+    ],
+    "highlights": [
+     "Helped Juan Soto steal 38 bases for the Mets in 2025, more than triple Soto's old career high."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this. The Mets reportedly offered him more than $300,000 a year to stay after 2025.",
+     "source": "New York Post (reported)"
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/antoan-richardson-discusses-leaving-mets-for-braves"
+    }
+   },
+   "Tommy Watkins": {
+    "hometown": "Fort Myers, Florida",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Third base coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-25",
+      "team": "Minnesota Twins",
+      "role": "Third base coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-21",
+      "team": "Minnesota Twins",
+      "role": "First base coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-18",
+      "team": "Minnesota Twins",
+      "role": "Minor league coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "Pro",
+      "team": "Minnesota Twins organization",
+      "years": "1998-2009",
+      "note": "Infielder."
+     }
+    ],
+    "highlights": [
+     "Spent 26 seasons with the Twins as a player and coach before joining the Braves."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/braves-finalize-2026-mlb-coaching-staff"
+    }
+   },
+   "Dustin Garneau": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Catching coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Colorado Rockies",
+      "role": "Bullpen coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "Colorado Rockies",
+      "role": "Organization catching coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Cal State Fullerton",
+      "years": null,
+      "note": "Catcher."
+     },
+     {
+      "level": "Pro",
+      "team": "Rockies, Athletics, White Sox, Angels, Astros and Tigers",
+      "years": "2015-22",
+      "note": "Catcher."
+     }
+    ],
+    "highlights": [
+     "Caught in the majors from 2015 to 2022."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/braves-finalize-2026-mlb-coaching-staff"
+    }
+   },
+   "Eddie Pérez": {
+    "hometown": "Ciudad Ojeda, Venezuela",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2022-now",
+      "team": "Atlanta Braves",
+      "role": "Major league coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2007-21",
+      "team": "Atlanta Braves",
+      "role": "Bullpen coach, later first base coach and other roles",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "Pro",
+      "team": "Atlanta Braves and others",
+      "years": "1995-2005",
+      "note": "Catcher. 11 big league seasons, nine with the Braves."
+     }
+    ],
+    "highlights": [
+     "Had a two-run single in the game that won the Braves the 1999 National League pennant.",
+     "Has been part of the Braves coaching staff since 2007."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/es/news/bravos-mantienen-a-eduardo-perez-en-el-nuevo-cuerpo-tecnico-de-walt-weiss"
+    }
+   },
+   "Tony Diaz": {
+    "hometown": "Dominican Republic",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Braves",
+      "role": "Major league coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-24",
+      "team": "Minnesota Twins",
+      "role": "Third base coach, then assistant bench coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-18",
+      "team": "Colorado Rockies",
+      "role": "First base coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2000-16",
+      "team": "Colorado Rockies",
+      "role": "Minor league coach and manager",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Spent 17 seasons in the Rockies farm system before reaching a big league staff."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Braves have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "MLB.com",
+     "url": "https://www.mlb.com/news/braves-finalize-2026-mlb-coaching-staff"
+    }
+   }
+  }
  }
 }

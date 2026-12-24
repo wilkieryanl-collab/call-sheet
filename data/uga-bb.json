@@ -5,7 +5,7 @@
   "hotSeat": "Safe, two straight NCAA Tournament trips",
   "name": "Mike White",
   "note": "In his fifth season in Athens. His extension, announced in September 2025, adds a $100,000 raise every year.",
-  "recordHere": null,
+  "recordHere": "88-60",
   "salary": "About $4.0M for 2026-27 (contract via AJC)",
   "salaryRank": null,
   "since": "2022",
@@ -13,15 +13,15 @@
    {
     "name": "Antonio Reynolds Dean",
     "role": "Associate head coach",
-    "salary": null,
+    "salary": "$457,500 (2025 payroll records)",
     "contract": null,
-    "source": null,
+    "source": "OpenPayrolls",
     "note": null
    },
    {
     "name": "Jonas Hayes",
     "role": "Assistant coach",
-    "salary": "$375,000",
+    "salary": "$375,000 (2026)",
     "contract": null,
     "source": "Athens Banner-Herald",
     "note": "Hired April 2026 after four seasons as Georgia State head coach"
@@ -29,17 +29,17 @@
    {
     "name": "Jarvis Hayes",
     "role": "Assistant coach",
-    "salary": null,
+    "salary": "$300,000 (2026)",
     "contract": null,
-    "source": null,
+    "source": "Athens Banner-Herald",
     "note": "Hired in April 2026"
    },
    {
     "name": "Todd Abernethy",
     "role": "Assistant coach",
-    "salary": null,
+    "salary": "$300,000 (2025)",
     "contract": null,
-    "source": null,
+    "source": "Athens Banner-Herald",
     "note": "Second season on staff"
    },
    {
@@ -1612,5 +1612,515 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Kanon Catchings": {
+    "hometown": "Brownsburg, Indiana",
+    "size": "6' 9\", 220 lbs"
+   },
+   "Blue Cain": {
+    "hometown": "Knoxville, Tennessee",
+    "size": "6' 5\", 195 lbs"
+   },
+   "Marcus \"Smurf\" Millender": {
+    "hometown": "Houston, Texas",
+    "size": "5' 11\", 175 lbs"
+   },
+   "Kareem Stagg": {
+    "hometown": "Chesapeake, Virginia",
+    "size": "6' 8\", 230 lbs"
+   },
+   "James Scott": {
+    "hometown": "Fayetteville, North Carolina",
+    "size": "6' 11\", 225 lbs"
+   },
+   "Freddie Dilione V": {
+    "hometown": "Fayetteville, North Carolina",
+    "size": "6' 5\", 190 lbs"
+   },
+   "Brady Dunlap": {
+    "hometown": "Studio City, California",
+    "size": "6' 8\", 200 lbs"
+   },
+   "Andrew Osasuyi": {
+    "hometown": "Magenta, Italy",
+    "size": "6' 10\", 210 lbs"
+   },
+   "Donovan Williams Jr.": {
+    "hometown": "Orlando, Florida",
+    "size": "6' 2\", 190 lbs"
+   },
+   "Mading Kuany": {
+    "hometown": "Melbourne, Australia",
+    "size": "6' 9\", 200 lbs"
+   },
+   "Hakeem Weems": {
+    "hometown": "Atlanta, Georgia",
+    "size": "6' 9\", 215 lbs"
+   },
+   "Kemauri \"Kemo\" Millender": {
+    "hometown": "Houston, Texas",
+    "size": "5' 11\", 165 lbs"
+   },
+   "David Ugonna Ike": {
+    "hometown": "Owerri, Nigeria",
+    "size": "7' 0\", 250 lbs"
+   },
+   "Markel Jennings": {
+    "hometown": "Watkinsville, Georgia",
+    "size": "5' 11\", 165 lbs"
+   },
+   "Brandon Klatsky": {
+    "hometown": "Colts Neck, New Jersey",
+    "size": "6' 4\", 175 lbs"
+   }
+  },
+  "coaches": {
+   "Mike White": {
+    "hometown": "Dunedin, Florida",
+    "recordHere": "88-60 since 2022",
+    "careerPro": null,
+    "careerCollege": "331-188 as a college head coach",
+    "postseason": "Two NCAA tournament trips here, both first-round losses. 6-6 all-time in the NCAA tournament.",
+    "stops": [
+     {
+      "years": "2022-present",
+      "team": "Georgia",
+      "role": "Head coach",
+      "record": "88-60",
+      "note": "NCAA tournament in 2025 and 2026"
+     },
+     {
+      "years": "2015-22",
+      "team": "Florida",
+      "role": "Head coach",
+      "record": "142-88",
+      "note": "Elite Eight in 2017"
+     },
+     {
+      "years": "2011-15",
+      "team": "Louisiana Tech",
+      "role": "Head coach",
+      "record": "101-40",
+      "note": null
+     },
+     {
+      "years": "2004-11",
+      "team": "Ole Miss",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2000-04",
+      "team": "Jacksonville State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Ole Miss",
+      "years": "1995-99",
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Took Florida to the Elite Eight in 2017.",
+     "Won at least one NCAA tournament game in four straight tournaments at Florida.",
+     "Led Georgia to 22 regular-season wins in 2025-26, a school record.",
+     "Won their 300th game as a head coach in November 2025."
+    ],
+    "pay": {
+     "salary": "About $4.0M for 2026-27",
+     "contract": "Extension announced September 2025, with a $100,000 raise each year",
+     "through": "2031",
+     "buyout": "40% of remaining pay if fired after this season",
+     "note": null,
+     "source": "AJC"
+    },
+    "source": {
+     "title": "Georgia Athletics: White receives contract extension",
+     "url": "https://georgiadogs.com/news/2025/9/26/mens-basketball-white-receives-contract-extension"
+    }
+   },
+   "Antonio Reynolds Dean": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Rhode Island",
+      "years": null,
+      "note": null
+     },
+     {
+      "level": "Pro",
+      "team": "Teams overseas, including in Spain and Argentina",
+      "years": null,
+      "note": "About a decade as a pro"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2022-present",
+      "team": "Georgia",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-22",
+      "team": "Clemson",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-17",
+      "team": "Rhode Island",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Is in the Rhode Island athletics Hall of Fame."
+    ],
+    "pay": {
+     "salary": "$457,500 (2025 payroll records)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The reported starting salary in 2022 was $400,000.",
+     "source": "OpenPayrolls"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/antonio-reynolds-dean/3899"
+    }
+   },
+   "Jonas Hayes": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Western Carolina",
+      "years": "1999-2000",
+      "note": null
+     },
+     {
+      "level": "College",
+      "team": "Georgia",
+      "years": "2001-04",
+      "note": "Forward"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Georgia",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-26",
+      "team": "Georgia State",
+      "role": "Head coach",
+      "record": "48-78",
+      "note": null
+     },
+     {
+      "years": "2018-22",
+      "team": "Xavier",
+      "role": "Assistant, then interim head coach",
+      "record": null,
+      "note": "Led Xavier to the 2022 NIT title"
+     },
+     {
+      "years": "2013-18",
+      "team": "Georgia",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Won the 2022 NIT as Xavier's interim head coach."
+    ],
+    "pay": {
+     "salary": "$375,000 (2026)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "Athens Banner-Herald"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/jonas-hayes/4270"
+    }
+   },
+   "Jarvis Hayes": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Western Carolina",
+      "years": "1999-2000",
+      "note": null
+     },
+     {
+      "level": "College",
+      "team": "Georgia",
+      "years": "2001-03",
+      "note": "Two-time first-team All-SEC"
+     },
+     {
+      "level": "Pro",
+      "team": "Washington, Detroit and New Jersey",
+      "years": "2003-10",
+      "note": "10th pick in the 2003 NBA draft"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Georgia",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-26",
+      "team": "Georgia State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Morehouse",
+      "role": "One season",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Played 427 games in the NBA and averaged 8.3 points."
+    ],
+    "pay": {
+     "salary": "$300,000 (2026)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "Athens Banner-Herald"
+    },
+    "source": {
+     "title": "Wikipedia: Jarvis Hayes",
+     "url": "https://en.wikipedia.org/wiki/Jarvis_Hayes"
+    }
+   },
+   "Todd Abernethy": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Ole Miss",
+      "years": null,
+      "note": "Guard. SEC Sixth Man of the Year in 2004-05 and later All-SEC."
+     },
+     {
+      "level": "Pro",
+      "team": "Teams in Europe",
+      "years": null,
+      "note": "Six seasons in the Netherlands, Estonia, Latvia, Poland and Ukraine"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Georgia",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-25",
+      "team": "Florida Atlantic",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-19",
+      "team": "Trinity International",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-18",
+      "team": "Ole Miss",
+      "role": "Recruiting staff, then assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Was on the staff when Florida Atlantic reached the 2023 Final Four."
+    ],
+    "pay": {
+     "salary": "$300,000 (2025)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "This was the starting salary.",
+     "source": "Athens Banner-Herald"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/todd-abernethy/4175"
+    }
+   },
+   "Pat Blake": {
+    "played": [],
+    "stops": [
+     {
+      "years": "2023-present",
+      "team": "Georgia",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-23",
+      "team": "Eastern Kentucky",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-19",
+      "team": "Coastal Carolina",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Chipola College",
+      "role": "Assistant, then head coach",
+      "record": "62-30",
+      "note": "Three seasons as head coach"
+     }
+    ],
+    "highlights": [
+     "Was Florida's junior college state Coach of the Year in 2014."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Georgia pay is public record, but no 2026 figure for them turned up.",
+     "source": null
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/pat-blake/4013"
+    }
+   },
+   "Darryl Hardin": {
+    "played": [],
+    "stops": [
+     {
+      "years": "2024-present",
+      "team": "Georgia",
+      "role": "Player development, listed as assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "1Family Hoops (Orlando)",
+      "role": "Founder and head coach of a youth program",
+      "record": null,
+      "note": "11 years"
+     }
+    ],
+    "highlights": [
+     "Helped develop more than 70 players who went on to play NCAA basketball."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Georgia pay is public record, but no 2026 figure for them turned up.",
+     "source": null
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/darryl-hardin/4144"
+    }
+   },
+   "Collin Crane": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Carson-Newman",
+      "years": null,
+      "note": null
+     }
+    ],
+    "stops": [
+     {
+      "years": "2022-present",
+      "team": "Georgia",
+      "role": "Director of athletic performance for men's basketball",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-22",
+      "team": "Mississippi State",
+      "role": "Basketball strength coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-15",
+      "team": "Missouri State",
+      "role": "Strength coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012-14",
+      "team": "Florida",
+      "role": "Assistant strength coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Spent five seasons running basketball strength training at Mississippi State."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Georgia pay is public record, but no 2026 figure for them turned up.",
+     "source": null
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/news/2022/5/12/mens-basketball-crane-named-bulldogs-director-of-athletic-performance"
+    }
+   }
+  }
  }
 }

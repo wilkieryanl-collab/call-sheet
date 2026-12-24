@@ -5,7 +5,7 @@
   "hotSeat": "Safe: extended through 2030, consistent winner",
   "name": "Dustin Kerns",
   "note": "Eighth season. Signed a six-year extension in April 2024. The school did not announce the pay in that deal, but public payroll data shows $375,000 for 2025.",
-  "recordHere": "142 wins",
+  "recordHere": "142-97",
   "salary": "$375,000 (2025)",
   "salaryRank": null,
   "since": "2019",
@@ -1549,5 +1549,475 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Ben Kopetzki": {
+    "hometown": "Andover, Minnesota",
+    "size": "6' 0\", 185 lbs"
+   },
+   "Jonathan Moss": {
+    "hometown": "Owensboro, Kentucky",
+    "size": "6' 1\", 178 lbs"
+   },
+   "Jaylen Colon": {
+    "hometown": "Acworth, Georgia",
+    "size": "6' 2\", 177 lbs"
+   },
+   "Eren Banks": {
+    "hometown": "Eatonton, Georgia",
+    "size": "6' 3\", 190 lbs"
+   },
+   "Da'Mori Lytch": {
+    "hometown": "Dillon, South Carolina",
+    "size": "6' 6\", 200 lbs"
+   },
+   "Chad Moodie": {
+    "hometown": "Grayson, Georgia",
+    "size": "6' 8\", 225 lbs"
+   },
+   "Ted Neal": {
+    "hometown": "Greensboro, Georgia",
+    "size": "6' 7\", 200 lbs"
+   },
+   "Hermann Koffi": {
+    "hometown": "Quebec City, Quebec, Canada",
+    "size": "6' 4\", 203 lbs"
+   },
+   "Mason Costello": {
+    "hometown": "Waukee, Iowa",
+    "size": "6' 4\", 195 lbs"
+   },
+   "Andrin Njock": {
+    "hometown": "Winterthur, Switzerland",
+    "size": "6' 6\", 205 lbs"
+   },
+   "Rrezon Elezaj": {
+    "hometown": "Strathalbyn, Kosovo",
+    "size": "7' 2\", 242 lbs"
+   },
+   "Bryan Chretien": {
+    "hometown": "Amiens, France",
+    "size": "7' 0\", 235 lbs"
+   },
+   "Luke Ledford": {
+    "hometown": "Raleigh, North Carolina",
+    "size": "6' 3\", 190 lbs"
+   }
+  },
+  "coaches": {
+   "Dustin Kerns": {
+    "hometown": "Kingsport, Tennessee",
+    "recordHere": "142-97 since 2019",
+    "careerPro": null,
+    "careerCollege": "173-134 as a college head coach",
+    "postseason": "One NCAA Tournament (2021) and one NIT (2024) here",
+    "stops": [
+     {
+      "years": "2019-present",
+      "team": "App State",
+      "role": "Head coach",
+      "record": "142-97",
+      "note": "Sun Belt tournament and regular-season titles"
+     },
+     {
+      "years": "2017-19",
+      "team": "Presbyterian",
+      "role": "Head coach",
+      "record": "31-37",
+      "note": "Took over after 12 straight losing seasons"
+     },
+     {
+      "years": "2013-17",
+      "team": "Wofford",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2007-13",
+      "team": "Santa Clara",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2004-07",
+      "team": "Wofford",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2003-04",
+      "team": "Tennessee",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2002-03",
+      "team": "Tennessee Tech",
+      "role": "Director of basketball operations",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Won the 2021 Sun Belt tournament and reached the NCAA Tournament.",
+     "Went 27-7 in 2023-24, won the Sun Belt regular season and played in the NIT."
+    ],
+    "pay": {
+     "salary": "$375,000 (2025)",
+     "contract": "6-year extension, signed April 2024",
+     "through": "2029-30",
+     "buyout": null,
+     "note": "The school did not announce pay or buyout terms for the 2024 extension. His pay was $325,000 under the earlier deal.",
+     "source": "OpenPayrolls, Watauga Democrat"
+    },
+    "source": {
+     "title": "Watauga Democrat",
+     "url": "https://www.wataugademocrat.com/sports/asu_sports/kerns-app-state-agree-to-contract-extension-through-2029-30-season/article_29c82810-f2a7-11ee-8d05-07cf620d169e.html"
+    }
+   },
+   "Bob Szorc": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2019-present",
+      "team": "App State",
+      "role": "Assistant, associate head coach since 2025",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-19",
+      "team": "Presbyterian",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-17",
+      "team": "Delta State",
+      "role": "Assistant, then associate head coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Runs a defense that has ranked in the national top 50 in points allowed every season since 2020-21."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/bob-szorc/1378"
+    }
+   },
+   "Jonathan Mitchell": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Mercer",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "Birmingham Squadron (G League)",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-23",
+      "team": "Stetson",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-19",
+      "team": "Georgia",
+      "role": "Assistant role under Tom Crean",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Named to a 2026 list of the top 100 mid-major assistants."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/jonathan-mitchell/1815"
+    }
+   },
+   "AJ Clark": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Eastern Kentucky",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-24",
+      "team": "Palm Beach Atlantic",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-22",
+      "team": "Georgia Southwestern State",
+      "role": "Assistant, defensive and recruiting coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Young Harris",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Helped Eastern Kentucky win 18 games in 2024-25."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/aj-clark/1840"
+    }
+   },
+   "Bradley Fey": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2019-present",
+      "team": "App State",
+      "role": "Staff role, assistant coach since 2023",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "Before 2019",
+      "team": "Presbyterian",
+      "role": "Staff",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "Two seasons",
+      "team": "Jacksonville",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "DePauw",
+      "years": null,
+      "note": "Played 89 games over four seasons"
+     }
+    ],
+    "highlights": [
+     "Was on staff for App State's 2021 run to the NCAA Tournament."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff.aspx?staff=1380"
+    }
+   },
+   "Carson Barrett": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Purdue",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Purdue",
+      "years": "2020-24",
+      "note": "Walk-on guard. Played 28 games."
+     }
+    ],
+    "highlights": [
+     "Spent two seasons learning under Purdue coach Matt Painter."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/carson-barrett/1826"
+    }
+   },
+   "Michael Henson": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026",
+      "team": "App State",
+      "role": "Director of basketball operations",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Handles day-to-day basketball operations."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/sports/mens-basketball/coaches"
+    }
+   },
+   "Patrick Brooks": {
+    "hometown": "Salisbury, North Carolina",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026",
+      "team": "App State",
+      "role": "Athletic performance coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "West Georgia",
+      "role": "Strength and conditioning graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Worked with App State basketball and women's golf as a student before returning."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "West Georgia Athletics",
+     "url": "https://uwgathletics.com/sports/womens-volleyball/roster/staff/patrick-brooks/20"
+    }
+   }
+  }
  }
 }

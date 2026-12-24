@@ -1819,5 +1819,131 @@
    "title": "VegasInsider Australian Open odds",
    "url": "https://www.vegasinsider.com/tennis/odds/australian-open/"
   }
- ]
+ ],
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Elena Rybakina": {
+    "hometown": "Moscow, Russia",
+    "before": [
+     {
+      "team": "Junior tennis in Moscow, including Spartak Tennis Club",
+      "note": "Started playing pro events at 15"
+     }
+    ],
+    "blurb": "Started in gymnastics and figure skating before tennis. She reached No. 3 in the world junior rankings. She has represented Kazakhstan since 2018.",
+    "entered": "Turned pro in 2014",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Elena_Rybakina"
+    }
+   },
+   "Mirra Andreeva": {
+    "hometown": "Krasnoyarsk, Russia",
+    "before": [
+     {
+      "team": "Junior tennis",
+      "note": "Turned pro at 15"
+     }
+    ],
+    "blurb": "Won her first four pro titles in 2022. She lost the 2023 Australian Open girls' final in three sets to her friend Alina Korneeva. She soon left junior tennis behind.",
+    "entered": "Turned pro in 2022",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mirra_Andreeva"
+    }
+   },
+   "Aryna Sabalenka": {
+    "hometown": "Minsk, Belarus",
+    "before": [
+     {
+      "team": "National Tennis Academy, Minsk",
+      "note": "Turned pro at 17"
+     }
+    ],
+    "blurb": "Had a short junior career and never played a junior Grand Slam. The Belarus federation encouraged her to go straight into small pro events in 2015.",
+    "entered": "Turned pro in 2015",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Aryna_Sabalenka"
+    }
+   },
+   "Coco Gauff": {
+    "hometown": "Delray Beach, Florida",
+    "before": [
+     {
+      "team": "Junior tennis",
+      "note": "Turned pro at 14"
+     }
+    ],
+    "blurb": "Won the French Open girls' title in 2018 at 14 and reached No. 1 in the junior rankings. She also won the Junior Fed Cup with the United States and the Orange Bowl that year.",
+    "entered": "Turned pro in 2018",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Coco_Gauff"
+    }
+   },
+   "Jessica Pegula": {
+    "hometown": "Hilton Head, South Carolina",
+    "before": [
+     {
+      "team": "Junior tennis",
+      "note": "Turned pro in 2009 instead of playing college tennis"
+     }
+    ],
+    "blurb": "Was born in Buffalo, New York, and moved to Hilton Head before her teens. She was considered a late bloomer. She won two junior singles titles, in Hong Kong and Costa Rica.",
+    "entered": "Turned pro in 2009",
+    "source": {
+     "title": "WTA",
+     "url": "https://www.wtatennis.com/news/4245087/why-charleston-was-arguably-the-most-personal-title-of-pegulas-career"
+    }
+   },
+   "Iva Jovic": {
+    "hometown": "Torrance, California",
+    "before": [
+     {
+      "team": "Junior tennis",
+      "note": "Played her first pro event at 14"
+     }
+    ],
+    "blurb": "Helped the United States win the Junior Billie Jean King Cup in 2022. In 2024 she won junior doubles titles at the Australian Open and Wimbledon and reached No. 2 in the junior rankings.",
+    "entered": "Turned pro in 2022",
+    "source": {
+     "title": "ITF",
+     "url": "https://www.itftennis.com/en/news-and-media/articles/itf-class-of-2024-iva-jovic/"
+    }
+   },
+   "Taylor Townsend": {
+    "hometown": "Chicago, Illinois",
+    "before": [
+     {
+      "team": "XS Tennis in Chicago, then USTA training center in Boca Raton",
+      "note": "Turned pro at 16"
+     }
+    ],
+    "blurb": "Won the Australian Open girls' singles and doubles titles in 2012. She finished that year as the No. 1 junior in the world, the first American girl to do that since 1982.",
+    "entered": "Turned pro in 2012",
+    "source": {
+     "title": "USTA",
+     "url": "https://www.playerdevelopment.usta.com/Youth-Tennis/Junior-Competition/townsend_finishes_2012_at_no_1"
+    }
+   },
+   "Dasha Vidmanova": {
+    "hometown": "Prague, Czech Republic",
+    "before": [
+     {
+      "team": "Georgia",
+      "years": "2022-25"
+     }
+    ],
+    "blurb": "Won NCAA titles in doubles in 2024 and singles in November 2024. She was SEC Player of the Year in 2025. Georgia won the 2025 NCAA team title, plus the SEC Tournament and national indoor titles.",
+    "entered": "Turned pro in 2025",
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/news/2025/5/14/womens-tennis-vidmanova-as-good-as-georgias-ever-had"
+    }
+   }
+  },
+  "coaches": {}
+ }
 }

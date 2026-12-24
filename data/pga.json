@@ -2280,5 +2280,125 @@
  ],
  "teamGolf": "The United States beat the Internationals 17-13 at Medinah in September for its 11th straight Presidents Cup. The Ryder Cup is September 17 to 19, 2027 at Adare Manor in Ireland, with Jim Furyk captaining the Americans and Luke Donald leading Europe.",
  "tldr": "The tour is on holiday break. Scottie Scheffler owns golf again, LIV Golf has filed for bankruptcy, and the 2027 season opens January 21 in California.",
- "updatedAt": "2026-12-24"
+ "updatedAt": "2026-12-24",
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Scottie Scheffler": {
+    "hometown": "Dallas, Texas",
+    "before": [
+     {
+      "team": "Texas",
+      "years": "2014-18"
+     }
+    ],
+    "blurb": "Won the Big 12 individual title as a freshman in 2015 and was named the top freshman in the country. He was a three-time All-American. Texas won three Big 12 team titles in his four years and was national runner-up in 2016.",
+    "entered": "Turned pro in 2018",
+    "source": {
+     "title": "PGA Tour",
+     "url": "https://www.pgatour.com/article/news/tour-insider/2023/03/20/looking-back-at-scottie-scheffler-amateur-days-in-austin"
+    }
+   },
+   "Rory McIlroy": {
+    "hometown": "Holywood, County Down, Northern Ireland",
+    "before": [
+     {
+      "team": "Holywood Golf Club (junior and amateur golf)",
+      "note": "Turned pro at 18"
+     }
+    ],
+    "blurb": "Won the 2006 European Amateur and reached No. 1 in the world amateur rankings at 17. He was the low amateur at the 2007 Open Championship. He also played on Europe's winning Junior Ryder Cup team in 2004.",
+    "entered": "Turned pro in 2007",
+    "source": {
+     "title": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rory_McIlroy"
+    }
+   },
+   "Wyndham Clark": {
+    "hometown": "Denver, Colorado",
+    "before": [
+     {
+      "team": "Oklahoma State",
+      "years": "2012-16"
+     },
+     {
+      "team": "Oregon",
+      "years": "2016-17"
+     }
+    ],
+    "blurb": "Was Big 12 Player of the Year at Oklahoma State in 2014, when the team was national runner-up. At Oregon in 2017 he won the Pac-12 individual title and was Pac-12 Player of the Year. Oregon won the Pac-12 and finished second at the NCAA Championship.",
+    "entered": "Turned pro in 2017",
+    "source": {
+     "title": "Oregon Athletics",
+     "url": "https://goducks.com/sports/mens-golf/roster/wyndham-clark/6065"
+    }
+   },
+   "Matt Fitzpatrick": {
+    "hometown": "Sheffield, England",
+    "before": [
+     {
+      "team": "Northwestern",
+      "years": "2013",
+      "note": "One fall term"
+     }
+    ],
+    "blurb": "Won the 2012 British Boys Amateur and the 2013 U.S. Amateur. He was also low amateur at the 2013 Open Championship. He played just one fall season at Northwestern before leaving.",
+    "entered": "Turned pro in 2014",
+    "source": {
+     "title": "Northwestern Athletics",
+     "url": "https://nusports.com/news/2014/1/9/Matt_Fitzpatrick_To_Pursue_Full_Time_Amateur_Career"
+    }
+   },
+   "Cameron Young": {
+    "hometown": "Scarborough, New York",
+    "before": [
+     {
+      "team": "Wake Forest",
+      "years": "2015-19"
+     }
+    ],
+    "blurb": "Won five times in college, including three as a senior, and was a two-time All-American. In 2019 Wake Forest reached the NCAA quarterfinals, where he won his match.",
+    "entered": "Turned pro in 2019",
+    "source": {
+     "title": "Wake Forest Athletics",
+     "url": "https://godeacs.com/sports/mens-golf/roster/cameron-young/2167"
+    }
+   },
+   "Chris Gotterup": {
+    "hometown": "Little Silver, New Jersey",
+    "before": [
+     {
+      "team": "Rutgers",
+      "years": "2017-21"
+     },
+     {
+      "team": "Oklahoma",
+      "years": "2021-22"
+     }
+    ],
+    "blurb": "Was Big Ten Player of the Year at Rutgers. At Oklahoma in 2022 he won the Haskins Award as the best player in college golf. The Sooners won the Big 12 and reached the NCAA quarterfinals.",
+    "entered": "Turned pro in 2022",
+    "source": {
+     "title": "Oklahoma Athletics",
+     "url": "https://soonersports.com/sports/mgolf/roster/chris-gotterup/14800"
+    }
+   },
+   "Jacob Bridgeman": {
+    "hometown": "Inman, South Carolina",
+    "before": [
+     {
+      "team": "Clemson",
+      "years": "2018-22"
+     }
+    ],
+    "blurb": "Won five times in college, tying the school record. He won the 2022 ACC individual title and was ACC Player of the Year. Clemson won the ACC team title in 2021, and he won his match in the final.",
+    "entered": "Turned pro in 2022",
+    "source": {
+     "title": "Clemson Athletics",
+     "url": "https://clemsontigers.com/sports/mens-golf/roster/player/jacob-bridgeman"
+    }
+   }
+  },
+  "coaches": {}
+ }
 }

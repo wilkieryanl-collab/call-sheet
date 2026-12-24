@@ -13,7 +13,7 @@
    {
     "name": "Glenn Schumann",
     "role": "Defensive coordinator, inside linebackers",
-    "salary": "$2.2M",
+    "salary": "$2.2M (2026)",
     "contract": "Signed through Jan. 31, 2029",
     "source": "FootballScoop",
     "note": "Leaving to be Florida State head coach after the playoff"
@@ -21,7 +21,7 @@
    {
     "name": "Mike Bobo",
     "role": "Offensive coordinator, quarterbacks",
-    "salary": "$2.2M",
+    "salary": "$2.2M (2026)",
     "contract": "Through Jan. 31, 2029, rising to $2.4M in 2028",
     "source": "FootballScoop",
     "note": null
@@ -37,7 +37,7 @@
    {
     "name": "Todd Hartley",
     "role": "Assistant head coach, tight ends",
-    "salary": "$925,000",
+    "salary": "$925,000 (from July 2026)",
     "contract": null,
     "source": "DawgNation",
     "note": "Raise took effect July 1, 2026"
@@ -45,39 +45,39 @@
    {
     "name": "Travaris Robinson",
     "role": "Co-defensive coordinator, safeties",
-    "salary": "$1.5M",
+    "salary": "$1.5M (from July 2025)",
     "contract": "Through June 2027",
-    "source": "Dawgs247 via Sports Illustrated",
+    "source": "DawgNation",
     "note": "Seen as an in-house option to replace Schumann"
    },
    {
     "name": "Tray Scott",
     "role": "Defensive line",
-    "salary": "$1.205M (2025)",
-    "contract": null,
-    "source": "FootballScoop",
+    "salary": "$1.225M (from July 2026)",
+    "contract": "Rises to $1.25M in July 2027",
+    "source": "Athens Banner-Herald",
     "note": "Last published figure; 2026 pay not found"
    },
    {
     "name": "James Coley",
     "role": "Wide receivers",
-    "salary": "$650,000 (2024)",
-    "contract": null,
+    "salary": "$850,000 (2025)",
+    "contract": "2-year deal signed in 2024",
     "source": "AJC",
     "note": "Last published figure; 2026 pay not found"
    },
    {
     "name": "Josh Crawford",
     "role": "Run game coordinator, running backs",
-    "salary": "$450,000 (2024)",
+    "salary": "$450,000 (2025)",
     "contract": null,
-    "source": "AJC",
+    "source": "FootballScoop",
     "note": "Last published figure; 2026 pay not found"
    },
    {
     "name": "Phil Rauscher",
     "role": "Offensive line",
-    "salary": "$650,000",
+    "salary": "$650,000 (2026)",
     "contract": null,
     "source": "Dawgs247",
     "note": "Promoted this year when Stacy Searels became an analyst"
@@ -85,7 +85,7 @@
    {
     "name": "Larry Knight",
     "role": "Outside linebackers",
-    "salary": "$400,000",
+    "salary": "$400,000 (2026)",
     "contract": null,
     "source": "AJC",
     "note": "Hired from West Virginia in February 2026"
@@ -93,17 +93,17 @@
    {
     "name": "Kirk Benedict",
     "role": "Special teams coordinator",
-    "salary": "$400,000 (year not stated)",
+    "salary": "$650,000 (2026)",
     "contract": null,
-    "source": "On3",
+    "source": "Athens Banner-Herald",
     "note": "Figure dates from his promotion to coordinator"
    },
    {
     "name": "Scott Sinclair",
     "role": "Director of strength and conditioning",
-    "salary": "$550,000 (older report)",
+    "salary": "About $737,000 (2025 payroll records)",
     "contract": null,
-    "source": "Saturday Down South",
+    "source": "OpenPayrolls",
     "note": "Figure is several years old"
    }
   ],
@@ -2196,5 +2196,833 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Chris Cole": {
+    "hometown": "Salem, Virginia",
+    "size": "6' 3\", 235 lbs"
+   },
+   "KJ Bolden": {
+    "hometown": "Buford, Georgia",
+    "size": "6' 0\", 195 lbs"
+   },
+   "Ellis Robinson IV": {
+    "hometown": "New Haven, Connecticut",
+    "size": "6' 0\", 180 lbs"
+   },
+   "Dwight Phillips Jr.": {
+    "hometown": "Mableton, Georgia",
+    "size": "5' 10\", 185 lbs"
+   },
+   "Earnest Greene III": {
+    "hometown": "Los Angeles, California",
+    "size": "6' 4\", 320 lbs"
+   },
+   "Gabe Harris Jr.": {
+    "hometown": "Thomasville, Georgia",
+    "size": "6' 4\", 260 lbs"
+   },
+   "Juan Gaston": {
+    "hometown": "Atlanta, Georgia",
+    "size": "6' 7\", 360 lbs"
+   },
+   "Isiah Canion": {
+    "hometown": "Warner Robins, Georgia",
+    "size": "6' 4\", 205 lbs"
+   },
+   "Elijah Griffin": {
+    "hometown": "Pooler, Georgia",
+    "size": "6' 4\", 310 lbs"
+   },
+   "Quintavius Johnson": {
+    "hometown": "Atlanta, Georgia",
+    "size": "6' 4\", 255 lbs"
+   },
+   "Drew Bobo": {
+    "hometown": "Athens, Georgia",
+    "size": "6' 5\", 305 lbs"
+   },
+   "Jordan Hall": {
+    "hometown": "Jacksonville, Florida",
+    "size": "6' 4\", 320 lbs"
+   },
+   "Nate Frazier": {
+    "hometown": "Compton, California",
+    "size": "5' 10\", 205 lbs"
+   },
+   "London Humphreys": {
+    "hometown": "Nashville, Tennessee",
+    "size": "6' 2\", 200 lbs"
+   },
+   "Khalil Barnes": {
+    "hometown": "Athens, Georgia",
+    "size": "6' 0\", 200 lbs"
+   },
+   "Dontrell Glover": {
+    "hometown": "Fairburn, Georgia",
+    "size": "6' 3\", 320 lbs"
+   },
+   "Demello Jones": {
+    "hometown": "Swainsboro, Georgia",
+    "size": "6' 1\", 185 lbs"
+   },
+   "Lawson Luckie": {
+    "hometown": "Norcross, Georgia",
+    "size": "6' 4\", 240 lbs"
+   },
+   "Zykie Helton": {
+    "hometown": "Carrollton, Georgia",
+    "size": "6' 3\", 300 lbs"
+   },
+   "Rasean Dinkins": {
+    "hometown": "Warner Robins, Georgia",
+    "size": "5' 11\", 190 lbs"
+   },
+   "Chauncey Bowens": {
+    "hometown": "Port Saint Lucie, Florida",
+    "size": "5' 11\", 225 lbs"
+   },
+   "Kyron Jones": {
+    "hometown": "Charlotte, North Carolina",
+    "size": "6' 0\", 205 lbs"
+   },
+   "Ekene Ogboko": {
+    "hometown": "Durham, North Carolina",
+    "size": "6' 6\", 320 lbs"
+   },
+   "Ryan Puglisi": {
+    "hometown": "Paxton, Massachusetts",
+    "size": "6' 3\", 210 lbs"
+   }
+  },
+  "coaches": {
+   "Kirby Smart": {
+    "hometown": "Bainbridge, Georgia",
+    "recordHere": "129-22 since 2016",
+    "careerPro": null,
+    "careerCollege": "129-22 as a college head coach",
+    "postseason": "Two national titles and five SEC titles here. Playing BYU in the playoff on January 1, 2027.",
+    "stops": [
+     {
+      "years": "2016-present",
+      "team": "Georgia",
+      "role": "Head coach",
+      "record": "129-22",
+      "note": "Won national titles in the 2021 and 2022 seasons"
+     },
+     {
+      "years": "2007-15",
+      "team": "Alabama",
+      "role": "Defensive coordinator from 2008",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2006",
+      "team": "Miami Dolphins",
+      "role": "Safeties coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005",
+      "team": "Georgia",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2004",
+      "team": "LSU",
+      "role": "Defensive backs coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Georgia",
+      "years": "1995-98",
+      "note": "Defensive back. 13 career interceptions and first-team All-SEC in 1998."
+     }
+    ],
+    "highlights": [
+     "Won back-to-back national titles in the 2021 and 2022 seasons.",
+     "Won a third straight SEC title in 2026 by beating Texas 34-17.",
+     "Named AP SEC Coach of the Year in 2026.",
+     "Ran Alabama's defense under Nick Saban before coming home to Georgia."
+    ],
+    "pay": {
+     "salary": "$13 million a year (2026)",
+     "contract": "10 years, $130M, agreed May 2024",
+     "through": "2033",
+     "buyout": "$92.08 million",
+     "note": null,
+     "source": "USA Today"
+    },
+    "source": {
+     "title": "Wikipedia: Kirby Smart",
+     "url": "https://en.wikipedia.org/wiki/Kirby_Smart"
+    }
+   },
+   "Glenn Schumann": {
+    "played": [],
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Head coach",
+      "record": null,
+      "note": "Hired in November 2026. Stays with Georgia through the playoff."
+     },
+     {
+      "years": "2016-26",
+      "team": "Georgia",
+      "role": "Inside linebackers coach, then defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2008-15",
+      "team": "Alabama",
+      "role": "Student assistant, then graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Became Georgia's defensive coordinator in 2022, a national title season.",
+     "Landed his first head coaching job at Florida State."
+    ],
+    "pay": {
+     "salary": "$2.2M (2026)",
+     "contract": "Extended at Georgia",
+     "through": null,
+     "buyout": null,
+     "note": "He is leaving to coach Florida State after the playoff.",
+     "source": "FootballScoop"
+    },
+    "source": {
+     "title": "WUSF: FSU hires Glenn Schumann",
+     "url": "https://www.wusf.org/sports/2026-11-24/fsu-hires-georgia-defensive-coordinator-glenn-schumann-as-head-football-coach"
+    }
+   },
+   "Mike Bobo": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Georgia",
+      "years": null,
+      "note": "Quarterback. Threw for 6,334 yards."
+     }
+    ],
+    "stops": [
+     {
+      "years": "2023-present",
+      "team": "Georgia",
+      "role": "Offensive coordinator and quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "Auburn",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020",
+      "team": "South Carolina",
+      "role": "Offensive coordinator and quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-19",
+      "team": "Colorado State",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2007-14",
+      "team": "Georgia",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Was a finalist for the Broyles Award, given to the top assistant, twice in three years.",
+     "Ran Georgia's offense from 2007 to 2014 before becoming a head coach."
+    ],
+    "pay": {
+     "salary": "$2.2M (2026)",
+     "contract": "Rises to $2.4M in 2028",
+     "through": "January 2029",
+     "buyout": null,
+     "note": null,
+     "source": "FootballScoop"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/mike-bobo/3863"
+    }
+   },
+   "Donte Williams": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Idaho State",
+      "years": "2004-05",
+      "note": "Defensive back"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Eastern Michigan",
+      "role": "Head coach",
+      "record": null,
+      "note": "Hired in December 2026. Stays with Georgia through the playoff."
+     },
+     {
+      "years": "2024-26",
+      "team": "Georgia",
+      "role": "Defensive backs coach, then associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-23",
+      "team": "USC",
+      "role": "Defensive backs coach. Interim head coach in 2021.",
+      "record": "3-7",
+      "note": null
+     },
+     {
+      "years": "2018-19",
+      "team": "Oregon",
+      "role": "Cornerbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017",
+      "team": "Nebraska",
+      "role": "Cornerbacks coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "His 2018 Oregon cornerbacks helped the team grab 20 interceptions.",
+     "Ran USC as interim head coach for the last 10 games of 2021."
+    ],
+    "pay": {
+     "salary": "$875,000",
+     "contract": "3 years",
+     "through": "June 2027",
+     "buyout": null,
+     "note": "He is leaving to coach Eastern Michigan after the playoff.",
+     "source": "Athens Banner-Herald"
+    },
+    "source": {
+     "title": "Michigan Public: EMU introduces Donte Williams",
+     "url": "https://www.michiganpublic.org/sports/2026-12-11/emu-officially-introduces-new-football-coach-donte-williams"
+    }
+   },
+   "Todd Hartley": {
+    "played": [],
+    "stops": [
+     {
+      "years": "2019-present",
+      "team": "Georgia",
+      "role": "Tight ends coach, assistant head coach since 2023",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-18",
+      "team": "Miami",
+      "role": "Tight ends and special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015",
+      "team": "Georgia",
+      "role": "Director of player personnel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2011-14",
+      "team": "Marshall",
+      "role": "Tight ends coach and recruiting coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Has coached Georgia's tight ends since 2019, including both national title teams."
+    ],
+    "pay": {
+     "salary": "$925,000 (from July 2026)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "DawgNation"
+    },
+    "source": {
+     "title": "Wikipedia: Todd Hartley",
+     "url": "https://en.wikipedia.org/wiki/Todd_Hartley"
+    }
+   },
+   "Travaris Robinson": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Auburn",
+      "years": "1999-2002",
+      "note": "Safety. First-team All-SEC in 2002."
+     },
+     {
+      "level": "Pro",
+      "team": "Atlanta Falcons and Tampa Bay Buccaneers",
+      "years": "2003",
+      "note": "Played nine NFL games."
+     }
+    ],
+    "stops": [
+     {
+      "years": "2024-present",
+      "team": "Georgia",
+      "role": "Co-defensive coordinator and safeties",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Alabama",
+      "role": "Cornerbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "Miami",
+      "role": "Defensive backs coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-20",
+      "team": "South Carolina",
+      "role": "Defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015",
+      "team": "Auburn",
+      "role": "Defensive backs coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Has been a defensive coordinator in the SEC before, at South Carolina for five seasons."
+    ],
+    "pay": {
+     "salary": "$1.5M (from July 2025)",
+     "contract": null,
+     "through": "June 2027",
+     "buyout": null,
+     "note": null,
+     "source": "DawgNation"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/travaris-robinson/4067"
+    }
+   },
+   "Tray Scott": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Arkansas Tech",
+      "years": "2003-07",
+      "note": null
+     }
+    ],
+    "stops": [
+     {
+      "years": "2017-present",
+      "team": "Georgia",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-16",
+      "team": "North Carolina",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-14",
+      "team": "UT Martin",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012",
+      "team": "Ole Miss",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Nine of the defensive linemen they coached at Georgia had been drafted as of March 2026."
+    ],
+    "pay": {
+     "salary": "$1.225M (from July 2026)",
+     "contract": "Rises to $1.25M in July 2027",
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "Athens Banner-Herald"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/coaches.aspx?rc=195"
+    }
+   },
+   "James Coley": {
+    "played": [],
+    "stops": [
+     {
+      "years": "2024-present",
+      "team": "Georgia",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "South Carolina",
+      "role": "Wide receivers coach for a short time",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-23",
+      "team": "Texas A&M",
+      "role": "Receivers, then co-offensive coordinator and tight ends",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-19",
+      "team": "Georgia",
+      "role": "Receivers and quarterbacks coach, then offensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Was Georgia's offensive coordinator in 2019 and came back in 2024 to coach receivers."
+    ],
+    "pay": {
+     "salary": "$850,000 (2025)",
+     "contract": "2-year deal signed in 2024",
+     "through": null,
+     "buyout": null,
+     "note": "No 2026 figure turned up.",
+     "source": "AJC"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/news/2024/2/26/bulldog-football-adds-pair-to-coaching-staff"
+    }
+   },
+   "Josh Crawford": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Morehouse",
+      "years": "2004-06",
+      "note": "Running back"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2024-present",
+      "team": "Georgia",
+      "role": "Running backs coach and run game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "Georgia Tech",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "Western Kentucky",
+      "role": "Receivers coach, then co-offensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Went from receivers coach to co-offensive coordinator at Western Kentucky in one year."
+    ],
+    "pay": {
+     "salary": "$450,000 (2025)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "No 2026 figure turned up.",
+     "source": "FootballScoop"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/josh-crawford/4082"
+    }
+   },
+   "Phil Rauscher": {
+    "played": [
+     {
+      "level": "College",
+      "team": "UCLA",
+      "years": null,
+      "note": "Played on the offensive and defensive lines"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Georgia",
+      "role": "Offensive assistant, then offensive line coach in 2026",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-24",
+      "team": "Jacksonville Jaguars",
+      "role": "Offensive line coach and run game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-21",
+      "team": "Minnesota Vikings",
+      "role": "Assistant offensive line, then offensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-19",
+      "team": "Washington Redskins",
+      "role": "Assistant offensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017",
+      "team": "Denver Broncos",
+      "role": "Assistant to the head coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Ran NFL offensive lines in Minnesota and Jacksonville."
+    ],
+    "pay": {
+     "salary": "$650,000 (2026)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "Dawgs247"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/phil-rauscher/4208"
+    }
+   },
+   "Larry Knight": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Central Michigan",
+      "years": null,
+      "note": "Won a conference title as a player"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Georgia",
+      "role": "Outside linebackers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2026",
+      "team": "West Virginia",
+      "role": "Pass rush coach for a few weeks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Arkansas State",
+      "role": "Defensive ends coach and run game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-22",
+      "team": "Georgia Tech",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-16",
+      "team": "Georgia State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Grew up in Georgia, in Augusta, and has coached at three of the state's college programs."
+    ],
+    "pay": {
+     "salary": "$400,000 (2026)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "AJC"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/news/2026/2/17/football-adds-larry-knight-as-outside-linebackers-coach"
+    }
+   },
+   "Kirk Benedict": {
+    "played": [
+     {
+      "level": "College",
+      "team": "Davidson",
+      "years": "2006-09",
+      "note": null
+     }
+    ],
+    "stops": [
+     {
+      "years": "2022-present",
+      "team": "Georgia",
+      "role": "Special teams analyst, then coordinator since 2024",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-21",
+      "team": "Duke",
+      "role": "Rose from operations assistant to special teams coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Served in the Army, left as a captain, and then built a career coaching special teams."
+    ],
+    "pay": {
+     "salary": "$650,000 (2026)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "A raise of $247,000.",
+     "source": "Athens Banner-Herald"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff-directory/kirk-benedict/3903"
+    }
+   },
+   "Scott Sinclair": {
+    "played": [],
+    "stops": [
+     {
+      "years": "2016-present",
+      "team": "Georgia",
+      "role": "Director of strength and conditioning",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-15",
+      "team": "Marshall",
+      "role": "Head strength coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "UCF",
+      "role": "Associate director of strength",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2001-03",
+      "team": "Georgia Tech",
+      "role": "Assistant strength coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "1999-2001",
+      "team": "Wake Forest",
+      "role": "Strength coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Has run Georgia's strength program for all of Kirby Smart's time as head coach."
+    ],
+    "pay": {
+     "salary": "About $737,000 (2025 payroll records)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "OpenPayrolls"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/staff.aspx?staff=157"
+    }
+   }
+  }
  }
 }

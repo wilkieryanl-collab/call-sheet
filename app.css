@@ -499,3 +499,22 @@ h2{font:700 21px/1.2 var(--body);letter-spacing:-.01em}
 .hs.stick{top:env(safe-area-inset-top,0px)}
 .lvt b{white-space:nowrap}
 .logo{border-radius:22.5%}
+/* stories */
+.story .card1{touch-action:pan-y;user-select:none;-webkit-user-select:none;will-change:transform}.story::backdrop{background:rgba(6,9,8,.78)}
+.story .card1::before{content:"";position:absolute;top:5px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:var(--f);opacity:.45}
+.story .nav .opent{grid-column:1/-1;min-height:58px;font-size:20px;font-weight:800;border-radius:14px}.story .nav .opent svg{width:22px;height:22px}
+.story .nav .btn[disabled]{opacity:.35}.story .card1{padding-top:max(18px,calc(env(safe-area-inset-top,0px) + 8px));padding-bottom:max(22px,calc(env(safe-area-inset-bottom,0px) + 10px))}
+/* your teams first, and what's new */
+.pickbar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;width:100%;margin-top:24px;padding:14px 16px;border-radius:14px;background:var(--soft)}.pickbar>svg{width:22px;height:22px}.pickbar>svg:last-child{width:17px;height:17px;opacity:.6}
+.ft+.ft{margin-top:26px}.fth{display:flex;align-items:center;gap:10px;font-size:19px;padding:4px 0}.fth .muted{font-size:16px;font-variant-numeric:tabular-nums}.fth>svg:last-child{width:17px;height:17px;margin-left:auto;opacity:.6}.ftn{font-weight:650}.ft .nws{margin-top:4px}.ft .qh{padding:12px 0}
+.sub{font:700 15px/1.3 var(--body);color:var(--ink2);margin:20px 0 2px}.sec>header+.sub{margin-top:4px}
+.resl li{border-bottom:1px solid var(--line)}.resl a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;font-weight:600;line-height:1.35}.resl .small{font-weight:400}.resl a>svg:last-child{width:17px;height:17px;opacity:.6}
+.wl{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:#fff;background:var(--ink2)}.wl.W{background:#1B7F48}.wl.L{background:#BE3227}
+.pickl li{border-bottom:1px solid var(--line)}.pickl label{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;min-height:56px;font-weight:600;cursor:pointer}.pickl input{width:24px;height:24px;accent-color:#1B7F48}
+/* contracts at a glance, rosters, coaches */
+.deal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:4px 0 2px}.deal span{min-width:0}.deal i{display:block;font-style:normal;font-size:13.5px;color:var(--ink2);line-height:1.3}.deal b{display:block;font-size:16px;line-height:1.25;font-variant-numeric:tabular-nums;overflow-wrap:break-word}
+.drawer .deal{margin:16px 0 0;padding:14px 0;border:solid var(--line);border-width:1px 0}.drawer .deal b{font-size:19px}
+.ros button{width:100%;display:grid;gap:4px;padding:13px 0}.ros .hd{display:flex;gap:8px;align-items:baseline}.ros .hd svg,.opn>svg{width:17px;height:17px;opacity:.6;margin-left:auto;align-self:center}
+.py.opn{width:100%;grid-template-columns:minmax(0,1fr) auto 17px;text-align:left}.py.opn .pv{text-align:right}
+.stops li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}.stops .yr{color:var(--ink2);font-variant-numeric:tabular-nums}.stops .rcd{font-weight:700;white-space:nowrap}
+.story .sayit{background:color-mix(in srgb,var(--f) 13%,transparent);color:var(--f)}

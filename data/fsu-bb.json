@@ -21,17 +21,17 @@
    {
     "name": "Michael Fly",
     "role": "Assistant coach and general manager",
-    "salary": null,
-    "contract": null,
-    "source": "Seminoles.com",
+    "salary": "$225,000 (2025-26)",
+    "contract": "1 year",
+    "source": "The Osceola",
     "note": "Also runs personnel; hired in 2025"
    },
    {
     "name": "Gerald Gillion",
     "role": "Assistant coach",
-    "salary": null,
-    "contract": null,
-    "source": "Seminoles.com",
+    "salary": "$275,000 (2025-26)",
+    "contract": "1 year",
+    "source": "The Osceola",
     "note": "Hired in 2025 from LIU"
    },
    {
@@ -1907,5 +1907,573 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Sebastian Rancik": {
+    "hometown": "Bratislava, Slovakia",
+    "size": "6' 11\", 230 lbs"
+   },
+   "Kam Taylor": {
+    "hometown": "Charlotte, North Carolina",
+    "size": "6' 7\", 195 lbs"
+   },
+   "Anthony Robinson II": {
+    "hometown": "Tallahassee, Florida",
+    "size": "6' 3\", 190 lbs"
+   },
+   "Shon Abaev": {
+    "hometown": "Fort Lauderdale, Florida",
+    "size": "6' 8\", 215 lbs"
+   },
+   "Marcis Ponder": {
+    "hometown": "Miami, Florida",
+    "size": "7' 0\", 285 lbs"
+   },
+   "Alex Steen": {
+    "hometown": "Panama City Beach, Florida",
+    "size": "6' 9\", 230 lbs"
+   },
+   "Cooper Schwieger": {
+    "hometown": "Overland Park, Kansas",
+    "size": "6' 10\", 235 lbs"
+   },
+   "Martay Barnes": {
+    "hometown": "Palm Bay, Florida",
+    "size": "6' 2\", 175 lbs"
+   },
+   "Jasen Lopez": {
+    "hometown": "Miami, Florida",
+    "size": "6' 0\", 180 lbs"
+   },
+   "Elisee Assui": {
+    "hometown": "Varese, Italy",
+    "size": "6' 5\", 230 lbs"
+   },
+   "Brandon Bass Jr.": {
+    "hometown": "Windermere, Florida",
+    "size": "6' 5\", 200 lbs"
+   },
+   "Jalen Crawford": {
+    "hometown": "Tallahassee, Florida",
+    "size": "6' 0\", 160 lbs"
+   },
+   "Amare Robinson": {
+    "hometown": "Tallahassee, Florida",
+    "size": "6' 1\", 170 lbs"
+   },
+   "JD Jones": {
+    "hometown": "Phoenix, Arizona",
+    "size": "6' 5\", 210 lbs"
+   }
+  },
+  "coaches": {
+   "Luke Loucks": {
+    "hometown": "Clearwater, Florida",
+    "recordHere": "28-19 since 2025",
+    "careerPro": null,
+    "careerCollege": "28-19 as a college head coach",
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Florida State",
+      "role": "Head coach",
+      "record": "28-19",
+      "note": "Went 18-15 with 10 ACC wins in year one"
+     },
+     {
+      "years": "2022-25",
+      "team": "Sacramento Kings",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "Phoenix Suns",
+      "role": "Basketball strategy and personnel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-21",
+      "team": "Golden State Warriors",
+      "role": "Staff member and coach",
+      "record": null,
+      "note": "Two NBA titles"
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Florida State",
+      "years": "2008-12",
+      "note": "Point guard. Led FSU to the 2012 ACC Tournament title."
+     },
+     {
+      "level": "Pro",
+      "team": "G League, Latvia, Cyprus, Belgium",
+      "years": "2012-16",
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Started at point guard on Florida State's first ACC championship team in 2012.",
+     "Won two NBA titles on the Warriors staff.",
+     "Set an FSU rookie coach record with 10 ACC wins."
+    ],
+    "pay": {
+     "salary": "$2.175M in 2026-27",
+     "contract": "5 years, $2M in year one rising to $2.75M in 2029-30",
+     "through": "April 30, 2030",
+     "buyout": "FSU owes 85% of the remaining salary if it fires Loucks without cause. Loucks owes FSU $1.75M for leaving before April 2027.",
+     "note": null,
+     "source": "On3"
+    },
+    "source": {
+     "title": "On3",
+     "url": "https://www.on3.com/teams/florida-state-seminoles/news/fsu-contract-details-luke-loucks-letter-of-understanding"
+    }
+   },
+   "Jim Moran": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": "18-16 as a G League head coach",
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Florida State",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "Sacramento Kings",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "Rip City Remix",
+      "role": "Head coach",
+      "record": "18-16",
+      "note": "G League"
+     },
+     {
+      "years": "2021-23",
+      "team": "Detroit Pistons",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-21",
+      "team": "Portland Trail Blazers",
+      "role": "Video coordinator, then assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was the first head coach of Portland's G League team."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU salary has not been reported.",
+     "source": null
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/jim-moran/518"
+    }
+   },
+   "Michael Fly": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": "55-59 as a college head coach",
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Florida State",
+      "role": "Assistant coach and general manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-25",
+      "team": "Jacksonville",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Missouri",
+      "role": "Director of scouting and analytics",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-22",
+      "team": "Florida Gulf Coast",
+      "role": "Head coach",
+      "record": "55-59",
+      "note": "Went 21-11 in the final season"
+     },
+     {
+      "years": "2011-18",
+      "team": "Florida Gulf Coast",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was a Florida State video coordinator for three NCAA Tournament teams, including a Sweet 16."
+    ],
+    "pay": {
+     "salary": "$225,000 (2025-26)",
+     "contract": "1 year",
+     "through": "April 30, 2026",
+     "buyout": null,
+     "note": "This is from their first one-year contract. Newer terms have not been reported.",
+     "source": "The Osceola"
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/michael-fly/506"
+    }
+   },
+   "Gerald Gillion": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": "31-64 as a college head coach",
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Florida State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "LIU",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-24",
+      "team": "Chicago State",
+      "role": "Head coach",
+      "record": "31-64",
+      "note": null
+     },
+     {
+      "years": "2017-21",
+      "team": "Tennessee Tech",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-17",
+      "team": "South Florida",
+      "role": "Special assistant to the head coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Ended a 28-game losing streak in their first game as Chicago State's head coach."
+    ],
+    "pay": {
+     "salary": "$275,000 (2025-26)",
+     "contract": "1 year",
+     "through": "April 30, 2026",
+     "buyout": null,
+     "note": "This is from their first one-year contract. Newer terms have not been reported.",
+     "source": "The Osceola"
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/gerald-gillion/507"
+    }
+   },
+   "Derwin Kitchen": {
+    "hometown": "Jacksonville, Florida",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Florida State",
+      "role": "Assistant coach, player development",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Florida State",
+      "years": "2009-11",
+      "note": "Guard. Three-year starter and Loucks' teammate."
+     }
+    ],
+    "highlights": [
+     "Had 308 assists and 133 steals as a Seminole."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU salary has not been reported.",
+     "source": null
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/derwin-kitchen/561"
+    }
+   },
+   "Justin Lindner": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025-26",
+      "team": "Florida State",
+      "role": "Assistant director of player development",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "Mercyhurst",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Southern California Academy",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Florida State",
+      "years": "2016-22",
+      "note": "Walk-on"
+     }
+    ],
+    "highlights": [
+     "Played on four Florida State NCAA Tournament teams and the 2020 ACC championship team."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU salary has not been reported.",
+     "source": null
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/justin-lindner/528"
+    }
+   },
+   "Kyle Washington": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025-26",
+      "team": "Florida State",
+      "role": "Director of video and scouting",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-25",
+      "team": "Iona",
+      "role": "Assistant coach and player development",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Loyola Chicago",
+      "role": "Staff member",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "Cincinnati",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was promoted to assistant coach after one season running FSU's video and scouting."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU salary has not been reported.",
+     "source": null
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/kyle-washington/526"
+    }
+   },
+   "Ben O'Donnell": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Florida State",
+      "role": "Director of performance",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "UCF",
+      "role": "Strength and conditioning coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Kansas State",
+      "role": "Strength and conditioning coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Florida State",
+      "years": "2007-08",
+      "note": "Walk-on point guard"
+     },
+     {
+      "level": "College",
+      "team": "UCF",
+      "years": "2009-10",
+      "note": "Guard"
+     }
+    ],
+    "highlights": [
+     "Played for Florida State before moving into strength coaching."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU salary has not been reported.",
+     "source": null
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/ben-o-donnell/523"
+    }
+   },
+   "Aiden Malone": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Director of basketball operations",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Florida State",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Moved up from graduate assistant to run basketball operations."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU salary has not been reported.",
+     "source": null
+    },
+    "source": {
+     "title": "HoopDirt",
+     "url": "https://hoopdirt.com/?p=1068070"
+    }
+   }
+  }
  }
 }

@@ -133,9 +133,9 @@
    {
     "name": "Matt Greenhalgh",
     "role": "Football athletic performance (strength)",
-    "salary": null,
+    "salary": "$200,000 (2025)",
     "contract": null,
-    "source": "App State Athletics",
+    "source": "OpenPayrolls",
     "note": null
    },
    {
@@ -1294,5 +1294,1313 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Malachi Singleton": {
+    "hometown": "Kennesaw, Georgia",
+    "size": "6' 1\", 225 lbs"
+   },
+   "Jaquari Lewis": {
+    "hometown": "Fort Lauderdale, Florida",
+    "size": "5' 10\", 205 lbs"
+   },
+   "Colton Phares": {
+    "hometown": "Beaufort, South Carolina",
+    "size": "6' 2\", 225 lbs"
+   },
+   "Caleb Sandstrom": {
+    "hometown": "Andover, Minnesota",
+    "size": "6' 3\", 250 lbs"
+   },
+   "Sam Pickett III": {
+    "hometown": "Chattanooga, Tennessee",
+    "size": "6' 0\", 185 lbs"
+   },
+   "Devon Manuel": {
+    "hometown": "Sunset, Louisiana",
+    "size": "6' 7\", 325 lbs"
+   },
+   "Trent Ramsey": {
+    "hometown": "Tampa, Florida",
+    "size": "6' 5\", 315 lbs"
+   },
+   "Ben Jones": {
+    "hometown": "Orlando, Florida",
+    "size": "6' 3\", 295 lbs"
+   },
+   "Cayden Sweatt": {
+    "hometown": "Bremen, Georgia",
+    "size": "6' 4\", 300 lbs"
+   },
+   "Chris Lofton": {
+    "hometown": "Columbia, South Carolina",
+    "size": "6' 0\", 185 lbs"
+   },
+   "Jackson Grier": {
+    "hometown": "Fort Lauderdale, Florida",
+    "size": "5' 11\", 195 lbs"
+   },
+   "Sam Mbake": {
+    "hometown": "Atlanta, Georgia",
+    "size": "6' 3\", 205 lbs"
+   },
+   "Daz James": {
+    "hometown": "Clayton, North Carolina",
+    "size": "6' 2\", 200 lbs"
+   },
+   "Darrin Fugitt": {
+    "hometown": "Bolivar, Missouri",
+    "size": "6' 5\", 240 lbs"
+   },
+   "Kanye Roberts": {
+    "hometown": "Wallace, North Carolina",
+    "size": "6' 0\", 205 lbs"
+   },
+   "Aiden Benton": {
+    "hometown": "Hampton, Georgia",
+    "size": "6' 2\", 250 lbs"
+   },
+   "Xavier Joseph": {
+    "hometown": "Covington, Georgia",
+    "size": "6' 2\", 255 lbs"
+   },
+   "Aaron Clark": {
+    "hometown": "Charleston, West Virginia",
+    "size": "6' 0\", 305 lbs"
+   },
+   "Jehchys Brown": {
+    "hometown": "Centralia, Illinois",
+    "size": "6' 2\", 300 lbs"
+   },
+   "Carson Sloan": {
+    "hometown": "Blackshear, Georgia",
+    "size": "6' 2\", 230 lbs"
+   },
+   "Kevin Henderson": {
+    "hometown": "Cartersville, Georgia",
+    "size": "5' 11\", 215 lbs"
+   },
+   "Kaleb Purdy": {
+    "hometown": "St. Louis, Missouri",
+    "size": "5' 11\", 185 lbs"
+   },
+   "Devin Henderson": {
+    "hometown": "Cartersville, Georgia",
+    "size": "5' 10\", 200 lbs"
+   },
+   "Khalil Conley": {
+    "hometown": "Asheville, North Carolina",
+    "size": "5' 11\", 185 lbs"
+   },
+   "Juan Berchal": {
+    "hometown": "Sanford, Florida",
+    "size": "5' 10\", 185 lbs"
+   },
+   "Ja'Den McBurrows": {
+    "hometown": "Fort Lauderdale, Florida",
+    "size": "5' 11\", 195 lbs"
+   },
+   "Ja'Cari Henderson": {
+    "hometown": "Sanford, Florida",
+    "size": "6' 0\", 180 lbs"
+   },
+   "Andrew Cummings": {
+    "hometown": "Mooresville, North Carolina",
+    "size": "5' 8\", 195 lbs"
+   }
+  },
+  "coaches": {
+   "Dowell Loggains": {
+    "hometown": "Newport, Arkansas",
+    "recordHere": "13-13 since 2025",
+    "careerPro": null,
+    "careerCollege": "13-13 as a college head coach",
+    "postseason": "1-1 in bowl games. Won the 2026 Myrtle Beach Bowl.",
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Head coach",
+      "record": "13-13",
+      "note": "5-8, then 8-5 with a bowl win"
+     },
+     {
+      "years": "2023-24",
+      "team": "South Carolina",
+      "role": "Offensive coordinator, quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "Arkansas",
+      "role": "Analyst, then tight ends",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "New York Jets",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018",
+      "team": "Miami Dolphins",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-17",
+      "team": "Chicago Bears",
+      "role": "Quarterbacks, then offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014",
+      "team": "Cleveland Browns",
+      "role": "Quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2006-13",
+      "team": "Tennessee Titans",
+      "role": "Staff assistant up to offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005",
+      "team": "Dallas Cowboys",
+      "role": "Scouting assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Arkansas",
+      "years": "1999-2004",
+      "note": "Quarterback who joined as a walk-on"
+     }
+    ],
+    "highlights": [
+     "Improved App State from 5-8 to 8-5 in his second season.",
+     "Beat Middle Tennessee 45-10 in the 2026 Myrtle Beach Bowl.",
+     "Was an NFL offensive coordinator for four teams."
+    ],
+    "pay": {
+     "salary": "$1 million a year in base pay (2025)",
+     "contract": "5 years, signed December 2024",
+     "through": "2029 season",
+     "buyout": null,
+     "note": "The base is reported to rise $100,000 a year. A public payroll listing showed $600,000 paid for 2025. The deal includes a $20,000 bonus for beating a Power Four team.",
+     "source": "HERO Sports, CBS Sports, OpenPayrolls"
+    },
+    "source": {
+     "title": "HERO Sports",
+     "url": "https://herosports.com/fbs-app-state-head-coach-dowell-loggains-salary-career-record-age-resume-cpcp"
+    }
+   },
+   "Clyde Christensen": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "North Carolina",
+      "role": "Offensive analyst",
+      "record": null,
+      "note": "Volunteer role"
+     },
+     {
+      "years": "2016-18",
+      "team": "Miami Dolphins",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-15",
+      "team": "Indianapolis Colts",
+      "role": "Offensive coordinator, then quarterbacks",
+      "record": null,
+      "note": "Worked with Peyton Manning and Andrew Luck"
+     },
+     {
+      "years": "1996-2001",
+      "team": "Tampa Bay Buccaneers",
+      "role": "Tight ends, quarterbacks, offensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "North Carolina",
+      "years": "1977-78",
+      "note": "Quarterback"
+     }
+    ],
+    "highlights": [
+     "Won two Super Bowls as an NFL coach.",
+     "Spent 28 years in the NFL, including work with Peyton Manning and Tom Brady."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/clyde-christensen/1720"
+    }
+   },
+   "Mike Anthony": {
+    "hometown": "Kilgore, Texas",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2026",
+      "team": "South Carolina",
+      "role": "Assistant quarterbacks",
+      "record": null,
+      "note": "Brief stay in early 2026"
+     },
+     {
+      "years": "2023-25",
+      "team": "TCU",
+      "role": "Offensive staff, assistant quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-22",
+      "team": "Arkansas",
+      "role": "Offensive quality control",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019",
+      "team": "Florida State",
+      "role": "Senior offensive analyst",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Longtime assistant to offensive coach Kendal Briles at TCU and Arkansas."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/mike-anthony/1801"
+    }
+   },
+   "DJ Smith": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Defensive coordinator, linebackers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-24",
+      "team": "Missouri",
+      "role": "Linebackers, then co-defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-19",
+      "team": "App State",
+      "role": "Outside linebackers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-17",
+      "team": "App State",
+      "role": "Recruiting and defensive analyst roles",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015",
+      "team": "Vance High School (Charlotte)",
+      "role": "Defensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "App State",
+      "years": "2007-10",
+      "note": "Linebacker. Made 525 tackles."
+     },
+     {
+      "level": "Pro",
+      "team": "Green Bay Packers",
+      "years": "2011-12",
+      "note": "Sixth-round pick in 2011"
+     },
+     {
+      "level": "Pro",
+      "team": "Carolina Panthers",
+      "years": "2014",
+      "note": "Linebacker"
+     }
+    ],
+    "highlights": [
+     "His 525 tackles at App State were reported as the most in FCS history.",
+     "Rose to co-defensive coordinator at Missouri."
+    ],
+    "pay": {
+     "salary": "$400,000 (2025)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "OpenPayrolls"
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/dj-smith/237"
+    }
+   },
+   "Tyler Zielenske": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Samford",
+      "role": "Special teams and recruiting coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Murray State",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "South Carolina",
+      "role": "Special teams analyst",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Texas State",
+      "role": "Special teams",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Mercer",
+      "years": "2012-16",
+      "note": "Kicker and punter"
+     }
+    ],
+    "highlights": [
+     "Was on Pittsburgh's staff when it won the 2021 ACC title."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/tyler-zielenske/1793"
+    }
+   },
+   "Curtis Fuller": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Defensive pass game coordinator, defensive backs",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "Coastal Carolina",
+      "role": "Cornerbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Texas A&M-Commerce",
+      "role": "Safeties",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-21",
+      "team": "Myers Park High School (Charlotte)",
+      "role": "Assistant, then head coach",
+      "record": null,
+      "note": "Head coach in 2021"
+     },
+     {
+      "years": "2013-17",
+      "team": "Carolina Panthers",
+      "role": "Assistant defensive backs",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "TCU",
+      "years": "1998-2000",
+      "note": "Safety"
+     },
+     {
+      "level": "Pro",
+      "team": "Seattle Seahawks",
+      "years": "2001-02",
+      "note": "Fourth-round pick in 2001"
+     },
+     {
+      "level": "Pro",
+      "team": "Green Bay Packers",
+      "years": "2003-04",
+      "note": "Defensive back"
+     },
+     {
+      "level": "Pro",
+      "team": "Carolina Panthers",
+      "years": "2004",
+      "note": "Defensive back"
+     }
+    ],
+    "highlights": [
+     "Coached defensive backs on the Panthers team that reached Super Bowl 50."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/curtis-fuller/1716"
+    }
+   },
+   "Ryan Yurachek": {
+    "hometown": "Myrtle Beach, South Carolina",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Run game coordinator, tight ends",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "South Carolina",
+      "role": "Offensive analyst, assistant tight ends",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Austin Peay",
+      "role": "Tight ends",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "Arkansas",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Marshall",
+      "years": "2014-17",
+      "note": "Tight end. Four-year letterman."
+     }
+    ],
+    "highlights": [
+     "Followed Dowell Loggains from South Carolina to Boone."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/ryan-yurachek/1713"
+    }
+   },
+   "Anthony Shakir": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Defensive recruiting coordinator, edge rushers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Ball State",
+      "role": "Defensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Chattanooga",
+      "role": "Defensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "East Tennessee State",
+      "role": "Defensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-20",
+      "team": "App State",
+      "role": "Defensive analyst and quality control",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Brevard",
+      "years": "2010-13",
+      "note": "Linebacker"
+     }
+    ],
+    "highlights": [
+     "Returned to App State in 2025 after running defensive lines at three schools."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/anthony-shakir/1362"
+    }
+   },
+   "Riley Watkins": {
+    "hometown": "Republic, Missouri",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "South Carolina",
+      "role": "Graduate assistant, offense",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Missouri",
+      "role": "Offensive quality control",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021",
+      "team": "Arkansas",
+      "role": "Student assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Pittsburg State",
+      "years": "2018-20",
+      "note": "Quarterback, running back and tight end"
+     }
+    ],
+    "highlights": [
+     "Worked with quarterbacks and receivers at South Carolina before joining Loggains in Boone."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/riley-watkins/1714"
+    }
+   },
+   "Ryan Pugh": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Offensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-25",
+      "team": "Abilene Christian",
+      "role": "Offensive line",
+      "record": null,
+      "note": "Also offensive coordinator for a season"
+     },
+     {
+      "years": "2021",
+      "team": "Southern",
+      "role": "Offensive line, run game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Troy",
+      "role": "Offensive coordinator, offensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018",
+      "team": "BYU",
+      "role": "Offensive line",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Auburn",
+      "years": "2007-10",
+      "note": "Center. All-SEC and 2010 national champion."
+     }
+    ],
+    "highlights": [
+     "Was an All-American center on Auburn's 2010 national title team."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/ryan-pugh/1790"
+    }
+   },
+   "Justin Harper": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Wide receivers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "James Madison",
+      "role": "Wide receivers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Old Dominion",
+      "role": "Tight ends",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Virginia Tech",
+      "years": "2004-07",
+      "note": "Wide receiver. 83 catches for 1,338 yards."
+     }
+    ],
+    "highlights": [
+     "Coached James Madison's receivers during a Sun Belt title run."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/justin-harper/1794"
+    }
+   },
+   "Tyler Kelley": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Running backs",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Tulane",
+      "role": "Running backs assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Tulane",
+      "role": "Graduate assistant, wide receivers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "Louisiana Tech",
+      "role": "Graduate assistant, wide receivers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-22",
+      "team": "Louisiana Tech",
+      "role": "Student staff and student coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was on Tulane's staff for its College Football Playoff season."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/tyler-kelley/1792"
+    }
+   },
+   "Antonio James": {
+    "hometown": "Massillon, Ohio",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Defensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Illinois",
+      "role": "Assistant defensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-24",
+      "team": "Southern Illinois",
+      "role": "Defensive line, then defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-21",
+      "team": "Morgan State",
+      "role": "Assistant, then defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-15",
+      "team": "Michigan",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Illinois",
+      "years": "2006-09",
+      "note": "Defensive lineman"
+     }
+    ],
+    "highlights": [
+     "Was assistant head coach and defensive coordinator at Southern Illinois."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/antonio-james/1795"
+    }
+   },
+   "Aaron Fierbaugh": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "App State",
+      "role": "Safeties",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-25",
+      "team": "Liberty",
+      "role": "Defensive quality control, then safeties",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Coastal Carolina",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-16",
+      "team": "Auburn",
+      "role": "Student assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was on Liberty's staff in 2023, when the Flames started 13-0 and reached the Fiesta Bowl."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/aaron-fierbaugh/1799"
+    }
+   },
+   "Devin Coleman": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026",
+      "team": "App State",
+      "role": "Assistant secondary coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Works with the defensive backs on the 2026 staff."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/sports/football/coaches"
+    }
+   },
+   "Macho Arza": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026",
+      "team": "App State",
+      "role": "Assistant wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "Eastern Kentucky",
+      "role": "Assistant running backs",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "Booker T. Washington High School (Miami)",
+      "role": "Quarterbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Florida International",
+      "role": "Student assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Started coaching in 2022 as a student assistant at Florida International."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "EKU Athletics",
+     "url": "https://ekusports.com/sports/football/roster/coaches/macho-arza/1662"
+    }
+   },
+   "Matt Greenhalgh": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-present",
+      "team": "App State",
+      "role": "Football athletic performance director",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Virginia Tech",
+      "role": "Assistant football strength coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-21",
+      "team": "Georgia Southern",
+      "role": "Director of football strength",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-17",
+      "team": "App State",
+      "role": "Assistant strength coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-14",
+      "team": "The Citadel",
+      "role": "Graduate assistant, strength",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "In his first App State stint, the team won two Sun Belt titles and three bowls."
+    ],
+    "pay": {
+     "salary": "$200,000 (2025)",
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": null,
+     "source": "OpenPayrolls"
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/matt-greenhalgh/61"
+    }
+   },
+   "Kevin Higgins": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": "99-83-1 as a college head coach",
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "App State",
+      "role": "Chief of staff, pass game specialist",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-24",
+      "team": "Wake Forest",
+      "role": "Associate head coach and receivers, then general manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005-13",
+      "team": "The Citadel",
+      "role": "Head coach",
+      "record": "43-58",
+      "note": null
+     },
+     {
+      "years": "2001-04",
+      "team": "Detroit Lions",
+      "role": "Position coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "1994-2000",
+      "team": "Lehigh",
+      "role": "Head coach",
+      "record": "56-25-1",
+      "note": "Three FCS playoff trips"
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Won 99 games in 16 seasons as a college head coach.",
+     "Took Lehigh to the FCS playoffs three times."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/staff-directory/kevin-higgins/1735"
+    }
+   },
+   "Landon Grier": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026",
+      "team": "App State",
+      "role": "General manager",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "South Carolina",
+      "years": "2020-23",
+      "note": "Walk-on defensive back"
+     }
+    ],
+    "highlights": [
+     "Runs the roster side of the program as general manager."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "App State salaries are public record, but this one is not in any news report or payroll listing we could find.",
+     "source": null
+    },
+    "source": {
+     "title": "App State Athletics",
+     "url": "https://appstatesports.com/sports/football/coaches"
+    }
+   }
+  }
  }
 }

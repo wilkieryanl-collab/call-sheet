@@ -5,8 +5,8 @@
   "hotSeat": "Safe: signed multi-year extension June 2026",
   "name": "Quin Snyder",
   "note": "Extended in June 2026 on undisclosed terms after a 46-36 season. He has made the playoffs twice in Atlanta and is 4-8 in playoff games.",
-  "recordHere": "149-146",
-  "salary": "About $8M a year (SalarySwish, from his prior deal)",
+  "recordHere": "150-146",
+  "salary": "About $8M a year (reported, 2023 deal)",
   "salaryRank": null,
   "since": "2023",
   "staff": [
@@ -27,23 +27,7 @@
     "note": null
    },
    {
-    "name": "Igor Kokoskov",
-    "role": "Assistant coach",
-    "salary": null,
-    "contract": null,
-    "source": "NBA.com",
-    "note": null
-   },
-   {
     "name": "Antonio Lang",
-    "role": "Assistant coach",
-    "salary": null,
-    "contract": null,
-    "source": "NBA.com",
-    "note": null
-   },
-   {
-    "name": "Ronald Nored",
     "role": "Assistant coach",
     "salary": null,
     "contract": null,
@@ -125,7 +109,7 @@
   ],
   "title": "Head coach",
   "contract": "Multi-year extension signed June 2026, terms not disclosed. His original Hawks deal was 5 years, $40M.",
-  "salarySource": "SalarySwish"
+  "salarySource": "theScore"
  },
  "dates": [
   {
@@ -1807,7 +1791,7 @@
     "name": "Dorian Finney-Smith",
     "pos": "F",
     "salary": "$14.2M",
-    "contract": null,
+    "contract": "4 years, $53M",
     "through": "2029",
     "note": "Final two years are not guaranteed. Acquired from Charlotte in September",
     "source": "Sports Illustrated"
@@ -1825,7 +1809,7 @@
     "name": "Corey Kispert",
     "pos": "F",
     "salary": "$14.0M",
-    "contract": null,
+    "contract": "4 years, $54M",
     "through": "2029",
     "note": "Club option for 2028-29",
     "source": "Spotrac"
@@ -1834,7 +1818,7 @@
     "name": "Aaron Wiggins",
     "pos": "G",
     "salary": "About $9.0M",
-    "contract": null,
+    "contract": "5 years, $47M",
     "through": "2029",
     "note": "Acquired from Oklahoma City in July",
     "source": "HoopsHype"
@@ -1870,7 +1854,7 @@
     "name": "Mouhamed Gueye",
     "pos": "F/C",
     "salary": "$2.4M",
-    "contract": null,
+    "contract": "4 years, $7.6M",
     "through": "2027",
     "note": "Expiring deal, listed as not guaranteed",
     "source": "Spotrac"
@@ -1912,5 +1896,1277 @@
     "source": "Spotrac"
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Jalen Johnson": {
+    "hometown": "Sun Prairie, Wisconsin",
+    "before": [
+     {
+      "team": "Duke",
+      "years": "2020-21"
+     }
+    ],
+    "blurb": "Averaged 11.2 points and 6.1 rebounds in 13 games at Duke before leaving early for the draft. Duke went 13-11 and missed the NCAA tournament.",
+    "entered": "2021 draft, round 1, pick 20, Hawks",
+    "deal": {
+     "years": "5 years",
+     "total": "$150M",
+     "perYear": "$30M"
+    },
+    "source": {
+     "title": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/41930446/hawks-jalen-johnson-agree-5-year-150m-extension"
+    },
+    "size": "6' 8\", 219 lbs",
+    "age": "25"
+   },
+   "Nickeil Alexander-Walker": {
+    "hometown": "Toronto, Ontario, Canada",
+    "before": [
+     {
+      "team": "Virginia Tech",
+      "years": "2017-19"
+     }
+    ],
+    "blurb": "Averaged 16.2 points and 4.0 assists as a sophomore and made third-team All-ACC. Virginia Tech won a school-record 26 games and reached the Sweet 16.",
+    "entered": "2019 draft, round 1, pick 17",
+    "deal": {
+     "years": "4 years",
+     "total": "$62M",
+     "perYear": "$15.5M"
+    },
+    "source": {
+     "title": "ESPN",
+     "url": "https://africa.espn.com/nba/story/_/id/45623262/nickeil-alexander-walker-atlanta-hawks-reach-4-year-62-million-deal"
+    },
+    "size": "6' 5\", 205 lbs",
+    "age": "28"
+   },
+   "Dyson Daniels": {
+    "hometown": "Bendigo, Victoria, Australia",
+    "before": [
+     {
+      "team": "NBA Global Academy (Australia)",
+      "years": "2019-21",
+      "note": "Basketball academy in Canberra"
+     },
+     {
+      "team": "G League Ignite",
+      "years": "2021-22",
+      "note": "Development team in the NBA's minor league"
+     }
+    ],
+    "blurb": "Skipped college and played for G League Ignite. Averaged about 11 points, 6 rebounds and 4 assists there, then went in the top 10 of the draft.",
+    "entered": "2022 draft, round 1, pick 8, Pelicans",
+    "deal": {
+     "years": "4 years",
+     "total": "$100M",
+     "perYear": "$25M"
+    },
+    "source": {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/news/hawks-guard-dyson-daniels-agrees-to-four-year-100m-extension"
+    },
+    "size": "6' 7\", 199 lbs",
+    "age": "23"
+   },
+   "Onyeka Okongwu": {
+    "hometown": "Chino, California",
+    "before": [
+     {
+      "team": "USC",
+      "years": "2019-20"
+     }
+    ],
+    "blurb": "Averaged 16.2 points, 8.6 rebounds and 2.7 blocks in his one season and made first-team All-Pac-12. USC went 22-9 before the postseason was canceled.",
+    "entered": "2020 draft, round 1, pick 6, Hawks",
+    "deal": {
+     "years": "4 years",
+     "total": "$62M",
+     "perYear": "$15.5M"
+    },
+    "source": {
+     "title": "USC Athletics",
+     "url": "https://usctrojans.com/sports/basketball/roster/onyeka-okongwu/10630"
+    },
+    "size": "6' 10\", 240 lbs",
+    "age": "26"
+   },
+   "CJ McCollum": {
+    "hometown": "Canton, Ohio",
+    "before": [
+     {
+      "team": "Lehigh",
+      "years": "2009-13"
+     }
+    ],
+    "blurb": "Scored 2,361 points at Lehigh, a Patriot League record, and was twice the league's Player of the Year. In 2012 he scored 30 as 15th-seeded Lehigh upset Duke in the NCAA tournament.",
+    "entered": "2013 draft, round 1, pick 10, Trail Blazers",
+    "deal": {
+     "years": "1 year",
+     "total": "$21M",
+     "perYear": "$21M"
+    },
+    "source": {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/news/hawks-resign-cj-mccollum"
+    },
+    "size": "6' 3\", 190 lbs",
+    "age": "35"
+   },
+   "Kingston Flemings": {
+    "hometown": "San Antonio, Texas",
+    "before": [
+     {
+      "team": "Houston",
+      "years": "2025-26"
+     }
+    ],
+    "blurb": "Averaged about 16 points and 5 assists as a freshman and was a second-team All-American. Houston went 30-7 and reached the Sweet 16.",
+    "entered": "2026 draft, round 1, pick 8, Hawks",
+    "deal": {
+     "years": "4 years",
+     "total": "$33.4M",
+     "perYear": "$8.4M"
+    },
+    "source": {
+     "title": "University of Houston Athletics",
+     "url": "https://uhcougars.com/sports/basketball/roster/kingston-flemings/9545"
+    },
+    "size": "6' 3\", 183 lbs",
+    "age": "19"
+   },
+   "Luguentz Dort": {
+    "hometown": "Montreal, Quebec, Canada",
+    "before": [
+     {
+      "team": "Arizona State",
+      "years": "2018-19"
+     }
+    ],
+    "blurb": "Averaged 16.1 points as a freshman and was Pac-12 Freshman of the Year. Arizona State went 23-11 and won an NCAA tournament First Four game.",
+    "entered": "Undrafted in 2019, signed with the Thunder",
+    "deal": {
+     "years": "5 years",
+     "total": "$82.5M",
+     "perYear": "$16.5M"
+    },
+    "source": {
+     "title": "Spotrac",
+     "url": "https://www.spotrac.com/nba/player/_/id/33033"
+    },
+    "size": "6' 4\", 220 lbs",
+    "age": "27"
+   },
+   "Dorian Finney-Smith": {
+    "hometown": "Portsmouth, Virginia",
+    "before": [
+     {
+      "team": "Virginia Tech",
+      "years": "2011-12"
+     },
+     {
+      "team": "Florida",
+      "years": "2013-16"
+     }
+    ],
+    "blurb": "Averaged 14.7 points and 8.3 rebounds as a senior at Florida. As a sophomore he was SEC Sixth Man of the Year on a 36-3 team that reached the Final Four.",
+    "entered": "Undrafted in 2016, made the Mavericks",
+    "deal": {
+     "years": "4 years",
+     "total": "$53M",
+     "perYear": "$13.3M"
+    },
+    "source": {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/hawks/news/atlanta-hawks-acquire-dorian-finney-smith"
+    },
+    "size": "6' 7\", 220 lbs",
+    "age": "33"
+   },
+   "Jock Landale": {
+    "hometown": "Melbourne, Victoria, Australia",
+    "before": [
+     {
+      "team": "Saint Mary's",
+      "years": "2014-18"
+     }
+    ],
+    "blurb": "Averaged more than 20 points and 10 rebounds as a senior, was West Coast Conference Player of the Year and made All-America teams. Saint Mary's won 30 games and played in the NIT.",
+    "entered": "Undrafted in 2018, turned pro with Partizan in Serbia",
+    "deal": {
+     "years": "1 year",
+     "total": "$14M",
+     "perYear": "$14M"
+    },
+    "source": {
+     "title": "AJC",
+     "url": "https://www.ajc.com/sports/2026/06/hawks-agree-to-re-sign-center-jock-landale-source-says/"
+    },
+    "size": "6' 11\", 255 lbs",
+    "age": "31"
+   },
+   "Corey Kispert": {
+    "hometown": "Edmonds, Washington",
+    "before": [
+     {
+      "team": "Gonzaga",
+      "years": "2017-21"
+     }
+    ],
+    "blurb": "Averaged 18.6 points as a senior, was a consensus first-team All-American and won the Julius Erving Award. Gonzaga went 31-1 and lost only in the national title game.",
+    "entered": "2021 draft, round 1, pick 15, Wizards",
+    "deal": {
+     "years": "4 years",
+     "total": "$54M",
+     "perYear": "$13.5M"
+    },
+    "source": {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/news/wizards-corey-kispert-extension"
+    },
+    "size": "6' 6\", 224 lbs",
+    "age": "27"
+   },
+   "Aaron Wiggins": {
+    "hometown": "Greensboro, North Carolina",
+    "before": [
+     {
+      "team": "Maryland",
+      "years": "2018-21"
+     }
+    ],
+    "blurb": "Averaged 14.5 points and 5.8 rebounds as a junior, a year after being named Big Ten Sixth Man of the Year. Maryland went 17-14 and won an NCAA tournament game.",
+    "entered": "2021 draft, round 2, pick 55, Thunder",
+    "deal": {
+     "years": "5 years",
+     "total": "$47M",
+     "perYear": "$9.4M"
+    },
+    "source": {
+     "title": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2024/07/aaron-wiggins-to-sign-five-year-deal-with-thunder.html"
+    },
+    "size": "6' 5\", 190 lbs",
+    "age": "27"
+   },
+   "Asa Newell": {
+    "hometown": "Destin, Florida",
+    "before": [
+     {
+      "team": "Georgia",
+      "years": "2024-25"
+     }
+    ],
+    "blurb": "Averaged 15.4 points and 6.9 rebounds as a freshman and made the SEC All-Freshman Team. Georgia went 20-13 and made its first NCAA tournament since 2015.",
+    "entered": "2025 draft, round 1, pick 23",
+    "deal": {
+     "years": "4 years",
+     "total": "$16.2M",
+     "perYear": "$4.1M"
+    },
+    "source": {
+     "title": "Spotrac",
+     "url": "https://www.spotrac.com/nba/player/98611"
+    },
+    "size": "6' 11\", 224 lbs",
+    "age": "21"
+   },
+   "Zuby Ejiofor": {
+    "hometown": "Garland, Texas",
+    "before": [
+     {
+      "team": "Kansas",
+      "years": "2022-23"
+     },
+     {
+      "team": "St. John's",
+      "years": "2023-26"
+     }
+    ],
+    "blurb": "As a senior he averaged about 16 points and 7 rebounds and was Big East Player of the Year and Defensive Player of the Year. St. John's won the Big East and went 30-7, reaching the Sweet 16.",
+    "entered": "2026 draft, round 1, pick 23, Hawks",
+    "deal": {
+     "years": "4 years",
+     "total": "$17.3M",
+     "perYear": "$4.3M"
+    },
+    "source": {
+     "title": "St. John's Athletics",
+     "url": "https://redstormsports.com/news/2026/6/23/mens-basketball-zuby-ejiofor-selected-by-the-atlanta-hawks-in-the-2026-nba-draft"
+    },
+    "size": "6' 8\", 245 lbs",
+    "age": "22"
+   },
+   "Mouhamed Gueye": {
+    "hometown": "Dakar, Senegal",
+    "before": [
+     {
+      "team": "Washington State",
+      "years": "2021-23"
+     }
+    ],
+    "blurb": "Averaged 14.3 points and 8.4 rebounds as a sophomore and made first-team All-Pac-12. Washington State played in the NIT.",
+    "entered": "2023 draft, round 2, pick 39",
+    "deal": {
+     "years": "4 years",
+     "total": "$7.6M",
+     "perYear": "$1.9M"
+    },
+    "source": {
+     "title": "Hoops Rumors",
+     "url": "https://hoopsrumors.com/2023/07/hawks-sign-rookie-mouhamed-gueye-to-four-year-deal.html"
+    },
+    "size": "6' 11\", 210 lbs",
+    "age": "24"
+   },
+   "Henri Veesaar": {
+    "hometown": "Tallinn, Estonia",
+    "before": [
+     {
+      "team": "Arizona",
+      "years": "2022-25"
+     },
+     {
+      "team": "North Carolina",
+      "years": "2025-26"
+     }
+    ],
+    "blurb": "Averaged about 17 points and 9 rebounds in his one season at North Carolina. The Tar Heels went 24-9 and lost in the first round of the NCAA tournament.",
+    "entered": "2026 draft, round 2, pick 52, Hawks",
+    "deal": {
+     "years": "4 years",
+     "total": "$9.3M",
+     "perYear": "$2.3M"
+    },
+    "source": {
+     "title": "UNC Athletics",
+     "url": "https://goheels.com/sports/mens-basketball/roster/henri-veesaar/27323"
+    },
+    "size": "7' 0\", 227 lbs",
+    "age": "22"
+   },
+   "RayJ Dennis": {
+    "hometown": "Plainfield, Illinois",
+    "before": [
+     {
+      "team": "Boise State",
+      "years": "2019-21"
+     },
+     {
+      "team": "Toledo",
+      "years": "2021-23"
+     },
+     {
+      "team": "Baylor",
+      "years": "2023-24"
+     }
+    ],
+    "blurb": "Was MAC Player of the Year at Toledo in 2023. At Baylor he averaged 13.6 points and 6.7 assists and made second-team All-Big 12. Baylor went 24-11 and won an NCAA tournament game.",
+    "entered": "Undrafted in 2024, signed with the Clippers",
+    "deal": {
+     "years": "1 year",
+     "kind": "Two-way"
+    },
+    "source": {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/hawks/news/atlanta-hawks-sign-guard-rayj-dennis-to-two-way-contract-2"
+    },
+    "size": "6' 2\", 180 lbs",
+    "age": "25"
+   },
+   "Jalen Wilson": {
+    "hometown": "Denton, Texas",
+    "before": [
+     {
+      "team": "Kansas",
+      "years": "2019-23"
+     }
+    ],
+    "blurb": "Averaged 20.1 points and 8.3 rebounds in 2022-23, when he was Big 12 Player of the Year and a consensus first-team All-American. Kansas went 28-8 and won the Big 12 that season, a year after winning the national title.",
+    "entered": "2023 draft, round 2, pick 51, Nets",
+    "deal": {
+     "years": "1 year",
+     "kind": "Two-way"
+    },
+    "source": {
+     "title": "NBA G League",
+     "url": "https://gleague.nba.com/news/atlanta-hawks-sign-forward-jalen-wilson-to-two-way-contract"
+    },
+    "size": "6' 6\", 220 lbs",
+    "age": "26"
+   },
+   "Rafael Castro": {
+    "hometown": "Dover, New Jersey",
+    "before": [
+     {
+      "team": "Providence",
+      "years": "2022-23"
+     },
+     {
+      "team": "George Washington",
+      "years": "2023-26"
+     }
+    ],
+    "blurb": "Averaged 15.3 points and 9.1 rebounds as a senior and twice made the Atlantic 10 All-Defensive Team. George Washington reached the second round of the NIT.",
+    "entered": "Undrafted in 2026, signed a two-way deal",
+    "deal": {
+     "years": "1 year",
+     "kind": "Two-way"
+    },
+    "source": {
+     "title": "RealGM",
+     "url": "https://basketball.realgm.com/player/Rafael-Castro/Summary/186544"
+    },
+    "size": "6' 9\", 224 lbs",
+    "age": "23"
+   }
+  },
+  "coaches": {
+   "Quin Snyder": {
+    "hometown": "Mercer Island, Washington",
+    "recordHere": "150-146 since 2023",
+    "careerPro": "522-410 as an NBA head coach",
+    "careerCollege": "126-91 as a college head coach",
+    "postseason": "4-8 in the playoffs here",
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Head coach",
+      "record": "150-146",
+      "note": "Southeast Division title in 2025-26"
+     },
+     {
+      "years": "2014-22",
+      "team": "Utah Jazz",
+      "role": "Head coach",
+      "record": "372-264",
+      "note": "Six straight playoff trips"
+     },
+     {
+      "years": "2013-14",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012-13",
+      "team": "CSKA Moscow",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2011-12",
+      "team": "Los Angeles Lakers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-11",
+      "team": "Philadelphia 76ers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2007-10",
+      "team": "Austin Toros",
+      "role": "Head coach",
+      "record": "94-56",
+      "note": "D-League champions in 2008"
+     },
+     {
+      "years": "1999-2006",
+      "team": "Missouri",
+      "role": "Head coach",
+      "record": "126-91",
+      "note": "NCAA tournament in each of the first four seasons"
+     },
+     {
+      "years": "1993-99",
+      "team": "Duke",
+      "role": "Assistant, then associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "1992-93",
+      "team": "Los Angeles Clippers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Duke",
+      "years": "1985-89",
+      "note": "Guard. Three Final Fours."
+     }
+    ],
+    "highlights": [
+     "Took the Jazz to the playoffs six years in a row, including the league's best record in 2020-21.",
+     "Won the 2008 D-League title with the Austin Toros.",
+     "Won the Southeast Division with the Hawks in 2025-26 and signed an extension."
+    ],
+    "pay": {
+     "salary": "About $8M a year (reported, 2023 deal)",
+     "contract": "Multi-year extension signed June 2026, terms not disclosed",
+     "through": null,
+     "buyout": null,
+     "note": "The $8M figure was reported for the first Hawks deal in 2023. The new salary has not been released.",
+     "source": "theScore"
+    },
+    "source": {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/hawks/news/atlanta-hawks-name-quin-snyder-head-coach"
+    }
+   },
+   "Onsi Saleh": {
+    "hometown": "Edmonton, Alberta, Canada",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Hawks",
+      "role": "President of basketball operations",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025-26",
+      "team": "Atlanta Hawks",
+      "role": "General manager",
+      "record": null,
+      "note": "Runner-up for Executive of the Year"
+     },
+     {
+      "years": "2024-25",
+      "team": "Atlanta Hawks",
+      "role": "Assistant general manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "Until 2024",
+      "team": "Golden State Warriors",
+      "role": "Vice president of basketball strategy and team counsel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "After 2017",
+      "team": "San Antonio Spurs",
+      "role": "Front office, rising to chief of staff",
+      "record": null,
+      "note": "Five seasons"
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Went from assistant GM to team president in about two years.",
+     "Finished second for NBA Executive of the Year in 2025-26."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": "Long-term extension signed May 2026",
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks did not disclose the terms.",
+     "source": "AJC"
+    },
+    "source": {
+     "title": "AJC",
+     "url": "https://www.ajc.com/sports/2026/05/hawks-give-gm-onsi-saleh-a-promotion-and-a-contract-extension/"
+    }
+   },
+   "Mike Brey": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": "582-332 as a college head coach",
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2000-23",
+      "team": "Notre Dame",
+      "role": "Head coach",
+      "record": "483-280",
+      "note": "Most wins in school history"
+     },
+     {
+      "years": "1995-2000",
+      "team": "Delaware",
+      "role": "Head coach",
+      "record": "99-52",
+      "note": "Two NCAA tournament trips"
+     },
+     {
+      "years": "1987-95",
+      "team": "Duke",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Northwestern State, then George Washington",
+      "years": null,
+      "note": "Guard. Finished at George Washington in 1980-81."
+     }
+    ],
+    "highlights": [
+     "Won more games than any coach in Notre Dame history.",
+     "Was named national Coach of the Year in 2011."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this. As Notre Dame head coach he made about $2.3M in a year, including outside media pay (tax filing reported in 2017).",
+     "source": "USA Today"
+    },
+    "source": {
+     "title": "Atlanta Hawks coaching bios",
+     "url": "https://basketballacademy.hawks.com/wp-content/uploads/2026/09/Coaching-Staff-2026-bios-hawks-and-skyhawks-1.pdf"
+    }
+   },
+   "Antonio Lang": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-23",
+      "team": "Cleveland Cavaliers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-19",
+      "team": "Utah Jazz",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-14",
+      "team": "Mitsubishi Diamond Dolphins (Japan)",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2006-10",
+      "team": "Mitsubishi Diamond Dolphins (Japan)",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Duke",
+      "years": null,
+      "note": "Won national titles in 1991 and 1992."
+     },
+     {
+      "level": "Pro",
+      "team": "NBA and Japan",
+      "years": null,
+      "note": "Retired in 2006."
+     }
+    ],
+    "highlights": [
+     "Won back-to-back national championships as a Duke player."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Hawks coaching bios",
+     "url": "https://basketballacademy.hawks.com/wp-content/uploads/2026/09/Coaching-Staff-2026-bios-hawks-and-skyhawks-1.pdf"
+    }
+   },
+   "Bryan Bailey": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-23",
+      "team": "Utah Jazz",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-19",
+      "team": "Salt Lake City Stars",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-17",
+      "team": "Westchester Knicks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Bucknell",
+      "years": null,
+      "note": "Guard. Graduated in 2002."
+     },
+     {
+      "level": "Pro",
+      "team": "Europe",
+      "years": null,
+      "note": "13 years in countries including Germany, Poland and Italy."
+     }
+    ],
+    "highlights": [
+     "Was head coach of the Hawks' 2025 summer league team."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Hawks coaching bios",
+     "url": "https://basketballacademy.hawks.com/wp-content/uploads/2026/09/Coaching-Staff-2026-bios-hawks-and-skyhawks-1.pdf"
+    }
+   },
+   "Jeff Watkinson": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-23",
+      "team": "Utah Jazz",
+      "role": "Assistant coach, player development",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012-15",
+      "team": "Atlanta Hawks",
+      "role": "Strength and conditioning coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "NC State",
+      "years": null,
+      "note": "Played baseball."
+     }
+    ],
+    "highlights": [
+     "Started as a strength coach and became an NBA assistant."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Hawks coaching bios",
+     "url": "https://basketballacademy.hawks.com/wp-content/uploads/2026/09/Coaching-Staff-2026-bios-hawks-and-skyhawks-1.pdf"
+    }
+   },
+   "Ekpe Udoh": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": "Also coaches with Nigeria's national team"
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Michigan",
+      "years": "2006-08",
+      "note": null
+     },
+     {
+      "level": "College",
+      "team": "Baylor",
+      "years": "2009-10",
+      "note": null
+     },
+     {
+      "level": "Pro",
+      "team": "NBA, Europe and Japan",
+      "years": "2010-23",
+      "note": "Sixth pick of the 2010 draft. Played for Snyder in Utah."
+     }
+    ],
+    "highlights": [
+     "Was the sixth pick in the 2010 NBA draft.",
+     "Won the 2017 EuroLeague title with Fenerbahce."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Hawks coaching bios",
+     "url": "https://basketballacademy.hawks.com/wp-content/uploads/2026/09/Coaching-Staff-2026-bios-hawks-and-skyhawks-1.pdf"
+    }
+   },
+   "Ryan Schmidt": {
+    "hometown": "Keizer, Oregon",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "College Park Skyhawks",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "London Lions",
+      "role": "Head coach",
+      "record": "32-4",
+      "note": "British league Coach of the Year"
+     },
+     {
+      "years": "2021-22",
+      "team": "London Lions",
+      "role": "Player development",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Hawaii",
+      "years": null,
+      "note": null
+     },
+     {
+      "level": "College",
+      "team": "Western Oregon",
+      "years": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Went 32-4 with the London Lions and was named British league Coach of the Year."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "NBA G League",
+     "url": "https://gleague.nba.com/news/college-park-skyhawks-announce-daniel-starkman-as-general-manager-and-ryan-schmidt-as-head-coach"
+    }
+   },
+   "Jason Love": {
+    "hometown": "Philadelphia, Pennsylvania",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Milwaukee Bucks",
+      "role": "Assistant coach and player development",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-24",
+      "team": "Philadelphia 76ers",
+      "role": "Player development, then assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Xavier",
+      "years": "2006-10",
+      "note": null
+     },
+     {
+      "level": "Pro",
+      "team": "Overseas",
+      "years": null,
+      "note": "Played in countries including Belgium, Israel and Turkey."
+     }
+    ],
+    "highlights": [
+     "Set Xavier's record for career wins as a player with 108."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "AJC",
+     "url": "https://www.ajc.com/sports/2026/09/atlanta-hawks-add-three-to-coaching-and-development-staff/"
+    }
+   },
+   "Sanjay Lumpkin": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "College Park Skyhawks",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": "Coached the 2026 summer league team"
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Northwestern",
+      "years": null,
+      "note": null
+     },
+     {
+      "level": "Pro",
+      "team": "College Park Skyhawks",
+      "years": null,
+      "note": "Played in the G League, including the team's first season in 2019-20."
+     }
+    ],
+    "highlights": [
+     "Is the first former Skyhawks player to become the team's head coach."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "NBA G League",
+     "url": "https://gleague.nba.com/news/sykhawks-name-ryan-silverstein-as-gm-and-sanjay-lumpkin-as-head-coach"
+    }
+   },
+   "Reggis Onwukamuche": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "College Park Skyhawks",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-now",
+      "team": "Atlanta Hawks",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "Atlanta Hawks",
+      "role": "Player development coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-23",
+      "team": "Milwaukee Bucks",
+      "role": "Assistant video coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "Utah Jazz",
+      "role": "Video room",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Prairie View A&M",
+      "years": "2013-15",
+      "note": "Center."
+     },
+     {
+      "level": "Pro",
+      "team": "G League",
+      "years": null,
+      "note": "144 games, including time with the College Park Skyhawks."
+     }
+    ],
+    "highlights": [
+     "Worked up from the video room to an NBA assistant job."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Atlanta Hawks coaching bios",
+     "url": "https://basketballacademy.hawks.com/wp-content/uploads/2026/09/Coaching-Staff-2026-bios-hawks-and-skyhawks-1.pdf"
+    }
+   },
+   "Ettore Messina": {
+    "hometown": "Italy",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Hawks",
+      "role": "Coaching consultant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-25",
+      "team": "Olimpia Milano",
+      "role": "Head coach and president of basketball operations",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-19",
+      "team": "San Antonio Spurs",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2011-12",
+      "team": "Los Angeles Lakers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005-09",
+      "team": "CSKA Moscow",
+      "role": "Head coach",
+      "record": null,
+      "note": "Two EuroLeague titles"
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Won four EuroLeague titles, two with Virtus Bologna and two with CSKA Moscow.",
+     "Was elected to the FIBA Hall of Fame in 2021.",
+     "Snyder once worked as his assistant in Moscow."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "Eurohoops",
+     "url": "https://www.eurohoops.net/en/nba-news/2007478/ettore-messina-returns-to-the-nba-as-a-consultant-for-the-atlanta-hawks/"
+    }
+   },
+   "Sergi Oliva": {
+    "hometown": "Gelida, Spain",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-now",
+      "team": "Atlanta Hawks",
+      "role": "Basketball strategy and development adviser",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Rip City Remix",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-26",
+      "team": "Portland Trail Blazers",
+      "role": "Assistant general manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-22",
+      "team": "Utah Jazz",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-20",
+      "team": "Philadelphia 76ers",
+      "role": "Data analyst, rising to vice president of strategy",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Holds a PhD in computer science and started as a data analyst with the 76ers."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "The Hawks have not released this, and no outlet has reported it.",
+     "source": null
+    },
+    "source": {
+     "title": "NBA.com",
+     "url": "https://www.nba.com/news/atlanta-hawks-finalize-coaching-staff-2026-27"
+    }
+   }
+  }
  }
 }

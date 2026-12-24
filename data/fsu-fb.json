@@ -93,9 +93,9 @@
    {
     "name": "Ernie Sims",
     "role": "Linebackers",
-    "salary": null,
-    "contract": null,
-    "source": "247Sports",
+    "salary": "$400,000 (2026)",
+    "contract": "1 year",
+    "source": "Sports Illustrated",
     "note": "Kept from the previous staff"
    },
    {
@@ -141,9 +141,9 @@
    {
     "name": "Taylor Edwards",
     "role": "Director of football and player acquisition",
-    "salary": null,
-    "contract": null,
-    "source": "Sports Illustrated",
+    "salary": "$400,000 (2026)",
+    "contract": "2 years",
+    "source": "The Osceola",
     "note": "Staying in an expanded role; new title not announced"
    },
    {
@@ -1593,5 +1593,1290 @@
     "source": null
    }
   ]
+ },
+ "people": {
+  "asOf": "2026-12-24",
+  "players": {
+   "Ashton Daniels": {
+    "hometown": "Buford, Georgia",
+    "size": "6' 2\", 225 lbs"
+   },
+   "Ousmane Kromah": {
+    "hometown": "Leesburg, Georgia",
+    "size": "6' 1\", 216 lbs"
+   },
+   "Micahi Danzy": {
+    "hometown": "Tallahassee, Florida",
+    "size": "6' 1\", 194 lbs"
+   },
+   "Chris Jones": {
+    "hometown": "Byram, Mississippi",
+    "size": "6' 1\", 231 lbs"
+   },
+   "Ashlynd Barker": {
+    "hometown": "Columbus, Georgia",
+    "size": "6' 3\", 217 lbs"
+   },
+   "Duce Robinson": {
+    "hometown": "Phoenix, Arizona",
+    "size": "6' 6\", 230 lbs"
+   },
+   "Xavier Chaplin": {
+    "hometown": "Beaufort, South Carolina",
+    "size": "6' 8\", 346 lbs"
+   },
+   "Daniel Lyons": {
+    "hometown": "Miami, Florida",
+    "size": "6' 4\", 292 lbs"
+   },
+   "Mandrell Desir": {
+    "hometown": "Miami, Florida",
+    "size": "6' 4\", 270 lbs"
+   },
+   "Darryll Desir": {
+    "hometown": "Miami, Florida",
+    "size": "6' 5\", 259 lbs"
+   },
+   "Ja'Bril Rawls": {
+    "hometown": "Pensacola, Florida",
+    "size": "6' 1\", 178 lbs"
+   },
+   "Zay Parks": {
+    "hometown": "Crestview, Florida",
+    "size": "5' 11\", 204 lbs"
+   },
+   "Jasen Lopez": {
+    "hometown": "Hollywood, Florida",
+    "size": "6' 0\", 182 lbs"
+   },
+   "Desirrio Riles": {
+    "hometown": "Jacksonville, Florida",
+    "size": "6' 3\", 235 lbs"
+   },
+   "Landen Thomas": {
+    "hometown": "Moultrie, Georgia",
+    "size": "6' 4\", 234 lbs"
+   },
+   "Andre Otto": {
+    "hometown": "Key West, Florida",
+    "size": "6' 5\", 318 lbs"
+   },
+   "Chavez Thompson": {
+    "hometown": "Cocoa, Florida",
+    "size": "6' 1\", 318 lbs"
+   },
+   "Paul Bowling": {
+    "hometown": "Marietta, Georgia",
+    "size": "6' 3\", 305 lbs"
+   },
+   "Nate Pabst": {
+    "hometown": "Springdale, Ohio",
+    "size": "6' 7\", 315 lbs"
+   },
+   "Omar Graham Jr.": {
+    "hometown": "Fort Lauderdale, Florida",
+    "size": "6' 1\", 234 lbs"
+   },
+   "Charles Lester III": {
+    "hometown": "Sarasota, Florida",
+    "size": "6' 1\", 195 lbs"
+   },
+   "CJ Richard Jr.": {
+    "hometown": "Houston, Texas",
+    "size": "6' 1\", 200 lbs"
+   },
+   "Nehemiah Chandler": {
+    "hometown": "Jacksonville, Florida",
+    "size": "6' 1\", 183 lbs"
+   },
+   "Rylan Kennedy": {
+    "hometown": "Mansfield, Texas",
+    "size": "6' 3\", 251 lbs"
+   },
+   "Kevin Sperry": {
+    "hometown": "Denton, Texas",
+    "size": "6' 1\", 210 lbs"
+   },
+   "Jayvan Boggs": {
+    "hometown": "Cocoa, Florida",
+    "size": "6' 1\", 209 lbs"
+   },
+   "Samuel Singleton Jr.": {
+    "hometown": "Charleston, South Carolina",
+    "size": "5' 11\", 205 lbs"
+   },
+   "Jordan Crutchfield": {
+    "hometown": "Fort Pierce, Florida",
+    "size": "6' 3\", 218 lbs"
+   }
+  },
+  "coaches": {
+   "Glenn Schumann": {
+    "hometown": "Valdosta, Georgia",
+    "recordHere": "0-0",
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Head coach",
+      "record": "0-0",
+      "note": "First head coaching job. Still coaching Georgia through the playoff."
+     },
+     {
+      "years": "2016-26",
+      "team": "Georgia",
+      "role": "Inside linebackers coach, then co-defensive coordinator from 2019 and defensive coordinator from 2022",
+      "record": null,
+      "note": "National titles in 2021 and 2022"
+     },
+     {
+      "years": "2014-15",
+      "team": "Alabama",
+      "role": "Player development and player personnel staff",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2011-13",
+      "team": "Alabama",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2008-10",
+      "team": "Alabama",
+      "role": "Student assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Has been part of six national championship teams.",
+     "Helped Georgia win back-to-back national titles in 2021 and 2022.",
+     "Joined Georgia at 26 as the youngest on-field assistant in the SEC."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": "5 years, signed November 2026",
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released the salary. Schumann made $2.2 million as Georgia's coordinator in 2026.",
+     "source": "Associated Press"
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/glenn-schumann/726"
+    }
+   },
+   "Slade Nagle": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025-26",
+      "team": "Houston",
+      "role": "Offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024",
+      "team": "LSU",
+      "role": "Tight ends and special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-23",
+      "team": "Tulane",
+      "role": "Tight ends coach, then offensive coordinator in 2023",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Clemson",
+      "years": null,
+      "note": "Quarterback. Played one game as a freshman."
+     },
+     {
+      "level": "College",
+      "team": "McNeese State",
+      "years": "1999-2001",
+      "note": "Quarterback"
+     }
+    ],
+    "highlights": [
+     "Served as Tulane's interim head coach for a bowl game."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. Houston paid them $900,000 in 2026.",
+     "source": "Houston Chronicle"
+    },
+    "source": {
+     "title": "Houston Athletics",
+     "url": "https://uhcougars.com/staff-directory/slade-nagle/984"
+    }
+   },
+   "Matt Guerrieri": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Ohio State",
+      "role": "Safeties coach, later also pass game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "Indiana",
+      "role": "Co-defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Ohio State",
+      "role": "Senior adviser and defensive analyst",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012-21",
+      "team": "Duke",
+      "role": "Graduate assistant, rising to co-defensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Davidson",
+      "years": "2007-10",
+      "note": "Defensive back"
+     }
+    ],
+    "highlights": [
+     "Coached safeties on an Ohio State national championship team."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. They made about $1 million at Ohio State in 2026.",
+     "source": "Yahoo Sports"
+    },
+    "source": {
+     "title": "Ohio State Athletics",
+     "url": "https://ohiostatebuckeyes.com/staff-directory/matt-guerrieri/290"
+    }
+   },
+   "Chidera Uzo-Diribe": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Co-defensive coordinator and outside linebackers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2026",
+      "team": "Dallas Cowboys",
+      "role": "Outside linebackers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-25",
+      "team": "Georgia",
+      "role": "Outside linebackers coach",
+      "record": null,
+      "note": "Won the 2022 national title"
+     },
+     {
+      "years": "2021",
+      "team": "SMU",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-18",
+      "team": "Colorado",
+      "role": "Graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Colorado",
+      "years": "2010-13",
+      "note": "Defensive lineman"
+     }
+    ],
+    "highlights": [
+     "Coached Georgia's outside linebackers during its 15-0 national title season in 2022."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. Georgia paid them $700,000 in 2025.",
+     "source": "On3 / AJC"
+    },
+    "source": {
+     "title": "Valley News (AP)",
+     "url": "https://www.yourvalley.net/stories/florida-state-adds-guerrieri-and-uzo-diribe-to-schumanns-coaching-staff,747143"
+    }
+   },
+   "Todd Goebbel": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2026",
+      "team": "NC State",
+      "role": "Interim head coach",
+      "record": "2-3",
+      "note": "Also ran special teams and running backs"
+     },
+     {
+      "years": "2019-26",
+      "team": "NC State",
+      "role": "Special teams coordinator, also coached tight ends and running backs",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-14",
+      "team": "Ohio Dominican",
+      "role": "Assistant head coach and offensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005-09",
+      "team": "Marshall",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Stepped in as NC State's interim head coach in 2026."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. NC State's listed salary for them was $560,000 (2025).",
+     "source": "Pack Insider"
+    },
+    "source": {
+     "title": "NC State Athletics",
+     "url": "https://gopack.com/sports/football/roster/coaches/todd-goebbel/5238"
+    }
+   },
+   "Thomas Sheffield": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Co-special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022-26",
+      "team": "Hawai'i",
+      "role": "Associate head coach and special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-21",
+      "team": "Nevada",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-19",
+      "team": "Arkansas-Pine Bluff",
+      "role": "Special teams coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Ran Hawai'i's special teams for five seasons."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. No salary from Hawai'i has been reported.",
+     "source": "Seminoles.com"
+    },
+    "source": {
+     "title": "Hawai'i Athletics",
+     "url": "https://hawaiiathletics.com/sports/football/roster/coaches/thomas-sheffield/2538"
+    }
+   },
+   "Eman Naghavi": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Offensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-26",
+      "team": "Houston",
+      "role": "Offensive line coach and run game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Tulane",
+      "role": "Offensive line coach",
+      "record": null,
+      "note": "Team won the Cotton Bowl"
+     },
+     {
+      "years": "2021",
+      "team": "Georgia State",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-20",
+      "team": "Louisiana-Monroe",
+      "role": "Offensive line, then offensive coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "McNeese State",
+      "years": "2005-08",
+      "note": "Offensive lineman"
+     }
+    ],
+    "highlights": [
+     "Coached the offensive line for Tulane's Cotton Bowl winning team."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. Houston paid them $425,000 in 2026.",
+     "source": "Houston Chronicle"
+    },
+    "source": {
+     "title": "Houston Athletics",
+     "url": "https://uhcougars.com/staff-directory/eman-naghavi/792"
+    }
+   },
+   "Anwar Stewart": {
+    "hometown": "Panama City, Florida",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Defensive line",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-26",
+      "team": "Kentucky",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019",
+      "team": "Appalachian State",
+      "role": "Defensive line coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-18",
+      "team": "Kentucky",
+      "role": "Defensive assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-16",
+      "team": "Montreal Alouettes",
+      "role": "Defensive assistant, then defensive line coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Kentucky",
+      "years": "1996-99",
+      "note": "Linebacker and defensive end"
+     },
+     {
+      "level": "Pro",
+      "team": "Canadian Football League",
+      "years": null,
+      "note": "13-year career with four Grey Cups"
+     }
+    ],
+    "highlights": [
+     "Was part of four Grey Cups during a long pro career in Canada."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. Kentucky paid them $525,000 in 2025.",
+     "source": "On3"
+    },
+    "source": {
+     "title": "Kentucky Athletics",
+     "url": "https://ukathletics.com/sports/football/roster/coach/anwar-stewart-2/"
+    }
+   },
+   "Holmon Wiggins": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Wide receivers",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Texas A&M",
+      "role": "Co-offensive coordinator and wide receivers, then offensive coordinator in 2026",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-23",
+      "team": "Alabama",
+      "role": "Wide receivers coach, later also assistant head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-18",
+      "team": "Virginia Tech",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2012-15",
+      "team": "Memphis",
+      "role": "Wide receivers coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "New Mexico",
+      "years": "1998-2001",
+      "note": "Running back. Ran for 1,833 yards."
+     }
+    ],
+    "highlights": [
+     "Has coached six college receivers who became first-round NFL draft picks."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. Their 2024 Texas A&M contract paid $950,000, then $1 million in 2025.",
+     "source": "247Sports"
+    },
+    "source": {
+     "title": "Texas A&M Athletics",
+     "url": "https://12thman.com/staff-directory/holmon-wiggins/2262"
+    }
+   },
+   "Norval McKenzie": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Running backs",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2026",
+      "team": "Virginia Tech",
+      "role": "Assistant head coach, run game coordinator and running backs",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-25",
+      "team": "Georgia Tech",
+      "role": "Running backs coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "Vanderbilt",
+      "role": "Running backs coach and run game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Louisville",
+      "role": "Running backs coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Vanderbilt",
+      "years": "2001-04",
+      "note": "Running back"
+     }
+    ],
+    "highlights": [
+     "Played running back at Vanderbilt and later returned there to coach the position."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. Virginia Tech paid them $550,000 in 2026.",
+     "source": "FootballScoop"
+    },
+    "source": {
+     "title": "Virginia Tech Athletics",
+     "url": "https://hokiesports.com/staff/norval-mckenzie"
+    }
+   },
+   "Henry Stone": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Tight ends",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Houston",
+      "role": "Offensive analyst and assistant",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "Mississippi State",
+      "role": "Offensive quality control",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-22",
+      "team": "Appalachian State",
+      "role": "Student assistant, then graduate assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Spent six seasons on Appalachian State's staff, mostly with tight ends and quarterbacks."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. No salary from Houston has been reported.",
+     "source": "Tomahawk Nation"
+    },
+    "source": {
+     "title": "Tomahawk Nation",
+     "url": "https://www.tomahawknation.com/florida-state-football/143135/glenn-schumann-seminoles-fsu-staff-offense-defense"
+    }
+   },
+   "Ernie Sims": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2024-present",
+      "team": "Florida State",
+      "role": "Defensive analyst, then linebackers coach in 2026",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "UCF",
+      "role": "Linebackers coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-22",
+      "team": "South Florida",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018-19",
+      "team": "Florida Atlantic",
+      "role": "Strength staff, then director of football operations",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Florida State",
+      "years": "2003-05",
+      "note": "Linebacker. All-American in 2004."
+     },
+     {
+      "level": "Pro",
+      "team": "Lions, Eagles, Colts, Cowboys",
+      "years": "2006-13",
+      "note": "Linebacker. Ninth pick of the 2006 draft."
+     }
+    ],
+    "highlights": [
+     "Was an All-American at Florida State and a top 10 NFL draft pick."
+    ],
+    "pay": {
+     "salary": "$400,000 (2026)",
+     "contract": "1 year",
+     "through": "January 31, 2027",
+     "buyout": null,
+     "note": "This is the deal signed under the previous head coach. No new terms have been reported.",
+     "source": "Sports Illustrated"
+    },
+    "source": {
+     "title": "Sports Illustrated",
+     "url": "https://www.si.com/college/fsu/florida-state-seminoles-college-football/contract-terms-salary-details-revealed-fsu-linebackers-coach-ernie-sims-"
+    }
+   },
+   "Corey Bell": {
+    "hometown": "Miami, Florida",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Cornerbacks",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Mississippi State",
+      "role": "Cornerbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023",
+      "team": "Florida Atlantic",
+      "role": "Defensive pass game coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2022",
+      "team": "Florida",
+      "role": "Off-field and assistant coaching roles",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "South Carolina",
+      "years": null,
+      "note": "Cornerback. Two-year letterman."
+     }
+    ],
+    "highlights": [
+     "Became a high school head coach in Miami at age 25."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. Mississippi State paid them $425,000 (2024).",
+     "source": "AOL / USA Today"
+    },
+    "source": {
+     "title": "Mississippi State Athletics",
+     "url": "https://hailstate.com/staff-directory/corey-bell/2092"
+    }
+   },
+   "Kobie Jones": {
+    "hometown": "Ocala, Florida",
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Nickels and stars",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025-26",
+      "team": "Georgia Tech",
+      "role": "Cornerbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "Alabama",
+      "role": "Graduate assistant, then assistant cornerbacks coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-22",
+      "team": "IMG Academy",
+      "role": "Defensive backs coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Alabama State",
+      "years": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Made 247Sports' 2026 list of top college coaches under 30."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. No salary from Georgia Tech has been reported.",
+     "source": "Seminoles.com"
+    },
+    "source": {
+     "title": "Georgia Tech Athletics",
+     "url": "https://ramblinwreck.com/staff/kobie-jones/"
+    }
+   },
+   "Tyler Owens": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Head strength and conditioning coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Washington",
+      "role": "Head strength and conditioning coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-23",
+      "team": "Arizona",
+      "role": "Director of strength and conditioning",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-20",
+      "team": "Alabama",
+      "role": "Assistant strength coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Alabama",
+      "years": "2011-15",
+      "note": "Walk-on linebacker"
+     }
+    ],
+    "highlights": [
+     "Was part of five national title teams at Alabama."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. A public records site lists $554,700 at Washington (2024).",
+     "source": "OpenPayrolls"
+    },
+    "source": {
+     "title": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-fsu-hires-five-time-national-champion-for-key-coaching-position-under-glenn-schumann-tyler-owens/"
+    }
+   },
+   "Neyland Raper": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Chief of staff",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-26",
+      "team": "Big 12 Conference",
+      "role": "Director of football operations and competition",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-24",
+      "team": "Georgia",
+      "role": "Director of football operations",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019",
+      "team": "Colorado",
+      "role": "Assistant to the head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2017-19",
+      "team": "Georgia",
+      "role": "Football operations assistant",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Ran football operations at Georgia before moving to the Big 12 office."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. No earlier salary has been reported.",
+     "source": "Sports Illustrated"
+    },
+    "source": {
+     "title": "Big 12 Conference",
+     "url": "https://big12sports.com/sports/2024/8/7/neyland_raper.aspx"
+    }
+   },
+   "Wes Fritz": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2023-26",
+      "team": "Houston",
+      "role": "Director of personnel, then general manager",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Tulane",
+      "role": "Recruiting and player personnel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Georgia Southern",
+      "role": "Recruiting and player personnel",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "State Fair Community College",
+      "years": null,
+      "note": "Basketball"
+     },
+     {
+      "level": "College",
+      "team": "Sam Houston",
+      "years": null,
+      "note": "Basketball. Two-year letterman."
+     }
+    ],
+    "highlights": [
+     "Led recruiting work that raised Tulane's national profile."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not announced this hire or any pay.",
+     "source": "On3"
+    },
+    "source": {
+     "title": "Houston Athletics",
+     "url": "https://uhcougars.com/staff-directory/wes-fritz/879"
+    }
+   },
+   "Taylor Edwards": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Director of football and player acquisition",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2025",
+      "team": "Miami",
+      "role": "Director of football management and personnel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2021-24",
+      "team": "South Carolina",
+      "role": "Director of player personnel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-20",
+      "team": "Maryland",
+      "role": "Director of recruiting and personnel",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2018",
+      "team": "Arkansas",
+      "role": "Director of recruiting and personnel",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Has about 13 years of experience in college player personnel."
+    ],
+    "pay": {
+     "salary": "$400,000 (2026)",
+     "contract": "2 years",
+     "through": null,
+     "buyout": null,
+     "note": "Rises to $450,000 in year two. This deal was signed before the coaching change, and new terms have not been released.",
+     "source": "The Osceola"
+    },
+    "source": {
+     "title": "Seminoles.com",
+     "url": "https://seminoles.com/staff-directory/taylor-edwards/585"
+    }
+   },
+   "Matt Godwin": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Florida State",
+      "role": "Executive director of football strategy",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Georgia",
+      "role": "Player personnel coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Comes from Georgia's player personnel staff."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "FSU has not released their pay. No earlier salary has been reported.",
+     "source": "Sports Illustrated"
+    },
+    "source": {
+     "title": "Georgia Athletics",
+     "url": "https://georgiadogs.com/sports/football/roster/staff/matt-godwin/463"
+    }
+   }
+  }
  }
 }
