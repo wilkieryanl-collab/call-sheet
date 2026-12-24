@@ -517,4 +517,17 @@ h2{font:700 21px/1.2 var(--body);letter-spacing:-.01em}
 .ros button{width:100%;display:grid;gap:4px;padding:13px 0}.ros .hd{display:flex;gap:8px;align-items:baseline}.ros .hd svg,.opn>svg{width:17px;height:17px;opacity:.6;margin-left:auto;align-self:center}
 .py.opn{width:100%;grid-template-columns:minmax(0,1fr) auto 17px;text-align:left}.py.opn .pv{text-align:right}
 .stops li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}.stops .yr{color:var(--ink2);font-variant-numeric:tabular-nums}.stops .rcd{font-weight:700;white-space:nowrap}
-.story .sayit{background:color-mix(in srgb,var(--f) 13%,transparent);color:var(--f)}
+/* Stories: plain team color behind the words, white text, and one light card for Tailgate talk. */
+.story .card1:focus{outline:none}.story .card1{--z:1}
+.story .big,.story .body li,.story .ctl span{color:#fff}
+.story .rec{font-size:calc(84px*var(--z))}.story .big{font-size:calc(29px*var(--h,1))}
+.story .body li,.story .sayit{font-size:var(--b,17px)}.story .body li{font-weight:500;border-top-color:rgba(255,255,255,.3)}
+.story .sayit{background:#FFFDF6;color:#17201C;font-weight:500}.story .sayit b{font-weight:800}
+.story .nav .btn:not(.go){color:#fff;background:rgba(255,255,255,.16)}
+/* Long stories: the giant record gives way first, then the headline, and the reading text last. */
+.story .card1[data-fit="1"]{--z:.76;--h:.93;--b:16.5px}.story .card1[data-fit="2"]{--z:.62;--h:.86;--b:16px}.story .card1[data-fit="3"]{--z:.52;--h:.83;--b:15.5px}
+.story .card1:is([data-fit="4"],[data-fit="5"],[data-fit="6"]){--z:.46;--h:.76;--b:15px}
+.story .card1:not([data-fit="0"],[data-fit="1"]) .body{gap:10px;padding:10px 0}.story .card1:not([data-fit="0"],[data-fit="1"]) .body li{padding:7px 0;line-height:1.33}
+.story .card1:not([data-fit="0"],[data-fit="1"]) .sayit{padding:10px 13px;line-height:1.33}
+.story .card1:is([data-fit="4"],[data-fit="5"],[data-fit="6"]) .nav .opent{min-height:50px}
+.story .card1:is([data-fit="5"],[data-fit="6"]) .body li:nth-child(2):not(:last-child){display:none}.story .card1[data-fit="6"]{--b:14.5px;--h:.7}
