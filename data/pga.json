@@ -484,6 +484,14 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "headline": "Tiger Woods to use exemption in '27, opening the door for more tournament play",
+   "source": "ESPN",
+   "summary": "Tiger Woods will use a career money exemption for the 2027 season. It is a one-time pass for players in the top 25 in all-time earnings. It keeps his playing rights on tour and lets him enter more tournaments if he chooses.",
+   "url": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments",
+   "why": "It is a hint that he may want to play more than he has lately."
+  },
+  {
    "date": "2026-12-20",
    "headline": "David and Brady Duval power their way to three-shot victory in PNC Championship",
    "source": "Golf Channel",
@@ -514,14 +522,6 @@
    "summary": "England's Alex Fitzpatrick and Lottie Woad won the Grant Thornton Invitational, which pairs PGA Tour men with LPGA women, in Naples, Florida. They began Sunday three shots ahead, saw the lead cut to one on the back nine, then made five birdies in their last six holes. They shot 65 and won by two over Esther Henseleit and Jacob Bridgeman. Their 28-under total tied the tournament record.",
    "url": "https://www.golfchannel.com/pga-tour/news/alex-fitzpatrick-wins-grant-thornton-with-lottie-woad-completes-team-double",
    "why": "Woad is a Florida State product, so Seminole fans have a winner to claim."
-  },
-  {
-   "date": "2026-12-06",
-   "headline": "Scottie Scheffler ends the year with another win in the Bahamas as Tiger finishes last",
-   "source": "Golf Channel",
-   "summary": "Scottie Scheffler shot a bogey-free 64 on Sunday to win the Hero World Challenge in the Bahamas by two shots over Cameron Young. Tournament host Tiger Woods closed with a 75 and was last of the 19 players who finished, at 12 over and 34 shots behind. It was Woods' first competitive start since the 2024 British Open. The event is unofficial, so it does not count toward tour win totals.",
-   "url": "https://www.golfchannel.com/pga-tour/news/scottie-scheffler-ends-the-year-with-another-win-in-the-bahamas-as-tiger-finishes-last",
-   "why": "Scheffler heads into 2027 in top form, and Woods is at least playing again."
   }
  ],
  "nextEvent": {
@@ -768,8 +768,8 @@
    "text": "There is no Hawaii stop in 2027, the first time in 56 years the tour has skipped the islands."
   },
   {
-   "tag": "Family golf",
-   "text": "David Duval and his son Brady won the PNC Championship on December 20 at 27 under."
+   "tag": "Tiger",
+   "text": "Tiger Woods will use a one-time career money exemption in 2027, which keeps his playing rights and lets him enter more tournaments if he wants."
   }
  ],
  "rankings": [
@@ -2280,5 +2280,5 @@
  ],
  "teamGolf": "The United States beat the Internationals 17-13 at Medinah in September for its 11th straight Presidents Cup. The Ryder Cup is September 17 to 19, 2027 at Adare Manor in Ireland, with Jim Furyk captaining the Americans and Luke Donald leading Europe.",
  "tldr": "The tour is on holiday break. Scottie Scheffler owns golf again, LIV Golf has filed for bankruptcy, and the 2027 season opens January 21 in California.",
- "updatedAt": "2026-12-23"
+ "updatedAt": "2026-12-24"
 }

@@ -190,22 +190,26 @@
  ],
  "id": "hawks",
  "lastGame": {
-  "date": "2026-12-20",
+  "date": "2026-12-23",
   "homeAway": "home",
-  "opponent": "Oklahoma City Thunder",
+  "opponent": "Detroit Pistons",
   "performers": [
    {
-    "line": "28 pts, 10 reb, 5 ast",
+    "line": "27 pts (season high), 9 reb, 4 threes",
+    "name": "Lu Dort"
+   },
+   {
+    "line": "21 pts, 5 reb, 3 threes",
     "name": "Onyeka Okongwu"
    },
    {
-    "line": "22 pts, 3 threes",
+    "line": "19 pts, 5 ast",
     "name": "Nickeil Alexander-Walker"
    }
   ],
-  "result": "L",
-  "score": "110-120",
-  "summary": "Atlanta erased an early 17-2 hole, but a 21-9 Thunder run to end the third quarter put it away. Shai Gilgeous-Alexander scored 34."
+  "result": "W",
+  "score": "129-102",
+  "summary": "Atlanta made its first seven shots, scored a season-high 80 by halftime and led by at least 20 throughout the fourth quarter. Rookie Kingston Flemings was ejected late in the third after a scuffle."
  },
  "leagueTalk": [
   "Victor Wembanyama leads NBA.com's MVP Ladder, averaging about 32 points and 12 rebounds for a Spurs team that is 25-6.",
@@ -284,6 +288,14 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "headline": "Hawks torch Pistons 129-102 behind season-best shooting and Lu Dort's 27 points",
+   "source": "AP via ESPN",
+   "summary": "The Hawks shot 59.5 percent, their best of the season, and beat Detroit 129-102. Lu Dort scored a season-high 27, Onyeka Okongwu had 21 and Nickeil Alexander-Walker added 19. Atlanta scored 80 points in the first half. Rookie Kingston Flemings was ejected late in the third quarter after a shoving match. Detroit was playing its second road game in two nights and was missing Cade Cunningham and Jalen Duren.",
+   "url": "https://www.espn.com/nba/recap?gameId=401910172",
+   "why": "It pushed Detroit back to 1.5 games behind Atlanta in the East."
+  },
+  {
    "date": "2026-12-22",
    "headline": "New Anthony Davis Rumors Reveal Why Hawks Haven't 'Firmly Decided' to Trade for Wizards' Star",
    "source": "Bleacher Report",
@@ -295,7 +307,7 @@
    "date": "2026-12-22",
    "headline": "Atlanta Hawks Deal with Frustrating Injury News vs. Detroit Pistons",
    "source": "Heavy",
-   "summary": "Atlanta will face Detroit tonight without All-Star forward Jalen Johnson, who sprained his left ankle on December 12 in Portland, and guard CJ McCollum, who has a calf injury. The team first said Johnson would be checked again in 10 to 14 days, and that exam is now expected late this week or early next week. Aaron Wiggins is also out with Achilles tendinitis.",
+   "summary": "Atlanta went into the Detroit game without All-Star forward Jalen Johnson, who sprained his left ankle on December 12 in Portland, and guard CJ McCollum, who has a calf injury. The team first said Johnson would be checked again in 10 to 14 days, and that exam is now expected late this week or early next week. Aaron Wiggins is also out with Achilles tendinitis.",
    "url": "https://heavy.com/sports/nba/atlanta-hawks/atlanta-hawks-injury-report-detroit-pistons",
    "why": "Johnson's exam will show how long Atlanta must get by without its best player."
   },
@@ -303,9 +315,9 @@
    "date": "2026-12-22",
    "headline": "Pistons 127-117 Thunder: game recap",
    "source": "ESPN",
-   "summary": "Tonight's opponent arrives off a strong win. Detroit made 20 three-pointers and beat Oklahoma City 127-117 on Tuesday without injured stars Cade Cunningham and Jalen Duren. Duncan Robinson scored 22 points, Daniss Jenkins added 21, and Ausar Thompson had a career-high 13 assists. The Pistons are now 17-12, half a game behind the Hawks. They must travel and play again tonight in Atlanta.",
+   "summary": "Detroit made 20 three-pointers and beat Oklahoma City 127-117 on Tuesday without injured stars Cade Cunningham and Jalen Duren. Duncan Robinson scored 22 points, Daniss Jenkins added 21, and Ausar Thompson had a career-high 13 assists. The Pistons had to travel and play again the next night in Atlanta, where the Hawks beat them by 27.",
    "url": "https://www.espn.com/nba/recap?gameId=401910170",
-   "why": "A Detroit win tonight would push the Pistons past Atlanta in the East."
+   "why": "It shows how good a tired Detroit team can be, and how big Atlanta's win was."
   },
   {
    "date": "2026-12-21",
@@ -314,73 +326,27 @@
    "summary": "NBA.com ranks the Hawks eighth in the league this week, while Boston moved up to No. 1. Atlanta is 5-2 this season when Jalen Johnson does not play, including 2-2 during his current absence, and that has kept the team in the East's top four. The Hawks and Magic are the only teams with a top-10 defense and a bottom-10 offense. Lu Dort has taken Johnson's starting spot.",
    "url": "https://www.nba.com/news/power-rankings-2026-27-week-10",
    "why": "The defense is good enough to keep Atlanta afloat until Johnson returns."
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Thunder 120-110 Hawks: game recap",
-   "source": "ESPN",
-   "summary": "The Hawks lost 120-110 at home to Oklahoma City in a game that stayed close into the third quarter. The Thunder then closed the period on a 21-9 run as Atlanta's shooting went cold. Shai Gilgeous-Alexander scored 34 points, and Jared McCain added a season-high 25. Onyeka Okongwu was Atlanta's best player with 28 points, 10 rebounds and six three-pointers. The Hawks host Detroit next.",
-   "url": "https://www.espn.com/nba/recap?gameId=401910154",
-   "why": "Okongwu's outside shooting is a real bonus while Johnson and McCollum are hurt."
   }
  ],
  "nextGame": {
-  "brief": "Both teams are short-handed. Atlanta is without Jalen Johnson and CJ McCollum, while Detroit lists Cade Cunningham, Jalen Duren and Taurean Prince as out. The Hawks won the Nov 22 meeting 107-97 with an 18-0 run to open the fourth quarter. Atlanta is a slim favorite, by 1.5 to 2.5 points depending on the sportsbook, with Detroit on the second night of a back-to-back.",
-  "date": "2026-12-23",
+  "brief": "Atlanta has handled Charlotte twice already, 128-81 in October and 111-97 in November. The Hornets are playing better now, with four wins in their last five games, and Brandon Miller just scored 35 in a win at Orlando. Jalen Johnson and CJ McCollum are still listed out for the Hawks. Charlotte lists Kon Knueppel (hamstring) and Moussa Diabate (concussion) as out, with Coby White and Grayson Allen day to day.",
+  "date": "2026-12-26",
   "homeAway": "home",
   "keysThem": [
-   "Slow the game down and keep Atlanta out of transition.",
-   "Find offense without Cade Cunningham, who is listed out with a knee injury.",
-   "Protect the ball against Dyson Daniels, the NBA steals leader."
+   "Ride Brandon Miller, who scored 26 of his 35 after halftime in Orlando.",
+   "Get Naz Reid open looks. He made a season-high six threes against the Magic.",
+   "Travel better. Charlotte has won only three of 12 road games."
   ],
   "keysUs": [
-   "Push the pace and test tired legs. Detroit played last night in Oklahoma City.",
-   "Guard the three-point line. Detroit just hit a season-high 20 threes against the Thunder.",
-   "Get another big night from Alexander-Walker, who scored 27 in the first meeting."
+   "Stay hot. Atlanta hit 14 of 29 threes against Detroit after ranking last in the league from deep.",
+   "Put Dyson Daniels and Lu Dort on Brandon Miller, who is carrying Charlotte's scoring.",
+   "Win it early. The Hawks play again Sunday night in San Antonio."
   ],
-  "odds": {
-   "asOf": "2026-12-23",
-   "books": [
-    {
-     "asOf": "2026-12-23",
-     "book": "FanDuel",
-     "moneyline": "-130",
-     "spread": "ATL -1.5",
-     "total": "219.5",
-     "url": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s",
-     "via": "Sports Illustrated"
-    },
-    {
-     "asOf": "2026-12-23",
-     "book": "BetMGM",
-     "moneyline": "-130",
-     "spread": "ATL -1.5",
-     "total": "218.5",
-     "url": "https://sports.betmgm.com/en/blog/nba/pistons-hawks-player-prop-bets-picks-nba-dec-23-jaa",
-     "via": "BetMGM"
-    },
-    {
-     "asOf": "2026-12-23",
-     "book": "DraftKings",
-     "moneyline": "-133",
-     "spread": "ATL -2.5",
-     "total": "219.5",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910172",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "ATL -130",
-    "spread": "ATL -1.5",
-    "total": "219.5"
-   },
-   "source": "FanDuel line shown on Sports Illustrated",
-   "sourceUrl": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s"
-  },
-  "opponent": "Detroit Pistons",
-  "opponentRecord": "17-12",
-  "stakes": "Detroit is half a game behind Atlanta for 4th in the East.",
-  "time": "7:00 PM ET",
+  "odds": null,
+  "opponent": "Charlotte Hornets",
+  "opponentRecord": "11-18",
+  "stakes": "Atlanta is 4th in the East, half a game behind Philadelphia for 3rd.",
+  "time": "3:30 PM ET",
   "tv": "Atlanta News First",
   "venue": "State Farm Arena",
   "city": "Atlanta, GA",
@@ -652,20 +618,20 @@
    ]
   }
  ],
- "pulse": 68,
+ "pulse": 71,
  "pulseWord": "Rising",
  "quickHits": [
   {
-   "tag": "TONIGHT",
-   "text": "Detroit visits at 7:00 PM ET, half a game behind Atlanta for 4th in the East. The Pistons played last night in Oklahoma City and won 127-117."
+   "tag": "RESULT",
+   "text": "Beat Detroit 129-102 on Dec 23. Lu Dort scored a season-high 27, and Atlanta shot a season-best 59.5 percent. It was 80-65 at halftime."
   },
   {
    "tag": "INJURY",
-   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are out tonight. Johnson, hurt Dec 12, is expected to be checked again late this week or early next week."
+   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are still out. Johnson, hurt Dec 12, is expected to be checked again late this week or early next week."
   },
   {
-   "tag": "RESULT",
-   "text": "Lost 120-110 at home to Oklahoma City on Dec 20. Onyeka Okongwu had 28 points and 10 rebounds, but a 21-9 Thunder run late in the third decided it."
+   "tag": "NEXT UP",
+   "text": "Charlotte visits Saturday at 3:30 PM ET, then the Hawks play in San Antonio on Sunday night. Atlanta has already beaten the Hornets twice."
   },
   {
    "tag": "TRADE",
@@ -681,8 +647,8 @@
   }
  ],
  "ranking": "No. 7 power ranking (Deseret News, Dec 21)",
- "record": "17-11",
- "recordDetail": "7-6 home, 10-5 road",
+ "record": "18-11",
+ "recordDetail": "8-6 home, 10-5 road",
  "rivals": [
   {
    "line": "You knocked us out in six last spring, so enjoy it. Right now we are 4th in the East and you are 7th.",
@@ -702,7 +668,7 @@
  ],
  "sayThis": [
   "This is a defense-first team now. They rank sixth in defensive rating, and Dyson Daniels leads the NBA in steals at about 2.9 per game.",
-  "They play as fast as anyone, but shooting holds them back. They were 25th in three-point percentage in early December, at 33.7 percent.",
+  "They play as fast as anyone, but shooting usually holds them back. They were last in the NBA in three-point percentage before hitting 48 percent of their threes against Detroit.",
   "Nickeil Alexander-Walker is the leading scorer at about 20 a night, and he has carried them while Jalen Johnson is out.",
   "They have roughly $70 million in expiring contracts before the Feb 11 deadline, which is why their name is in the Anthony Davis rumors."
  ],
@@ -756,8 +722,8 @@
    "date": "2026-12-23",
    "homeAway": "home",
    "opponent": "Detroit Pistons",
-   "result": null,
-   "score": null,
+   "result": "W",
+   "score": "129-102",
    "time": "7:00 PM ET",
    "venue": "State Farm Arena",
    "city": "Atlanta, GA",
@@ -1488,7 +1454,7 @@
    "score": null
   }
  ],
- "seasonLabel": "2026-27 season, 28 games in",
+ "seasonLabel": "2026-27 season, 29 games in",
  "sources": [
   {
    "title": "Thunder 120-110 Hawks final score - ESPN",
@@ -1545,9 +1511,9 @@
     "team": "Boston Celtics",
     "us": false,
     "values": [
-     "21",
+     "22",
      "8",
-     ".724",
+     ".733",
      "-"
     ]
    },
@@ -1556,9 +1522,9 @@
     "us": false,
     "values": [
      "20",
-     "9",
-     ".690",
-     "1"
+     "10",
+     ".667",
+     "2"
     ]
    },
    {
@@ -1566,18 +1532,18 @@
     "us": false,
     "values": [
      "19",
-     "10",
-     ".655",
-     "2"
+     "11",
+     ".633",
+     "3"
     ]
    },
    {
     "team": "Atlanta Hawks",
     "us": true,
     "values": [
-     "17",
+     "18",
      "11",
-     ".607",
+     ".621",
      "3.5"
     ]
    },
@@ -1586,9 +1552,9 @@
     "us": false,
     "values": [
      "17",
-     "12",
-     ".586",
-     "4"
+     "13",
+     ".567",
+     "5"
     ]
    },
    {
@@ -1596,9 +1562,9 @@
     "us": false,
     "values": [
      "15",
-     "13",
-     ".536",
-     "5.5"
+     "14",
+     ".517",
+     "6.5"
     ]
    },
    {
@@ -1606,38 +1572,28 @@
     "us": false,
     "values": [
      "15",
-     "14",
-     ".517",
-     "6"
+     "15",
+     ".500",
+     "7"
     ]
    },
    {
     "team": "Cleveland Cavaliers",
     "us": false,
     "values": [
-     "13",
+     "14",
      "17",
-     ".433",
+     ".452",
      "8.5"
-    ]
-   },
-   {
-    "team": "Toronto Raptors",
-    "us": false,
-    "values": [
-     "12",
-     "17",
-     ".414",
-     "9"
     ]
    },
    {
     "team": "Chicago Bulls",
     "us": false,
     "values": [
-     "12",
+     "13",
      "17",
-     ".414",
+     ".433",
      "9"
     ]
    },
@@ -1645,10 +1601,30 @@
     "team": "Indiana Pacers",
     "us": false,
     "values": [
-     "12",
+     "13",
      "17",
-     ".414",
+     ".433",
      "9"
+    ]
+   },
+   {
+    "team": "Toronto Raptors",
+    "us": false,
+    "values": [
+     "12",
+     "18",
+     ".400",
+     "10"
+    ]
+   },
+   {
+    "team": "Charlotte Hornets",
+    "us": false,
+    "values": [
+     "11",
+     "18",
+     ".379",
+     "10.5"
     ]
    },
    {
@@ -1656,9 +1632,9 @@
     "us": false,
     "values": [
      "11",
-     "18",
-     ".379",
-     "10"
+     "19",
+     ".367",
+     "11"
     ]
    },
    {
@@ -1666,19 +1642,9 @@
     "us": false,
     "values": [
      "11",
-     "19",
-     ".367",
-     "10.5"
-    ]
-   },
-   {
-    "team": "Charlotte Hornets",
-    "us": false,
-    "values": [
-     "10",
-     "18",
-     ".357",
-     "10.5"
+     "20",
+     ".355",
+     "11.5"
     ]
    },
    {
@@ -1686,14 +1652,14 @@
     "us": false,
     "values": [
      "5",
-     "26",
-     ".161",
-     "17"
+     "27",
+     ".156",
+     "18"
     ]
    }
   ]
  },
- "streak": "L1",
+ "streak": "W1",
  "teamStats": [
   {
    "confOf": 15,
@@ -1751,9 +1717,9 @@
    "confScope": "East",
    "label": "Three-point percentage",
    "of": 30,
-   "rank": 25,
+   "rank": null,
    "scope": "NBA",
-   "value": "33.7%"
+   "value": "33.1%"
   },
   {
    "confOf": 15,
@@ -1777,8 +1743,8 @@
   }
  ],
  "tier": "Playoff team",
- "tldr": "Off to their best start in a decade behind a top-six defense, and holding 4th in the East while Jalen Johnson and CJ McCollum are hurt.",
- "updatedAt": "2026-12-23",
+ "tldr": "Blew out Detroit 129-102 on their best shooting night of the season and sit 4th in the East, even with Jalen Johnson and CJ McCollum still hurt.",
+ "updatedAt": "2026-12-24",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "NBA salaries are widely tracked, but outlets differ slightly on a few players because of bonuses, and two-way pay was not listed.",

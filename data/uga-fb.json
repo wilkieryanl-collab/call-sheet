@@ -242,6 +242,14 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "headline": "Former Five-Star Spotted Back at Practice for Georgia Football",
+   "source": "Sports Illustrated",
+   "summary": "Outside linebacker Amaris Williams went through drills this week as Georgia got ready for BYU. He tore his ACL in the spring and has not played a game for the Bulldogs yet. Running back Nate Frazier, who missed the SEC title game with an ankle injury, was also in drills on Tuesday. Kirby Smart would not say whether either will play.",
+   "url": "https://www.si.com/college/georgia/former-five-star-spotted-back-at-practice-for-georgia-football-01mafam8p4g5",
+   "why": "Georgia could be close to full strength for the Peach Bowl."
+  },
+  {
    "date": "2026-12-21",
    "headline": "Kirby Smart has made changes to Georgia's Peach Bowl prep, but he's not sharing them",
    "source": "AP via Fox Sports",
@@ -272,14 +280,6 @@
    "summary": "Linebacker Chris Cole and safety KJ Bolden are unanimous All-Americans, meaning all five major selectors put them on the first team. They bring Georgia's all-time total to 18. Cole also won the Butkus Award for best linebacker and the Bednarik Award for best defender, and he is the first SEC player to win both in the same season. Both are projected as first-round NFL draft picks, but the Peach Bowl comes first.",
    "url": "https://247sports.com/college/georgia/article/georgia-football-chris-cole-kj-bolden-unanimous-all-americans-2026-294513083/",
    "why": "Two of the best defenders in the country play on the same Georgia defense."
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Eastern Michigan names Georgia assistant Donte Williams as head coach",
-   "source": "Field Level Media",
-   "summary": "Eastern Michigan hired Donte Williams, who has coached Georgia's defensive backs since 2024 and was also associate head coach. Williams, 44, replaces Chris Creighton in his first permanent head coaching job, although he was USC's interim coach in 2021. Smart said he \"has earned this opportunity.\" Georgia is also losing defensive coordinator Glenn Schumann, who agreed to become Florida State's head coach, so Smart has two big jobs to fill on defense.",
-   "url": "https://fieldlevelmedia.com/ncaaf/eastern-michigan-names-georgia-assistant-donte-williams-as-head-coach/",
-   "why": "Georgia's defense will have new leadership next season, whatever happens in the playoff."
   }
  ],
  "nextGame": {
@@ -309,13 +309,13 @@
      "via": "FanDuel Research"
     },
     {
-     "asOf": "2026-12-20",
+     "asOf": "2026-12-24",
      "book": "DraftKings",
-     "moneyline": null,
+     "moneyline": "UGA -900, BYU +600",
      "spread": "UGA -17.5",
-     "total": null,
-     "url": "https://www.si.com/betting/byu-vs-georgia-opening-odds-for-college-football-playoff-quarterfinal-georgia-set-to-dominate-in-peach-bowl-2026",
-     "via": "Sports Illustrated"
+     "total": "49.5",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874342",
+     "via": "ESPN"
     }
    ],
    "consensus": {
@@ -680,7 +680,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Running back Nate Frazier hurt an ankle against Georgia Tech on Nov. 28. Smart said Dec. 21 that he is \"doing great\" but would not say if he will play in the Peach Bowl."
+   "text": "Running back Nate Frazier (ankle), who missed the SEC title game, went through drills at Tuesday's practice. Smart has not said if he will play in the Peach Bowl."
   }
  ],
  "ranking": "No. 1 CFP seed, No. 1 AP",
@@ -1062,7 +1062,7 @@
  ],
  "tier": "Title contender",
  "tldr": "SEC champs for the third straight year, No. 1 overall CFP seed, and title favorite. Next: BYU in the Peach Bowl quarterfinal on Jan. 1 in Atlanta.",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Georgia does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",

@@ -392,6 +392,22 @@
  },
  "news": [
   {
+   "date": "2026-12-23",
+   "headline": "Falcons RB Bijan Robinson Misses Wednesday Practice With Knee Injury; Drake London Returns",
+   "source": "XFN Football",
+   "summary": "Bijan Robinson sat out Wednesday's practice with the knee injury he picked up in Washington. Tests showed no structural damage, and he is day to day. Drake London, who missed the Washington win with a concussion, practiced on a limited basis. The final injury report is due Friday.",
+   "url": "https://www.xfnfootball.com/news/falcons-bijan-robinson-misses-practice-knee-drake-london-returns-concussion/",
+   "why": "Daniel Jones could make his first Atlanta start without his best runner."
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "Bucs, out of playoff chase, place Wirfs, Vea on IR",
+   "source": "Bay News 9",
+   "summary": "Tampa Bay put left tackle Tristan Wirfs and nose tackle Vita Vea on injured reserve Wednesday, ending their seasons. Both have knee injuries and both had started all 14 games. The Bucs were knocked out of the playoff race by Sunday's 32-20 loss to New Orleans. Safety Antoine Winfield Jr. returned to practice after more than a month out.",
+   "url": "https://baynews9.com/fl/tampa/news/2026/12/23/bucs--out-of-playoff-chase--place-wirfs--veta-on-ir",
+   "why": "Sunday's opponent will be missing two full-time starters on the line."
+  },
+  {
    "date": "2026-12-22",
    "headline": "Falcons Announce Jones Will Make 1st Start at Quarterback After Dalton's 3-Touchdown Game in Win",
    "source": "U.S. News & World Report",
@@ -414,31 +430,15 @@
    "summary": "Beating Washington cost the Falcons draft position. They slid from No. 5 to No. 8 in the projected 2027 first round, behind several other 4-10 teams. Miami, at 1-13, currently holds the top pick, with the 2-12 Chargers next, and those two play each other Sunday. The order is not final until the season ends. The draft runs April 29 to May 1 in Washington, D.C.",
    "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
    "why": "A few spots could decide whether Atlanta can draft a top quarterback."
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Falcons 22-21 Commanders: game recap",
-   "source": "ESPN",
-   "summary": "Atlanta trailed Washington by seven until Andy Dalton found rookie Zachariah Branch for a 29-yard touchdown on fourth down with 25 seconds left. Instead of kicking to tie, the Falcons went for two points, and Dalton hit Chris Blair to win 22-21. Dalton threw for 309 yards and three touchdowns. DeMarco Hellams sealed it with his second interception. The win ended a six-game losing streak.",
-   "url": "https://www.espn.com/nfl/recap/_/gameId/401873127",
-   "why": "The most exciting finish of a rough year, with a rookie as the hero."
-  },
-  {
-   "date": "2026-12-09",
-   "headline": "Michael Penix Jr. placed on injured reserve as Falcons face more questions at quarterback",
-   "source": "Atlanta News First",
-   "summary": "Michael Penix Jr. sprained his left shoulder on Atlanta's first offensive play against Detroit on December 6 and went on injured reserve, which means missing at least four games. He does not need surgery for now. Stefanski expects him to be ready for the season finale at Carolina. This offseason the team must also decide on his fifth-year option, which would add another season to his rookie contract.",
-   "url": "https://www.atlantanewsfirst.com/2026/12/09/michael-penix-jr-placed-injured-reserve-falcons-face-more-questions-quarterback/",
-   "why": "Penix might get one more game to argue for keeping his job."
   }
  ],
  "nextGame": {
-  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. The big question is whether Bijan Robinson (knee) and Drake London (concussion) can play. Tampa Bay is unsure about running back Bucky Irving, safety Antoine Winfield Jr. and left tackle Tristan Wirfs.",
+  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. The big question is whether Bijan Robinson (knee) and Drake London (concussion) can play. Robinson missed practice Wednesday, while London was limited. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving missed practice.",
   "date": "2026-12-27",
   "homeAway": "home",
   "keysThem": [
    "Baker Mayfield must clean it up after two interceptions in the loss to New Orleans.",
-   "Cover for injuries. Bucky Irving, Antoine Winfield Jr. and Tristan Wirfs are all uncertain for Sunday.",
+   "Fill two big holes. Tristan Wirfs and Vita Vea started all 14 games and are now on injured reserve.",
    "Pressure Daniel Jones, who threw 13 interceptions in 11 starts for the Colts this season."
   ],
   "keysUs": [
@@ -447,15 +447,15 @@
    "Find receivers. If Drake London sits, rookie Zachariah Branch and Kyle Pitts must carry the passing game."
   ],
   "odds": {
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-24",
    "books": [
     {
-     "asOf": "2026-12-22",
+     "asOf": "2026-12-24",
      "book": "DraftKings",
-     "moneyline": "+135",
+     "moneyline": "+129",
      "spread": "ATL +3",
      "total": "42.5",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873146",
      "via": "ESPN"
     },
     {
@@ -469,12 +469,12 @@
     }
    ],
    "consensus": {
-    "moneyline": "ATL +135",
+    "moneyline": "ATL +129",
     "spread": "ATL +3",
     "total": "42.5"
    },
    "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
+   "sourceUrl": "https://www.espn.com/nfl/game/_/gameId/401873146"
   },
   "opponent": "Tampa Bay Buccaneers",
   "opponentRecord": "5-9",
@@ -797,7 +797,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Bijan Robinson's knee scans showed no structural damage and he is day to day. Drake London is in concussion protocol. Neither has been cleared for Sunday against Tampa Bay."
+   "text": "Bijan Robinson (knee) did not practice Wednesday and is day to day. Drake London (concussion) was back on a limited basis. Neither has been cleared for Sunday against Tampa Bay."
   },
   {
    "tag": "PLAYOFFS",
@@ -1208,7 +1208,7 @@
  ],
  "tier": "Bottom tier",
  "tldr": "Year one under Kevin Stefanski is a 4-10 washout, but a wild comeback in Washington ended a six-game skid, and Daniel Jones now gets a start at quarterback.",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",

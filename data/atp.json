@@ -1,7 +1,7 @@
 {
  "id": "atp",
  "kind": "tour",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "phase": "offseason",
  "seasonLabel": "Offseason, 2027 season starts Jan 1",
  "tldr": "The men's tour is on a short holiday break. Alexander Zverev finished No. 1 for the first time, Jannik Sinner is out of the Australian Open after knee surgery, and the 2027 season opens January 1 with the United Cup in Australia.",
@@ -46,6 +46,14 @@
  ],
  "news": [
   {
+   "date": "2026-12-23",
+   "headline": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
+   "source": "ESPN",
+   "summary": "Australian doubles player John Peers says he will retire after next month's Australian Open. He won Olympic gold in Paris in 2024 and has four Grand Slam doubles titles. He wants one more shot at adding to that total.",
+   "url": "https://www.espn.com/tennis/story/_/id/50870172/john-peers-paris-olympics-doubles-gold-medalist-retire",
+   "why": "Expect a big home send-off in Melbourne."
+  },
+  {
    "date": "2026-12-22",
    "headline": "Frances Tiafoe in 2026: A Year of Resurgence",
    "source": "Last Word on Sports",
@@ -76,14 +84,6 @@
    "url": "https://www.crushrushnews.com/2026/12/09/brisbane-international-2027-entry-list/",
    "summary": "Zverev will open his season at the Brisbane International, which runs January 3 to 10. Defending champion Daniil Medvedev is also entered, along with Taylor Fritz and Alex de Minaur. Zverev usually plays the United Cup for Germany that week but changed his plans.",
    "why": "It is the first look at the new No. 1 before the Australian Open."
-  },
-  {
-   "date": "2026-11-29",
-   "headline": "Davis Cup 2026: Italy beat Spain for fourth straight title",
-   "source": "Nation Press",
-   "url": "https://www.nationpress.com/sports/italy-seal-fourth-straight-davis-cup-crown",
-   "summary": "Italy beat Spain 2-1 in Bologna to win the Davis Cup for the fourth year in a row. Lorenzo Musetti won the opening singles match before Alcaraz tied it by beating Flavio Cobolli. Musetti and Andrea Vavassori then won the deciding doubles over Alcaraz and Marcel Granollers.",
-   "why": "Italy did it without Sinner, who was out with his knee injury."
   }
  ],
  "nextEvent": {
