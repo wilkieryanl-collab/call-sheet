@@ -230,7 +230,7 @@
   }
  ],
  "nextGame": {
-  "brief": "FSU opens ACC play at home against an 11-2 Syracuse team. The Seminoles have a week to fix the turnovers that nearly cost them against Bethune-Cookman. Robinson's availability is the big question, because the offense leaned entirely on Rancik and Taylor without him.",
+  "brief": "FSU opens ACC play at home against an 11-2 Syracuse team. The Seminoles have a week to fix the turnovers that nearly cost them against Bethune-Cookman. Robinson's availability is the big question, because the offense leaned entirely on Rancik and Taylor without him. DraftKings has it close to even, with FSU favored by 1.5 points.",
   "date": "2026-12-29",
   "homeAway": "home",
   "keysThem": [
@@ -243,7 +243,27 @@
    "Get Rancik to the foul line, where he went 13 of 16 last time out.",
    "Find a third scorer; only Rancik and Taylor reached double figures against Bethune-Cookman."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2026-12-25",
+   "books": [
+    {
+     "asOf": "2026-12-25",
+     "book": "DraftKings",
+     "moneyline": "-113",
+     "spread": "FSU -1.5",
+     "total": "160.5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918093",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "FSU -113",
+    "spread": "FSU -1.5",
+    "total": "160.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918093"
+  },
   "opponent": "Syracuse Orange",
   "opponentRecord": "11-2",
   "stakes": "The ACC opener, and a chance to beat a team with a strong record.",
@@ -512,7 +532,7 @@
   },
   {
    "tag": "PLAYOFFS",
-   "text": "FSU has slid from 55th to 77th in the NCAA's NET rankings since Dec. 7. It has lost all four games against top competition."
+   "text": "FSU has slid from 55th to 82nd in the NCAA's NET rankings since Dec. 7. It has lost all four games against top competition."
   },
   {
    "tag": "SCHEDULE",
@@ -523,7 +543,7 @@
    "text": "Turnovers keep hurting. Bethune-Cookman scored 23 points off 16 FSU giveaways, two days after Houston scored 24 off 15."
   }
  ],
- "ranking": "No. 77 NET (Dec. 21)",
+ "ranking": "No. 82 NET (Dec. 23)",
  "record": "10-4",
  "recordDetail": "0-0 ACC; 0-4 against Florida, Tennessee, Texas A&M and Houston",
  "rivals": [
@@ -1558,11 +1578,11 @@
    "confOf": null,
    "confRank": null,
    "confScope": "ACC",
-   "label": "NET ranking (Dec. 21)",
+   "label": "NET ranking (Dec. 23)",
    "of": null,
-   "rank": 77,
+   "rank": 82,
    "scope": "D-I",
-   "value": "77"
+   "value": "82"
   },
   {
    "confOf": null,
@@ -1577,7 +1597,7 @@
  ],
  "tier": "Bubble",
  "tldr": "FSU is 10-4 with a star scorer in Sebastian Rancik, but it has no big win and needed a last-second three to beat 2-11 Bethune-Cookman.",
- "updatedAt": "2026-12-24",
+ "updatedAt": "2026-12-25",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "FSU does not publish what it pays players, so the figures here are outside estimates of market value, not actual contracts.",

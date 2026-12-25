@@ -242,6 +242,14 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "headline": "Status of Georgia RB in doubt for BYU game",
+   "source": "Yahoo Sports",
+   "summary": "Running back Chauncey Bowens has not been cleared to play against BYU on Jan. 1. He is coming back from a foot injury suffered against Vanderbilt in October. Nate Frazier, who missed the SEC title game with an ankle injury, is practicing. The playoff requires official injury reports starting three days before each game.",
+   "url": "https://sports.yahoo.com/college-football/articles/status-georgia-rb-doubt-byu-212527276.html",
+   "why": "Georgia likes to rotate its backs, so each one who returns keeps the others fresh."
+  },
+  {
    "date": "2026-12-23",
    "headline": "Former Five-Star Spotted Back at Practice for Georgia Football",
    "source": "Sports Illustrated",
@@ -272,18 +280,10 @@
    "summary": "Georgia opened as a 17.5-point favorite over BYU, the widest gap of the four quarterfinals. ESPN's research team says it is the second-largest point spread ever for a playoff game in the second round or later. Notre Dame is next at 10 points over Iowa. Miami is the smallest favorite, by just 1.5 over Utah. Georgia and BYU kick off Jan. 1 at 4 p.m. ET in Atlanta.",
    "url": "https://abc7chicago.com/post/georgia-notre-dame-texas-miami-favored-cfp-quarterfinals/20182096/",
    "why": "Anything short of a comfortable win over BYU would count as a surprise."
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "Chris Cole, KJ Bolden earn unanimous All-America honors",
-   "source": "247Sports",
-   "summary": "Linebacker Chris Cole and safety KJ Bolden are unanimous All-Americans, meaning all five major selectors put them on the first team. They bring Georgia's all-time total to 18. Cole also won the Butkus Award for best linebacker and the Bednarik Award for best defender, and he is the first SEC player to win both in the same season. Both are projected as first-round NFL draft picks, but the Peach Bowl comes first.",
-   "url": "https://247sports.com/college/georgia/article/georgia-football-chris-cole-kj-bolden-unanimous-all-americans-2026-294513083/",
-   "why": "Two of the best defenders in the country play on the same Georgia defense."
   }
  ],
  "nextGame": {
-  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away.",
+  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away. BYU will be without injured defensive lineman Bodie Schoonover, and right tackle Bott Mulitalo is in doubt after leaving the Indiana game with a leg injury.",
   "date": "2027-01-01",
   "homeAway": "neutral",
   "keysThem": [
@@ -309,7 +309,7 @@
      "via": "FanDuel Research"
     },
     {
-     "asOf": "2026-12-24",
+     "asOf": "2026-12-25",
      "book": "DraftKings",
      "moneyline": "UGA -900, BYU +600",
      "spread": "UGA -17.5",
@@ -680,7 +680,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Running back Nate Frazier (ankle), who missed the SEC title game, went through drills at Tuesday's practice. Smart has not said if he will play in the Peach Bowl."
+   "text": "Running back Nate Frazier (ankle) is back in practice drills. Fellow back Chauncey Bowens (foot) has not been cleared for the Peach Bowl. Official injury reports start three days before the game."
   }
  ],
  "ranking": "No. 1 CFP seed, No. 1 AP",
@@ -1062,7 +1062,7 @@
  ],
  "tier": "Title contender",
  "tldr": "SEC champs for the third straight year, No. 1 overall CFP seed, and title favorite. Next: BYU in the Peach Bowl quarterfinal on Jan. 1 in Atlanta.",
- "updatedAt": "2026-12-24",
+ "updatedAt": "2026-12-25",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Georgia does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",

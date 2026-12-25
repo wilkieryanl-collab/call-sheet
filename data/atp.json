@@ -1,7 +1,7 @@
 {
  "id": "atp",
  "kind": "tour",
- "updatedAt": "2026-12-24",
+ "updatedAt": "2026-12-25",
  "phase": "offseason",
  "seasonLabel": "Offseason, 2027 season starts Jan 1",
  "tldr": "The men's tour is on a short holiday break. Alexander Zverev finished No. 1 for the first time, Jannik Sinner is out of the Australian Open after knee surgery, and the 2027 season opens January 1 with the United Cup in Australia.",
@@ -16,7 +16,7 @@
   },
   {
    "tag": "Injury",
-   "text": "Sinner had surgery on his right knee and will miss the Australian Open, which starts January 17."
+   "text": "Three big names will miss the Australian Open, which starts January 17: Jannik Sinner (knee surgery), Jack Draper (arm) and Matteo Berrettini (elbow)."
   },
   {
    "tag": "Finals",
@@ -45,6 +45,14 @@
   "Zverev is skipping the United Cup, where he usually plays for Germany, to start his year in Brisbane."
  ],
  "news": [
+  {
+   "date": "2026-12-25",
+   "headline": "Former world No. 4 Draper withdraws from Australian Open as bone bruising recovery continues",
+   "source": "Malay Mail",
+   "summary": "Jack Draper of Britain is out of the Australian Open. He is still recovering from bone bruising in his serving arm and said his body is not ready for best-of-five-set matches. He barely played in 2026, missed all four majors and has dropped to No. 159. He plans to restart in Europe in mid to late January.",
+   "url": "https://www.malaymail.com/news/sports/2026/12/25/former-world-no-4-draper-withdraws-from-australian-open-as-bone-bruising-recovery-continues/248423",
+   "why": "He was in the top five not long ago, so his comeback is one to follow in 2027."
+  },
   {
    "date": "2026-12-23",
    "headline": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
@@ -76,14 +84,6 @@
    "url": "https://lastwordonsports.com/tennis/2026/12/14/ben-shelton-2026-season/",
    "summary": "Ben Shelton won four titles in 2026, in Dallas, Munich, Stuttgart and Montreal. He reached his first Slam final at the U.S. Open and lost to Alexander Zverev in four sets. He finished a career-best fourth in the world. Juan Carlos Ferrero joins his father, Bryan, on the coaching team for 2027.",
    "why": "He was born in Atlanta and is the highest ranked American man."
-  },
-  {
-   "date": "2026-12-09",
-   "headline": "Brisbane International 2027 Entry List: Zverev Leads Field",
-   "source": "Crush and Rush News",
-   "url": "https://www.crushrushnews.com/2026/12/09/brisbane-international-2027-entry-list/",
-   "summary": "Zverev will open his season at the Brisbane International, which runs January 3 to 10. Defending champion Daniil Medvedev is also entered, along with Taylor Fritz and Alex de Minaur. Zverev usually plays the United Cup for Germany that week but changed his plans.",
-   "why": "It is the first look at the new No. 1 before the Australian Open."
   }
  ],
  "nextEvent": {

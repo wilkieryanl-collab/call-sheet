@@ -384,6 +384,14 @@
  },
  "news": [
   {
+   "date": "2026-12-24",
+   "headline": "Falcons injury report: Bijan Robinson does not practice for second consecutive day",
+   "source": "AtlantaFalcons.com",
+   "summary": "Bijan Robinson sat out again Thursday with his knee injury. Tests found no structural damage, and the team calls him day to day. Drake London was limited and is still in the concussion protocol. Guard Chris Lindstrom and defensive lineman Gervon Dexter were back to full practice. Game statuses come out Friday.",
+   "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day",
+   "why": "If he misses Friday too, expect Brian Robinson Jr. to carry the ball Sunday."
+  },
+  {
    "date": "2026-12-23",
    "headline": "Falcons RB Bijan Robinson Misses Wednesday Practice With Knee Injury; Drake London Returns",
    "source": "XFN Football",
@@ -414,18 +422,10 @@
    "summary": "Scans on Bijan Robinson's knee showed no structural damage, coach Kevin Stefanski said Monday. The star running back still has swelling and stiffness, so he is day to day and no decision has been made about Sunday's game against Tampa Bay. Top receiver Drake London is also in doubt because he is in the concussion protocol. If Robinson sits, Brian Robinson Jr. is the likely lead back.",
    "url": "https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee",
    "why": "Atlanta is eliminated, so there is little reason to rush either star back."
-  },
-  {
-   "date": "2026-12-21",
-   "headline": "2027 NFL Draft order after Week 15",
-   "source": "CBS Sports",
-   "summary": "Beating Washington cost the Falcons draft position. They slid from No. 5 to No. 8 in the projected 2027 first round, behind several other 4-10 teams. Miami, at 1-13, currently holds the top pick, with the 2-12 Chargers next, and those two play each other Sunday. The order is not final until the season ends. The draft runs April 29 to May 1 in Washington, D.C.",
-   "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
-   "why": "A few spots could decide whether Atlanta can draft a top quarterback."
   }
  ],
  "nextGame": {
-  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. The big question is whether Bijan Robinson (knee) and Drake London (concussion) can play. Robinson missed practice Wednesday, while London was limited. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving missed practice.",
+  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. The big question is whether Bijan Robinson (knee) and Drake London (concussion) can play. Robinson missed practice Wednesday and Thursday, while London was limited both days. Brian Robinson Jr. is the likely lead back if Bijan sits. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving and linebacker Alex Anzalone have not practiced this week.",
   "date": "2026-12-27",
   "homeAway": "home",
   "keysThem": [
@@ -439,10 +439,10 @@
    "Find receivers. If Drake London sits, rookie Zachariah Branch and Kyle Pitts must carry the passing game."
   ],
   "odds": {
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-25",
    "books": [
     {
-     "asOf": "2026-12-24",
+     "asOf": "2026-12-25",
      "book": "DraftKings",
      "moneyline": "+129",
      "spread": "ATL +3",
@@ -789,7 +789,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Bijan Robinson (knee) did not practice Wednesday and is day to day. Drake London (concussion) was back on a limited basis. Neither has been cleared for Sunday against Tampa Bay."
+   "text": "Bijan Robinson (knee) missed practice again Thursday. Drake London (concussion) and Kyle Pitts (foot) were limited. The team gives its game statuses today."
   },
   {
    "tag": "PLAYOFFS",
@@ -1200,7 +1200,7 @@
  ],
  "tier": "Bottom tier",
  "tldr": "Year one under Kevin Stefanski is a 4-10 washout, but a wild comeback in Washington ended a six-game skid, and Daniel Jones now gets a start at quarterback.",
- "updatedAt": "2026-12-24",
+ "updatedAt": "2026-12-25",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",

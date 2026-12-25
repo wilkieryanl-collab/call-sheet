@@ -1,7 +1,7 @@
 {
  "id": "wta",
  "kind": "tour",
- "updatedAt": "2026-12-24",
+ "updatedAt": "2026-12-25",
  "phase": "offseason",
  "seasonLabel": "Offseason, 2027 season starts Jan 1",
  "tldr": "The women's tour is on its short holiday break. Elena Rybakina won two majors and finished 2026 at No. 1, 19-year-old Mirra Andreeva is right behind her, and the 2027 season opens January 1 in Australia.",
@@ -27,8 +27,8 @@
    "text": "The WTA Finals move to Spectrum Center in Charlotte for 2027 through 2029, and the tour is moving its headquarters there too."
   },
   {
-   "tag": "Odds",
-   "text": "bet365 had Aryna Sabalenka at +250 and Rybakina at +400 to win the Australian Open in an early December update."
+   "tag": "Korea",
+   "text": "Aryna Sabalenka beat Naomi Osaka 6-3, 6-1 on Christmas Day at The Six, an exhibition in South Korea. She plays Elena Rybakina in Saturday's semifinals."
   }
  ],
  "sayThis": [
@@ -45,6 +45,14 @@
   "Top players get a lighter load in 2027. Players in the top 50 must enter four WTA 500 events instead of six."
  ],
  "news": [
+  {
+   "date": "2026-12-25",
+   "headline": "Tennis: The Six, Sabalenka beats Osaka to reach the semi-finals",
+   "source": "LaPresse",
+   "summary": "Aryna Sabalenka opened The Six, a six-player exhibition in Incheon, South Korea, with a 6-3, 6-1 win over Naomi Osaka. She next meets world No. 1 Elena Rybakina. Mirra Andreeva waits in the other semifinal for Iga Swiatek or Jasmine Paolini. The final is Sunday. The results do not count toward the rankings.",
+   "url": "https://uk.lapresse.it/sport-en/2026/12/25/tennis-the-six-sabalenka-beats-osaka-to-reach-the-semi-finals/",
+   "why": "Rybakina beat Sabalenka in both hard-court major finals this year, so this is a fun rematch."
+  },
   {
    "date": "2026-12-23",
    "headline": "Top women's tennis stars flocking to Korea for Christmas weekend exhibition",
@@ -76,14 +84,6 @@
    "url": "https://news.bet365.com/en-gb/article/wta-tour-2027-calendar-and-schedule/2026120417345059247",
    "summary": "The 2027 calendar has 55 events in 26 countries and territories. It opens with the United Cup in Perth and Sydney and closes with the WTA Finals in Charlotte. February brings three straight weeks in Abu Dhabi, Doha and Dubai. Manila gets a new event in November, a week before the Finals.",
    "why": "This is the map for the whole season, and the big finish is in North Carolina."
-  },
-  {
-   "date": null,
-   "headline": "Player of the Year Elena Rybakina Headlines 2026 WTA Awards",
-   "source": "Just Women's Sports",
-   "url": "https://justwomenssports.com/reads/2026-wta-awards-elena-rybakina-player-of-the-year-kostyuk-chwalinska-eala/",
-   "summary": "Elena Rybakina won WTA Player of the Year for the first time with more than 70 percent of the media vote. Marta Kostyuk was Most Improved and Zheng Qinwen was Comeback Player of the Year after elbow surgery. Maja Chwalinska, who came through qualifying to reach the French Open final, was Newcomer of the Year. Katerina Siniakova and American Taylor Townsend were the top doubles team for the second straight year.",
-   "why": "It settles the debate over who had the best season."
   }
  ],
  "nextEvent": {
