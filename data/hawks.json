@@ -272,6 +272,14 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "headline": "Hawks Rule Out Jalen Johnson, CJ McCollum Again vs. Hornets",
+   "source": "Yahoo Sports",
+   "summary": "The Hawks will be without Jalen Johnson and CJ McCollum again when Charlotte visits Saturday afternoon. Johnson has not played since he sprained his left ankle in the first quarter at Portland on Dec. 12. McCollum has a strained left calf. Aaron Wiggins, Mouhamed Gueye and Asa Newell are also out.",
+   "url": "https://sports.yahoo.com/nba/articles/hawks-rule-jalen-johnson-cj-004328355.html",
+   "why": "Lu Dort and Onyeka Okongwu have to keep filling the scoring gap."
+  },
+  {
    "date": "2026-12-23",
    "headline": "Hawks torch Pistons 129-102 behind season-best shooting and Lu Dort's 27 points",
    "source": "AP via ESPN",
@@ -302,18 +310,10 @@
    "summary": "Detroit made 20 three-pointers and beat Oklahoma City 127-117 on Tuesday without injured stars Cade Cunningham and Jalen Duren. Duncan Robinson scored 22 points, Daniss Jenkins added 21, and Ausar Thompson had a career-high 13 assists. The Pistons had to travel and play again the next night in Atlanta, where the Hawks beat them by 27.",
    "url": "https://www.espn.com/nba/recap?gameId=401910170",
    "why": "It shows how good a tired Detroit team can be, and how big Atlanta's win was."
-  },
-  {
-   "date": "2026-12-21",
-   "headline": "Power Rankings, Week 10: Celtics ride win streak to No. 1 spot",
-   "source": "NBA.com",
-   "summary": "NBA.com ranks the Hawks eighth in the league this week, while Boston moved up to No. 1. Atlanta is 5-2 this season when Jalen Johnson does not play, including 2-2 during his current absence, and that has kept the team in the East's top four. The Hawks and Magic are the only teams with a top-10 defense and a bottom-10 offense. Lu Dort has taken Johnson's starting spot.",
-   "url": "https://www.nba.com/news/power-rankings-2026-27-week-10",
-   "why": "The defense is good enough to keep Atlanta afloat until Johnson returns."
   }
  ],
  "nextGame": {
-  "brief": "Atlanta has handled Charlotte twice already, 128-81 in October and 111-97 in November. The Hornets are playing better now, with four wins in their last five games, and Brandon Miller just scored 35 in a win at Orlando. Jalen Johnson and CJ McCollum are still listed out for the Hawks. Charlotte lists Kon Knueppel (hamstring) and Moussa Diabate (concussion) as out, with Coby White and Grayson Allen day to day.",
+  "brief": "Atlanta has handled Charlotte twice already, 128-81 in October and 111-97 in November. The Hornets are playing better now, with four wins in their last five games, and Brandon Miller just scored 35 in a win at Orlando. Jalen Johnson and CJ McCollum are out again for the Hawks. Charlotte is missing Coby White (groin), Kon Knueppel (hamstring) and Moussa Diabate (concussion), and Grayson Allen (knee) is day to day.",
   "date": "2026-12-26",
   "homeAway": "home",
   "keysThem": [
@@ -326,10 +326,30 @@
    "Put Dyson Daniels and Lu Dort on Brandon Miller, who is carrying Charlotte's scoring.",
    "Win it early. The Hawks play again Sunday night in San Antonio."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2026-12-26",
+   "books": [
+    {
+     "asOf": "2026-12-26",
+     "book": "DraftKings",
+     "moneyline": "-204",
+     "spread": "ATL -5.5",
+     "total": "215.5",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910188",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "ATL -204",
+    "spread": "ATL -5.5",
+    "total": "215.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/nba/game/_/gameId/401910188"
+  },
   "opponent": "Charlotte Hornets",
   "opponentRecord": "11-18",
-  "stakes": "Atlanta is 4th in the East, half a game behind Philadelphia for 3rd.",
+  "stakes": "Atlanta is 4th in the East, one game behind Philadelphia and Miami.",
   "time": "3:30 PM ET",
   "tv": "Atlanta News First",
   "venue": "State Farm Arena",
@@ -611,11 +631,11 @@
   },
   {
    "tag": "INJURY",
-   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are still out. Johnson, hurt Dec 12, is expected to be checked again late this week or early next week."
+   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are out again today. Johnson, hurt Dec 12, is due to be checked again in the next few days."
   },
   {
-   "tag": "NEXT UP",
-   "text": "Charlotte visits Saturday at 3:30 PM ET, then the Hawks play in San Antonio on Sunday night. Atlanta has already beaten the Hornets twice."
+   "tag": "TODAY",
+   "text": "Charlotte visits today at 3:30 PM ET, and the Hawks are favored by 5.5. They play again Sunday night at San Antonio. Atlanta has already beaten the Hornets twice."
   },
   {
    "tag": "TRADE",
@@ -1495,10 +1515,20 @@
     "team": "Boston Celtics",
     "us": false,
     "values": [
-     "22",
+     "23",
      "8",
-     ".733",
+     ".742",
      "-"
+    ]
+   },
+   {
+    "team": "Philadelphia 76ers",
+    "us": false,
+    "values": [
+     "20",
+     "11",
+     ".645",
+     "3"
     ]
    },
    {
@@ -1506,18 +1536,8 @@
     "us": false,
     "values": [
      "20",
-     "10",
-     ".667",
-     "2"
-    ]
-   },
-   {
-    "team": "Philadelphia 76ers",
-    "us": false,
-    "values": [
-     "19",
      "11",
-     ".633",
+     ".645",
      "3"
     ]
    },
@@ -1528,7 +1548,7 @@
      "18",
      "11",
      ".621",
-     "3.5"
+     "4"
     ]
    },
    {
@@ -1538,7 +1558,7 @@
      "17",
      "13",
      ".567",
-     "5"
+     "5.5"
     ]
    },
    {
@@ -1548,7 +1568,7 @@
      "15",
      "14",
      ".517",
-     "6.5"
+     "7"
     ]
    },
    {
@@ -1556,9 +1576,9 @@
     "us": false,
     "values": [
      "15",
-     "15",
-     ".500",
-     "7"
+     "16",
+     ".484",
+     "8"
     ]
    },
    {
@@ -1568,7 +1588,7 @@
      "14",
      "17",
      ".452",
-     "8.5"
+     "9"
     ]
    },
    {
@@ -1578,7 +1598,7 @@
      "13",
      "17",
      ".433",
-     "9"
+     "9.5"
     ]
    },
    {
@@ -1588,7 +1608,7 @@
      "13",
      "17",
      ".433",
-     "9"
+     "9.5"
     ]
    },
    {
@@ -1598,7 +1618,7 @@
      "12",
      "18",
      ".400",
-     "10"
+     "10.5"
     ]
    },
    {
@@ -1608,7 +1628,7 @@
      "11",
      "18",
      ".379",
-     "10.5"
+     "11"
     ]
    },
    {
@@ -1618,7 +1638,7 @@
      "11",
      "19",
      ".367",
-     "11"
+     "11.5"
     ]
    },
    {
@@ -1628,7 +1648,7 @@
      "11",
      "20",
      ".355",
-     "11.5"
+     "12"
     ]
    },
    {
@@ -1638,7 +1658,7 @@
      "5",
      "27",
      ".156",
-     "18"
+     "18.5"
     ]
    }
   ]
@@ -1728,7 +1748,7 @@
  ],
  "tier": "Playoff team",
  "tldr": "Blew out Detroit 129-102 on their best shooting night of the season and sit 4th in the East, even with Jalen Johnson and CJ McCollum still hurt.",
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "NBA salaries are widely tracked, but outlets differ slightly on a few players because of bonuses, and two-way pay was not listed.",

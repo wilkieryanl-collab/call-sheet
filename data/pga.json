@@ -500,6 +500,14 @@
    "why": "It was the last big televised golf event before the 2027 season starts."
   },
   {
+   "date": "2026-12-17",
+   "headline": "Patrick Reed making PGA Tour return at American Express, Sentry",
+   "source": "The Sports Leader",
+   "summary": "Patrick Reed will play the first two PGA Tour events of 2027, The American Express on January 21 to 24 and The Sentry the week after. The former Masters champion left for LIV Golf in 2022. He earned his way back by finishing fourth in the season standings on the DP World Tour, where he won twice in 2026.",
+   "url": "https://www.thesportsleader.com/2026/12/17/patrick-reed-making-pga-tour-return-at-american-express-sentry/",
+   "why": "He is one of the biggest LIV names to work his way back."
+  },
+  {
    "date": "2026-12-16",
    "headline": "Scottie Scheffler joins Tiger as only players to win PGA Tour player of the year 5 straight times",
    "source": "Anchorage Daily News",
@@ -514,14 +522,6 @@
    "summary": "Former Georgia Bulldog Greyson Sigg made birdie on his very last hole to earn a PGA Tour card for 2027. Q-School is the pressure-packed tournament where only a few players win a place on tour, and Sigg took the last one at 11 under after a closing 68. He had wrist surgery in May and missed more than six months. Rico Hoey won the event at 14 under.",
    "url": "https://www.golfchannel.com/pga-tour/news/greyson-sigg-birdies-final-hole-joins-five-players-to-earn-2027-pga-tour-cards-at-q-school",
    "why": "One more Georgia golfer to follow on tour when the season opens in January."
-  },
-  {
-   "date": "2026-12-13",
-   "headline": "Alex Fitzpatrick wins Grant Thornton with Lottie Woad, completes team double",
-   "source": "Golf Channel",
-   "summary": "England's Alex Fitzpatrick and Lottie Woad won the Grant Thornton Invitational, which pairs PGA Tour men with LPGA women, in Naples, Florida. They began Sunday three shots ahead, saw the lead cut to one on the back nine, then made five birdies in their last six holes. They shot 65 and won by two over Esther Henseleit and Jacob Bridgeman. Their 28-under total tied the tournament record.",
-   "url": "https://www.golfchannel.com/pga-tour/news/alex-fitzpatrick-wins-grant-thornton-with-lottie-woad-completes-team-double",
-   "why": "Woad is a Florida State product, so Seminole fans have a winner to claim."
   }
  ],
  "nextEvent": {
@@ -551,7 +551,8 @@
   "watchFor": [
    "Whether Scheffler, last year's winner, returns to defend his title.",
    "Who starts fast in the final season before the tour changes its format in 2028.",
-   "Low scores. Four players tied for second last year at 23 under and still lost by four."
+   "Low scores. Four players tied for second last year at 23 under and still lost by four.",
+   "Patrick Reed's first PGA Tour start since he left for LIV Golf in 2022. He won this event in 2014."
   ],
   "city": "La Quinta, California",
   "winnerPay": "$1.66 million (2026)"
@@ -761,7 +762,7 @@
   },
   {
    "tag": "LIV",
-   "text": "Bryson DeChambeau and Jon Rahm will play on the DP World Tour in 2027 after LIV Golf's collapse."
+   "text": "Bryson DeChambeau and Jon Rahm will play on the DP World Tour in 2027 after LIV Golf's collapse. Patrick Reed is coming back to the PGA Tour in January."
   },
   {
    "tag": "Schedule",
@@ -2280,7 +2281,7 @@
  ],
  "teamGolf": "The United States beat the Internationals 17-13 at Medinah in September for its 11th straight Presidents Cup. The Ryder Cup is September 17 to 19, 2027 at Adare Manor in Ireland, with Jim Furyk captaining the Americans and Luke Donald leading Europe.",
  "tldr": "The tour is on holiday break. Scottie Scheffler owns golf again, LIV Golf has filed for bankruptcy, and the 2027 season opens January 21 in California.",
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "people": {
   "asOf": "2026-12-24",
   "players": {

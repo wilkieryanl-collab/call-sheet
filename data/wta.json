@@ -1,7 +1,7 @@
 {
  "id": "wta",
  "kind": "tour",
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "phase": "offseason",
  "seasonLabel": "Offseason, 2027 season starts Jan 1",
  "tldr": "The women's tour is on its short holiday break. Elena Rybakina won two majors and finished 2026 at No. 1, 19-year-old Mirra Andreeva is right behind her, and the 2027 season opens January 1 in Australia.",
@@ -28,7 +28,7 @@
   },
   {
    "tag": "Korea",
-   "text": "Aryna Sabalenka beat Naomi Osaka 6-3, 6-1 on Christmas Day at The Six, an exhibition in South Korea. She plays Elena Rybakina in Saturday's semifinals."
+   "text": "Aryna Sabalenka beat world No. 1 Elena Rybakina 5-7, 6-3, 6-4 today at The Six, an exhibition in South Korea. The final is Sunday, with $500,000 for the winner."
   }
  ],
  "sayThis": [
@@ -45,6 +45,14 @@
   "Top players get a lighter load in 2027. Players in the top 50 must enter four WTA 500 events instead of six."
  ],
  "news": [
+  {
+   "date": "2026-12-26",
+   "headline": "Sabalenka beats world No. 1 Rybakina to reach The Six final",
+   "source": "Aju Press",
+   "summary": "Aryna Sabalenka lost the first set but came back to beat Elena Rybakina 5-7, 6-3, 6-4 in Incheon, South Korea. It took an hour and 51 minutes. She plays Sunday's final against the winner of Mirra Andreeva and Iga Swiatek. Swiatek got that far by beating Jasmine Paolini 6-4, 7-5 on Christmas Day. The event is an exhibition, so no ranking points are at stake.",
+   "url": "https://www.ajupress.com/view/20261226172229026",
+   "why": "Sabalenka lost two major finals to Rybakina in 2026, so even an exhibition win is a nice boost."
+  },
   {
    "date": "2026-12-25",
    "headline": "Tennis: The Six, Sabalenka beats Osaka to reach the semi-finals",
@@ -76,14 +84,6 @@
    "url": "https://wtvbam.com/2026/12/17/report-wta-laying-off-employees-as-losses-mount/",
    "summary": "The WTA is cutting staff, with reports putting the number at 20 to 30 people. The tour is projected to lose about $23 million this year on $112 million in revenue. Much of that is tied to ending its deal to hold the WTA Finals in Saudi Arabia a year early. Prize money at this year's Finals was cut from about $15 million to $10 million.",
    "why": "Players are earning record money while the tour itself is struggling to pay its bills."
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "WTA Tour 2027 calendar and schedule",
-   "source": "bet365 News",
-   "url": "https://news.bet365.com/en-gb/article/wta-tour-2027-calendar-and-schedule/2026120417345059247",
-   "summary": "The 2027 calendar has 55 events in 26 countries and territories. It opens with the United Cup in Perth and Sydney and closes with the WTA Finals in Charlotte. February brings three straight weeks in Abu Dhabi, Doha and Dubai. Manila gets a new event in November, a week before the Finals.",
-   "why": "This is the map for the whole season, and the big finish is in North Carolina."
   }
  ],
  "nextEvent": {

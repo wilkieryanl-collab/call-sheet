@@ -384,20 +384,20 @@
  },
  "news": [
   {
+   "date": "2026-12-25",
+   "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
+   "source": "ESPN",
+   "summary": "The Falcons ruled out Bijan Robinson and Drake London for Sunday's game against Tampa Bay. Robinson did not practice all week with a knee injury and will miss his first game of the season. London practiced on a limited basis but has not been cleared from his concussion. Defensive back Billy Bowman Jr. is out too.",
+   "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+   "why": "Daniel Jones makes his first Atlanta start without the team's two best playmakers."
+  },
+  {
    "date": "2026-12-24",
    "headline": "Falcons injury report: Bijan Robinson does not practice for second consecutive day",
    "source": "AtlantaFalcons.com",
    "summary": "Bijan Robinson sat out again Thursday with his knee injury. Tests found no structural damage, and the team calls him day to day. Drake London was limited and is still in the concussion protocol. Guard Chris Lindstrom and defensive lineman Gervon Dexter were back to full practice. Game statuses come out Friday.",
    "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day",
    "why": "If he misses Friday too, expect Brian Robinson Jr. to carry the ball Sunday."
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Falcons RB Bijan Robinson Misses Wednesday Practice With Knee Injury; Drake London Returns",
-   "source": "XFN Football",
-   "summary": "Bijan Robinson sat out Wednesday's practice with the knee injury he picked up in Washington. Tests showed no structural damage, and he is day to day. Drake London, who missed the Washington win with a concussion, practiced on a limited basis. The final injury report is due Friday.",
-   "url": "https://www.xfnfootball.com/news/falcons-bijan-robinson-misses-practice-knee-drake-london-returns-concussion/",
-   "why": "Daniel Jones could make his first Atlanta start without his best runner."
   },
   {
    "date": "2026-12-23",
@@ -425,7 +425,7 @@
   }
  ],
  "nextGame": {
-  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. The big question is whether Bijan Robinson (knee) and Drake London (concussion) can play. Robinson missed practice Wednesday and Thursday, while London was limited both days. Brian Robinson Jr. is the likely lead back if Bijan sits. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving and linebacker Alex Anzalone have not practiced this week.",
+  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. He will not have his two best weapons, because Bijan Robinson (knee) and Drake London (concussion) are both out. Brian Robinson Jr. is expected to be the lead back. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving and safety Antoine Winfield Jr. are also out Sunday.",
   "date": "2026-12-27",
   "homeAway": "home",
   "keysThem": [
@@ -436,17 +436,17 @@
   "keysUs": [
    "Protect the ball. Atlanta had four turnovers in the first meeting, and Daniel Jones has been prone to interceptions this year.",
    "Convert on third down. Atlanta went 0 for 12 in the first meeting.",
-   "Find receivers. If Drake London sits, rookie Zachariah Branch and Kyle Pitts must carry the passing game."
+   "Find receivers. With Drake London out, rookie Zachariah Branch and Kyle Pitts must carry the passing game."
   ],
   "odds": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "books": [
     {
-     "asOf": "2026-12-25",
+     "asOf": "2026-12-26",
      "book": "DraftKings",
-     "moneyline": "+129",
+     "moneyline": "+144",
      "spread": "ATL +3",
-     "total": "42.5",
+     "total": "41.5",
      "url": "https://www.espn.com/nfl/game/_/gameId/401873146",
      "via": "ESPN"
     },
@@ -461,9 +461,9 @@
     }
    ],
    "consensus": {
-    "moneyline": "ATL +129",
+    "moneyline": "ATL +144",
     "spread": "ATL +3",
-    "total": "42.5"
+    "total": "41.5"
    },
    "source": "DraftKings line shown on ESPN",
    "sourceUrl": "https://www.espn.com/nfl/game/_/gameId/401873146"
@@ -789,7 +789,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Bijan Robinson (knee) missed practice again Thursday. Drake London (concussion) and Kyle Pitts (foot) were limited. The team gives its game statuses today."
+   "text": "Bijan Robinson (knee) and Drake London (concussion) are both out Sunday against Tampa Bay. Brian Robinson Jr. is expected to be the lead back."
   },
   {
    "tag": "PLAYOFFS",
@@ -1200,7 +1200,7 @@
  ],
  "tier": "Bottom tier",
  "tldr": "Year one under Kevin Stefanski is a 4-10 washout, but a wild comeback in Washington ended a six-game skid, and Daniel Jones now gets a start at quarterback.",
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",
