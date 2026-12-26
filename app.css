@@ -1,10 +1,13 @@
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-style:italic;font-display:swap;src:url(fonts/barlow-condensed-latin-700-italic.woff2) format("woff2")}
 /* Layout idea: one big two-color matchup carries Today; everything else is a quiet departure board. No boxes:
    space and type size do the separating, details unfold in place, and color belongs to the balls and the main game. */
 :root{
   --bg:#FFFFFF; --card:#FFFFFF; --ink:#141816; --ink2:#59625D; --line:#E3E7E4; --soft:#F1F4F2;
   --field:#133B2B; --field2:#0E2E21; --chalk:#F4F7F2; --flag:#FFC83D; --flagink:#1B1604;
   --good:#1B7F48; --mid:#93610A; --bad:#BE3227; --link:#14583C;
-  --disp:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --disp:"Barlow Condensed","Arial Narrow",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --r:14px; color-scheme:light;
 }

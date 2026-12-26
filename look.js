@@ -40,6 +40,9 @@ window.LOOK = (() => {
     const yellow = c[0] > 32 && c[0] < 75, m = [c[0], Math.min(c[1], .88), Math.min(yellow ? .3 : .41, Math.max(.24, c[2]))], o = c === a ? b : a, dk = o && ok(o) && o[2] < .3 ? [o[0], o[1], Math.max(.13, o[2])] : [m[0], m[1] * .95, m[2] * .58];
     return { hsl: m, mid: css(m), edge: css(dk), bar: "linear-gradient(" + css([m[0], m[1], Math.min(.56, m[2] + .14)]) + "," + css([m[0], m[1], m[2] * .86]) + ")" };
   }
+  /* A team color that reads as text on the page: at least 4.6 to 1 against it, lightened or darkened until it does. */
+  const lum = ([h, s, l]) => { const f = n => { const k = (n + h / 30) % 12, v = l - s * Math.min(l, 1 - l) * Math.max(-1, Math.min(k - 3, 9 - k, 1)); return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(0) + .7152 * f(8) + .0722 * f(4); };
+  function accent(t) { const c = lightOf(t).hsl.slice(), d = dark(), bgL = d ? .008 : .87; if (c[1] < .2) return "var(--ink)"; for (let i = 0; i < 60; i++) { const x = lum(c), k = (Math.max(x, bgL) + .05) / (Math.min(x, bgL) + .05); if (k >= 4.7) break; c[2] += d ? .012 : -.012; } return css(c); }
   const TOUR = { pga: ["1D6FB8", "0B2A4A"], atp: ["0B6E99", "0B2A4A"], wta: ["8A4FBF", "2A1550"] };
   const lightOf = (t, not) => { const m = mine(t), c = TOUR[t.id] || (m ? [m.c1, m.c2] : [t.c, t.t]); return light(c[0], c[1], not); };
   const duo = (a, b) => "--m1:" + a.mid + ";--e1:" + a.edge + ";--m2:" + b.mid + ";--e2:" + b.edge;
@@ -49,5 +52,5 @@ window.LOOK = (() => {
   const apply = () => { const p = pref(); document.documentElement.dataset.theme = p === "auto" ? (mq.matches ? "dark" : "light") : p === "light" ? "light" : "dark"; const m = document.querySelector("meta[name=theme-color]"); if (m) m.content = dark() ? "#0b0c0f" : "#ffffff"; };
   apply(); mq.addEventListener("change", () => { apply(); if (window.redraw) redraw(); });
   const setTheme = p => { try { localStorage.setItem("callsheet.theme", JSON.stringify(p)); } catch (_) {} apply(); };
-  return { find, mine, get, logo, light, lightOf, duo, pref, setTheme, dark };
+  return { find, mine, get, logo, light, lightOf, accent, duo, pref, setTheme, dark };
 })();

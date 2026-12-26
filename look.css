@@ -135,3 +135,58 @@ tr.us td{background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink
 /* the every-team table */
 .brd .op,.brd .rc{font:600 15px/1.2 var(--body)}.brd .op i{font-size:13px}.brd .rc{color:var(--ink2)}
 .seg button[aria-pressed=true] .muted{color:inherit;opacity:.7}
+
+/* ===== the reading part: a sports page, not a document =====
+   Titles and numbers in the condensed face of the logo, the team's color carried down the page, facts as tiles and cards. */
+:root{--ac:var(--ink);--cta:#c8102e}
+.sec>header h2,.drawer>h2,.ttl h1,.chd h1,.hero h1,.bev b{font-family:var(--disp);font-style:italic;font-weight:700}
+.sec>header{align-items:center}.sec>header h2{position:relative;font-size:27px;line-height:1.1;letter-spacing:0;padding-left:16px}
+.sec>header h2::before{content:"";position:absolute;left:1px;top:4px;bottom:4px;width:6px;background:var(--ac);transform:skewX(-14deg);border-radius:1px}
+.ttl h1,.chd h1{font-size:42px;letter-spacing:0}.hero h1,.hero h1.long{font-size:40px;line-height:.98;letter-spacing:0}
+.bev b{font-size:40px;letter-spacing:0;line-height:1}
+.sub,.subh,.lgi h3{font:700 19px/1.2 var(--disp);color:var(--ac)}
+strong{font-weight:700;color:var(--ink)}
+.tld,.hsub .tld,.ls,.lede,.quote p,.quiz h3{font:600 23px/1.24 var(--disp);letter-spacing:.002em}
+.tld strong,.ls strong,.lede strong,.quote p strong{color:var(--ac)}
+.hsub{padding-top:18px}.hsub .facts{margin-top:10px;font-size:14px}
+.tiles{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;margin:16px 0 0}
+.tiles>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:3px;background:var(--soft);border-radius:12px;padding:11px 12px 12px;border-top:3px solid var(--ac);min-width:0}
+.tiles dd{font:700 27px/1 var(--disp);white-space:nowrap}.tiles dt{font-size:13px;line-height:1.25;color:var(--ink2);overflow-wrap:break-word}
+/* scoreboard */
+.qt{border-collapse:separate;border-spacing:0 5px;margin:0 0 14px}.qt th{font:600 15px/1 var(--disp);color:var(--ink2);height:20px;padding:0}.qt td{height:42px;background:var(--soft);font:600 21px/1 var(--disp)}.qt :is(th,td):not(:first-child){text-align:center}
+.qt td:first-child{border-radius:10px 0 0 10px;padding-left:10px;box-shadow:inset 4px 0 0 var(--tm);width:38%}.qt th:first-child{width:38%}.qn{display:flex;align-items:center;gap:9px;min-width:0}.qn>span:last-child{overflow:hidden;text-overflow:ellipsis}.qn .tlogo{width:26px;height:26px}
+.qt td:last-child{border-radius:0 10px 10px 0;background:var(--tm);color:#fff;font-size:26px}.qt td:last-child b{font-weight:700}.qt .beh td:last-child b{opacity:.85}.qt :is(td,th):last-child{width:17%}
+.qt td.nowq{color:var(--live)}.qt th.nowq{color:var(--live)}
+.qt.many td{font-size:16px;height:38px}.qt.many td:last-child{font-size:20px}.qt.many :is(td,th):first-child{width:27%}.qt.many :is(td,th):last-child{width:11%}.qt.many .tlogo,.qt.many .nologo{display:none}
+/* last play, watch for */
+.lk1{border-left:3px solid var(--ac);background:var(--soft);border-radius:0 12px 12px 0;padding:10px 14px 11px;margin-top:14px}.lk1>b{font:700 16px/1.2 var(--disp);color:var(--ac);margin-bottom:2px}.lpl{border-left-color:var(--live)}.lpl>b{color:var(--live)}
+.lfx{margin-top:12px}.lfx dt{display:flex;align-items:center;gap:9px}.lfx dt svg{width:19px;height:19px;color:var(--ac)}.lfx dd{font-weight:550}.lfx>div:first-child{border-top:0}
+.lgo.cta{justify-content:center;gap:8px;border:0;min-height:50px;margin-top:12px;border-radius:12px;background:var(--cta);color:#fff;font:700 20px/1 var(--disp)}.lgo.cta svg{color:#fff}
+/* game cards in both teams' colors */
+.gcard{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px;border-radius:16px;padding:18px 10px;color:#fff;overflow:hidden;background:radial-gradient(230px 230px at 8% 45%,var(--m1),var(--e1) 46%,transparent 82%),radial-gradient(230px 230px at 94% 45%,var(--m2),var(--e2) 50%,transparent 84%),#0b0c0f}
+.gs{display:grid;justify-items:center;gap:7px;font:600 18px/1.1 var(--disp);text-align:center;min-width:0}.gs>span:last-child{max-width:100%;overflow-wrap:break-word}.gs .nologo{background:#ffffff1f;color:#fff}.gm{text-align:center}.gm small{display:block;font-size:13.5px;opacity:.9}.gm .bnum{font:700 50px/1.06 var(--disp);letter-spacing:-.01em}.gm .bnum small{display:inline;font-size:18px;margin-left:4px}.gm .bnum i{margin:0 5px}.gm .bnum.word{font-size:24px;padding:8px 0}
+.gcard+.stack{margin-top:14px}.gsub{font-size:14.5px;color:var(--ink2);margin:10px 0 12px}.nsc{padding:0 0 6px}.nsc+.l5,.nst+.l5{border-top:0;padding-top:0;margin-top:36px}
+.chance .t{height:10px;border-radius:5px}.chance .t i{background:var(--ac);border-radius:5px}
+/* people */
+.perf{display:grid;gap:8px;margin-top:4px}.perf li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:13px;align-items:center;background:var(--soft);border-radius:12px;padding:9px 12px 9px 0;min-height:58px}
+.pn{display:grid;justify-items:center;border-right:1px solid var(--line)}.pn b{font:700 31px/1 var(--disp);color:var(--ac)}.pn i{font-style:normal;font-size:12px;color:var(--ink2);line-height:1.2}.pn.dash{align-self:stretch;border:0}.pn.dash::before{content:"";width:5px;height:26px;align-self:center;background:var(--ac);transform:skewX(-14deg)}
+.pw{display:grid;line-height:1.3}.pw b{font-weight:650}.pw>span{color:var(--ink2);font-size:15px}
+/* quick hits and lists */
+.hits{display:grid;gap:8px}.hits li{background:var(--soft);border:0;border-radius:12px;padding:12px 14px 13px 0;grid-template-columns:46px minmax(0,1fr);gap:0}.hits .n{font:italic 700 31px/1 var(--disp);color:var(--ac);text-align:center;min-width:0}.hits b.tag{font:700 17px/1.15 var(--disp);color:var(--ac);margin-bottom:3px}
+.nh{font:600 21px/1.17 var(--disp);letter-spacing:.002em}
+.say li{font-weight:500;position:relative;padding:13px 0 13px 17px}.say li::before{content:"";position:absolute;left:1px;top:17px;bottom:17px;width:4px;background:var(--ac);transform:skewX(-8deg);border-radius:1px}
+.riv{display:grid;grid-template-columns:38px minmax(0,1fr);gap:13px}.riv b{font:700 20px/1.2 var(--disp)}.riv p{margin-top:2px}
+.kv dd{font-weight:600}.trio dd,.sums dd{font:700 25px/1.1 var(--disp)}
+.keys li{padding:10px 0}.keys li::before{font:italic 700 27px/1 var(--disp);color:var(--ac)}
+.pl .nm,.vshead{font-family:var(--disp);font-size:25px;line-height:1.05;letter-spacing:0}.vshead{font-size:32px;font-style:italic}
+.pl .rkb{color:var(--ac)}.fth b{font:700 23px/1.1 var(--disp)}.ftn strong{color:inherit}
+.tl1 b:first-child{font:600 21px/1.2 var(--disp);letter-spacing:.003em}.tl1 .tsc{font:700 23px/1 var(--disp)}
+.bars b{font:700 21px/20px var(--disp)}.bnum{font-family:var(--disp);font-weight:700;letter-spacing:-.015em;font-size:min(88px,22.5vw)}.bnum.wide{font-size:min(82px,21vw)}.lvn .bnum{font-size:72px}
+.bwho b{font:700 27px/1.1 var(--disp)}.bmid p b{font-weight:650}.mu .face b,.mu .face b.ev{font:700 21px/1.1 var(--disp)}
+.cs{font:700 23px/1 var(--disp)}.cn{font-size:16px}.cpl .n{font:italic 700 22px/1 var(--disp);color:var(--ac)}.tov b{font:600 19px/1.1 var(--disp)}
+.resl a>span{font-weight:550}
+.story .big{font-size:calc(28px*var(--h,1));line-height:1.12}.story .rec{font-size:calc(84px*var(--z));font-style:italic}.story .big,.story .rec{font-family:var(--disp)}
+.brd .fb p:first-child{font:600 20px/1.25 var(--disp)}
+@media (max-width:374px){.tiles dd{font-size:23px}.gm .bnum{font-size:42px}.gs .tlogo{width:44px;height:44px}}
+@media (min-width:981px){.hero h1,.hero h1.long{font-size:54px}.tiles{max-width:560px}.gcard{max-width:640px}.nsc,.l5{max-width:640px}}
+.gm .bnum.wide{font-size:38px}.gm .bnum.wide i{margin:0 3px}.perf li:has(.dash){grid-template-columns:26px minmax(0,1fr);gap:4px}
