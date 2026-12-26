@@ -21,7 +21,7 @@
     const us = objs(c.competitors).find(x => String(isO(x.team) ? x.team.id : x.id) === my), them = objs(c.competitors).find(x => x !== us); if (!us || !them) return null;
     const st = (c.status || e.status || {}).type || {}, offw = (/postponed|cancell?ed|suspended|delayed_?to/i.exec(st.name) || [""])[0].replace(/cancell?ed/i, "Called off"), state = offw ? "off" : st.state, day = c.timeValid === false ? txt(e.date).slice(0, 10) : etDay(e.date);
     const mk = b => txt(isO(b.market) ? b.market.type : b.market).toLowerCase(), far = b => /^(home|away)$/.test(mk(b)) && mk(b) !== us.homeAway, nmOf = b => (Array.isArray(b.names) ? b.names : isO(b.media) ? [b.media.shortName] : []).map(txt), theirs = objs(c.broadcasts).filter(far).flatMap(nmOf), tv = [...new Set(objs(c.broadcasts).slice().sort((a, b) => far(a) - far(b)).flatMap(b => Array.isArray(b.names) ? b.names : isO(b.media) ? [b.media.shortName] : []).map(txt).filter(Boolean))], v = isO(c.venue) ? c.venue : {}, ad = isO(v.address) ? v.address : {};
-    const g = { eid: txt(e.id), offw: offw && Cap(offw.toLowerCase()), warm: ((e.seasonType || {}).type || (e.season || {}).type) === 1, state, date: day, time: c.timeValid === false ? null : etTime(e.date), opponent: txt(them.team.displayName), homeAway: c.neutralSite ? "neutral" : us.homeAway, opponentRecord: recOf(them), theirs, venue: txt(v.fullName), city: joinPlace(ad), tv, us: pts(us), them: pts(them), rec: recOf(us), detail: txt(st.shortDetail || st.detail), long: txt(st.detail || st.shortDetail), abbr: txt(us.team.abbreviation), opAbbr: txt(them.team.abbreviation) };
+    const g = { cup: (c.type || {}).slug === "commissioners-cup", eid: txt(e.id), offw: offw && Cap(offw.toLowerCase()), warm: ((e.seasonType || {}).type || (e.season || {}).type) === 1, state, date: day, time: c.timeValid === false ? null : etTime(e.date), opponent: txt(them.team.displayName), homeAway: c.neutralSite ? "neutral" : us.homeAway, opponentRecord: recOf(them), theirs, venue: txt(v.fullName), city: joinPlace(ad), tv, us: pts(us), them: pts(them), rec: recOf(us), detail: txt(st.shortDetail || st.detail), long: txt(st.detail || st.shortDetail), abbr: txt(us.team.abbreviation), opAbbr: txt(them.team.abbreviation) };
     const lsOf = x => objs(x.linescores).map(p => txt(p.displayValue) || txt(p.value)); g.ls = lsOf(us); g.lt = lsOf(them);
     const o = objs(c.odds)[0], side = us.homeAway === "home" ? "home" : "away";
     if (o) { const p = k => { const z = isO(o[k]) && isO(o[k][side]) ? o[k][side].close || o[k][side].open : null; return z || {}; }, n = num(o.spread), line = txt(p("pointSpread").line) || (n == null ? "" : (x => (x > 0 ? "+" : "") + x)(side === "home" ? n : -n));
@@ -77,7 +77,7 @@
     return d;
   }
   const raw = {}; // the untouched daily sheets, so a relay of the feed never stacks on an earlier one
-  const wire = {}; let soonT = 0; const redraw = () => { clearTimeout(soonT); soonT = setTimeout(() => render(), 400); };
+  S.miss ||= {}; const wire = {}; let soonT = 0; const redraw = () => { clearTimeout(soonT); soonT = setTimeout(() => render(), 400); };
   const show = id => { if (raw[id]) S.d[id] = lay(id, raw[id]); };
   const clean0 = clean; clean = x => { const d = clean0(x); if (d && MAP[d.id]) { raw[d.id] = d; return lay(d.id, d); } return d; };
 
@@ -137,11 +137,11 @@
   const soon = id => { const g = ev[id]; if (!g) return false; if (g.state === "in") return true; const n = raw[id] && lay(id, raw[id]).nextGame, s = n && start(n); return g.state === "pre" && s && s - Date.now() < 10 * 6e4 && Date.now() - s < 6 * 36e5; };
   const tourOn = () => Object.values(S.tl || {}).some(x => x.on);
   async function tick(full) {
-    if (busy || !S.loaded) { clearTimeout(timer); timer = setTimeout(() => tick(full), 300); return; } busy = true; full = full || Date.now() - lastFull > 10 * 6e4;
+    if (busy || !S.loaded) { clearTimeout(timer); timer = setTimeout(() => tick(full), 300); return; } busy = true; full = full || Date.now() - lastFull > 10 * 6e4 || TEAMS.some(t => t.x && !S.d[t.id]);
     const ids = Object.keys(MAP).filter(looking), before = JSON.stringify([ev, results, offs, S.tl, S.liveBad]); hit = miss0 = 0; const run = p => p.catch(() => {});
     try {
       if (full) { OWN.pull(get, fetchV2); for (const id of ids) if (!T[id].x && !(wire[id] && Date.now() - wire[id].at < 18e5)) { wire[id] = { at: Date.now(), a: (wire[id] || {}).a }; get(MAP[id][0] + "/news?team=" + MAP[id][1] + "&limit=20").then(n => { wire[id].a = objs(n.articles); show(id); redraw(); }).catch(() => { wire[id].at = 0; }); } }
-      await Promise.all(full ? ids.map(id => run(one(id).then(() => gaps(id)))) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) ev[id] = g; }))));
+      await Promise.all(full ? ids.map(id => one(id).then(() => gaps(id)).then(() => { delete S.miss[id]; }, () => { S.miss[id] = 1; }).then(() => { if (T[id].x && !S.d[id]) redraw(); })) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) ev[id] = g; }))));
       if (full || tourOn()) await Promise.all(Object.keys(TOURS).map(id => run(tour(id))));
       if (hit) { S.liveAt = Date.now(); S.liveBad = false; } else if (miss0) { S.liveBad = true; S.liveAt = 0; }
       if (full && hit) lastFull = Date.now(); S.triedLive = true;
@@ -149,7 +149,7 @@
     } catch (_) { S.liveBad = true; } finally { busy = false; again(); }
   }
   /* 15 seconds during a game, a minute otherwise; nothing while the app is in the background. */
-  function again(ms) { clearTimeout(timer); if (document.visibilityState !== "visible") return; timer = setTimeout(() => tick(), ms || (Object.keys(MAP).some(soon) ? 15000 : tourOn() ? 6e4 : 6e4)); }
+  function again(ms) { clearTimeout(timer); if (document.visibilityState !== "visible") return; timer = setTimeout(() => tick(), ms || (Object.keys(MAP).some(soon) ? 15000 : TEAMS.some(t => t.x && !S.d[t.id]) ? 12000 : 6e4)); }
   let lastSheets = Date.now();
   document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") { clearTimeout(timer); return; } if (Date.now() - lastSheets > 15 * 6e4) { lastSheets = Date.now(); reloadSheets(); } tick(Date.now() - lastFull > 6e4); });
   S.web = true; S.liveTick = tick; tick(true);

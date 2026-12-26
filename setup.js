@@ -11,7 +11,7 @@ window.SETUP = (() => {
   };
   /* Teams that come with the full daily write-up. */
   const RICH = { nfl_1: "falcons", nba_1: "hawks", mlb_15: "braves", cfb_52: "fsu-fb", cfb_2026: "appstate-fb", cfb_61: "uga-fb", cfb_333: "bama-fb", cbb_52: "fsu-bb", cbb_2026: "appstate-bb", cbb_61: "uga-bb", cbb_333: "bama-bb", cbb_2511: "queens-bb" }, TOURS = ["pga", "atp", "wta"];
-  const KEY = "callsheet.setup"; let cur = null; try { cur = JSON.parse(localStorage.getItem(KEY)); } catch (_) {}
+  const BL = Object.keys(RICH), KEY = "callsheet.setup"; let cur = null; try { cur = JSON.parse(localStorage.getItem(KEY)); } catch (_) {}
   const arr = a => Array.isArray(a) ? a.filter(x => typeof x === "string") : [];
   const norm = x => ({ v: 1, kind: x && x.kind === "own" ? "own" : "bloodlines", teams: arr(x && x.teams), leagues: arr(x && x.leagues).filter(k => LG[k]), view: x && x.view === "full" ? "full" : "simple" });
   const fresh = !(cur && cur.v === 1); cur = fresh ? Object.assign(norm(null), { view: "full" }) : norm(cur);
@@ -26,7 +26,7 @@ window.SETUP = (() => {
   }
   /* Called once by app.js with the built-in teams: leaves only the ones this person follows. */
   function shape(TEAMS) {
-    if (cur.kind !== "own") return; const by = Object.fromEntries(TEAMS.map(t => [t.id, t])), L = [];
+    if (cur.kind !== "own") { for (const id of cur.teams) { const t = RICH[id] ? null : make(id); if (t && !TEAMS.some(x => x.id === id)) TEAMS.push(t); } return; } const by = Object.fromEntries(TEAMS.map(t => [t.id, t])), L = [];
     for (const id of cur.teams) { const t = by[RICH[id] || id] || make(id); if (t && !L.includes(t)) L.push(t); }
     for (const k of TOURS) if (cur.leagues.includes(k)) L.push(by[k]);
     TEAMS.splice(0, TEAMS.length, ...L);
@@ -34,6 +34,9 @@ window.SETUP = (() => {
   const has = id => cur.kind !== "own" || TOURS.includes(id) ? cur.kind !== "own" || cur.leagues.includes(id) : cur.teams.some(x => (RICH[x] || x) === id);
   return { LG, RICH, TOURS, get: () => cur, save, fresh, listOf, make, shape, has,
     simple: () => cur.view === "simple", own: () => cur.kind === "own",
-    leagues: () => cur.kind === "own" ? cur.leagues.filter(k => !TOURS.includes(k)) : [],
+    leagues: () => cur.leagues.filter(k => !TOURS.includes(k)),
+    /* Everything ticked right now, the Bloodlines teams included, and the other way round: all of those plus extras is still the Bloodlines setup. */
+    picks: () => cur.kind === "own" ? { teams: cur.teams.slice(), leagues: cur.leagues.slice() } : { teams: BL.concat(cur.teams), leagues: TOURS.concat(cur.leagues) },
+    pack: (teams, leagues) => BL.every(x => teams.includes(x)) && TOURS.every(x => leagues.includes(x)) ? { kind: "bloodlines", teams: teams.filter(x => !BL.includes(x)), leagues: leagues.filter(x => !TOURS.includes(x)) } : { kind: "own", teams, leagues },
     college: () => cur.kind !== "own" || cur.leagues.some(k => k === "cfb" || k === "cbb") || cur.teams.some(x => /^(cfb|cbb)_/.test(x) || /-(fb|bb)$/.test(x)) };
 })();
