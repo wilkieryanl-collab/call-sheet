@@ -71,21 +71,22 @@
   const show = id => { if (raw[id]) S.d[id] = lay(id, raw[id]); };
   const clean0 = clean; clean = x => { const d = clean0(x); if (d && MAP[d.id]) { raw[d.id] = d; return lay(d.id, d); } return d; };
 
+  /* A team's season. The feed's shorter "team" page can't be used: it doesn't allow other websites to read it, so a browser refuses the answer. */
+  const kept = {}, season = id => { const k = kept[id]; if (k && Date.now() - k.at < 9e4) return k.p; const u = MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule", mo = new Date().getMonth(), warm = (/mlb/.test(u) && (mo > 9 || mo < 3)) || (/nfl/.test(u) && mo === 7), p = warm ? Promise.all([get(u), get(u + "?seasontype=1").catch(() => ({}))]).then(([a, b]) => Object.assign({}, a, { events: objs(b.events).filter(e => !objs(a.events).some(x => x.id === e.id)).concat(objs(a.events)) })) : get(u); kept[id] = { at: Date.now(), p }; p.catch(() => { delete kept[id]; }); return p; };
   async function one(id) { // which game is next or on, then that game's full line
     if (ev[id] && ev[id].state === "in") { const g = await game(id, ev[id].eid); if (g) ev[id] = g; if (ev[id].state === "in") return; if (ev[id].state === "post") (results[id] ||= {})[ev[id].eid] = ev[id]; }
-    const [lg, n] = MAP[id], t = (await get(lg + "/teams/" + n)).team || {}, e = objs(t.nextEvent)[0];
-    const g0 = e && read(id, e); if (!g0) { ev[id] = null; return; }
+    const j = await season(id), L = objs(j.events).map(e => read(id, e)).filter(Boolean).sort((a, b) => a.date < b.date ? -1 : 1);
+    const g0 = L.find(g => g.state === "in") || L.find(g => g.state !== "post" && days(g.date) >= 0); if (!g0) { ev[id] = null; return; }
     const full = near(g0.date, iso()) || days(g0.date) < 8 ? await game(id, g0.eid).catch(() => null) : null;
-    ev[id] = full || g0; if (!ev[id].rec && isO(t.record)) ev[id].rec = txt((objs(t.record.items)[0] || {}).summary);
+    ev[id] = full || g0; if (!ev[id].rec && isO(j.team)) ev[id].rec = txt(j.team.recordSummary);
   }
   const game = async (id, eid) => read(id, await get(MAP[id][0] + "/scoreboard/" + eid));
-  /* The feed's "next game" skips ahead the moment a game starts, so one that is on now, or that ended since the
-     last daily update, has to be looked up in the schedule. */
+  /* A game that ended since the last daily update is looked up in the schedule, then read in full. */
   async function gaps(id) {
     const d = raw[id], cur = ev[id]; if (!d || (cur && cur.state === "in")) return;
     const due = x => { if (!x || !x.date || x.result || days(x.date) > 0 || days(x.date) < -10) return false; const s = start(x); return !(s && s > Date.now()) && !(cur && cur.date === x.date) && !Object.values(results[id] || {}).some(r => r.date === x.date) && !(d.lastGame && d.lastGame.date >= x.date); };
     if (![d.nextGame, ...d.schedule].some(due)) return;
-    const L = objs((await get(MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule")).events).map(e => read(id, e)).filter(g => g && g.state !== "off" && days(g.date) <= 0 && days(g.date) >= -10 && !(results[id] || {})[g.eid] && !(d.lastGame && d.lastGame.date >= g.date));
+    const L = objs((await season(id)).events).map(e => read(id, e)).filter(g => g && g.state !== "off" && days(g.date) <= 0 && days(g.date) >= -10 && !(results[id] || {})[g.eid] && !(d.lastGame && d.lastGame.date >= g.date));
     for (const g of L) {
       const f = g.state === "pre" && days(g.date) < -1 ? null : await game(id, g.eid).catch(() => null) || g; if (!f) continue;
       if (f.state === "in") ev[id] = f; else if (f.state === "post") (results[id] ||= {})[g.eid] = f;
