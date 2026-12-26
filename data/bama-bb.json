@@ -1,0 +1,2767 @@
+{
+ "coach": {
+  "name": "Nate Oats",
+  "title": "Head coach",
+  "since": "2019",
+  "recordHere": "178-78",
+  "contract": "Extension through March 2032, signed in April 2026",
+  "contractThrough": "2032",
+  "salary": "$7.25M for 2026-27",
+  "salarySource": "On3",
+  "salaryRank": null,
+  "buyout": "$15M if they leave before the end of March 2027, then $12M through March 2028, then nothing",
+  "hotSeat": "Safe, new extension in April 2026 and four straight Sweet 16s",
+  "note": "In their eighth season in Tuscaloosa. The new deal averages $7.25M a year.",
+  "staff": [
+   {
+    "name": "Preston Murphy",
+    "role": "Assistant coach",
+    "salary": "$950,000 per year",
+    "contract": "Through April 30, 2028",
+    "source": "Sports Illustrated",
+    "note": "247Sports reported the figure as $905,000"
+   },
+   {
+    "name": "Brian Adams",
+    "role": "Assistant coach",
+    "salary": "$400,000 per year",
+    "contract": "Through April 30, 2027",
+    "source": "AL.com",
+    "note": "Third season on staff"
+   },
+   {
+    "name": "Chris Fleming",
+    "role": "Assistant coach",
+    "salary": "$400,000 per year",
+    "contract": "Through April 30, 2027",
+    "source": "AL.com",
+    "note": "Second season on staff after a decade in the NBA"
+   },
+   {
+    "name": "Erwin Dudley",
+    "role": "Special assistant to the head coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Adam Bauman",
+    "role": "Director of scouting and analytics",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Josh Pierre",
+    "role": "Director of player development",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Steven Gonzalez",
+    "role": "Associate director",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Henry Barrera",
+    "role": "Assistant strength and conditioning coach",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   },
+   {
+    "name": "Brady Goka",
+    "role": "Coordinator of video services",
+    "salary": null,
+    "contract": null,
+    "source": null,
+    "note": null
+   }
+  ]
+ },
+ "dates": [
+  {
+   "date": "2027-01-02",
+   "label": "SEC men's basketball: conference play begins"
+  },
+  {
+   "date": "2027-01-30",
+   "label": "SEC men's basketball: Auburn visits Tuscaloosa"
+  },
+  {
+   "date": "2027-03-06",
+   "label": "SEC men's basketball: last day of the regular season"
+  },
+  {
+   "date": "2027-03-10",
+   "label": "SEC men's basketball: conference tournament begins in Nashville"
+  }
+ ],
+ "dontSay": "Don't say Alabama is only a football school. It has made four straight Sweet 16s and reached the Final Four in 2024.",
+ "fit": {
+  "playoffOdds": null,
+  "titleOdds": null,
+  "powerRank": "30th in ESPN BPI (Dec. 23)",
+  "strengths": [
+   "Two top scorers in Holloway and Allen",
+   "Three-point shooting volume, almost 12 makes a game",
+   "5-0 at home"
+  ],
+  "weaknesses": [
+   "Defense, 82.8 points allowed per game",
+   "Rebounding against bigger, tougher teams",
+   "Too many missing players to settle on a rotation"
+  ],
+  "summary": "Alabama is better than 8-5 looks on paper, but it has not shown it often. ESPN's power index has the Tide 30th in the country and seventh in the SEC. The first NET ratings had them 73rd. They beat St. John's and played Houston close, then lost to Iowa. League wins will decide how safe they feel in March."
+ },
+ "history": [
+  {
+   "label": "Final Fours",
+   "value": "1 (2024)"
+  },
+  {
+   "label": "Last season",
+   "value": "25-10, 13-5 SEC, lost to Michigan in the Sweet 16"
+  },
+  {
+   "label": "Sweet 16 streak",
+   "value": "Four straight, a school record"
+  },
+  {
+   "label": "25-win seasons",
+   "value": "Four straight entering this year"
+  },
+  {
+   "label": "Threes made in 2025-26",
+   "value": "450, third most in a season in NCAA history"
+  },
+  {
+   "label": "Auburn rivalry",
+   "value": "Alabama won both games last season"
+  }
+ ],
+ "id": "bama-bb",
+ "lastGame": {
+  "date": "2026-12-21",
+  "homeAway": "neutral",
+  "opponent": "Iowa Hawkeyes",
+  "performers": [
+   {
+    "line": "23 pts, four threes, 4 assists",
+    "name": "Amari Allen"
+   },
+   {
+    "line": "17 pts on 7-of-10 shooting, 4 assists, 3 steals",
+    "name": "Aden Holloway"
+   },
+   {
+    "line": "14 pts on 6-of-8 shooting",
+    "name": "Brandon Garrison"
+   }
+  ],
+  "result": "L",
+  "score": "69-76",
+  "summary": "Iowa led almost the whole way in Des Moines. Alabama was outrebounded 40-26 and made only 10 of 17 free throws, while Iowa made 26 of 33."
+ },
+ "leagueTalk": [
+  "Texas and Vanderbilt are both 13-0 and LSU is 12-0, so three SEC teams are still unbeaten.",
+  "Eight SEC teams are in the AP Top 25. Texas is No. 2 and LSU is No. 4, behind No. 1 Illinois.",
+  "Alabama fell out of the AP Top 25 in early December after starting the season at No. 20.",
+  "Only Missouri, at 8-6, has a worse overall record in the SEC than Alabama and Oklahoma, both 8-5."
+ ],
+ "log": [
+  {
+   "d": "2026-12-26",
+   "p": 50,
+   "r": "8-5"
+  }
+ ],
+ "money": {
+  "headline": "Alabama men's basketball gets about 14 percent of the school's $20.5 million revenue-sharing pool, roughly $2.9 million a year.",
+  "items": [
+   {
+    "label": "School revenue-sharing pool",
+    "value": "$20.5M across all sports"
+   },
+   {
+    "label": "Men's basketball share",
+    "value": "About 14%, or $2.9M (sources to the Tuscaloosa News)"
+   },
+   {
+    "label": "Program revenue and spending",
+    "value": "$21.3M in, $15.3M out in fiscal 2024"
+   },
+   {
+    "label": "Head coach pay",
+    "value": "$7.25M for 2026-27 (via On3)"
+   }
+  ],
+  "topEarners": []
+ },
+ "news": [
+  {
+   "date": "2026-12-21",
+   "headline": "Cooper Koch, Isaia Howard help Iowa hold off Alabama 76-69",
+   "source": "AP via ESPN",
+   "summary": "Iowa beat Alabama 76-69 in Des Moines to drop the Tide to 8-5. Iowa took a 5-3 lead and never gave it back, going up by as many as 15 in the second half. Amari Allen scored 23 and Aden Holloway had 17. Alabama lost the rebounding battle 40-26 and made only 10 of 17 free throws. Alabama gets eight days before hosting Samford on Dec. 29.",
+   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401906767",
+   "why": "Rebounding cost Alabama a game right before SEC play begins."
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Mississippi State moves up the top 25 men's 2027 recruiting class rankings",
+   "source": "ESPN",
+   "summary": "ESPN's latest list has Alabama at No. 6 for the 2027 class. The Tide have three commitments. Forward Zion Green is ranked No. 16 in the country, guard Chase Lumpkin No. 24 and center Yohane Kabongo No. 67. LSU is first, and Georgia and Mississippi State are also in the top 10.",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50242145/2027-mens-basketball-recruiting-class-rankings",
+   "why": "The next wave of talent looks strong even while this season wobbles."
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Holloway, Fielder score 24 points apiece as Alabama defeats South Florida 102-91",
+   "source": "AP via ESPN",
+   "summary": "Alabama won 102-91 at South Florida for its second straight win. Aden Holloway and Drew Fielder each scored 24, and Amari Allen had 22. Holloway hit six threes and had 74 points over the last three games. Alabama used an 8-0 run in the second half to go up 74-59.",
+   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401906766",
+   "why": "It is Alabama's only win so far on an opponent's home court."
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "Aden Holloway erupts for 30 as Alabama weathers Hall's 40, upsets St. John's",
+   "source": "ESPN",
+   "summary": "Alabama beat No. 7 St. John's 90-83 in Birmingham to end a three-game losing streak. Aden Holloway scored a career-high 30 points and Amari Allen added 25. Keyshawn Hall had 40 for St. John's and cut the lead to one with under eight minutes left. Holloway then scored 11 of Alabama's next 14 points to put it away.",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50764522/aden-holloway-drops-career-best-30-alabama-upsets-st-johns",
+   "why": "This is the best win Alabama has, and it will count in March."
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "No. 1 Houston fends off Alabama behind Dedan Thomas' 26 second-half points",
+   "source": "ESPN",
+   "summary": "Top-ranked Houston beat Alabama 84-78 at Madison Square Garden in New York. Dedan Thomas Jr. scored all 26 of their points after halftime. Alabama missed 18 threes in a row at one point but still got within five late. Aden Holloway scored 20, and Amari Allen had 15 points and 10 rebounds. It was Alabama's third straight loss.",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50727511/dedan-thomas-scores-26-no-1-houston-fends-alabama",
+   "why": "Alabama hung with the No. 1 team even on a cold shooting night."
+  }
+ ],
+ "nextGame": {
+  "brief": "Alabama is back home for the first time since Nov. 17 to face Samford on Tuesday night. ESPN's computer gives the Tide a 97 percent chance to win. Samford is not a pushover, though. It won 92-81 at Georgia Tech in November and also has a road win at UAB.",
+  "date": "2026-12-29",
+  "homeAway": "home",
+  "opponent": "Samford Bulldogs",
+  "opponentRecord": "8-5",
+  "stakes": "Last tune-up before SEC play starts Jan. 2 at Mississippi State.",
+  "time": "10:00 PM ET",
+  "tv": "SEC Network",
+  "venue": "Coleman Coliseum",
+  "city": "Tuscaloosa, AL",
+  "keysUs": [
+   "Win the boards after losing them 40-26 to Iowa.",
+   "Guard the paint. Samford makes 62 percent of its two-point shots.",
+   "Make free throws. Alabama was 10 of 17 in the last game."
+  ],
+  "keysThem": [
+   "Get Cooper Noard going. They lead Samford with 17.5 points a game.",
+   "Keep taking care of the ball. Samford turns it over fewer than 10 times a game.",
+   "Run Alabama off the three-point line. The Tide make almost 12 threes a game."
+  ],
+  "odds": null,
+  "watch": [
+   {
+    "name": "SEC Network",
+    "kind": "TV",
+    "note": "Cable, satellite or live TV streaming"
+   },
+   {
+    "name": "ESPN app",
+    "kind": "Streaming",
+    "note": "ESPN Unlimited subscription or a TV provider login"
+   },
+   {
+    "name": "Crimson Tide Sports Network",
+    "kind": "Radio",
+    "note": "Alabama's radio network, on local stations"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "in-season",
+ "pipeline": {
+  "headline": "Alabama's 2027 class has three commitments and ranks No. 6 in the country at ESPN.",
+  "classRank": {
+   "label": "2027 recruiting class",
+   "rank": "No. 6 (ESPN, December)",
+   "names": [
+    {
+     "name": "Zion Green",
+     "pos": "F",
+     "detail": "5-star, No. 16 overall (ESPN)"
+    },
+    {
+     "name": "Chase Lumpkin",
+     "pos": "G",
+     "detail": "5-star (247Sports), No. 24 overall (ESPN)"
+    },
+    {
+     "name": "Yohane Kabongo",
+     "pos": "C",
+     "detail": "4-star, No. 67 overall (ESPN)"
+    }
+   ]
+  },
+  "draftCapital": "Labaron Philon Jr. went No. 22 to Philadelphia in 2026, the fifth first-round pick under Oats.",
+  "draftProspects": [
+   {
+    "name": "Amari Allen",
+    "pos": "G",
+    "projection": "First round, No. 12 (Bleacher Report, November)",
+    "note": "Could have gone in the 2026 draft but came back for a bigger role"
+   }
+  ],
+  "portal": {
+   "in": [
+    "Brandon Garrison, F (from Kentucky)",
+    "Drew Fielder, F (from Boise State)",
+    "Jamarion Davis-Fleming, F (from Mississippi State)",
+    "Cole Cloer, G (from NC State)"
+   ],
+   "out": [
+    "Aiden Sherrell, F (to Indiana)",
+    "Jalil Bethea, G (to Pittsburgh)",
+    "Taylor Bol Bowen, F (to Oregon)"
+   ],
+   "summary": "Alabama added four transfers and five freshmen after last season. It also lost Labaron Philon Jr. to the NBA."
+  }
+ },
+ "players": [
+  {
+   "money": null,
+   "name": "Aden Holloway",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Alabama in scoring"
+    },
+    {
+     "scope": "team",
+     "text": "Career-high 30 points in the win over No. 7 St. John's"
+    }
+   ],
+   "role": "Senior guard, top scorer and deadliest shooter.",
+   "statline": "16.7 points per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "1st on team",
+     "value": "16.7"
+    },
+    {
+     "label": "3PT%",
+     "rank": "37 of 73",
+     "value": "50.7"
+    },
+    {
+     "label": "APG",
+     "rank": "2nd on team",
+     "value": "3.5"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "30 pts"
+    }
+   ]
+  },
+  {
+   "money": "About $1.1M NIL estimate (The NIL Standard)",
+   "name": "Amari Allen",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Alabama in rebounds and assists"
+    },
+    {
+     "scope": "team",
+     "text": "Had 16 points, 13 rebounds and 12 assists against Arkansas State, the fifth triple-double in school history"
+    }
+   ],
+   "role": "Sophomore who does a bit of everything and runs much of the offense.",
+   "statline": "16.3 points, 6.2 rebounds, 5.3 assists per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "2nd on team",
+     "value": "16.3"
+    },
+    {
+     "label": "RPG",
+     "rank": "1st on team",
+     "value": "6.2"
+    },
+    {
+     "label": "APG",
+     "rank": "1st on team",
+     "value": "5.3"
+    },
+    {
+     "label": "Last game",
+     "rank": null,
+     "value": "23 pts"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Drew Fielder",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Scored 24 in the win at South Florida"
+    }
+   ],
+   "role": "Senior big who can shoot. Transferred from Boise State.",
+   "statline": "9.8 points, 4.3 rebounds per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "3rd on team",
+     "value": "9.8"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "4.3"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "24 pts"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Qayden Samuels",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Had 10 points and 11 rebounds at South Florida"
+    },
+    {
+     "scope": "team",
+     "text": "Scored 14 in the win over St. John's"
+    }
+   ],
+   "role": "Freshman scorer who gets to the free throw line.",
+   "statline": "9.7 points, 4.2 rebounds per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "4th on team",
+     "value": "9.7"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "4.2"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "17 pts"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Brandon Garrison",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Scored 20 on 8-of-9 shooting against Miami in Las Vegas"
+    }
+   ],
+   "role": "Senior center who finishes inside. Transferred from Kentucky.",
+   "statline": "9.3 points, 4.4 rebounds per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "5th on team",
+     "value": "9.3"
+    },
+    {
+     "label": "RPG",
+     "rank": "2nd on team",
+     "value": "4.4"
+    },
+    {
+     "label": "FG%",
+     "rank": "50 of 93",
+     "value": "53.8"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "London Jemison",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Scored 15 on 6-of-7 shooting in the opener"
+    }
+   ],
+   "role": "Sophomore forward who has started eight games.",
+   "statline": "7.8 points, 3.4 rebounds per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "7.8"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "3.4"
+    },
+    {
+     "label": "Last game",
+     "rank": null,
+     "value": "4 pts"
+    }
+   ]
+  }
+ ],
+ "pulse": 50,
+ "pulseWord": "Shaky",
+ "quickHits": [
+  {
+   "tag": "RESULT",
+   "text": "Lost to Iowa 76-69 on Dec. 21 in Des Moines. Amari Allen scored 23, but Iowa won the rebounding battle 40-26."
+  },
+  {
+   "tag": "RESULT",
+   "text": "The best win so far is 90-83 over No. 7 St. John's on Dec. 12. Aden Holloway scored a career-high 30."
+  },
+  {
+   "tag": "INJURIES",
+   "text": "Tarris Bouie, Keitenn Bristow, Jaxon Richardson and Jamarion Davis-Fleming all missed the last two games."
+  },
+  {
+   "tag": "SCHEDULE",
+   "text": "SEC play opens Jan. 2 at 9-4 Mississippi State. Unbeaten LSU, ranked No. 4, comes to Tuscaloosa three days later."
+  },
+  {
+   "tag": "RECRUITING",
+   "text": "ESPN ranks Alabama's 2027 class No. 6. Forward Zion Green, the No. 16 recruit, leads three commitments."
+  },
+  {
+   "tag": "TREND",
+   "text": "Alabama scores 88.6 points a game but gives up 82.8. It has allowed at least 83 in eight of its 13 games."
+  }
+ ],
+ "ranking": "No. 30 ESPN BPI (Dec. 23)",
+ "record": "8-5",
+ "recordDetail": "0-0 SEC, 5-0 at home",
+ "rivals": [
+  {
+   "line": "Alabama beat you twice last season, 96-92 at your place and 96-84 in Tuscaloosa. See you there Jan. 30.",
+   "name": "Auburn",
+   "record": "9-4"
+  },
+  {
+   "line": "The last time Alabama came to Knoxville, it left with a 71-69 win. The Tide are back Feb. 20.",
+   "name": "Tennessee",
+   "record": "10-3"
+  },
+  {
+   "line": "Alabama put up 97 and 100 on you last season. SEC play starts at your place Jan. 2.",
+   "name": "Mississippi State",
+   "record": "9-4"
+  }
+ ],
+ "sayThis": [
+  "Aden Holloway is making half their threes. That is 37 of 73.",
+  "The losses are Baylor, Miami twice, No. 1 Houston and Iowa. None of them came at home.",
+  "Offense is not the problem. Alabama gives up almost 83 points a game.",
+  "They beat No. 7 St. John's even though Keyshawn Hall scored 40."
+ ],
+ "schedule": [
+  {
+   "date": "2026-11-03",
+   "homeAway": "home",
+   "opponent": "Sam Houston",
+   "result": "W",
+   "score": "96-74",
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2026-11-06",
+   "homeAway": "home",
+   "opponent": "Arkansas State",
+   "result": "W",
+   "score": "101-86",
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2026-11-09",
+   "homeAway": "home",
+   "opponent": "Oakland",
+   "result": "W",
+   "score": "109-68",
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2026-11-13",
+   "homeAway": "home",
+   "opponent": "Seton Hall",
+   "result": "W",
+   "score": "82-76",
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2026-11-17",
+   "homeAway": "home",
+   "opponent": "Kennesaw State",
+   "result": "W",
+   "score": "109-91",
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2026-11-24",
+   "homeAway": "neutral",
+   "opponent": "Baylor (Players Era 16)",
+   "result": "L",
+   "score": "63-68",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas, NV"
+  },
+  {
+   "date": "2026-11-26",
+   "homeAway": "neutral",
+   "opponent": "Kansas State (Players Era 16)",
+   "result": "W",
+   "score": "104-91",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas, NV"
+  },
+  {
+   "date": "2026-11-27",
+   "homeAway": "neutral",
+   "opponent": "Miami (Players Era 16)",
+   "result": "L",
+   "score": "81-87",
+   "venue": "T-Mobile Arena",
+   "city": "Las Vegas, NV"
+  },
+  {
+   "date": "2026-12-02",
+   "homeAway": "away",
+   "opponent": "Miami (SEC/ACC Challenge)",
+   "result": "L",
+   "score": "68-101",
+   "venue": "Watsco Center",
+   "city": "Coral Gables, FL"
+  },
+  {
+   "date": "2026-12-08",
+   "homeAway": "neutral",
+   "opponent": "Houston (Jimmy V Classic)",
+   "result": "L",
+   "score": "78-84",
+   "venue": "Madison Square Garden",
+   "city": "New York, NY"
+  },
+  {
+   "date": "2026-12-12",
+   "homeAway": "neutral",
+   "opponent": "St. John's (C.M. Newton Classic)",
+   "result": "W",
+   "score": "90-83",
+   "venue": "Legacy Arena at BJCC",
+   "city": "Birmingham, AL"
+  },
+  {
+   "date": "2026-12-16",
+   "homeAway": "away",
+   "opponent": "South Florida",
+   "result": "W",
+   "score": "102-91",
+   "venue": "Yuengling Center",
+   "city": "Tampa, FL"
+  },
+  {
+   "date": "2026-12-21",
+   "homeAway": "neutral",
+   "opponent": "Iowa",
+   "result": "L",
+   "score": "69-76",
+   "venue": "Casey's Center",
+   "city": "Des Moines, IA"
+  },
+  {
+   "date": "2026-12-29",
+   "homeAway": "home",
+   "opponent": "Samford",
+   "result": null,
+   "score": null,
+   "time": "10:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-01-02",
+   "homeAway": "away",
+   "opponent": "Mississippi State",
+   "result": null,
+   "score": null,
+   "time": "6:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Humphrey Coliseum",
+   "city": "Starkville, MS"
+  },
+  {
+   "date": "2027-01-05",
+   "homeAway": "home",
+   "opponent": "LSU",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-01-09",
+   "homeAway": "away",
+   "opponent": "Arkansas",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "tv": "ESPN2",
+   "watch": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Bud Walton Arena",
+   "city": "Fayetteville, AR"
+  },
+  {
+   "date": "2027-01-13",
+   "homeAway": "home",
+   "opponent": "Ole Miss",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-01-16",
+   "homeAway": "home",
+   "opponent": "Florida",
+   "result": null,
+   "score": null,
+   "time": "1:00 PM ET",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-01-20",
+   "homeAway": "away",
+   "opponent": "South Carolina",
+   "result": null,
+   "score": null,
+   "time": "6:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Colonial Life Arena",
+   "city": "Columbia, SC"
+  },
+  {
+   "date": "2027-01-23",
+   "homeAway": "home",
+   "opponent": "Oklahoma",
+   "result": null,
+   "score": null,
+   "time": "8:30 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-01-26",
+   "homeAway": "away",
+   "opponent": "Missouri",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Mizzou Arena",
+   "city": "Columbia, MO"
+  },
+  {
+   "date": "2027-01-30",
+   "homeAway": "home",
+   "opponent": "Auburn",
+   "result": null,
+   "score": null,
+   "time": null,
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-02-06",
+   "homeAway": "away",
+   "opponent": "Kentucky",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Rupp Arena",
+   "city": "Lexington, KY"
+  },
+  {
+   "date": "2027-02-09",
+   "homeAway": "away",
+   "opponent": "Texas",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "ESPN",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Moody Center",
+   "city": "Austin, TX"
+  },
+  {
+   "date": "2027-02-13",
+   "homeAway": "home",
+   "opponent": "Arkansas",
+   "result": null,
+   "score": null,
+   "time": "8:00 PM ET",
+   "tv": "ESPN2",
+   "watch": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-02-16",
+   "homeAway": "home",
+   "opponent": "Mississippi State",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-02-20",
+   "homeAway": "away",
+   "opponent": "Tennessee",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Food City Center",
+   "city": "Knoxville, TN"
+  },
+  {
+   "date": "2027-02-23",
+   "homeAway": "away",
+   "opponent": "Texas A&M",
+   "result": null,
+   "score": null,
+   "time": "9:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Reed Arena",
+   "city": "College Station, TX"
+  },
+  {
+   "date": "2027-02-27",
+   "homeAway": "home",
+   "opponent": "Vanderbilt",
+   "result": null,
+   "score": null,
+   "time": "8:30 PM ET",
+   "tv": "ESPN or ESPN2",
+   "watch": [
+    {
+     "name": "ESPN",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-03-03",
+   "homeAway": "home",
+   "opponent": "Georgia",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "tv": "ESPN2 or ESPNU",
+   "watch": [
+    {
+     "name": "ESPN2",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPNU",
+     "kind": "TV",
+     "note": "Final channel not set yet"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Coleman Coliseum",
+   "city": "Tuscaloosa, AL"
+  },
+  {
+   "date": "2027-03-06",
+   "homeAway": "away",
+   "opponent": "Auburn",
+   "result": null,
+   "score": null,
+   "time": "6:00 PM ET",
+   "tv": "SEC Network",
+   "watch": [
+    {
+     "name": "SEC Network",
+     "kind": "TV",
+     "note": "Cable, satellite or live TV streaming"
+    },
+    {
+     "name": "ESPN app",
+     "kind": "Streaming",
+     "note": "ESPN Unlimited subscription or a TV provider login"
+    },
+    {
+     "name": "Crimson Tide Sports Network",
+     "kind": "Radio",
+     "note": "Alabama's radio network, on local stations"
+    }
+   ],
+   "venue": "Neville Arena",
+   "city": "Auburn, AL"
+  }
+ ],
+ "seasonLabel": "2026-27 season, one game before SEC play",
+ "sources": [
+  {
+   "title": "2026-27 schedule (ESPN)",
+   "url": "https://www.espn.com/mens-college-basketball/team/schedule/_/id/333"
+  },
+  {
+   "title": "Alabama stats (ESPN)",
+   "url": "https://www.espn.com/mens-college-basketball/team/stats/_/id/333/alabama-crimson-tide"
+  },
+  {
+   "title": "Alabama roster (ESPN)",
+   "url": "https://www.espn.com/mens-college-basketball/team/roster/_/id/333/alabama-crimson-tide"
+  },
+  {
+   "title": "2026-27 coaches and staff (Alabama Athletics)",
+   "url": "https://rolltide.com/sports/mens-basketball/coaches"
+  },
+  {
+   "title": "Nate Oats contract and buyout (On3)",
+   "url": "https://www.on3.com/teams/alabama-crimson-tide/news/salary-buyout-of-alabama-coach-nate-oats-newly-approved-contract-revealed/"
+  },
+  {
+   "title": "Preston Murphy contract (Sports Illustrated)",
+   "url": "https://www.si.com/college/alabama/basketball/details-for-nate-oats-historic-contract-extension-revealed"
+  },
+  {
+   "title": "Assistant coach contracts (AL.com)",
+   "url": "https://www.al.com/alabamabasketball/2025/07/7-alabama-coaches-get-new-contracts-approved-here-are-the-salary-details.html"
+  },
+  {
+   "title": "SEC BPI after Week 7 (On3 via Yahoo Sports)",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/espn-updates-bpi-rankings-sec-180020068.html"
+  },
+  {
+   "title": "Initial NET rankings (Saturday Down South)",
+   "url": "https://www.saturdaydownsouth.com/news/college-basketball/where-every-sec-team-ranks-in-the-initial-net-rankings-for-2026-27/"
+  },
+  {
+   "title": "2027 recruiting class rankings (ESPN)",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50242145/2027-mens-basketball-recruiting-class-rankings"
+  },
+  {
+   "title": "2027 mock draft (Bleacher Report)",
+   "url": "https://bleacherreport.com/articles/25534075-new-2027-nba-mock-draft-full-2-round-predictions-pro-comps"
+  },
+  {
+   "title": "Injury report before Iowa (Yahoo Sports)",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/four-alabama-basketball-players-sidelined-211845210.html"
+  },
+  {
+   "title": "Amari Allen NIL estimate (The NIL Standard)",
+   "url": "https://thenilstandard.com/basketball/players/amari-allen"
+  }
+ ],
+ "standing": "0-0 SEC, tied for 14th in overall record",
+ "standings": {
+  "columns": [
+   "CONF",
+   "ALL"
+  ],
+  "group": "SEC (before league play)",
+  "rows": [
+   {
+    "team": "Texas",
+    "values": [
+     "0-0",
+     "13-0"
+    ]
+   },
+   {
+    "team": "Vanderbilt",
+    "values": [
+     "0-0",
+     "13-0"
+    ]
+   },
+   {
+    "team": "LSU",
+    "values": [
+     "0-0",
+     "12-0"
+    ]
+   },
+   {
+    "team": "Ole Miss",
+    "values": [
+     "0-0",
+     "12-1"
+    ]
+   },
+   {
+    "team": "Texas A&M",
+    "values": [
+     "0-0",
+     "12-1"
+    ]
+   },
+   {
+    "team": "Florida",
+    "values": [
+     "0-0",
+     "11-2"
+    ]
+   },
+   {
+    "team": "South Carolina",
+    "values": [
+     "0-0",
+     "11-2"
+    ]
+   },
+   {
+    "team": "Georgia",
+    "values": [
+     "0-0",
+     "10-3"
+    ]
+   },
+   {
+    "team": "Kentucky",
+    "values": [
+     "0-0",
+     "10-3"
+    ]
+   },
+   {
+    "team": "Tennessee",
+    "values": [
+     "0-0",
+     "10-3"
+    ]
+   },
+   {
+    "team": "Arkansas",
+    "values": [
+     "0-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Auburn",
+    "values": [
+     "0-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Mississippi State",
+    "values": [
+     "0-0",
+     "9-4"
+    ]
+   },
+   {
+    "team": "Alabama",
+    "us": true,
+    "values": [
+     "0-0",
+     "8-5"
+    ]
+   },
+   {
+    "team": "Oklahoma",
+    "values": [
+     "0-0",
+     "8-5"
+    ]
+   },
+   {
+    "team": "Missouri",
+    "values": [
+     "0-0",
+     "8-6"
+    ]
+   }
+  ]
+ },
+ "streak": "L1",
+ "teamStats": [
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Points per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "88.6"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Points allowed per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "82.8"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Threes made per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "11.8"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Three-point shooting",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "34.7%"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Rebounds per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "39.5"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "ESPN power index (Dec. 23)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "30th"
+  },
+  {
+   "confOf": 16,
+   "confRank": null,
+   "confScope": "SEC",
+   "label": "Projected record (ESPN BPI)",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "18-14"
+  }
+ ],
+ "tier": "Bubble",
+ "tldr": "Alabama is 8-5. It beat No. 7 St. John's but has lost five of its last eight, including 76-69 to Iowa. SEC play starts Jan. 2 at Mississippi State.",
+ "updatedAt": "2026-12-26",
+ "contracts": {
+  "asOf": "2026-12-26",
+  "note": "Alabama does not publish what it pays players. Only Amari Allen had a published value, and it is an outside estimate and not an actual contract.",
+  "rows": [
+   {
+    "name": "Amari Allen",
+    "pos": "G",
+    "salary": "$1.1M NIL estimate",
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Sophomore star who passed on the 2026 NBA draft",
+    "source": "The NIL Standard"
+   },
+   {
+    "name": "Aden Holloway",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Leading scorer; began college at Auburn",
+    "source": null
+   },
+   {
+    "name": "Drew Fielder",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Transfer from Boise State",
+    "source": null
+   },
+   {
+    "name": "Qayden Samuels",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Top-40 recruit (On3)",
+    "source": null
+   },
+   {
+    "name": "Brandon Garrison",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Transfer from Kentucky",
+    "source": null
+   },
+   {
+    "name": "London Jemison",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Has started eight games this season",
+    "source": null
+   },
+   {
+    "name": "Cole Cloer",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Transfer from NC State, where they redshirted",
+    "source": null
+   },
+   {
+    "name": "Anderson Diaz",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Moved up a year from the 2027 class",
+    "source": null
+   },
+   {
+    "name": "Tarris Bouie",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": null,
+    "source": null
+   },
+   {
+    "name": "Jaxon Richardson",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Top-30 recruit (On3)",
+    "source": null
+   },
+   {
+    "name": "Keitenn Bristow",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Returned from last season's team",
+    "source": null
+   },
+   {
+    "name": "Jamarion Davis-Fleming",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Transfer from Mississippi State",
+    "source": null
+   },
+   {
+    "name": "Collins Onyejiaka",
+    "pos": "C",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Returned from last season's team",
+    "source": null
+   },
+   {
+    "name": "TJ St. Louis",
+    "pos": "C",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "7-foot center from Canada",
+    "source": null
+   },
+   {
+    "name": "Preston Murphy Jr.",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": null,
+    "source": null
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-26",
+  "note": "Former Alabama men's players on NBA rosters in 2026-27, plus one playing in Europe.",
+  "rows": [
+   {
+    "name": "Brandon Miller",
+    "pos": "F",
+    "team": "Charlotte Hornets",
+    "league": "NBA",
+    "status": null,
+    "salary": "$15.1M",
+    "contract": "5-year, $209M extension starts in 2027-28",
+    "note": "2023 No. 2 pick; signed the extension in October 2026",
+    "years": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Herbert Jones",
+    "pos": "F",
+    "team": "New Orleans Pelicans",
+    "league": "NBA",
+    "status": null,
+    "salary": "$14.9M",
+    "contract": "3-year, $68M extension through 2028-29, with a player option after that",
+    "note": "One of the league's top defenders",
+    "years": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Collin Sexton",
+    "pos": "G",
+    "team": "Los Angeles Lakers",
+    "league": "NBA",
+    "status": null,
+    "salary": "$9.4M",
+    "contract": "2 years, $19M",
+    "note": "Signed with the Lakers in July 2026; can opt out after this season",
+    "years": null,
+    "source": "SalaryLeaks"
+   },
+   {
+    "name": "Keon Ellis",
+    "pos": "G",
+    "team": "Brooklyn Nets",
+    "league": "NBA",
+    "status": null,
+    "salary": "$9.0M",
+    "contract": "2 years, $18M",
+    "note": "Signed with Brooklyn in July 2026; went undrafted in 2022",
+    "years": null,
+    "source": "RotoWire"
+   },
+   {
+    "name": "Noah Clowney",
+    "pos": "F",
+    "team": "Brooklyn Nets",
+    "league": "NBA",
+    "status": null,
+    "salary": "$5.4M",
+    "contract": "Last year of a rookie deal",
+    "note": "Can become a restricted free agent in 2027",
+    "years": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Labaron Philon Jr.",
+    "pos": "G",
+    "team": "Philadelphia 76ers",
+    "league": "NBA",
+    "status": null,
+    "salary": "$3.6M",
+    "contract": "4-year rookie deal",
+    "note": "2026 first-round pick, No. 22",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Grant Nelson",
+    "pos": "F",
+    "team": "Brooklyn Nets",
+    "league": "NBA",
+    "status": null,
+    "salary": null,
+    "contract": "Two-way contract",
+    "note": "Re-signed in September 2026",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Chris Youngblood",
+    "pos": "G",
+    "team": "Portland Trail Blazers",
+    "league": "NBA",
+    "status": null,
+    "salary": null,
+    "contract": "Two-way contract",
+    "note": "Joined Portland in March 2026",
+    "years": null,
+    "source": "Spotrac"
+   },
+   {
+    "name": "Jaden Shackelford",
+    "pos": "G",
+    "team": "London Lions",
+    "league": "Great Britain",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Signed for the rest of the 2026-27 season",
+    "years": null,
+    "source": null
+   }
+  ]
+ },
+ "people": {
+  "asOf": "2026-12-26",
+  "players": {
+   "Amari Allen": {
+    "hometown": "Green Bay, Wisconsin",
+    "size": "6' 6\", 215 lbs"
+   },
+   "Aden Holloway": {
+    "hometown": "Charlotte, North Carolina",
+    "size": "6' 1\", 185 lbs"
+   },
+   "Drew Fielder": {
+    "hometown": "Boise, Idaho",
+    "size": "6' 11\", 242 lbs"
+   },
+   "Qayden Samuels": {
+    "hometown": "Forestville, Maryland",
+    "size": "6' 6\", 225 lbs"
+   },
+   "Brandon Garrison": {
+    "hometown": "Oklahoma City, Oklahoma",
+    "size": "6' 10\", 255 lbs"
+   },
+   "London Jemison": {
+    "hometown": "Bloomfield, Connecticut",
+    "size": "6' 8\", 212 lbs"
+   },
+   "Cole Cloer": {
+    "hometown": "Hillsborough, North Carolina",
+    "size": "6' 8\", 205 lbs"
+   },
+   "Anderson Diaz": {
+    "hometown": "Bronx, New York",
+    "size": "6' 2\", 182 lbs"
+   },
+   "Tarris Bouie": {
+    "hometown": "Charlotte, North Carolina",
+    "size": "6' 6\", 175 lbs"
+   },
+   "Jaxon Richardson": {
+    "hometown": "Denver, Colorado",
+    "size": "6' 6\", 210 lbs"
+   },
+   "Keitenn Bristow": {
+    "hometown": "Holliday, Texas",
+    "size": "6' 9\", 216 lbs"
+   },
+   "Jamarion Davis-Fleming": {
+    "hometown": "Canton, Mississippi",
+    "size": "6' 10\", 245 lbs"
+   },
+   "Collins Onyejiaka": {
+    "hometown": "Boston, Massachusetts",
+    "size": "6' 11\", 265 lbs"
+   },
+   "TJ St. Louis": {
+    "hometown": "Fort Erie, Ontario, Canada",
+    "size": "7' 0\", 265 lbs"
+   },
+   "Preston Murphy Jr.": {
+    "hometown": "Barrington, Rhode Island",
+    "size": "6' 0\", 190 lbs"
+   }
+  },
+  "coaches": {
+   "Nate Oats": {
+    "hometown": "Watertown, Wisconsin",
+    "recordHere": "178-78 since 2019",
+    "careerPro": null,
+    "careerCollege": "274-121 as a college head coach",
+    "postseason": "Six straight NCAA tournament trips here, with a 13-6 record. Four straight Sweet 16s and the 2024 Final Four.",
+    "stops": [
+     {
+      "years": "2019-present",
+      "team": "Alabama",
+      "role": "Head coach",
+      "record": "178-78",
+      "note": "Final Four in 2024"
+     },
+     {
+      "years": "2015-19",
+      "team": "Buffalo",
+      "role": "Head coach",
+      "record": "96-43",
+      "note": "Conference coach of the year in 2018-19"
+     },
+     {
+      "years": "2013-15",
+      "team": "Buffalo",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2002-13",
+      "team": "Romulus High School (Michigan)",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "Maranatha Baptist",
+      "years": "1993-97",
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Took Alabama to its first Final Four, in 2024.",
+     "Has reached four straight Sweet 16s, a school record.",
+     "Won at least 25 games in each of the last four seasons.",
+     "Holds the school records for NCAA tournament wins and wins over ranked teams."
+    ],
+    "pay": {
+     "salary": "$7.25M for 2026-27",
+     "contract": "Extension signed in April 2026, averaging $7.25M a year",
+     "through": "2032",
+     "buyout": "$15M if they leave before the end of March 2027, then $12M through March 2028, then nothing",
+     "note": null,
+     "source": "On3"
+    },
+    "source": {
+     "title": "On3: Nate Oats' new contract and buyout",
+     "url": "https://www.on3.com/teams/alabama-crimson-tide/news/salary-buyout-of-alabama-coach-nate-oats-newly-approved-contract-revealed/"
+    }
+   },
+   "Preston Murphy": {
+    "hometown": "Saginaw, Michigan",
+    "played": [
+     {
+      "level": "College",
+      "team": "Rhode Island",
+      "years": "1995-99",
+      "note": "Guard, 9.4 points per game in 129 games"
+     },
+     {
+      "level": "Pro",
+      "team": "Teams in Belgium and the Netherlands",
+      "years": null,
+      "note": "Three seasons as a pro"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2023-present",
+      "team": "Alabama",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-19",
+      "team": "Creighton",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-15",
+      "team": "Boston College",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2010-14",
+      "team": "Rhode Island",
+      "role": "Assistant, then associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2006-10",
+      "team": "Boston College",
+      "role": "Director of operations",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2003-06",
+      "team": "Woonsocket High School (Rhode Island)",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Joined Alabama the summer before its 2024 Final Four run."
+    ],
+    "pay": {
+     "salary": "$950,000 per year",
+     "contract": "Two-year deal approved in April 2026",
+     "through": "2028",
+     "buyout": null,
+     "note": "247Sports reported the figure as $905,000.",
+     "source": "Sports Illustrated"
+    },
+    "source": {
+     "title": "Alabama Athletics",
+     "url": "https://rolltide.com/staff-directory/preston-murphy/1986"
+    }
+   },
+   "Brian Adams": {
+    "hometown": null,
+    "played": [],
+    "stops": [
+     {
+      "years": "2024-present",
+      "team": "Alabama",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2023-24",
+      "team": "Detroit Pistons",
+      "role": "Coaching staff",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-23",
+      "team": "Philadelphia 76ers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": "Worked under Doc Rivers"
+     },
+     {
+      "years": "2018-20",
+      "team": "Agua Caliente Clippers (G League)",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-18",
+      "team": "Los Angeles Clippers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-14",
+      "team": "Marist",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2011-13",
+      "team": "Harvard",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Ran the Clippers' G League team for two seasons.",
+     "Graduated from Connecticut College in 2006."
+    ],
+    "pay": {
+     "salary": "$400,000 per year",
+     "contract": "Extension approved in July 2025",
+     "through": "2027",
+     "buyout": null,
+     "note": null,
+     "source": "AL.com"
+    },
+    "source": {
+     "title": "Alabama Athletics",
+     "url": "https://rolltide.com/staff-directory/brian-adams/2084"
+    }
+   },
+   "Chris Fleming": {
+    "hometown": "New Jersey",
+    "played": [
+     {
+      "level": "Pro",
+      "team": "Quakenbruck (Germany)",
+      "years": null,
+      "note": "German second division"
+     }
+    ],
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Alabama",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2024-25",
+      "team": "Portland Trail Blazers",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2019-24",
+      "team": "Chicago Bulls",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2016-19",
+      "team": "Brooklyn Nets",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2015-16",
+      "team": "Denver Nuggets",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2014-17",
+      "team": "Germany national team",
+      "role": "Head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Brose Baskets (Germany)",
+      "role": "Head coach",
+      "record": null,
+      "note": "German League coach of the year in 2011"
+     }
+    ],
+    "highlights": [
+     "Spent 10 seasons as an NBA assistant.",
+     "Coached Germany's national team from 2014 to 2017."
+    ],
+    "pay": {
+     "salary": "$400,000 per year",
+     "contract": "Two-year deal approved in July 2025",
+     "through": "2027",
+     "buyout": null,
+     "note": null,
+     "source": "AL.com"
+    },
+    "source": {
+     "title": "Alabama Athletics",
+     "url": "https://rolltide.com/staff-directory/chris-fleming/2126"
+    }
+   }
+  }
+ },
+ "seasons": [
+  {
+   "label": "2025-26",
+   "games": [
+    {
+     "date": "2025-11-03",
+     "opponent": "North Dakota",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "91-62"
+    },
+    {
+     "date": "2025-11-08",
+     "opponent": "St. John's",
+     "homeAway": "away",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "result": "W",
+     "score": "103-96"
+    },
+    {
+     "date": "2025-11-13",
+     "opponent": "Purdue",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "L",
+     "score": "80-87"
+    },
+    {
+     "date": "2025-11-19",
+     "opponent": "Illinois",
+     "homeAway": "neutral",
+     "venue": "United Center",
+     "city": "Chicago, IL",
+     "result": "W",
+     "score": "90-86"
+    },
+    {
+     "date": "2025-11-24",
+     "opponent": "Gonzaga",
+     "homeAway": "neutral",
+     "venue": "MGM Grand Garden Arena",
+     "city": "Las Vegas, NV",
+     "note": "Players Era Festival",
+     "result": "L",
+     "score": "85-95"
+    },
+    {
+     "date": "2025-11-25",
+     "opponent": "UNLV",
+     "homeAway": "neutral",
+     "venue": "MGM Grand Garden Arena",
+     "city": "Las Vegas, NV",
+     "note": "Players Era Festival",
+     "result": "W",
+     "score": "115-76"
+    },
+    {
+     "date": "2025-11-26",
+     "opponent": "Maryland",
+     "homeAway": "neutral",
+     "venue": "MGM Grand Garden Arena",
+     "city": "Las Vegas, NV",
+     "note": "Players Era Festival",
+     "result": "W",
+     "score": "105-72"
+    },
+    {
+     "date": "2025-12-03",
+     "opponent": "Clemson",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "note": "ACC/SEC Men's Challenge",
+     "result": "W",
+     "score": "90-84"
+    },
+    {
+     "date": "2025-12-07",
+     "opponent": "UTSA",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "97-55"
+    },
+    {
+     "date": "2025-12-13",
+     "opponent": "Arizona",
+     "homeAway": "neutral",
+     "venue": "Legacy Arena at BJCC",
+     "city": "Birmingham, AL",
+     "note": "C.M. Newton Classic",
+     "result": "L",
+     "score": "75-96"
+    },
+    {
+     "date": "2025-12-17",
+     "opponent": "South Florida",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "104-93"
+    },
+    {
+     "date": "2025-12-21",
+     "opponent": "Kennesaw State",
+     "homeAway": "neutral",
+     "venue": "Propst Arena",
+     "city": "Huntsville, AL",
+     "note": "Rocket City Classic",
+     "result": "W",
+     "score": "92-81"
+    },
+    {
+     "date": "2025-12-29",
+     "opponent": "Yale",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "102-78"
+    },
+    {
+     "date": "2026-01-03",
+     "opponent": "Kentucky",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "89-74"
+    },
+    {
+     "date": "2026-01-07",
+     "opponent": "Vanderbilt",
+     "homeAway": "away",
+     "venue": "Memorial Gymnasium (TN)",
+     "city": "Nashville, TN",
+     "result": "L",
+     "score": "90-96"
+    },
+    {
+     "date": "2026-01-10",
+     "opponent": "Texas",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "L",
+     "score": "88-92"
+    },
+    {
+     "date": "2026-01-13",
+     "opponent": "Mississippi State",
+     "homeAway": "away",
+     "venue": "Humphrey Coliseum",
+     "city": "Starkville, MS",
+     "result": "W",
+     "score": "97-82"
+    },
+    {
+     "date": "2026-01-17",
+     "opponent": "Oklahoma",
+     "homeAway": "away",
+     "venue": "Lloyd Noble Center",
+     "city": "Norman, OK",
+     "result": "W",
+     "score": "83-81"
+    },
+    {
+     "date": "2026-01-24",
+     "opponent": "Tennessee",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "L",
+     "score": "73-79"
+    },
+    {
+     "date": "2026-01-27",
+     "opponent": "Missouri",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "90-64"
+    },
+    {
+     "date": "2026-02-01",
+     "opponent": "Florida",
+     "homeAway": "away",
+     "venue": "Tower Hill Arena",
+     "city": "Gainesville, FL",
+     "result": "L",
+     "score": "77-100"
+    },
+    {
+     "date": "2026-02-04",
+     "opponent": "Texas A&M",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "100-97"
+    },
+    {
+     "date": "2026-02-07",
+     "opponent": "Auburn",
+     "homeAway": "away",
+     "venue": "Neville Arena",
+     "city": "Auburn, AL",
+     "result": "W",
+     "score": "96-92"
+    },
+    {
+     "date": "2026-02-11",
+     "opponent": "Ole Miss",
+     "homeAway": "away",
+     "venue": "The Sandy and John Black Pavilion at Ole Miss",
+     "city": "Oxford, MS",
+     "result": "W",
+     "score": "93-74"
+    },
+    {
+     "date": "2026-02-14",
+     "opponent": "South Carolina",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "89-75"
+    },
+    {
+     "date": "2026-02-18",
+     "opponent": "Arkansas",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "117-115 (2OT)"
+    },
+    {
+     "date": "2026-02-21",
+     "opponent": "LSU",
+     "homeAway": "away",
+     "venue": "Pete Maravich Assembly Center",
+     "city": "Baton Rouge, LA",
+     "result": "W",
+     "score": "90-83"
+    },
+    {
+     "date": "2026-02-25",
+     "opponent": "Mississippi State",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "100-75"
+    },
+    {
+     "date": "2026-02-28",
+     "opponent": "Tennessee",
+     "homeAway": "away",
+     "venue": "Food City Center",
+     "city": "Knoxville, TN",
+     "result": "W",
+     "score": "71-69"
+    },
+    {
+     "date": "2026-03-03",
+     "opponent": "Georgia",
+     "homeAway": "away",
+     "venue": "Stegeman Coliseum",
+     "city": "Athens, GA",
+     "result": "L",
+     "score": "88-98"
+    },
+    {
+     "date": "2026-03-07",
+     "opponent": "Auburn",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "96-84"
+    },
+    {
+     "date": "2026-03-13",
+     "opponent": "Ole Miss",
+     "homeAway": "neutral",
+     "venue": "Bridgestone Arena",
+     "city": "Nashville, TN",
+     "note": "SEC Tournament, Quarterfinal",
+     "result": "L",
+     "score": "79-80"
+    },
+    {
+     "date": "2026-03-20",
+     "opponent": "Hofstra",
+     "homeAway": "neutral",
+     "venue": "Benchmark International Arena",
+     "city": "Tampa, FL",
+     "note": "NCAA Tournament, Midwest Region, 1st Round",
+     "post": true,
+     "result": "W",
+     "score": "90-70"
+    },
+    {
+     "date": "2026-03-22",
+     "opponent": "Texas Tech",
+     "homeAway": "neutral",
+     "venue": "Benchmark International Arena",
+     "city": "Tampa, FL",
+     "note": "NCAA Tournament, Midwest Region, 2nd Round",
+     "post": true,
+     "result": "W",
+     "score": "90-65"
+    },
+    {
+     "date": "2026-03-27",
+     "opponent": "Michigan",
+     "homeAway": "neutral",
+     "venue": "United Center",
+     "city": "Chicago, IL",
+     "note": "NCAA Tournament, Midwest Region, Sweet 16",
+     "post": true,
+     "result": "L",
+     "score": "77-90"
+    }
+   ]
+  },
+  {
+   "label": "2026-27",
+   "games": [
+    {
+     "date": "2026-11-03",
+     "opponent": "Sam Houston",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "96-74"
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "Arkansas State",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "101-86"
+    },
+    {
+     "date": "2026-11-09",
+     "opponent": "Oakland",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "109-68"
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "Seton Hall",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "82-76"
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "Kennesaw State",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "result": "W",
+     "score": "109-91"
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Baylor",
+     "homeAway": "neutral",
+     "venue": "T-Mobile Arena",
+     "city": "Las Vegas, NV",
+     "note": "Players Era 16",
+     "result": "L",
+     "score": "63-68"
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "Kansas State",
+     "homeAway": "neutral",
+     "venue": "T-Mobile Arena",
+     "city": "Las Vegas, NV",
+     "note": "Players Era 16",
+     "result": "W",
+     "score": "104-91"
+    },
+    {
+     "date": "2026-11-27",
+     "opponent": "Miami",
+     "homeAway": "neutral",
+     "venue": "T-Mobile Arena",
+     "city": "Las Vegas, NV",
+     "note": "Players Era 16, Fifth Place Game",
+     "result": "L",
+     "score": "81-87"
+    },
+    {
+     "date": "2026-12-02",
+     "opponent": "Miami",
+     "homeAway": "away",
+     "venue": "Watsco Center",
+     "city": "Coral Gables, FL",
+     "note": "SEC/ACC Men's Challenge",
+     "result": "L",
+     "score": "68-101"
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "Houston",
+     "homeAway": "neutral",
+     "venue": "Madison Square Garden",
+     "city": "New York, NY",
+     "note": "Jimmy V Classic",
+     "result": "L",
+     "score": "78-84"
+    },
+    {
+     "date": "2026-12-12",
+     "opponent": "St. John's",
+     "homeAway": "neutral",
+     "venue": "Legacy Arena at BJCC",
+     "city": "Birmingham, AL",
+     "note": "C.M. Newton Classic",
+     "result": "W",
+     "score": "90-83"
+    },
+    {
+     "date": "2026-12-16",
+     "opponent": "South Florida",
+     "homeAway": "away",
+     "venue": "Yuengling Center",
+     "city": "Tampa, FL",
+     "result": "W",
+     "score": "102-91"
+    },
+    {
+     "date": "2026-12-21",
+     "opponent": "Iowa",
+     "homeAway": "neutral",
+     "venue": "Casey's Center",
+     "city": "Des Moines, IA",
+     "note": "Bad Boy Mowers Series",
+     "result": "L",
+     "score": "69-76"
+    },
+    {
+     "date": "2026-12-29",
+     "opponent": "Samford",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "10:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-02",
+     "opponent": "Mississippi State",
+     "homeAway": "away",
+     "venue": "Humphrey Coliseum",
+     "city": "Starkville, MS",
+     "time": "6:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-05",
+     "opponent": "LSU",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "7:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-09",
+     "opponent": "Arkansas",
+     "homeAway": "away",
+     "venue": "Bud Walton Arena",
+     "city": "Fayetteville, AR",
+     "time": "2:00 PM ET",
+     "tv": "ESPN2"
+    },
+    {
+     "date": "2027-01-13",
+     "opponent": "Ole Miss",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "9:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-16",
+     "opponent": "Florida",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "1:00 PM ET",
+     "tv": "ESPN"
+    },
+    {
+     "date": "2027-01-20",
+     "opponent": "South Carolina",
+     "homeAway": "away",
+     "venue": "Colonial Life Arena",
+     "city": "Columbia, SC",
+     "time": "6:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-23",
+     "opponent": "Oklahoma",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "8:30 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-01-26",
+     "opponent": "Missouri",
+     "homeAway": "away",
+     "venue": "Mizzou Arena",
+     "city": "Columbia, MO",
+     "time": "9:00 PM ET",
+     "tv": "ESPN"
+    },
+    {
+     "date": "2027-01-30",
+     "opponent": "Auburn",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL"
+    },
+    {
+     "date": "2027-02-06",
+     "opponent": "Kentucky",
+     "homeAway": "away",
+     "venue": "Rupp Arena",
+     "city": "Lexington, KY",
+     "time": "2:00 PM ET"
+    },
+    {
+     "date": "2027-02-09",
+     "opponent": "Texas",
+     "homeAway": "away",
+     "venue": "Moody Center",
+     "city": "Austin, TX",
+     "time": "7:00 PM ET",
+     "tv": "ESPN"
+    },
+    {
+     "date": "2027-02-13",
+     "opponent": "Arkansas",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "8:00 PM ET",
+     "tv": "ESPN2"
+    },
+    {
+     "date": "2027-02-16",
+     "opponent": "Mississippi State",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "9:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-20",
+     "opponent": "Tennessee",
+     "homeAway": "away",
+     "venue": "Food City Center",
+     "city": "Knoxville, TN",
+     "time": "2:00 PM ET"
+    },
+    {
+     "date": "2027-02-23",
+     "opponent": "Texas A&M",
+     "homeAway": "away",
+     "venue": "Reed Arena",
+     "city": "College Station, TX",
+     "time": "9:00 PM ET",
+     "tv": "SEC Network"
+    },
+    {
+     "date": "2027-02-27",
+     "opponent": "Vanderbilt",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "8:30 PM ET"
+    },
+    {
+     "date": "2027-03-03",
+     "opponent": "Georgia",
+     "homeAway": "home",
+     "venue": "Coleman Coliseum",
+     "city": "Tuscaloosa, AL",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-03-06",
+     "opponent": "Auburn",
+     "homeAway": "away",
+     "venue": "Neville Arena",
+     "city": "Auburn, AL",
+     "time": "6:00 PM ET",
+     "tv": "SEC Network"
+    }
+   ]
+  }
+ ]
+}

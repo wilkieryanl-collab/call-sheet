@@ -8,6 +8,7 @@ const I = {
   football: svg('<path d="M4 20C3 13 8 4 20 4c1 7-4 16-16 16z"/><path d="M9.500 14.500l5-5M10.500 11.500l2 2M12.500 9.500l2 2"/>'),
   basketball: svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.600 5.600c3.300 3.300 3.300 9.500 0 12.800M18.400 5.600c-3.300 3.300-3.300 9.500 0 12.800"/>'),
   golf: svg('<path d="M9 20V3l9 4-9 4"/><path d="M4 20c2-2 13-2 16 0"/>'),
+  college: svg('<path d="M7 4h10v5a5 5 0 01-10 0zM7 6H4c0 3 1 4.500 3.500 5M17 6h3c0 3-1 4.500-3.500 5M12 14v4M8 20h8"/>'),
   today: svg('<path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/>'), teams: svg('<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>'),
   games: svg('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'), players: svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>'),
   ask: svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'), copy: svg('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h8"/>'),
@@ -21,9 +22,12 @@ const TEAMS = [
   { id: "fsu-fb", code: "FSU", lk: "cfb", nm: "FSU", full: "Florida State football", lg: "ACC", sport: "football", c: "#6B2737", f: "#F6EBCF", t: "#CEB888", grp: "Florida State", college: 1 },
   { id: "appstate-fb", code: "APP", lk: "cfb", nm: "App St", full: "App State football", lg: "Sun Belt", sport: "football", c: "#222222", f: "#FFD23B", t: "#FFCC00", grp: "App State", college: 1 },
   { id: "uga-fb", code: "UGA", lk: "cfb", nm: "Georgia", full: "Georgia football", lg: "SEC", sport: "football", c: "#A30B28", f: "#FFFFFF", t: "#111111", grp: "Georgia", college: 1 },
+  { id: "bama-fb", code: "ALA", lk: "cfb", nm: "Alabama", full: "Alabama football", lg: "SEC", sport: "football", c: "#9E1B32", f: "#FFFFFF", t: "#8A9299", grp: "Alabama", college: 1 },
   { id: "fsu-bb", code: "FSU", lk: "cbb", nm: "FSU", full: "Florida State basketball", lg: "ACC", sport: "basketball", c: "#6B2737", f: "#F6EBCF", t: "#CEB888", grp: "Florida State", college: 1 },
   { id: "appstate-bb", code: "APP", lk: "cbb", nm: "App St", full: "App State basketball", lg: "Sun Belt", sport: "basketball", c: "#222222", f: "#FFD23B", t: "#FFCC00", grp: "App State", college: 1 },
   { id: "uga-bb", code: "UGA", lk: "cbb", nm: "Georgia", full: "Georgia basketball", lg: "SEC", sport: "basketball", c: "#A30B28", f: "#FFFFFF", t: "#111111", grp: "Georgia", college: 1 },
+  { id: "bama-bb", code: "ALA", lk: "cbb", nm: "Alabama", full: "Alabama basketball", lg: "SEC", sport: "basketball", c: "#9E1B32", f: "#FFFFFF", t: "#8A9299", grp: "Alabama", college: 1 },
+  { id: "queens-bb", code: "QUC", lk: "cbb", nm: "Queens", full: "Queens basketball", lg: "Atlantic Sun", sport: "basketball", c: "#192C66", f: "#F4E6BE", t: "#B9975B", grp: "Queens", college: 1 },
   { id: "braves", code: "ATL", lk: "mlb", nm: "Braves", full: "Atlanta Braves", lg: "MLB", sport: "baseball", c: "#13274F", f: "#FFFFFF", t: "#CE1141", grp: "Atlanta" },
   { id: "falcons", code: "ATL", lk: "nfl", nm: "Falcons", full: "Atlanta Falcons", lg: "NFL", sport: "football", c: "#1C1D20", f: "#FFFFFF", t: "#C4203B", grp: "Atlanta" },
   { id: "hawks", code: "ATL", lk: "nba", nm: "Hawks", full: "Atlanta Hawks", lg: "NBA", sport: "basketball", c: "#C8102E", f: "#FFFFFF", t: "#FDB927", grp: "Atlanta" },
@@ -250,16 +254,17 @@ const MARKS = {
 };
 
 /* ================= navigation ================= */
-const NAV = [["today", "Today"], ["games", "Games"], ["explore", "Explore"], ["players", "Players"], ["ask", "Ask"]];
+const NAV = [["today", "Today"], ["games", "Games"], ...(window.COLLEGE ? [["college", "College"]] : []), ["explore", "Explore"], ["players", "Players"], ["ask", "Ask"]];
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   for (const t of TEAMS) { if (h === t.id) return { v: "team", id: t.id, tab: "" }; if (h.startsWith(t.id + "-")) { const tab = h.slice(t.id.length + 1); return { v: "team", id: t.id, tab: (t.tour ? PTABS : TABS)[tab] ? tab : "" }; } }
+  if (window.COLLEGE && /^college(-|$)/.test(h)) return { v: "college" };
   return { v: h === "teams" || NAV.some(n => n[0] === h) ? h : "today" };
 }
 function renderNav(r) {
   const cur = r.v === "team" || r.v === "teams" ? "today" : r.v, a = (n, c) => '<a class="' + c + '" href="#' + n[0] + '"' + (cur === n[0] ? ' aria-current="page"' : "") + ">" + I[n[0]] + "<span>" + (S.web && n[0] === "ask" ? "Search" : n[1]) + "</span></a>";
   $("sideNav").innerHTML = NAV.map(n => a(n, "navlink")).join("");
-  $("tabbar").innerHTML = NAV.map(n => a(n, "")).join("");
+  $("tabbar").innerHTML = NAV.filter(n => !window.COLLEGE || n[0] !== "ask").map(n => a(n, "")).join("");
   $("sideTeams").innerHTML = TEAMS.map(t => '<a class="tl" href="#' + t.id + '"' + (r.id === t.id ? ' aria-current="page"' : "") + ">" + badge(t) + "<span>" + esc(t.full.replace("Florida State", "FSU")) + '</span><span class="rec">' + esc((S.d[t.id] || {}).record) + "</span></a>").join("");
   $("topAsk").innerHTML = I.ask; document.body.dataset.v = r.v;
 }
@@ -287,7 +292,7 @@ function boardRow(t) {
   const form = d.schedule.filter(x => /^[WLT]/.test(txt(x.result))).sort((a, b) => (pd(a.date) || 0) - (pd(b.date) || 0)).slice(-5), n = t.tour ? null : nextOf(d), e = t.tour ? d.nextEvent : null, m = t.tour ? null : missed(d), l = n && lineOf(n.odds), lg = d.lastGame;
   const o = n && opp(n.opponent, t), live = n && phase(n) === "live";
   const nx = n ? '<span class="op"><i>' + (n.homeAway === "away" ? "at" : "vs") + "</i> " + esc(o.code) + '</span><span class="wh' + (days(n.date) === 0 ? " now" : "") + '"><b>' + esc(fd(n.date, 1)) + "</b><span>" + (live ? '<em class="on">' + esc(liveOf(n) ? n.live.us + "-" + n.live.them + " " + n.live.short : "On now") + "</em>" : esc(txt(n.time) || "Time TBA")) + "</span></span>" : e ? '<span class="op">Event</span><span class="wh"><b>' + esc(fd(e.startDate, 1)) + "</b><span>" + esc(e.endDate ? "to " + fd(e.endDate, 1) : "") + "</span></span>" : '<span class="op off">Season over</span><span class="wh"></span>';
-  const head = badge(t) + '<span class="tn"><span class="lo">' + esc(t.full) + '</span><span class="sh">' + esc(t.tour ? t.nm : t.college ? ({ uga: "Georgia", fsu: "Florida State", app: "App State" })[t.id.slice(0, 3)] : t.nm) + '</span><span class="vh">' + esc(t.college ? " " + t.sport : "") + "</span></span>" + nx + '<span class="rc">' + esc(d.record) + "</span>";
+  const head = badge(t) + '<span class="tn"><span class="lo">' + esc(t.full) + '</span><span class="sh">' + esc(t.tour ? t.nm : t.college ? t.grp : t.nm) + '</span><span class="vh">' + esc(t.college ? " " + t.sport : "") + "</span></span>" + nx + '<span class="rc">' + esc(d.record) + "</span>";
   const rows = t.tour ? [["Next event", e && joinDot([e.name, fd(e.startDate, 1)])], ["Where", e && placeOf(e)], ["How to watch", e && chans(e, 20)], ["Prize money", e && e.purse], ["Winner gets", e && e.winnerPay], ["What's at stake", e && e.stakes]] : [["Standing", d.standing], ["Right now", d.pulseWord && '<b class="' + pc(d.pulse) + '">' + esc(d.pulseWord) + "</b>" + (d.streak ? ". " + esc(streakText(d.streak)) : ""), 1], ["Last five", form.length && '<span class="form">' + form.map(x => '<i class="' + esc(txt(x.result)[0]) + '"></i>').join("") + '</span><span class="vh">' + form.map(x => ({ W: "win", L: "loss" }[txt(x.result)[0]] || "tie")).join(", ") + "</span>", 1], ["Last game", lg && lg.opponent && joinDot([(txt(lg.result) + " " + txt(lg.score)).trim(), vs(lg), fd(lg.date)])], ["Next game", n ? joinDot([vs(n), whenL(n)]) : d.nextUp], ["Where", n && placeOf(n)], ["How to watch", n && chans(n, 20)], ["What's at stake", n && n.stakes], ["The line", l && l.spread && l.spread + " (" + lineSrc(l) + ")"]];
   return "<li>" + fold("t:" + t.id, head, "<p>" + esc(d.tldr) + '</p><dl class="kv">' + rows.filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + (x[2] ? x[1] : esc(x[1])) + "</dd></div>").join("") + '</dl><p class="fa"><a class="btn sm" href="#' + t.id + '">Open ' + esc(t.college ? t.full : t.nm) + I.chev + "</a>" + (m && canUp() ? '<button class="btn sm go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">Get the latest score</button>" : "") + "</p>", "brd") + "</li>";
 }
@@ -399,6 +404,7 @@ function vToday() {
   let h = '<div class="ttl day"><h1>' + esc(new Date().toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" })) + "</h1>" + (canUp() ? '<button class="btn sm" data-act="refresh"' + (S.job ? " disabled" : "") + ">" + I.refresh + (S.job ? "Updating" : old.length ? "Update " + old.length : "Update") + "</button>" : "") + "</div>" + rings();
   S.firstUsed = null; const lp = leadPick(), hot1 = lp && lp.live;
   h += '<div class="tdg"><div>' + (hot1 ? lead() : "") + firstL() + sinceL() + "</div><div>" + (hot1 ? "" : lead()) + '<section class="sec first"><h2 class="vh">Your teams</h2>' + board(TEAMS) + "</section></div></div>";
+  if (window.COLLEGE) h += COLLEGE.today();
   h += q ? sec(SAYT, '<div class="quote"><p>' + esc(q.s) + '</p><div class="row">' + badge(q.t) + '<span class="who">' + esc(q.t.full) + '</span><button class="btn sm" data-act="copy" data-s="' + esc(q.s) + '" aria-label="Copy">' + I.copy + '</button><button class="btn sm" data-act="nextsay">Next' + I.chev + "</button></div></div>") : "";
   h += sec("Got a few more minutes?", '<ul class="list golist">' + [["lg", "Around the leagues", "NFL, NBA, MLB, college, golf and tennis"], ["quiz", "Do you know your squads?", sv.day === iso() && sv.i >= 5 ? "Done for today: " + sv.right + " of 5" : "Five quick questions" + ((sv.streak || 0) > 1 ? ", " + sv.streak + " days in a row" : "")], ["dates", "Dates to know", nd ? "Next: " + nd.label + (/^[^:]{3,40}: /.test(nd.label) ? "" : " (" + sportName(nd.t) + ")") + ", " + rel(nd.date) : ""]].map(x => '<li><button class="withbadge" data-act="ex" data-k="' + x[0] + '"><span><b>' + x[1] + '</b><br><span class="muted small">' + esc(x[2]) + "</span></span>" + I.chev + "</button></li>").join("") + "</ul>");
   return h + '<div class="setrow"><span class="muted small">' + (dates.length ? "Last updated " + esc(rel(dates[dates.length - 1])) + ". " : "") + (S.web ? "Scores, times and lines are live from ESPN" + (S.liveAt ? ", last checked at " + new Date(S.liveAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : S.liveBad ? ", but it isn't answering right now" : "") + ". Everything else updates once a day." : S.guest ? "New scores and news appear here whenever the person who shared this app updates it." : S.sample && !S.search ? "Web search isn't available in this view, so updates are off. Open the app on claude.ai to update." : "") + "</span>" + (canUp() ? '<label for="auto"><input type="checkbox" id="auto" data-act="auto"' + (store.get("auto") ? " checked" : "") + '><span><b>Get the latest automatically</b><br><span class="muted small">When you open the app, Claude looks up scores and news for any team that hasn\'t been updated in 2 days (5 in the offseason). Uses your Claude usage.</span></span></label>' : "") + "</div>";
@@ -793,7 +799,7 @@ function render(force) {
   if (!force && a && a.matches && a.matches("#view input:not([type=checkbox])") && a.value) { S.dirty = true; renderNav(r); return; } // never pull a field from under someone typing
   S.dirty = false; seen = new Set(); renderNav(r); const v = $("view"), sc = [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one")].map(e => e.scrollLeft), was = a && v.contains(a) ? a.id : "";
   const none = !Object.keys(S.d).length;
-  v.innerHTML = none && r.v !== "ask" ? '<p class="loading">' + (S.failed ? "Your saved teams didn't load. Check your connection and reopen the page." : S.loaded ? "No teams saved yet." : "Loading your teams…") + "</p>" + (!S.loaded && !S.failed ? '<div class="skel" aria-hidden="true"><i></i><i></i><i></i></div>' : "") + (S.loaded && canUp() ? '<button class="btn go" data-act="refresh">Build my teams</button>' : "") : r.v === "team" ? vTeam(r) : { today: vToday, teams: vTeams, explore: vExplore, games: vGames, players: vPlayers, ask: vAsk }[r.v]();
+  v.innerHTML = none && r.v !== "ask" ? '<p class="loading">' + (S.failed ? "Your saved teams didn't load. Check your connection and reopen the page." : S.loaded ? "No teams saved yet." : "Loading your teams…") + "</p>" + (!S.loaded && !S.failed ? '<div class="skel" aria-hidden="true"><i></i><i></i><i></i></div>' : "") + (S.loaded && canUp() ? '<button class="btn go" data-act="refresh">Build my teams</button>' : "") : r.v === "team" ? vTeam(r) : { today: vToday, teams: vTeams, explore: vExplore, games: vGames, players: vPlayers, ask: vAsk, college: () => COLLEGE.view() }[r.v]();
   [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one")].forEach((e, i) => { if (sc[i]) e.scrollLeft = sc[i]; });
   v.querySelectorAll(SIDE).forEach(sideways);
   const cur = v.querySelector(".tabs [aria-current]"); if (cur) { const p = cur.parentNode; if (cur.offsetLeft + cur.offsetWidth > p.scrollLeft + p.clientWidth || cur.offsetLeft < p.scrollLeft) p.scrollLeft = cur.offsetLeft - 40; }
@@ -825,6 +831,7 @@ addEventListener("claude:export", e => { if ($("news") && S.newsAll) e.detail.se
 
 /* ================= events ================= */
 const ACT = {
+  ...(window.COLLEGE ? COLLEGE.act : {}),
   skip(b, e) { e.preventDefault(); $("view").focus(); }, story() { S.story = 0; drawStory(); openD($("story")); }, storyat(b) { S.story = +b.dataset.i; drawStory(); openD($("story")); }, snext() { step(1); if (S.story > storyList().length) $("story").close(); }, sprev() { step(-1); }, closes() { $("story").close(); }, closed() { $("drawer").close(); },
   lg(b) { S.lg = b.dataset.k; render(); }, lgup(b) { refresh(["lg:" + b.dataset.k]); }, nf(b) { S.nf = b.dataset.k; S.nn = 10; render(); }, nmore() { S.nn += 10; render(); }, ex(b) { S.ex = b.dataset.k; if (route().v === "explore") render(); else location.hash = "explore"; },
   pickfirst() { drawPick(); openD($("drawer")); $("drawer").scrollTop = 0; }, first(b) { const a = new Set(firstIds()); a[b.checked ? "add" : "delete"](b.dataset.id); store.set("first", [...a]); render(); },

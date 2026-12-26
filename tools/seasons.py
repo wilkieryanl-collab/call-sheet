@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Full season schedules with results, from ESPN's public feed, saved as `seasons` in each sheet.
 
-  python3 tools/seasons.py             the nine teams, plus tour winners from the last three weeks (run daily)
+  python3 tools/seasons.py             the twelve teams, plus tour winners from the last three weeks (run daily)
   python3 tools/seasons.py --tours 2026   rebuild one whole tour year (slow, only when a year ends)
 
 Keeps the last finished season, the one being played and the next one. A season ESPN doesn't have yet
@@ -10,7 +10,7 @@ import concurrent.futures as F, datetime as D, json, os, re, sys, urllib.request
 from zoneinfo import ZoneInfo
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); B = "https://site.api.espn.com/apis/site/v2/sports/"; ET = ZoneInfo("America/New_York")
 CF, CB = "football/college-football", "basketball/mens-college-basketball"
-MAP = {"braves": ("baseball/mlb", 15), "falcons": ("football/nfl", 1), "hawks": ("basketball/nba", 1), "fsu-fb": (CF, 52), "fsu-bb": (CB, 52), "appstate-fb": (CF, 2026), "appstate-bb": (CB, 2026), "uga-fb": (CF, 61), "uga-bb": (CB, 61)}
+MAP = {"braves": ("baseball/mlb", 15), "falcons": ("football/nfl", 1), "hawks": ("basketball/nba", 1), "fsu-fb": (CF, 52), "fsu-bb": (CB, 52), "appstate-fb": (CF, 2026), "appstate-bb": (CB, 2026), "uga-fb": (CF, 61), "uga-bb": (CB, 61), "bama-fb": (CF, 333), "bama-bb": (CB, 333), "queens-bb": (CB, 2511)}
 TOURS = {"pga": "golf/pga", "atp": "tennis/atp", "wta": "tennis/wta"}
 # Tour-level women's events. ESPN mixes in the smaller 125-level ones without marking them.
 WTA = r"brisbane|asb classic|hobart|adelaide|australian open|abu dhabi|transylvania|ostrava|qatar|dubai|atx|m.rida|bnp paribas open|miami open pres|charleston|colsanitas|linz|porsche|rouen|madrid open|bnl|lalla|strasbourg|roland|lib.ma|hsbc|berlin|nottingham|eastbourne|bad homburg|wimbledon|iasi|athens|hamburg|prague|citi dc|omnium|cincinnati|gnp seguros|us open|guadalajara|sp open|korea|singapore|china open|wuhan|ningbo|japan open|toray|guangzhou|hong kong|chennai|jiangxi|wta finals"

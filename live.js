@@ -3,7 +3,7 @@
 {
   const B = window.ESPN_BASE || "https://site.api.espn.com/apis/site/v2/sports/";
   const F = "football/college-football", H = "basketball/mens-college-basketball";
-  const MAP = { braves: ["baseball/mlb", 15], falcons: ["football/nfl", 1], hawks: ["basketball/nba", 1], "fsu-fb": [F, 52], "fsu-bb": [H, 52], "appstate-fb": [F, 2026], "appstate-bb": [H, 2026], "uga-fb": [F, 61], "uga-bb": [H, 61] };
+  const MAP = { braves: ["baseball/mlb", 15], falcons: ["football/nfl", 1], hawks: ["basketball/nba", 1], "fsu-fb": [F, 52], "fsu-bb": [H, 52], "appstate-fb": [F, 2026], "appstate-bb": [H, 2026], "uga-fb": [F, 61], "uga-bb": [H, 61], "bama-fb": [F, 333], "bama-bb": [H, 333], "queens-bb": [H, 2511] };
   const TOURS = { pga: "golf/pga", atp: "tennis/atp", wta: "tennis/wta" };
   const ev = {}, results = {}; // the feed's current game per team, and finals the daily sheet doesn't have yet
   let hit = 0, miss0 = 0; // answers and failures since the last check

@@ -2,7 +2,7 @@
 """Checks every daily sheet before it goes live. Exits 1 if anything is wrong."""
 import json, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TEAMS = "braves falcons hawks fsu-fb fsu-bb appstate-fb appstate-bb uga-fb uga-bb pga atp wta".split()
+TEAMS = "braves falcons hawks fsu-fb fsu-bb appstate-fb appstate-bb uga-fb uga-bb bama-fb bama-bb queens-bb pga atp wta".split()
 LEAGUES = "nfl nba mlb cfb cbb pga tennis".split()
 bad = []
 def walk(v, path=""):
@@ -54,5 +54,9 @@ for n in TEAMS:
     if o.get("seasons") and not S: bad.append(f"{n}: the season schedules were lost")
     for s in o.get("seasons") or []:
         if s["label"] in S and len(S[s["label"]]) < .9 * len(s["games"]): bad.append(f"{n}: the {s['label']} schedule shrank from {len(s['games'])} to {len(S[s['label']])}")
+col = load("college") or {}
+if len((col.get("cfb") or {}).get("games") or []) < 5: bad.append("college: the football games are missing")
+for k in ("conf", "ncaa"):
+    if len((((col.get("cbb") or {}).get(k)) or {}).get("games") or []) < 5: bad.append(f"college: the {k} tournament games are missing")
 print("\n".join(bad) if bad else "All sheets look right.")
 sys.exit(bool(bad))

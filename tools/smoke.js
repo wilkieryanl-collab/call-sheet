@@ -5,8 +5,8 @@ const s = http.createServer((q, r) => { const f = path.join(R, path.normalize(de
   const b = await chromium.launch(), bad = []; let n = 0;
   await Promise.all([390, 1280].map(async w => {
     const c = await b.newContext({ viewport: { width: w, height: 844 }, serviceWorkers: "block" }), p = await c.newPage(); let at = "start"; p.on("pageerror", e => bad.push(w + " " + at + ": " + e.message));
-    await p.route("https://site.api.espn.com/**", r => r.abort()); await p.goto("http://localhost:" + s.address().port + "/"); await p.waitForFunction(() => Object.keys(S.d).length === 12, null, { timeout: 15000 }).catch(() => bad.push("not all 12 sheets loaded"));
-    for (const h of await p.evaluate(() => ["today", "games", "explore", "players", "ask", ...TEAMS.flatMap(t => [t.id, ...Object.keys(t.tour ? PTABS : TABS).map(k => t.id + "-" + k)])])) {
+    await p.route("https://site.api.espn.com/**", r => r.abort()); await p.goto("http://localhost:" + s.address().port + "/"); await p.waitForFunction(() => Object.keys(S.d).length === TEAMS.length && COLLEGE.state.cfb, null, { timeout: 15000 }).catch(() => bad.push("not every sheet loaded"));
+    for (const h of await p.evaluate(() => ["today", "games", "explore", "players", "ask", "college", ...["fb-playoff", "fb-bowls", "fb-top25", "bb-games", "bb-conf", "bb-ncaa", "bb-top25"].map(k => "college-" + k), ...TEAMS.flatMap(t => [t.id, ...Object.keys(t.tour ? PTABS : TABS).map(k => t.id + "-" + k)])])) {
       at = h; n++; await p.evaluate(h => { location.hash = h; }, h); await p.waitForTimeout(60);
       const x = await p.evaluate(() => ({ t: document.getElementById("view").innerText, o: document.documentElement.scrollWidth - innerWidth }));
       if (x.t.length < 60 && h !== "ask" && h !== "players") bad.push(w + " " + h + ": nearly empty"); if (/undefined|\[object|NaN/.test(x.t)) bad.push(w + " " + h + ": stray text"); if (x.o > 1) bad.push(w + " " + h + ": " + x.o + "px too wide");

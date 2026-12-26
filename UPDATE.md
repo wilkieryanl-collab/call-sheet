@@ -3,11 +3,12 @@
 Refresh the sheets in `data/` so the app reads like someone caught up this morning. Scores, start times, TV, records and the DraftKings line are already live in the app from ESPN, so spend the effort on what a feed can't give: what happened, why it matters, what to say.
 
 ## Every day
-For each of the 12 team files (`braves falcons hawks fsu-fb fsu-bb appstate-fb appstate-bb uga-fb uga-bb pga atp wta`):
+For each of the 15 team files (`braves falcons hawks fsu-fb fsu-bb appstate-fb appstate-bb uga-fb uga-bb bama-fb bama-bb queens-bb pga atp wta`):
 1. Get the facts. `https://site.api.espn.com/apis/site/v2/sports/<league>/teams/<id>/schedule` and `.../scoreboard/<event id>` give scores and box leaders; WebSearch gives the story, injuries, lines and news. The league and id for each team are in `live.js` (`MAP`).
 2. Update, keeping each field's shape exactly as it is: `record recordDetail standing streak ranking pulse pulseWord tldr quickHits sayThis dontSay lastGame nextGame nextUp schedule news standings teamStats dates seasonLabel phase`; for the tours `lastEvent nextEvent rankings` as well. Fill `result` and `score` in `schedule` for games played (our points first, like `"W"` and `"112-104"`). A new `nextGame` needs venue, city, every way to watch, stakes, a brief, three keys for each side and odds with the sportsbook and link.
-3. Run `python3 tools/seasons.py`. It fills `seasons`: every game of the last finished, current and next season with results, and the winners on the tours. Don't edit those by hand, except next year's college football, which ESPN loads late: when the ACC or Sun Belt announces 2027 dates, add them to the `2027` season for FSU and App State (`date opponent homeAway venue city note`) and update its `note`. The script leaves that season alone until ESPN has it.
-4. Set `updatedAt` to today. A team with no game and no news since its last update needs only that check, not a rewrite.
+3. Run `python3 tools/seasons.py`. It fills `seasons`: every game of the last finished, current and next season with results, and the winners on the tours. Don't edit those by hand, except next year's college football, which ESPN loads late: when the ACC or Sun Belt announces 2027 dates, add them to the `2027` season for FSU and App State (`date opponent homeAway venue city note`) and update its `note`; do the same for Alabama when the SEC does. The script leaves that season alone until ESPN has it.
+4. Run `node tools/college.js`. It saves the College section: bowls, playoff, polls, conference tournaments and the NCAA tournament. Never edit `data/college.json` by hand.
+5. Set `updatedAt` to today. A team with no game and no news since its last update needs only that check, not a rewrite.
 
 ## When a tour year ends
 Run `python3 tools/seasons.py --tours <that year>` once, before the new year's events replace `schedule`.

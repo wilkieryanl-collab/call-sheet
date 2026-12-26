@@ -1,0 +1,2491 @@
+{
+ "coach": {
+  "name": "Grant Leonard",
+  "title": "Head coach",
+  "since": "2022",
+  "recordHere": "81-71",
+  "contractThrough": "2030-31",
+  "contract": "Extension signed April 2026, fully guaranteed, runs through the 2030-31 season",
+  "salary": null,
+  "salaryRank": null,
+  "salarySource": null,
+  "buyout": null,
+  "hotSeat": "Safe: fully guaranteed deal through 2031 after the school's first NCAA Tournament",
+  "note": "Fifth season as head coach after nine as a Queens assistant. Queens is a private school and has not said what the job pays.",
+  "staff": [
+   {
+    "name": "Dan Bailey",
+    "role": "Associate head coach, offensive coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": "Promoted May 2026; a former Queens star"
+   },
+   {
+    "name": "Damian Dixon",
+    "role": "Assistant coach, defensive coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": null
+   },
+   {
+    "name": "Sean Evans",
+    "role": "Assistant coach, rebounding coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": "Promoted June 2026"
+   },
+   {
+    "name": "Amit Tailor",
+    "role": "Assistant coach, director of gameplan and strategy",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": null
+   },
+   {
+    "name": "Van Turner",
+    "role": "Assistant coach, shooting coordinator",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": "Hired August 2026; a former Queens player"
+   },
+   {
+    "name": "Will Prater",
+    "role": "Director of basketball operations",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": null
+   },
+   {
+    "name": "OD Anosike",
+    "role": "Director of student-athlete development, assistant general manager",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": "Hired September 2026; played 13 years overseas"
+   },
+   {
+    "name": "Dan Bailey (special assistant)",
+    "role": "Special assistant to the head coach, director of fundraising",
+    "salary": null,
+    "contract": null,
+    "source": "Queens Athletics",
+    "note": "Hired August 2026. Shares a name with the associate head coach."
+   }
+  ]
+ },
+ "dates": [
+  {
+   "date": "2027-01-09",
+   "label": "ASUN men's basketball: Queens opens league play at West Florida"
+  },
+  {
+   "date": "2027-03-04",
+   "label": "ASUN men's basketball: conference tournament begins in Jacksonville"
+  },
+  {
+   "date": "2027-03-07",
+   "label": "ASUN men's basketball: conference championship game in Jacksonville"
+  }
+ ],
+ "dontSay": "Don't call them a tournament lock because they are the league favorite. The ASUN usually sends one team, so they almost surely have to win the conference tournament again.",
+ "fit": {
+  "playoffOdds": null,
+  "titleOdds": null,
+  "powerRank": "188th in KenPom",
+  "strengths": [
+   "Scoring (82 points a game)",
+   "Three preseason all-league players back",
+   "Tested by a very hard schedule"
+  ],
+  "weaknesses": [
+   "Defense (88 points allowed a game)",
+   "Rebounding",
+   "Protecting leads on the road"
+  ],
+  "summary": "Queens was the preseason pick to win the ASUN and is the defending tournament champion. North Florida and Bellarmine have slightly better records so far, but no one has played a league game yet. The race starts in January."
+ },
+ "history": [
+  {
+   "label": "NCAA Tournament trips",
+   "value": "1 (2026)"
+  },
+  {
+   "label": "Last NCAA Tournament",
+   "value": "2026, a No. 15 seed that lost 104-71 to No. 2 seed Purdue in the first round"
+  },
+  {
+   "label": "Last season",
+   "value": "21-14, 13-5 ASUN, conference tournament champion"
+  },
+  {
+   "label": "The title game",
+   "value": "Beat Central Arkansas 98-93 in overtime on March 8, 2026"
+  },
+  {
+   "label": "Before Division I",
+   "value": "Two Division II Final Fours, the last in 2018. Joined Division I in 2022."
+  }
+ ],
+ "id": "queens-bb",
+ "lastGame": {
+  "date": "2026-12-21",
+  "homeAway": "away",
+  "opponent": "West Georgia",
+  "result": "L",
+  "score": "92-98",
+  "performers": [
+   {
+    "name": "Caleb Jones",
+    "line": "18 pts (6-11 FG)"
+   },
+   {
+    "name": "Nasir Mann",
+    "line": "17 pts (6-9 FG), 4 ast"
+   },
+   {
+    "name": "Rickey Ballard",
+    "line": "14 pts, 4 threes"
+   }
+  ],
+  "summary": "Queens led 52-35 at the half and by 12 early in the second. Then West Georgia went on a 17-2 run and never looked back. Chas Lewless had 27 for the Wolves, who grabbed 15 offensive rebounds to Queens' four."
+ },
+ "leagueTalk": [
+  "The ASUN is down to eight teams after five schools left. Austin Peay, Eastern Kentucky, North Alabama, West Georgia and Central Arkansas now play in the United Athletic Conference.",
+  "North Florida has the best record in the league at 9-6. The Ospreys beat UT Arlington 100-79, then lost by 22 at Texas A&M.",
+  "Stetson's Collin Kuhl was the preseason pick for ASUN Player of the Year, but the Hatters are 4-10.",
+  "West Florida is new to the league this year. The Argonauts are 4-11 and host Queens in the league opener on Jan. 9.",
+  "Jacksonville was picked second in the preseason but is 4-10 after tough trips to USC and Florida State."
+ ],
+ "log": [
+  {
+   "d": "2026-12-26",
+   "p": 57,
+   "r": "8-8"
+  }
+ ],
+ "money": {
+  "headline": "Queens is a private school and does not publish what it pays athletes. No outlet has reported a figure for this team.",
+  "items": [],
+  "topEarners": []
+ },
+ "news": [
+  {
+   "date": "2026-12-21",
+   "headline": "Lewless has 27, West Georgia defeats Queens (NC) 98-92",
+   "source": "AP",
+   "summary": "Queens lost 98-92 at West Georgia after leading 52-35 at halftime. The Wolves scored 63 points in the second half. Chas Lewless led them with 27. Caleb Jones had 18 for Queens, Nasir Mann had 17 and Rickey Ballard hit four threes for 14. Queens dropped to 8-8.",
+   "url": "https://kdhnews.com/sports/college/lewless-has-27-west-georgia-defeats-queens-nc-98-92/article_6e341bb9-ba3e-5036-98cc-70d11575fd19.html",
+   "why": "The defense is the thing to fix before league play."
+  },
+  {
+   "date": "2026-12-19",
+   "headline": "North Alabama Falls to Queens 84-68 in ASUN-UAC Opener",
+   "source": "BVM Sports",
+   "summary": "Queens won 84-68 at North Alabama after trailing for about half the game. The Royals were down three in the second half, then took over. Caleb Jones finished with 21 points and five assists. Nasir Mann added 17 and Josh Osayanrhion had 14 on 4-of-5 shooting. It was part of a new set of games between the ASUN and the United Athletic Conference.",
+   "url": "https://bvmsports.com/2026/12/19/north-alabama-falls-to-queens-84-68-in-asun-uac-opener/",
+   "why": "A road win by 16 is a good sign for league play."
+  },
+  {
+   "date": "2026-12-16",
+   "headline": "Queens 76, UNC Asheville 58",
+   "source": "ESPN",
+   "summary": "Queens beat UNC Asheville 76-58 at Curry Arena. Nasir Mann led the way with 23 points on 8-of-13 shooting and Caleb Jones added 14. It was a two-point game at halftime. The 58 points were the fewest Queens has allowed this season.",
+   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922236/unc-asheville-queens",
+   "why": "It shows the defense can hold up when it is locked in."
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "FGCU, Queens, North Florida, West Florida Earn Weekly Basketball Awards",
+   "source": "ASUN Conference",
+   "summary": "Caleb Jones was named ASUN Newcomer of the Week for the second week in a row. The freshman averaged 18.5 points against Colorado State and Baylor. Queens lost both games, but the first one was a three-point loss on the road at Colorado State.",
+   "url": "https://asunsports.org/news/2026/12/14/fgcu-queens-north-florida-west-florida-earn-weekly-basketball-awards.aspx",
+   "why": "The team has found a young star."
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Queens Cruises Past Coastal Carolina",
+   "source": "Queens Athletics",
+   "summary": "Queens beat Coastal Carolina 86-62 at home and led by as many as 38. Point guard Jordan Watford returned to the lineup and scored 17 points. Caleb Jones had 15 points and seven rebounds. The win ended a three-game losing streak.",
+   "url": "https://queensathletics.com/news/2026/12/2/mens-basketball-queens-cruises-past-coastal-carolina",
+   "why": "The offense runs better with Watford at the point."
+  },
+  {
+   "date": "2026-04-28",
+   "headline": "Grant Leonard Signs Extension Following Historic 2025-26 Season",
+   "source": "Queens Athletics",
+   "summary": "Queens gave head coach Grant Leonard a new deal through the 2030-31 season, with all of the money guaranteed. Leonard led the Royals to a 21-14 record, their first ASUN tournament title and their first NCAA Tournament. The school did not say what the job pays.",
+   "url": "https://queensathletics.com/news/2026/4/28/mens-basketball-grant-leonard-signs-extension-following-historic-2025-26-season.aspx",
+   "why": "The coach who built this is locked in for years."
+  }
+ ],
+ "nextGame": {
+  "date": "2026-12-31",
+  "homeAway": "home",
+  "opponent": "Austin Peay",
+  "opponentRecord": "5-8",
+  "time": "2:00 PM ET",
+  "tv": "ESPN+",
+  "venue": "Curry Arena",
+  "city": "Charlotte, NC",
+  "stakes": "First home game in two weeks, and a chance to bounce back before league play starts Jan. 9.",
+  "brief": "These two know each other well. Queens beat Austin Peay 90-83 in last season's ASUN semifinals, before the Governors left for the United Athletic Conference. This one does not count in the league standings. Guard Zyree Collins is the player to stop. Collins averages 23.7 points and just scored 32 against Lipscomb. Queens is 3-0 at home and Austin Peay is 0-5 on the road. Austin Peay has a home game against UT Southern first, so its record will likely change.",
+  "keysUs": [
+   "Make someone other than Zyree Collins beat you.",
+   "Clean up the defensive glass after giving up 15 offensive rebounds at West Georgia.",
+   "Play a full second half. They led by 17 last time and lost."
+  ],
+  "keysThem": [
+   "Get Zyree Collins going early. Collins averages 23.7 points and 4.1 assists.",
+   "Win the boards with Rashaud Marshall, who leads the team at 6.7 rebounds a game.",
+   "Slow the game down and hit some threes. They shoot just 25 percent from deep."
+  ],
+  "odds": null,
+  "watch": [
+   {
+    "name": "ESPN+ (now also called ESPN Select)",
+    "kind": "Streaming",
+    "note": "Subscription needed; watch in the ESPN app"
+   },
+   {
+    "name": "ESPN Unlimited",
+    "kind": "Streaming",
+    "note": "The pricier ESPN plan; includes everything on ESPN+"
+   }
+  ]
+ },
+ "nextUp": null,
+ "phase": "in-season",
+ "pipeline": {
+  "classRank": null,
+  "draftCapital": null,
+  "draftProspects": [],
+  "headline": "Four players have already signed for 2027-28, and freshman Caleb Jones is one of this team's top scorers right now.",
+  "portal": {
+   "in": [
+    "Rickey Ballard, F (from Grambling State)",
+    "Dante Kearse, G (from The Citadel)",
+    "Corbin Pack, G (from Wingate)",
+    "Josh Osayanrhion, F (from North Platte Community College)",
+    "Matthew Sullivan, G (from Triton College)"
+   ],
+   "out": [
+    "Maban Jabriel, F (to Maryland)",
+    "Carson Schwieger, F (to Tulane)"
+   ],
+   "summary": "Five transfers came in, along with freshmen Caleb Jones, Nicholas McLean, Atakan Bicer and Julius Matusek. The class for next season is Madden Geiger, Kamauri Manuel, Alek Lewandowski and Austin Bradway."
+  }
+ },
+ "players": [
+  {
+   "money": null,
+   "name": "Nasir Mann",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Queens in scoring"
+    },
+    {
+     "scope": "conference",
+     "text": "Preseason All-ASUN; MVP of last season's ASUN tournament"
+    }
+   ],
+   "role": "Senior guard and the steadiest scorer on the team.",
+   "statline": "16.1 pts, 4.5 reb, 2.2 ast per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "1st on team",
+     "value": "16.1"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "4.5"
+    },
+    {
+     "label": "MPG",
+     "rank": "1st on team",
+     "value": "32.9"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "50.0"
+    },
+    {
+     "label": "Season high",
+     "rank": "1st on team",
+     "value": "28"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Caleb Jones",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "ASUN Newcomer of the Week, Dec. 7 and Dec. 14"
+    },
+    {
+     "scope": "team",
+     "text": "Second on Queens in scoring"
+    }
+   ],
+   "role": "Freshman scorer from Savannah who has led the team in points in each of the last two games.",
+   "statline": "15.8 pts, 3.1 reb, 1.9 ast per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": "2nd on team",
+     "value": "15.8"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "53.0"
+    },
+    {
+     "label": "FT%",
+     "rank": null,
+     "value": "83.9"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "22"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Jordan Watford",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Queens in assists"
+    },
+    {
+     "scope": "conference",
+     "text": "Preseason All-ASUN"
+    }
+   ],
+   "role": "Sophomore point guard who runs the offense and gets to the foul line.",
+   "statline": "13.0 pts, 5.5 ast, 3.9 reb in 14 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "13.0"
+    },
+    {
+     "label": "APG",
+     "rank": "1st on team",
+     "value": "5.5"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "3.9"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "51.3"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Avantae Parker",
+   "pos": "F",
+   "ranks": [
+    {
+     "scope": "conference",
+     "text": "ASUN Preseason Defensive Player of the Year"
+    },
+    {
+     "scope": "team",
+     "text": "Leads Queens in blocks"
+    }
+   ],
+   "role": "Senior big man and the best defender on the team.",
+   "statline": "9.9 pts, 3.5 reb, 1.0 blk per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "9.9"
+    },
+    {
+     "label": "RPG",
+     "rank": null,
+     "value": "3.5"
+    },
+    {
+     "label": "BPG",
+     "rank": "1st on team",
+     "value": "1.0"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Isaiah Henry",
+   "pos": "G",
+   "ranks": [
+    {
+     "scope": "team",
+     "text": "Leads Queens in rebounding"
+    }
+   ],
+   "role": "Strong sophomore guard from Charlotte who rebounds like a forward.",
+   "statline": "8.8 pts, 5.4 reb per game",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "8.8"
+    },
+    {
+     "label": "RPG",
+     "rank": "1st on team",
+     "value": "5.4"
+    },
+    {
+     "label": "FG%",
+     "rank": null,
+     "value": "43.9"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "money": null,
+   "name": "Rickey Ballard",
+   "pos": "F",
+   "ranks": [],
+   "role": "Graduate transfer from Grambling State. Most of his shots are threes.",
+   "statline": "7.3 pts per game, 29 made threes",
+   "stats": [
+    {
+     "label": "PPG",
+     "rank": null,
+     "value": "7.3"
+    },
+    {
+     "label": "3P%",
+     "rank": null,
+     "value": "34.5"
+    },
+    {
+     "label": "Threes made",
+     "rank": null,
+     "value": "29"
+    },
+    {
+     "label": "Threes at BYU",
+     "rank": null,
+     "value": "6"
+    },
+    {
+     "label": "Season high",
+     "rank": null,
+     "value": "18"
+    }
+   ]
+  }
+ ],
+ "pulse": 57,
+ "pulseWord": "Steady",
+ "quickHits": [
+  {
+   "tag": "RESULT",
+   "text": "Lost 98-92 at West Georgia on Dec. 21 after leading 52-35 at halftime. The Wolves scored 63 in the second half."
+  },
+  {
+   "tag": "RESULT",
+   "text": "Won 84-68 at North Alabama on Dec. 19. The game was tied 35-35 at the half, then Queens pulled away. Caleb Jones had 21 points."
+  },
+  {
+   "tag": "AWARD",
+   "text": "Freshman Caleb Jones won ASUN Newcomer of the Week twice in a row, on Dec. 7 and Dec. 14."
+  },
+  {
+   "tag": "SCHEDULE",
+   "text": "The schedule was brutal. Queens went 0-5 against Oklahoma State, BYU, LSU, Houston and Baylor, and 8-3 against everyone else."
+  },
+  {
+   "tag": "PRESEASON",
+   "text": "Queens was picked first in the ASUN. Nasir Mann, Jordan Watford and Avantae Parker all made the preseason all-league team."
+  },
+  {
+   "tag": "RECRUITING",
+   "text": "Queens has signed four players for next season: Madden Geiger, Kamauri Manuel, Alek Lewandowski and Austin Bradway."
+  }
+ ],
+ "ranking": "No. 188 KenPom",
+ "record": "8-8",
+ "recordDetail": "0-0 ASUN",
+ "rivals": [
+  {
+   "name": "North Florida",
+   "record": "9-6",
+   "line": "Nice record, but Queens beat you twice last season and has the trophy."
+  },
+  {
+   "name": "Bellarmine",
+   "record": "9-7",
+   "line": "You got us by three in Louisville last January. We won the first one by 22."
+  },
+  {
+   "name": "West Georgia",
+   "record": "6-8",
+   "line": "Fine, you came back from 17 down. We still knocked you out of the ASUN tournament in March."
+  }
+ ],
+ "sayThis": [
+  "Do not let the 8-8 record fool you. They lost to Houston, BYU, LSU, Baylor and Oklahoma State, and they are 8-3 against everyone else.",
+  "Caleb Jones is the freshman to watch. The guard averages 15.8 points and has led the team in scoring the last two games.",
+  "They can score with anyone in their league at 82 points a game. The problem is they give up almost 88.",
+  "Last March was their first NCAA Tournament ever. They were in Division II until 2022."
+ ],
+ "schedule": [
+  {
+   "date": "2026-11-02",
+   "homeAway": "neutral",
+   "opponent": "Winthrop",
+   "result": "W",
+   "score": "103-98",
+   "venue": "Rock Hill Sports & Event Center",
+   "city": "Rock Hill, SC"
+  },
+  {
+   "date": "2026-11-04",
+   "homeAway": "away",
+   "opponent": "Loyola Marymount",
+   "result": "W",
+   "score": "96-95",
+   "venue": "Gersten Pavilion",
+   "city": "Los Angeles, CA"
+  },
+  {
+   "date": "2026-11-06",
+   "homeAway": "away",
+   "opponent": "Oklahoma State",
+   "result": "L",
+   "score": "68-118",
+   "venue": "Gallagher-Iba Arena",
+   "city": "Stillwater, OK"
+  },
+  {
+   "date": "2026-11-10",
+   "homeAway": "away",
+   "opponent": "BYU",
+   "result": "L",
+   "score": "82-98",
+   "venue": "Marriott Center",
+   "city": "Provo, UT"
+  },
+  {
+   "date": "2026-11-14",
+   "homeAway": "home",
+   "opponent": "Wofford",
+   "result": "W",
+   "score": "97-92",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC"
+  },
+  {
+   "date": "2026-11-21",
+   "homeAway": "away",
+   "opponent": "LSU",
+   "result": "L",
+   "score": "75-106",
+   "venue": "Pete Maravich Assembly Center",
+   "city": "Baton Rouge, LA"
+  },
+  {
+   "date": "2026-11-24",
+   "homeAway": "away",
+   "opponent": "Wofford",
+   "result": "L",
+   "score": "77-86",
+   "venue": "Jerry Richardson Indoor Stadium",
+   "city": "Spartanburg, SC"
+  },
+  {
+   "date": "2026-11-29",
+   "homeAway": "away",
+   "opponent": "Houston",
+   "result": "L",
+   "score": "60-95",
+   "venue": "Fertitta Center",
+   "city": "Houston, TX"
+  },
+  {
+   "date": "2026-12-02",
+   "homeAway": "home",
+   "opponent": "Coastal Carolina",
+   "result": "W",
+   "score": "86-62",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC"
+  },
+  {
+   "date": "2026-12-05",
+   "homeAway": "away",
+   "opponent": "Gardner-Webb",
+   "result": "W",
+   "score": "86-75",
+   "venue": "Paul Porter Arena",
+   "city": "Boiling Springs, NC"
+  },
+  {
+   "date": "2026-12-08",
+   "homeAway": "away",
+   "opponent": "Colorado State",
+   "result": "L",
+   "score": "85-88",
+   "venue": "Moby Arena",
+   "city": "Fort Collins, CO"
+  },
+  {
+   "date": "2026-12-09",
+   "homeAway": "away",
+   "opponent": "Baylor",
+   "result": "L",
+   "score": "60-85",
+   "venue": "Foster Pavilion",
+   "city": "Waco, TX"
+  },
+  {
+   "date": "2026-12-14",
+   "homeAway": "away",
+   "opponent": "Sacred Heart",
+   "result": "W",
+   "score": "89-85",
+   "venue": "William H. Pitt Center",
+   "city": "Fairfield, CT"
+  },
+  {
+   "date": "2026-12-16",
+   "homeAway": "home",
+   "opponent": "UNC Asheville",
+   "result": "W",
+   "score": "76-58",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC"
+  },
+  {
+   "date": "2026-12-19",
+   "homeAway": "away",
+   "opponent": "North Alabama",
+   "result": "W",
+   "score": "84-68",
+   "venue": "CB&S Bank Arena at Flowers Hall",
+   "city": "Florence, AL"
+  },
+  {
+   "date": "2026-12-21",
+   "homeAway": "away",
+   "opponent": "West Georgia",
+   "result": "L",
+   "score": "92-98",
+   "venue": "The Coliseum",
+   "city": "Carrollton, GA"
+  },
+  {
+   "date": "2026-12-31",
+   "homeAway": "home",
+   "opponent": "Austin Peay",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "homeAway": "home",
+   "opponent": "Eastern Kentucky",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "homeAway": "away",
+   "opponent": "West Florida",
+   "result": null,
+   "score": null,
+   "time": "2:30 PM ET",
+   "venue": "UWF Field House",
+   "city": "Pensacola, FL",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "homeAway": "home",
+   "opponent": "Jacksonville",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "homeAway": "home",
+   "opponent": "North Florida",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "homeAway": "away",
+   "opponent": "Stetson",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Insight Credit Union Arena at Edmunds Center",
+   "city": "DeLand, FL",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "homeAway": "away",
+   "opponent": "Florida Gulf Coast",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "venue": "Alico Arena",
+   "city": "Fort Myers, FL",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "homeAway": "home",
+   "opponent": "Bellarmine",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "homeAway": "home",
+   "opponent": "Lipscomb",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": "ESPN+",
+   "watch": [
+    {
+     "name": "ESPN+ (now also called ESPN Select)",
+     "kind": "Streaming",
+     "note": "Subscription needed; watch in the ESPN app"
+    },
+    {
+     "name": "ESPN Unlimited",
+     "kind": "Streaming",
+     "note": "The pricier ESPN plan; includes everything on ESPN+"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "homeAway": "home",
+   "opponent": "West Florida",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-02-11",
+   "homeAway": "away",
+   "opponent": "North Florida",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "UNF Arena",
+   "city": "Jacksonville, FL",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-02-13",
+   "homeAway": "away",
+   "opponent": "Jacksonville",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Swisher Gymnasium",
+   "city": "Jacksonville, FL",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-02-18",
+   "homeAway": "home",
+   "opponent": "Florida Gulf Coast",
+   "result": null,
+   "score": null,
+   "time": "7:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-02-20",
+   "homeAway": "home",
+   "opponent": "Stetson",
+   "result": null,
+   "score": null,
+   "time": "3:00 PM ET",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-02-25",
+   "homeAway": "away",
+   "opponent": "Lipscomb",
+   "result": null,
+   "score": null,
+   "time": "8:00 PM ET",
+   "venue": "Allen Arena",
+   "city": "Nashville, TN",
+   "tv": null,
+   "watch": []
+  },
+  {
+   "date": "2027-02-27",
+   "homeAway": "away",
+   "opponent": "Bellarmine",
+   "result": null,
+   "score": null,
+   "time": "2:00 PM ET",
+   "venue": "Knights Hall",
+   "city": "Louisville, KY",
+   "tv": null,
+   "watch": []
+  }
+ ],
+ "seasonLabel": "2026-27 season, just before ASUN play",
+ "sources": [
+  {
+   "title": "AP: West Georgia defeats Queens 98-92",
+   "url": "https://kdhnews.com/sports/college/lewless-has-27-west-georgia-defeats-queens-nc-98-92/article_6e341bb9-ba3e-5036-98cc-70d11575fd19.html"
+  },
+  {
+   "title": "ESPN: Queens at West Georgia box score",
+   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917910/queens-west-georgia"
+  },
+  {
+   "title": "North Alabama Falls to Queens 84-68",
+   "url": "https://bvmsports.com/2026/12/19/north-alabama-falls-to-queens-84-68-in-asun-uac-opener/"
+  },
+  {
+   "title": "Queens Cruises Past Coastal Carolina",
+   "url": "https://queensathletics.com/news/2026/12/2/mens-basketball-queens-cruises-past-coastal-carolina"
+  },
+  {
+   "title": "ASUN weekly awards, Dec. 14",
+   "url": "https://asunsports.org/news/2026/12/14/fgcu-queens-north-florida-west-florida-earn-weekly-basketball-awards.aspx"
+  },
+  {
+   "title": "ASUN preseason awards 2026-27",
+   "url": "https://asunsports.org/news/2026/10/27/atlantic-sun-conference-announces-2026-27-preseason-mens-basketball-awards.aspx"
+  },
+  {
+   "title": "Grant Leonard Signs Extension",
+   "url": "https://queensathletics.com/news/2026/4/28/mens-basketball-grant-leonard-signs-extension-following-historic-2025-26-season.aspx"
+  },
+  {
+   "title": "2026-27 coaching staff - Queens Athletics",
+   "url": "https://queensathletics.com/sports/mens-basketball/coaches"
+  },
+  {
+   "title": "AP: Collins' 32 lead Austin Peay past Lipscomb",
+   "url": "https://abcnews.com/Sports/wireStory/collins-32-lead-austin-peay-past-lipscomb-86-139112339"
+  },
+  {
+   "title": "KenPom ratings",
+   "url": "https://kenpom.com/"
+  },
+  {
+   "title": "Queens signs Madden Geiger - High School On SI",
+   "url": "https://www.si.com/high-school/florida/son-of-former-10-year-nba-center-signs-with-queens-01m7pqqptd05"
+  },
+  {
+   "title": "ASUN tournament dates - Stetson Athletics",
+   "url": "https://gohatters.com/news/2026/7/16/stetson-mens-basketball-conference-schedule-announced.aspx"
+  },
+  {
+   "title": "Kenny Dye - W\u00fcrzburg Baskets",
+   "url": "https://www.wuerzburg-baskets.de/news/newsdetails/neuzugang-mit-sehr-viel-potenzial-kenny-dye"
+  },
+  {
+   "title": "Todd Withers joins Rostock",
+   "url": "https://www.eurobasket.com/Germany/news/1012012/Todd-Withers-ex-Rams-joins-Rostock"
+  },
+  {
+   "title": "Chris Ashby signs with Hradec Kralove",
+   "url": "https://www.eurobasket.com/Czech-Republic/news/1011227/HKralove-signs-Ashby-just-out-of-college"
+  },
+  {
+   "title": "Deyton Albury joins Fribourg Olympic",
+   "url": "https://www.eurobasket.com/Switzerland/news/999198/Deyton-Albury-joins-Fribourg-Olympic"
+  }
+ ],
+ "standing": "3rd in ASUN",
+ "standings": {
+  "columns": [
+   "CONF",
+   "ALL"
+  ],
+  "group": "ASUN",
+  "rows": [
+   {
+    "team": "North Florida",
+    "us": false,
+    "values": [
+     "0-0",
+     "9-6"
+    ]
+   },
+   {
+    "team": "Bellarmine",
+    "us": false,
+    "values": [
+     "0-0",
+     "9-7"
+    ]
+   },
+   {
+    "team": "Queens",
+    "us": true,
+    "values": [
+     "0-0",
+     "8-8"
+    ]
+   },
+   {
+    "team": "Florida Gulf Coast",
+    "us": false,
+    "values": [
+     "0-0",
+     "6-8"
+    ]
+   },
+   {
+    "team": "Lipscomb",
+    "us": false,
+    "values": [
+     "0-0",
+     "5-11"
+    ]
+   },
+   {
+    "team": "Jacksonville",
+    "us": false,
+    "values": [
+     "0-0",
+     "4-10"
+    ]
+   },
+   {
+    "team": "Stetson",
+    "us": false,
+    "values": [
+     "0-0",
+     "4-10"
+    ]
+   },
+   {
+    "team": "West Florida",
+    "us": false,
+    "values": [
+     "0-0",
+     "4-11"
+    ]
+   }
+  ]
+ },
+ "streak": "L1",
+ "teamStats": [
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Points per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "82.3"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Points allowed per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "87.9"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Shooting percentage",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "48.2%"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Three-point percentage",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "34.0%"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Free throw percentage",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "74.5%"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Rebounds per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "31.5"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Steals per game",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "8.6"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "KenPom ranking",
+   "of": null,
+   "rank": 188,
+   "scope": "D-I",
+   "value": "188th"
+  },
+  {
+   "confOf": null,
+   "confRank": null,
+   "confScope": "ASUN",
+   "label": "Last season",
+   "of": null,
+   "rank": null,
+   "scope": "D-I",
+   "value": "21-14, 13-5 ASUN"
+  }
+ ],
+ "tier": "Conference favorite",
+ "tldr": "Queens is 8-8 and was picked to win the ASUN. The offense is fun. The defense just gave up 63 points in one half and blew a 17-point lead at West Georgia.",
+ "updatedAt": "2026-12-26",
+ "contracts": {
+  "asOf": "2026-12-26",
+  "note": "Queens is a private school that does not publish what it pays players, and no outlet has reported figures for this roster. The list shows class year instead.",
+  "rows": [
+   {
+    "name": "Nasir Mann",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Leading scorer; came from McNeese State",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Caleb Jones",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Two-time ASUN Newcomer of the Week this month",
+    "source": "ASUN Conference"
+   },
+   {
+    "name": "Jordan Watford",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Starting point guard; leads the team in assists",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Avantae Parker",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Preseason Defensive Player of the Year; came from Georgia Southern",
+    "source": "ASUN Conference"
+   },
+   {
+    "name": "Isaiah Henry",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Leads the team in rebounds",
+    "source": "ESPN"
+   },
+   {
+    "name": "Rickey Ballard",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Graduate transfer from Grambling State",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Josh Osayanrhion",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Transferred from North Platte Community College",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Dante Kearse",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Transferred from The Citadel",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Nicholas McLean",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Came from Winston Salem Christian School",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Atakan Bicer",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Julius Matusek",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Freshman",
+    "note": "Played for Iskra Svit in Slovakia last season",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Corbin Pack",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Graduate transfer from Wingate; shot 45.1 percent on threes last season",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Matthew Sullivan",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Junior",
+    "note": "Transferred from Triton College",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Reid Celestin",
+    "pos": "F",
+    "salary": null,
+    "contract": null,
+    "through": "Senior",
+    "note": "Previously at Wesleyan University and San Diego City College",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Jack Walter",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": "Previously at The Citadel",
+    "source": "Queens Athletics"
+   },
+   {
+    "name": "Tyler Crider",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Matthew Walter",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Seamus Wilson",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": null,
+    "source": "ESPN"
+   },
+   {
+    "name": "Saif-Allah Zatari",
+    "pos": "G",
+    "salary": null,
+    "contract": null,
+    "through": "Sophomore",
+    "note": null,
+    "source": "ESPN"
+   }
+  ]
+ },
+ "proAlumni": {
+  "asOf": "2026-12-26",
+  "note": "Former Queens men's players found on pro teams this season or last. All are overseas, and the list may not be complete.",
+  "rows": [
+   {
+    "name": "Kenny Dye",
+    "pos": "G",
+    "team": "W\u00fcrzburg Baskets",
+    "league": "Germany",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Signed a two-year deal in June 2026; played in Romania last season",
+    "years": null,
+    "source": "W\u00fcrzburg Baskets"
+   },
+   {
+    "name": "Todd Withers",
+    "pos": "F",
+    "team": "Rostock Seawolves",
+    "league": "Germany",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Signed for 2026-27; an All-American at Queens in 2017-18",
+    "years": null,
+    "source": "Eurobasket"
+   },
+   {
+    "name": "Chris Ashby",
+    "pos": "G",
+    "team": "Hradec Kralove",
+    "league": "Czech Republic",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "First pro season after four years at Queens",
+    "years": "2022-2026",
+    "source": "Eurobasket"
+   },
+   {
+    "name": "Deyton Albury",
+    "pos": "G",
+    "team": "Fribourg Olympic",
+    "league": "Switzerland",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Signed June 2026; left Queens for Utah State in 2024",
+    "years": null,
+    "source": "Eurobasket"
+   },
+   {
+    "name": "Leo Colimerio",
+    "pos": "F",
+    "team": "Eltham Wildcats",
+    "league": "Australia (NBL1)",
+    "status": null,
+    "salary": null,
+    "contract": null,
+    "note": "Played there in the 2026 season; no newer team found",
+    "years": "2024-2025",
+    "source": "Eurobasket"
+   }
+  ]
+ },
+ "people": {
+  "asOf": "2026-12-26",
+  "players": {
+   "Nasir Mann": {
+    "hometown": "Gainesville, Florida",
+    "size": "6' 5\", 203 lbs"
+   },
+   "Caleb Jones": {
+    "hometown": "Savannah, Georgia",
+    "size": "6' 4\", 170 lbs"
+   },
+   "Jordan Watford": {
+    "hometown": "Lancaster, South Carolina",
+    "size": "6' 5\", 187 lbs"
+   },
+   "Avantae Parker": {
+    "hometown": "Columbia, South Carolina",
+    "size": "6' 9\", 207 lbs"
+   },
+   "Isaiah Henry": {
+    "hometown": "Charlotte, North Carolina",
+    "size": "6' 4\", 228 lbs"
+   },
+   "Rickey Ballard": {
+    "hometown": "Coral Springs, Florida",
+    "size": "6' 7\", 200 lbs"
+   },
+   "Josh Osayanrhion": {
+    "hometown": "Tralee, Ireland",
+    "size": "6' 8\", 212 lbs"
+   },
+   "Dante Kearse": {
+    "hometown": "Chesterfield, Virginia",
+    "size": "6' 4\", 193 lbs"
+   },
+   "Nicholas McLean": {
+    "hometown": "Del Valle, Texas",
+    "size": "6' 9\", 190 lbs"
+   },
+   "Atakan Bicer": {
+    "hometown": "Ankara, Turkey",
+    "size": "6' 10\", 222 lbs"
+   },
+   "Julius Matusek": {
+    "hometown": "Svit, Slovakia",
+    "size": "6' 9\", 230 lbs"
+   },
+   "Corbin Pack": {
+    "hometown": "Myrtle Beach, South Carolina",
+    "size": "6' 5\", 183 lbs"
+   },
+   "Matthew Sullivan": {
+    "hometown": "Baltimore, Maryland",
+    "size": "6' 5\", 184 lbs"
+   },
+   "Reid Celestin": {
+    "hometown": "Atlanta, Georgia",
+    "size": "6' 6\", 193 lbs"
+   },
+   "Jack Walter": {
+    "hometown": "Honolulu, Hawaii",
+    "size": "6' 2\", 195 lbs"
+   },
+   "Tyler Crider": {
+    "hometown": "Matthews, North Carolina",
+    "size": "6' 0\", 163 lbs"
+   },
+   "Matthew Walter": {
+    "hometown": "Honolulu, Hawaii",
+    "size": "6' 3\", 184 lbs"
+   },
+   "Seamus Wilson": {
+    "hometown": "Moscow, Idaho",
+    "size": "6' 0\", 175 lbs"
+   },
+   "Saif-Allah Zatari": {
+    "hometown": "Amman, Jordan",
+    "size": "6' 3\", 188 lbs"
+   }
+  },
+  "coaches": {
+   "Grant Leonard": {
+    "hometown": "Milwaukee, Wisconsin",
+    "recordHere": "81-71 since 2022",
+    "careerPro": null,
+    "careerCollege": "81-71 as a college head coach",
+    "postseason": "One NCAA Tournament (2026) and one College Basketball Invitational (2025)",
+    "stops": [
+     {
+      "years": "2022-present",
+      "team": "Queens",
+      "role": "Head coach",
+      "record": "81-71",
+      "note": "First ASUN tournament title and first NCAA Tournament trip"
+     },
+     {
+      "years": "2016-22",
+      "team": "Queens",
+      "role": "Associate head coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2013-16",
+      "team": "Queens",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2011-13",
+      "team": "Paine College",
+      "role": "First assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2009-10",
+      "team": "Flagler College",
+      "role": "Assistant role",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2006-09",
+      "team": "Texas-Pan American",
+      "role": "Assistant role",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2005-06",
+      "team": "Washington College",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [
+     {
+      "level": "College",
+      "team": "William Penn",
+      "years": "2002-04",
+      "note": null
+     }
+    ],
+    "highlights": [
+     "Led Queens to its first NCAA Tournament in March 2026, the first season the school was eligible.",
+     "Won 20 games in 2024-25 and 21 in 2025-26.",
+     "Helped Queens win three regular-season and two conference tournament titles as an assistant."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": "Extension signed April 2026, fully guaranteed",
+     "through": "2030-31",
+     "buyout": null,
+     "note": "Queens is a private school and did not announce the pay. It did say all the money is guaranteed.",
+     "source": "Queens Athletics"
+    },
+    "source": {
+     "title": "Queens Athletics",
+     "url": "https://queensathletics.com/sports/mens-basketball/roster/coaches/grant-leonard/2276"
+    }
+   },
+   "Dan Bailey": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2022-present",
+      "team": "Queens",
+      "role": "Assistant, associate head coach since May 2026",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Runs the offense.",
+     "Left Queens as the No. 2 scorer and rebounder in school history."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Queens is a private school and does not publish coaching pay.",
+     "source": null
+    },
+    "source": {
+     "title": "Queens Athletics",
+     "url": "https://queensathletics.com/news/2026/5/14/mens-basketball-dan-bailey-earns-promotion-to-associate-head-coach.aspx"
+    }
+   },
+   "Damian Dixon": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2024-present",
+      "team": "Queens",
+      "role": "Player development, then assistant coach and defensive coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": "2020-23",
+      "team": "Eckerd College",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Greensboro College",
+      "role": "Head junior varsity coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Runs the defense."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Queens is a private school and does not publish coaching pay.",
+     "source": null
+    },
+    "source": {
+     "title": "Queens Athletics",
+     "url": "https://queensathletics.com/staff-directory/damian-dixon/513"
+    }
+   },
+   "Sean Evans": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2025-present",
+      "team": "Queens",
+      "role": "Player development, then assistant coach and rebounding coordinator since June 2026",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Colorado Mesa",
+      "role": "Assistant coach",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Played four years at St. John's and reached the 2011 NCAA Tournament.",
+     "Went on to play professionally."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Queens is a private school and does not publish coaching pay.",
+     "source": null
+    },
+    "source": {
+     "title": "Queens Athletics",
+     "url": "https://queensathletics.com/news/2026/6/2/mens-basketball-sean-evans-elevated-to-assistant-coach-and-rebounding-coordinator.aspx"
+    }
+   },
+   "Amit Tailor": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": null,
+      "team": "Queens",
+      "role": "Director of advanced scouting, then assistant coach",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Grand Rapids Gold (G League)",
+      "role": "Staff member",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Santa Clara",
+      "role": "Video assistant and analytics coordinator",
+      "record": null,
+      "note": null
+     },
+     {
+      "years": null,
+      "team": "Clemson",
+      "role": "Video coordinator",
+      "record": null,
+      "note": "Six seasons"
+     },
+     {
+      "years": null,
+      "team": "Florida",
+      "role": "Assistant video coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Was on Clemson's staff for its 2018 Sweet 16 run.",
+     "Has a chemistry degree from Illinois."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Queens is a private school and does not publish coaching pay.",
+     "source": null
+    },
+    "source": {
+     "title": "Queens Athletics",
+     "url": "https://queensathletics.com/staff-directory/amit-tailor/526"
+    }
+   },
+   "Van Turner": {
+    "hometown": null,
+    "recordHere": null,
+    "careerPro": null,
+    "careerCollege": null,
+    "postseason": null,
+    "stops": [
+     {
+      "years": "2026-present",
+      "team": "Queens",
+      "role": "Assistant coach and shooting coordinator",
+      "record": null,
+      "note": null
+     }
+    ],
+    "played": [],
+    "highlights": [
+     "Former Queens player.",
+     "Played professionally for the Leicester Warriors in England."
+    ],
+    "pay": {
+     "salary": null,
+     "contract": null,
+     "through": null,
+     "buyout": null,
+     "note": "Queens is a private school and does not publish coaching pay.",
+     "source": null
+    },
+    "source": {
+     "title": "Queens Athletics",
+     "url": "https://queensathletics.com/news/2026/8/17/mens-basketball-queens-alum-van-turner-jr-returns-to-join-coaching-staff.aspx"
+    }
+   }
+  }
+ },
+ "seasons": [
+  {
+   "label": "2025-26",
+   "games": [
+    {
+     "date": "2025-11-03",
+     "opponent": "Winthrop",
+     "homeAway": "neutral",
+     "venue": "Rock Hill Sports & Event Center",
+     "city": "Rock Hill, SC",
+     "note": "Field of 68 Opening Day Marathon",
+     "result": "L",
+     "score": "74-81"
+    },
+    {
+     "date": "2025-11-05",
+     "opponent": "Lynchburg",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "87-76"
+    },
+    {
+     "date": "2025-11-08",
+     "opponent": "Villanova",
+     "homeAway": "away",
+     "venue": "Finneran Pavilion",
+     "city": "Villanova, PA",
+     "note": "Villanova Challenge",
+     "result": "L",
+     "score": "74-94"
+    },
+    {
+     "date": "2025-11-11",
+     "opponent": "Duquesne",
+     "homeAway": "away",
+     "venue": "UPMC Cooper Fieldhouse",
+     "city": "Pittsburgh, PA",
+     "note": "Villanova Challenge",
+     "result": "L",
+     "score": "81-87 (OT)"
+    },
+    {
+     "date": "2025-11-15",
+     "opponent": "Sacred Heart",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "81-64"
+    },
+    {
+     "date": "2025-11-20",
+     "opponent": "UNC Greensboro",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "note": "ASUN/SoCon Challenge",
+     "result": "W",
+     "score": "101-94"
+    },
+    {
+     "date": "2025-11-23",
+     "opponent": "Furman",
+     "homeAway": "away",
+     "venue": "Timmons Arena",
+     "city": "Greenville, SC",
+     "note": "ASUN/SoCon Challenge",
+     "result": "L",
+     "score": "79-90"
+    },
+    {
+     "date": "2025-11-28",
+     "opponent": "Virginia",
+     "homeAway": "away",
+     "venue": "John Paul Jones Arena",
+     "city": "Charlottesville, VA",
+     "result": "L",
+     "score": "69-94"
+    },
+    {
+     "date": "2025-12-03",
+     "opponent": "Gardner-Webb",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "107-74"
+    },
+    {
+     "date": "2025-12-12",
+     "opponent": "South Carolina State",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "102-78"
+    },
+    {
+     "date": "2025-12-14",
+     "opponent": "Wake Forest",
+     "homeAway": "away",
+     "venue": "LJVM Coliseum",
+     "city": "Winston-Salem, NC",
+     "result": "L",
+     "score": "73-111"
+    },
+    {
+     "date": "2025-12-16",
+     "opponent": "Arkansas",
+     "homeAway": "away",
+     "venue": "Bud Walton Arena",
+     "city": "Fayetteville, AR",
+     "result": "L",
+     "score": "80-108"
+    },
+    {
+     "date": "2025-12-29",
+     "opponent": "Auburn",
+     "homeAway": "away",
+     "venue": "Neville Arena",
+     "city": "Auburn, AL",
+     "result": "L",
+     "score": "65-106"
+    },
+    {
+     "date": "2026-01-01",
+     "opponent": "Eastern Kentucky",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "91-89"
+    },
+    {
+     "date": "2026-01-03",
+     "opponent": "Bellarmine",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "98-76"
+    },
+    {
+     "date": "2026-01-08",
+     "opponent": "Jacksonville",
+     "homeAway": "away",
+     "venue": "Swisher Gymnasium",
+     "city": "Jacksonville, FL",
+     "result": "W",
+     "score": "77-51"
+    },
+    {
+     "date": "2026-01-10",
+     "opponent": "North Florida",
+     "homeAway": "away",
+     "venue": "UNF Arena",
+     "city": "Jacksonville, FL",
+     "result": "W",
+     "score": "89-82"
+    },
+    {
+     "date": "2026-01-15",
+     "opponent": "Florida Gulf Coast",
+     "homeAway": "away",
+     "venue": "Alico Arena",
+     "city": "Fort Myers, FL",
+     "result": "W",
+     "score": "85-74"
+    },
+    {
+     "date": "2026-01-17",
+     "opponent": "Stetson",
+     "homeAway": "away",
+     "venue": "Insight Credit Union Arena at Edmunds Center",
+     "city": "DeLand, FL",
+     "result": "W",
+     "score": "87-81"
+    },
+    {
+     "date": "2026-01-21",
+     "opponent": "North Alabama",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "87-62"
+    },
+    {
+     "date": "2026-01-24",
+     "opponent": "West Georgia",
+     "homeAway": "away",
+     "venue": "The Coliseum",
+     "city": "Carrollton, GA",
+     "result": "L",
+     "score": "66-74"
+    },
+    {
+     "date": "2026-01-28",
+     "opponent": "Central Arkansas",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "L",
+     "score": "90-100"
+    },
+    {
+     "date": "2026-01-31",
+     "opponent": "Bellarmine",
+     "homeAway": "away",
+     "venue": "Knights Hall",
+     "city": "Louisville, KY",
+     "result": "L",
+     "score": "75-78"
+    },
+    {
+     "date": "2026-02-05",
+     "opponent": "Jacksonville",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "93-84"
+    },
+    {
+     "date": "2026-02-07",
+     "opponent": "North Florida",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "91-72"
+    },
+    {
+     "date": "2026-02-11",
+     "opponent": "Austin Peay",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "L",
+     "score": "87-95"
+    },
+    {
+     "date": "2026-02-14",
+     "opponent": "Lipscomb",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "87-81"
+    },
+    {
+     "date": "2026-02-18",
+     "opponent": "North Alabama",
+     "homeAway": "away",
+     "venue": "CB&S Bank Arena at Flowers Hall",
+     "city": "Florence, AL",
+     "result": "W",
+     "score": "85-78"
+    },
+    {
+     "date": "2026-02-21",
+     "opponent": "West Georgia",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "91-84"
+    },
+    {
+     "date": "2026-02-25",
+     "opponent": "Eastern Kentucky",
+     "homeAway": "away",
+     "venue": "Baptist Health Arena",
+     "city": "Richmond, KY",
+     "result": "W",
+     "score": "96-79"
+    },
+    {
+     "date": "2026-02-28",
+     "opponent": "Central Arkansas",
+     "homeAway": "away",
+     "venue": "Farris Center",
+     "city": "Conway, AR",
+     "result": "L",
+     "score": "79-84"
+    },
+    {
+     "date": "2026-03-06",
+     "opponent": "West Georgia",
+     "homeAway": "neutral",
+     "venue": "VyStar Veterans Memorial Arena",
+     "city": "Jacksonville, FL",
+     "note": "ASUN Championship, Quarterfinal",
+     "result": "W",
+     "score": "71-63"
+    },
+    {
+     "date": "2026-03-07",
+     "opponent": "Austin Peay",
+     "homeAway": "neutral",
+     "venue": "VyStar Veterans Memorial Arena",
+     "city": "Jacksonville, FL",
+     "note": "ASUN Championship, Semifinal",
+     "result": "W",
+     "score": "90-83"
+    },
+    {
+     "date": "2026-03-08",
+     "opponent": "Central Arkansas",
+     "homeAway": "neutral",
+     "venue": "VyStar Veterans Memorial Arena",
+     "city": "Jacksonville, FL",
+     "note": "ASUN Championship, Final",
+     "result": "W",
+     "score": "98-93 (OT)"
+    },
+    {
+     "date": "2026-03-20",
+     "opponent": "Purdue",
+     "homeAway": "neutral",
+     "venue": "Enterprise Center",
+     "city": "St. Louis, MO",
+     "note": "NCAA Tournament, West Region, 1st Round",
+     "post": true,
+     "result": "L",
+     "score": "71-104"
+    }
+   ]
+  },
+  {
+   "label": "2026-27",
+   "games": [
+    {
+     "date": "2026-11-02",
+     "opponent": "Winthrop",
+     "homeAway": "neutral",
+     "venue": "Rock Hill Sports & Event Center",
+     "city": "Rock Hill, SC",
+     "note": "Field of 68 Opening Day Marathon",
+     "result": "W",
+     "score": "103-98"
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Loyola Marymount",
+     "homeAway": "away",
+     "venue": "Gersten Pavilion",
+     "city": "Los Angeles, CA",
+     "result": "W",
+     "score": "96-95"
+    },
+    {
+     "date": "2026-11-06",
+     "opponent": "Oklahoma State",
+     "homeAway": "away",
+     "venue": "Gallagher-Iba Arena",
+     "city": "Stillwater, OK",
+     "result": "L",
+     "score": "68-118"
+    },
+    {
+     "date": "2026-11-10",
+     "opponent": "BYU",
+     "homeAway": "away",
+     "venue": "Marriott Center",
+     "city": "Provo, UT",
+     "result": "L",
+     "score": "82-98"
+    },
+    {
+     "date": "2026-11-14",
+     "opponent": "Wofford",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "97-92"
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "LSU",
+     "homeAway": "away",
+     "venue": "Pete Maravich Assembly Center",
+     "city": "Baton Rouge, LA",
+     "result": "L",
+     "score": "75-106"
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "Wofford",
+     "homeAway": "away",
+     "venue": "Jerry Richardson Indoor Stadium",
+     "city": "Spartanburg, SC",
+     "result": "L",
+     "score": "77-86"
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "Houston",
+     "homeAway": "away",
+     "venue": "Fertitta Center",
+     "city": "Houston, TX",
+     "result": "L",
+     "score": "60-95"
+    },
+    {
+     "date": "2026-12-02",
+     "opponent": "Coastal Carolina",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "86-62"
+    },
+    {
+     "date": "2026-12-05",
+     "opponent": "Gardner-Webb",
+     "homeAway": "away",
+     "venue": "Paul Porter Arena",
+     "city": "Boiling Springs, NC",
+     "result": "W",
+     "score": "86-75"
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "Colorado State",
+     "homeAway": "away",
+     "venue": "Moby Arena",
+     "city": "Fort Collins, CO",
+     "result": "L",
+     "score": "85-88"
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "Baylor",
+     "homeAway": "away",
+     "venue": "Foster Pavilion",
+     "city": "Waco, TX",
+     "result": "L",
+     "score": "60-85"
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "Sacred Heart",
+     "homeAway": "away",
+     "venue": "William H. Pitt Center",
+     "city": "Fairfield, CT",
+     "result": "W",
+     "score": "89-85"
+    },
+    {
+     "date": "2026-12-16",
+     "opponent": "UNC Asheville",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "result": "W",
+     "score": "76-58"
+    },
+    {
+     "date": "2026-12-19",
+     "opponent": "North Alabama",
+     "homeAway": "away",
+     "venue": "CB&S Bank Arena at Flowers Hall",
+     "city": "Florence, AL",
+     "result": "W",
+     "score": "84-68"
+    },
+    {
+     "date": "2026-12-21",
+     "opponent": "West Georgia",
+     "homeAway": "away",
+     "venue": "The Coliseum",
+     "city": "Carrollton, GA",
+     "result": "L",
+     "score": "92-98"
+    },
+    {
+     "date": "2026-12-31",
+     "opponent": "Austin Peay",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "2:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-02",
+     "opponent": "Eastern Kentucky",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "2:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-09",
+     "opponent": "West Florida",
+     "homeAway": "away",
+     "venue": "UWF Field House",
+     "city": "Pensacola, FL",
+     "time": "2:30 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-14",
+     "opponent": "Jacksonville",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-16",
+     "opponent": "North Florida",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "3:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-21",
+     "opponent": "Stetson",
+     "homeAway": "away",
+     "venue": "Insight Credit Union Arena at Edmunds Center",
+     "city": "DeLand, FL",
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-23",
+     "opponent": "Florida Gulf Coast",
+     "homeAway": "away",
+     "venue": "Alico Arena",
+     "city": "Fort Myers, FL",
+     "time": "2:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-28",
+     "opponent": "Bellarmine",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-01-30",
+     "opponent": "Lipscomb",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "3:00 PM ET",
+     "tv": "ESPN+"
+    },
+    {
+     "date": "2027-02-06",
+     "opponent": "West Florida",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "3:00 PM ET"
+    },
+    {
+     "date": "2027-02-11",
+     "opponent": "North Florida",
+     "homeAway": "away",
+     "venue": "UNF Arena",
+     "city": "Jacksonville, FL",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-02-13",
+     "opponent": "Jacksonville",
+     "homeAway": "away",
+     "venue": "Swisher Gymnasium",
+     "city": "Jacksonville, FL",
+     "time": "3:00 PM ET"
+    },
+    {
+     "date": "2027-02-18",
+     "opponent": "Florida Gulf Coast",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "7:00 PM ET"
+    },
+    {
+     "date": "2027-02-20",
+     "opponent": "Stetson",
+     "homeAway": "home",
+     "venue": "Curry Arena",
+     "city": "Charlotte, NC",
+     "time": "3:00 PM ET"
+    },
+    {
+     "date": "2027-02-25",
+     "opponent": "Lipscomb",
+     "homeAway": "away",
+     "venue": "Allen Arena",
+     "city": "Nashville, TN",
+     "time": "8:00 PM ET"
+    },
+    {
+     "date": "2027-02-27",
+     "opponent": "Bellarmine",
+     "homeAway": "away",
+     "venue": "Knights Hall",
+     "city": "Louisville, KY",
+     "time": "2:00 PM ET"
+    }
+   ]
+  }
+ ]
+}
