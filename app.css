@@ -536,3 +536,7 @@ h2{font:700 21px/1.2 var(--body);letter-spacing:-.01em}
 .mons{margin-bottom:10px}.mh{display:flex;justify-content:space-between;align-items:baseline}.mh .muted{font-weight:600;font-variant-numeric:tabular-nums}.sn{margin-top:14px}.fullsch{margin:18px 0 26px}.fullsch .btn{width:100%;justify-content:center}
 .tagk.nxt{background:var(--flag);color:var(--flagink)}.gt b .tagk{white-space:normal}
 .tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:12px 0;align-items:start}.won{display:grid;justify-items:end;text-align:right;max-width:150px;font-variant-numeric:tabular-nums}
+/* The Bloodlines wordmark: the logo's own lettering, colored to suit light or dark */
+.brand .logo{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 1px rgba(20,20,20,.16)}
+.wm{position:relative;display:block;width:136px;height:44px}.wm::before,.wm::after{content:"";position:absolute;inset:0;background:var(--ink);-webkit-mask:url(icons/word-main.png) center/contain no-repeat;mask:url(icons/word-main.png) center/contain no-repeat}
+.wm::after{background:#E0162B;-webkit-mask-image:url(icons/word-sub.png);mask-image:url(icons/word-sub.png)}
