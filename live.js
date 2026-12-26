@@ -40,9 +40,11 @@
   const tune = (g, old) => { const w = objs(old).slice(), out = g.tv.filter(n => !w.some(x => strip(x.name).includes(strip(n)) || strip(n).includes(strip(x.name)))).map(n => ({ name: n, kind: kindOf(n) })); const f = out.filter(x => objs([g]).some(y => y.theirs.includes(x.name))); return out.filter(x => !f.includes(x)).concat(w, f); };
 
   /* Lay the feed over the daily sheet. The sheet keeps the previews, keys and stories; the feed wins on facts that move. */
-  function lay(id, d) {
+  /* Newer results and headlines than the morning write-up knew about go on top of it. */
+  const lay = (id, d) => { let x = lay0(id, d); if (!x || !T[id]) return x; if (x.late) x = OWN.newer(T[id], x); if (!T[id].x && wire[id] && wire[id].a) x = Object.assign({}, x, { news: OWN.freshNews(T[id], x, wire[id].a) }); return x; };
+  function lay0(id, d) {
     if (!d) return d;
-    d = Object.assign({}, d);
+    d = Object.assign({}, OWN.dated(d));
     const T0 = results[id] || {}, g = ev[id];
     if (g && g.state === "post") T0[g.eid] = g; results[id] = T0;
     for (const f of Object.values(T0).sort((a, b) => a.date < b.date ? -1 : 1)) {
@@ -52,7 +54,7 @@
       d.schedule = row ? d.schedule.map(x => x === row ? Object.assign({}, x, facts) : x) : d.schedule.concat(facts);
       if (!was || !was.date || was.date < f.date || (was.date === f.date && !was.score)) {
         d.lastGame = Object.assign({}, facts, { opponentRecord: f.opponentRecord, summary: f.recap || ({ W: "They won", L: "They lost", T: "They tied" })[res] + " " + score + ".", performers: f.leaders, ls: f.ls, lt: f.lt });
-        if (!known) { const m = /^([WLT])\s*(\d+)/.exec(txt(d.streak)); d.streak = res + (m && m[1] === res ? +m[2] + 1 : 1); }
+        if (!known) { d.late = true; const m = /^([WLT])\s*(\d+)/.exec(txt(d.streak)); d.streak = res + (m && m[1] === res ? +m[2] + 1 : 1); }
       }
       if (d.nextGame && near(d.nextGame.date, f.date) && sameTeam(d.nextGame.opponent, f.opponent)) d.nextGame = Object.assign({}, d.nextGame, { state: "post", date: f.date });
     }
@@ -75,11 +77,12 @@
     return d;
   }
   const raw = {}; // the untouched daily sheets, so a relay of the feed never stacks on an earlier one
+  const wire = {}; let soonT = 0; const redraw = () => { clearTimeout(soonT); soonT = setTimeout(() => render(), 400); };
   const show = id => { if (raw[id]) S.d[id] = lay(id, raw[id]); };
   const clean0 = clean; clean = x => { const d = clean0(x); if (d && MAP[d.id]) { raw[d.id] = d; return lay(d.id, d); } return d; };
 
   /* A team's season. The feed's shorter "team" page can't be used: it doesn't allow other websites to read it, so a browser refuses the answer. */
-  const kept = {}, season = id => { const k = kept[id]; if (k && Date.now() - k.at < 9e4) return k.p; const u = MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule", mo = new Date().getMonth(), warm = (/mlb/.test(u) && (mo > 9 || mo < 3)) || (/nfl/.test(u) && mo === 7), p = warm ? Promise.all([get(u), get(u + "?seasontype=1").catch(() => ({}))]).then(([a, b]) => Object.assign({}, a, { events: objs(b.events).filter(e => !objs(a.events).some(x => x.id === e.id)).concat(objs(a.events)) })) : get(u); kept[id] = { at: Date.now(), p }; p.catch(() => { delete kept[id]; }); return p; };
+  const kept = {}, season = id => { const k = kept[id]; if (k && Date.now() - k.at < 9e4) return k.p; const u = MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule", mo = new Date().getMonth(), warm = (/mlb/.test(u) && (mo > 9 || mo < 3)) || (/nfl/.test(u) && mo === 7), p = warm ? Promise.all([get(u), get(u + "?seasontype=1").catch(() => ({}))]).then(([a, b]) => Object.assign({}, a, { events: objs(b.events).filter(e => !objs(a.events).some(x => x.id === e.id)).concat(objs(a.events)) })) : /soccer/.test(u) ? Promise.all([get(u), get(u + "?fixture=true").catch(() => ({}))]).then(([a, b]) => Object.assign({}, a, { events: objs(a.events).concat(objs(b.events).filter(e => !objs(a.events).some(x => x.id === e.id))) })) : get(u); kept[id] = { at: Date.now(), p }; p.catch(() => { delete kept[id]; }); return p; };
   /* A picked team has no written sheet, so one is made from the feed: season, record, standings and headlines. */
   const side = {}, V2 = window.ESPN_V2 || "https://site.api.espn.com/apis/v2/sports/";
   const fetchV2 = async p => { const r = await fetch(V2 + p); if (!r.ok) throw new Error(r.status); return r.json(); };
@@ -91,6 +94,9 @@
       Promise.all([get(p + "/news?team=" + t.eid + "&limit=20").then(n => { s.news = objs(n.articles); }).catch(() => {}), fetchV2(p + "/standings" + (t.college ? "?group=" + grp : /nfl|mlb/.test(p) ? "?level=3" : "")).then(x => { s.stand = x; }).catch(() => {})]).then(() => { raw[id] = clean0(Object.assign({}, raw[id], OWN.sides(t, s))); show(id); OWN.keep(id, raw[id]); render(); }); }
     OWN.keep(id, raw[id]);
   }
+  /* Someone opened a team they don't follow: fetch it now, and keep it fresh only while it's on screen. */
+  const looking = id => TEAMS.includes(T[id]) || route().id === id;
+  OWN.visit = id => { if (MAP[id] || !T[id] || !T[id].x) return; MAP[id] = [SETUP.LG[T[id].lk].p, T[id].eid]; one(id).then(() => gaps(id)).catch(() => { delete MAP[id]; S.miss = Object.assign({}, S.miss, { [id]: 1 }); }).then(() => { show(id); render(); }); };
   for (const t of TEAMS) if (t.x) { const k = OWN.kept(t.id), d = k && clean0(k); if (d) { raw[t.id] = d; S.d[t.id] = d; } }
 
   async function one(id) { // which game is next or on, then that game's full line
@@ -132,9 +138,9 @@
   const tourOn = () => Object.values(S.tl || {}).some(x => x.on);
   async function tick(full) {
     if (busy || !S.loaded) { clearTimeout(timer); timer = setTimeout(() => tick(full), 300); return; } busy = true; full = full || Date.now() - lastFull > 10 * 6e4;
-    const ids = Object.keys(MAP), before = JSON.stringify([ev, results, offs, S.tl, S.liveBad]); hit = miss0 = 0; const run = p => p.catch(() => {});
+    const ids = Object.keys(MAP).filter(looking), before = JSON.stringify([ev, results, offs, S.tl, S.liveBad]); hit = miss0 = 0; const run = p => p.catch(() => {});
     try {
-      if (full) OWN.pull(get, fetchV2);
+      if (full) { OWN.pull(get, fetchV2); for (const id of ids) if (!T[id].x && !(wire[id] && Date.now() - wire[id].at < 18e5)) { wire[id] = { at: Date.now(), a: (wire[id] || {}).a }; get(MAP[id][0] + "/news?team=" + MAP[id][1] + "&limit=20").then(n => { wire[id].a = objs(n.articles); show(id); redraw(); }).catch(() => { wire[id].at = 0; }); } }
       await Promise.all(full ? ids.map(id => run(one(id).then(() => gaps(id)))) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) ev[id] = g; }))));
       if (full || tourOn()) await Promise.all(Object.keys(TOURS).map(id => run(tour(id))));
       if (hit) { S.liveAt = Date.now(); S.liveBad = false; } else if (miss0) { S.liveBad = true; S.liveAt = 0; }
@@ -148,4 +154,5 @@
   document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") { clearTimeout(timer); return; } if (Date.now() - lastSheets > 15 * 6e4) { lastSheets = Date.now(); reloadSheets(); } tick(Date.now() - lastFull > 6e4); });
   S.web = true; S.liveTick = tick; tick(true);
 }
+OWN.start();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
