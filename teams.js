@@ -121,7 +121,7 @@ window.TEAMLIST = {
     ["239","BAY","Baylor","Baylor","Bears","154734","ffb81c",1,0],
     ["91","BELL","Bellarmine","Bellarmine","Knights","000000","",1,0],
     ["2057","BEL","Belmont","Belmont","Bruins","182142","c9262d",1,0],
-    ["2065","BCU","Bethune","Bethune-Cookman","Wildcats","7b1831","e9aa12",1,0],
+    ["2065","BCU","Bethune-Cookman","Bethune-Cookman","Wildcats","7b1831","e9aa12",1,0],
     ["2066","BING","Binghamton","Binghamton","Bearcats","00614A","f0f0f0",1,0],
     ["68","BOIS","Boise St","Boise State","Broncos","0033a0","d64309",1,0],
     ["103","BC","Boston College","Boston College","Eagles","8c2232","dbcca6",1,0],

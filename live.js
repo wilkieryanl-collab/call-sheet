@@ -5,7 +5,7 @@
   const F = "football/college-football", H = "basketball/mens-college-basketball";
   const MAP = { braves: ["baseball/mlb", 15], falcons: ["football/nfl", 1], hawks: ["basketball/nba", 1], "fsu-fb": [F, 52], "fsu-bb": [H, 52], "appstate-fb": [F, 2026], "appstate-bb": [H, 2026], "uga-fb": [F, 61], "uga-bb": [H, 61], "bama-fb": [F, 333], "bama-bb": [H, 333], "queens-bb": [H, 2511] };
   const TOURS = { pga: "golf/pga", atp: "tennis/atp", wta: "tennis/wta" };
-  const ev = {}, results = {}; // the feed's current game per team, and finals the daily sheet doesn't have yet
+  const ev = {}, results = {}, offs = {}; // the feed's current game per team, and finals the daily sheet doesn't have yet
   let hit = 0, miss0 = 0; // answers and failures since the last check
   const get = async p => { const c = new AbortController(), k = setTimeout(() => c.abort(), 12000); try { const r = await fetch(B + p, { signal: c.signal }); if (!r.ok) throw new Error(r.status); const j = await r.json(); hit++; return j; } catch (e) { miss0++; throw e; } finally { clearTimeout(k); } };
   const etDay = d => { const o = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date(d)).map(x => [x.type, x.value])); return o.year + "-" + o.month + "-" + o.day; };
@@ -17,9 +17,9 @@
   function read(id, e) {
     const c = objs(e.competitions)[0], my = String(MAP[id][1]); if (!c) return null;
     const us = objs(c.competitors).find(x => String(isO(x.team) ? x.team.id : x.id) === my), them = objs(c.competitors).find(x => x !== us); if (!us || !them) return null;
-    const st = (c.status || e.status || {}).type || {}, state = /postponed|canceled|suspended/i.test(st.name) ? "off" : st.state, day = c.timeValid === false ? txt(e.date).slice(0, 10) : etDay(e.date);
-    const tv = [...new Set(objs(c.broadcasts).flatMap(b => Array.isArray(b.names) ? b.names : isO(b.media) ? [b.media.shortName] : []).map(txt).filter(Boolean))], v = isO(c.venue) ? c.venue : {}, ad = isO(v.address) ? v.address : {};
-    const g = { eid: txt(e.id), warm: ((e.seasonType || {}).type || (e.season || {}).type) === 1, state, date: day, time: c.timeValid === false ? null : etTime(e.date), opponent: txt(them.team.displayName), homeAway: c.neutralSite ? "neutral" : us.homeAway, opponentRecord: recOf(them), venue: txt(v.fullName), city: joinPlace(ad), tv, us: pts(us), them: pts(them), rec: recOf(us), detail: txt(st.shortDetail || st.detail), long: txt(st.detail || st.shortDetail), abbr: txt(us.team.abbreviation), opAbbr: txt(them.team.abbreviation) };
+    const st = (c.status || e.status || {}).type || {}, offw = (/postponed|cancell?ed|suspended|delayed_?to/i.exec(st.name) || [""])[0].replace(/cancell?ed/i, "Called off"), state = offw ? "off" : st.state, day = c.timeValid === false ? txt(e.date).slice(0, 10) : etDay(e.date);
+    const mk = b => txt(isO(b.market) ? b.market.type : b.market).toLowerCase(), far = b => /^(home|away)$/.test(mk(b)) && mk(b) !== us.homeAway, nmOf = b => (Array.isArray(b.names) ? b.names : isO(b.media) ? [b.media.shortName] : []).map(txt), theirs = objs(c.broadcasts).filter(far).flatMap(nmOf), tv = [...new Set(objs(c.broadcasts).slice().sort((a, b) => far(a) - far(b)).flatMap(b => Array.isArray(b.names) ? b.names : isO(b.media) ? [b.media.shortName] : []).map(txt).filter(Boolean))], v = isO(c.venue) ? c.venue : {}, ad = isO(v.address) ? v.address : {};
+    const g = { eid: txt(e.id), offw: offw && Cap(offw.toLowerCase()), warm: ((e.seasonType || {}).type || (e.season || {}).type) === 1, state, date: day, time: c.timeValid === false ? null : etTime(e.date), opponent: txt(them.team.displayName), homeAway: c.neutralSite ? "neutral" : us.homeAway, opponentRecord: recOf(them), theirs, venue: txt(v.fullName), city: joinPlace(ad), tv, us: pts(us), them: pts(them), rec: recOf(us), detail: txt(st.shortDetail || st.detail), long: txt(st.detail || st.shortDetail), abbr: txt(us.team.abbreviation), opAbbr: txt(them.team.abbreviation) };
     const lsOf = x => objs(x.linescores).map(p => txt(p.displayValue) || txt(p.value)); g.ls = lsOf(us); g.lt = lsOf(them);
     const o = objs(c.odds)[0], side = us.homeAway === "home" ? "home" : "away";
     if (o) { const p = k => { const z = isO(o[k]) && isO(o[k][side]) ? o[k][side].close || o[k][side].open : null; return z || {}; }, n = num(o.spread), line = txt(p("pointSpread").line) || (n == null ? "" : (x => (x > 0 ? "+" : "") + x)(side === "home" ? n : -n));
@@ -35,7 +35,7 @@
   const sameTeam = (a, b) => { const A = word(a), Bb = word(b); return A.some(w => Bb.includes(w) && !/^(state|university|new|san|los|city|north|south|west|east)$/.test(w)); };
   const kindOf = n => /\+|peacock|prime|netflix|league pass|\.tv|max$|app$|stream/i.test(n) ? "Streaming" : "TV";
   const strip = n => slug(n).replace(/-/g, "");
-  const tune = (g, old) => { const w = objs(old).slice(), out = g.tv.filter(n => !w.some(x => strip(x.name).includes(strip(n)) || strip(n).includes(strip(x.name)))).map(n => ({ name: n, kind: kindOf(n) })); return out.concat(w); };
+  const tune = (g, old) => { const w = objs(old).slice(), out = g.tv.filter(n => !w.some(x => strip(x.name).includes(strip(n)) || strip(n).includes(strip(x.name)))).map(n => ({ name: n, kind: kindOf(n) })); const f = out.filter(x => objs([g]).some(y => y.theirs.includes(x.name))); return out.filter(x => !f.includes(x)).concat(w, f); };
 
   /* Lay the feed over the daily sheet. The sheet keeps the previews, keys and stories; the feed wins on facts that move. */
   function lay(id, d) {
@@ -49,11 +49,15 @@
       const facts = { date: f.date, opponent: row ? row.opponent : f.opponent, homeAway: row && row.homeAway || f.homeAway, venue: f.venue, city: f.city, result: res, score };
       d.schedule = row ? d.schedule.map(x => x === row ? Object.assign({}, x, facts) : x) : d.schedule.concat(facts);
       if (!was || !was.date || was.date < f.date || (was.date === f.date && !was.score)) {
-        d.lastGame = Object.assign({}, facts, { summary: f.recap || ({ W: "They won", L: "They lost", T: "They tied" })[res] + " " + score + ".", performers: f.leaders, ls: f.ls, lt: f.lt });
+        d.lastGame = Object.assign({}, facts, { opponentRecord: f.opponentRecord, summary: f.recap || ({ W: "They won", L: "They lost", T: "They tied" })[res] + " " + score + ".", performers: f.leaders, ls: f.ls, lt: f.lt });
         if (!known) { const m = /^([WLT])\s*(\d+)/.exec(txt(d.streak)); d.streak = res + (m && m[1] === res ? +m[2] + 1 : 1); }
       }
       if (d.nextGame && near(d.nextGame.date, f.date) && sameTeam(d.nextGame.opponent, f.opponent)) d.nextGame = Object.assign({}, d.nextGame, { state: "post", date: f.date });
     }
+    /* A game that was called off says so, and is never shown as being played. */
+    const no = Object.assign({}, offs[id]); if (g && g.state === "off") no[g.date] = { w: g.offw, o: g.opponent };
+    const mark = x => { const f = x && !x.result && no[x.date]; return f && sameTeam(x.opponent, f.o) ? Object.assign({}, x, { state: "off", time: f.w, watch: [], tv: null, odds: null, keysUs: [], stakes: "" }) : x; };
+    if (Object.keys(no).length) { d.nextGame = mark(d.nextGame); d.schedule = d.schedule.map(mark); }
     if (!g || (g.warm && g.state === "pre" && days(g.date) > 14 && d.nextGame)) return d;
     if (!g.warm && /^\d+-\d+/.test(g.rec) && !(d.phase === "offseason" && g.state === "pre")) d.record = g.rec;
     if (g.state === "pre" || g.state === "in") {
@@ -86,7 +90,7 @@
     const d = raw[id], cur = ev[id]; if (!d || (cur && cur.state === "in")) return;
     const due = x => { if (!x || !x.date || x.result || days(x.date) > 0 || days(x.date) < -10) return false; const s = start(x); return !(s && s > Date.now()) && !(cur && cur.date === x.date) && !Object.values(results[id] || {}).some(r => r.date === x.date) && !(d.lastGame && d.lastGame.date >= x.date); };
     if (![d.nextGame, ...d.schedule].some(due)) return;
-    const L = objs((await get(MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule")).events).map(e => read(id, e)).filter(g => g && g.state !== "off" && days(g.date) <= 0 && days(g.date) >= -10 && !(results[id] || {})[g.eid] && !(d.lastGame && d.lastGame.date >= g.date));
+    const L = objs((await get(MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule")).events).map(e => read(id, e)).filter(g => { if (g && g.state === "off") { (offs[id] ||= {})[g.date] = { w: g.offw, o: g.opponent }; return false; } return true; }).filter(g => g && days(g.date) <= 0 && days(g.date) >= -10 && !(results[id] || {})[g.eid] && !(d.lastGame && d.lastGame.date >= g.date));
     for (const g of L) {
       const f = g.state === "pre" && days(g.date) < -1 ? null : await game(id, g.eid).catch(() => null) || g; if (!f) continue;
       if (f.state === "in") ev[id] = f; else if (f.state === "post") (results[id] ||= {})[g.eid] = f;
@@ -112,13 +116,13 @@
   const tourOn = () => Object.values(S.tl || {}).some(x => x.on);
   async function tick(full) {
     if (busy || !S.loaded) { clearTimeout(timer); timer = setTimeout(() => tick(full), 300); return; } busy = true; full = full || Date.now() - lastFull > 10 * 6e4;
-    const ids = Object.keys(MAP), before = JSON.stringify([ev, results, S.tl, S.liveBad]); hit = miss0 = 0; const run = p => p.catch(() => {});
+    const ids = Object.keys(MAP), before = JSON.stringify([ev, results, offs, S.tl, S.liveBad]); hit = miss0 = 0; const run = p => p.catch(() => {});
     try {
       await Promise.all(full ? ids.map(id => run(one(id).then(() => gaps(id)))) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) ev[id] = g; }))));
       if (full || tourOn()) await Promise.all(Object.keys(TOURS).map(id => run(tour(id))));
       if (hit) { S.liveAt = Date.now(); S.liveBad = false; } else if (miss0) { S.liveBad = true; S.liveAt = 0; }
       if (full && hit) lastFull = Date.now();
-      if (before !== JSON.stringify([ev, results, S.tl, S.liveBad])) { ids.forEach(show); render(); }
+      if (before !== JSON.stringify([ev, results, offs, S.tl, S.liveBad])) { ids.forEach(show); render(); }
     } catch (_) { S.liveBad = true; } finally { busy = false; again(); }
   }
   /* 15 seconds during a game, a minute otherwise; nothing while the app is in the background. */
