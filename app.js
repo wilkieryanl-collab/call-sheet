@@ -17,6 +17,7 @@ const I = {
   out: svg('<path d="M9 5h10v10M19 5L6 18"/>'), back: svg('<path d="M15 5l-7 7 7 7"/>'), chev: svg('<path d="M9 5l7 7-7 7"/>'),
   explore: svg('<circle cx="12" cy="12" r="9"/><path d="M15.500 8.500l-2 5-5 2 2-5z"/>', 1.7), plus: svg('<path d="M12 5v14M5 12h14"/>'),
   pin: svg('<path d="M12 21c4.500-5 7-8.500 7-11.500a7 7 0 10-14 0C5 12.500 7.500 16 12 21z"/><circle cx="12" cy="9.500" r="2.300"/>', 1.8), tv: svg('<rect x="3" y="6" width="18" height="12" rx="2.500"/><path d="M8 21h8"/>', 1.8), line: svg('<path d="M4 17l5-5 4 3 7-8M15 7h5v5"/>', 1.8),
+  setup: svg('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>', 1.8), more: svg('<circle cx="5" cy="12" r="1.300"/><circle cx="12" cy="12" r="1.300"/><circle cx="19" cy="12" r="1.300"/>', 2.2), check: svg('<path d="M5 12.500l4.500 4.500L19 7.500"/>', 2.4),
   play: svg('<path d="M7 4.500v15l12-7.500z"/>'), refresh: svg('<path d="M20 11a8 8 0 10-2 6M20 5v6h-6"/>')
 };
 const TEAMS = [
@@ -36,6 +37,7 @@ const TEAMS = [
   { id: "atp", code: "ATP", lk: "tennis", nm: "Men's tennis", full: "Men's tennis", lg: "ATP Tour", sport: "tennis", c: "#CFE23A", f: "#12210F", t: "#0B6E99", grp: "Tennis", tour: 1 },
   { id: "wta", code: "WTA", lk: "tennis", nm: "Women's tennis", full: "Women's tennis", lg: "WTA Tour", sport: "tennis", c: "#CFE23A", f: "#12210F", t: "#8A4FBF", grp: "Tennis", tour: 1 }
 ];
+if (window.SETUP) SETUP.shape(TEAMS);
 /* The words that differ between the golf and tennis pages. */
 const TW = t => t.sport === "tennis" ? { on: "the " + (t.id === "atp" ? "men's (ATP)" : "women's (WTA)") + " pro tennis tour", one: "Player", many: "Players", team: "Team tennis", around: "Around tennis", purse: "Prize money", pay: "Prize money", grass: "#1F6B45" } : { on: "the PGA Tour", one: "Golfer", many: "Golfers", team: "Team golf", around: "Around golf", purse: "Prize money", pay: "Prize money", grass: "#1F6B45" };
 const LEAGUES = [["nfl", "NFL"], ["nba", "NBA"], ["mlb", "MLB"], ["cfb", "College football"], ["cbb", "College basketball"], ["pga", "PGA Tour"], ["tennis", "Tennis"]];
@@ -45,6 +47,8 @@ const T = Object.fromEntries(TEAMS.map(t => [t.id, t]));
 const CLUBS = TEAMS.filter(t => !t.tour);
 const TIERS = ["Bottom tier", "Rebuilding", "Middle of the pack", "Bubble", "Playoff team", "Title contender"];
 const TABS = { sched: "Schedule", game: "Next game", ranks: "Where they rank", players: "Players", money: "Staff & contracts", future: "Future" };
+const XTABS = { sched: "Schedule", game: "Next game", ranks: "Standings", players: "Players" };
+const tabsOf = t => t.tour ? PTABS : t.x ? XTABS : TABS;
 const PTABS = { sched: "Schedule", game: "Next event", ranks: "Rankings", players: "Golfers", money: "Prize money" };
 
 /* Opponent abbreviations and colors, for matchup cards. */
@@ -137,7 +141,7 @@ function lineOf(o) {
 }
 const lineSrc = l => l.by ? l.by.replace(/ line( shown)?( on)?/i, m => /on/i.test(m) ? " via" : "") : "source not recorded";
 const slug = s => txt(s).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
-const the = t => t.college || t.tour ? t.full : "the " + t.nm; // "the Falcons", "Georgia football"
+const the = t => t.college || t.tour || t.sport === "soccer" ? t.full : "the " + t.nm; // "the Falcons", "Georgia football"
 const are = t => t.college ? "is" : "are";
 const edge = t => t.t === "#111111" ? t.c : t.t; // the team color that reads on light and dark
 const href = (id, tab) => "#" + id + (tab ? "-" + tab : "");
@@ -147,9 +151,11 @@ const joinDot = a => a.map(txt).filter(Boolean).join(" · ");
 let seen = new Set();
 const gRe = new RegExp("(^|[^\\w+#])(" + Object.keys(GLOSS).sort((a, b) => b.length - a.length).map(k => k.replace(/[+]/g, "\\+")).join("|") + ")(?![\\w+])", "g");
 /* Scores, ranks, money and percentages stand out in running text, so a paragraph can be skimmed. */
+/* A few words the first time a term shows up on a page; the full meaning is one tap away. */
+const SHORT = { NET: "the NCAA's own ranking", KenPom: "a computer ranking", "SP+": "a computer rating", FPI: "ESPN's computer rating", CFP: "the college playoff", AP: "the writers' poll", "transfer portal": "where players switch schools", NIL: "pay from endorsements", "luxury tax": "a penalty for a high payroll", "dead money": "pay for players already gone", "cap hit": "one player's share of the salary limit", "net rating": "points better or worse per 100 plays", ERA: "runs allowed per nine innings", OPS: "a hitter's overall number", WAR: "wins a player adds", "farm system": "minor-league players", "play-in": "a mini-tournament for the last spots", FedExCup: "the season points race", buyout: "the cost of ending a contract early", spread: "the expected winning margin", moneyline: "a bet on who wins" };
 const KEYN = /(&#?\w+;)|(?<![\w.-])(\$\d[\d.,]*\d?(?:\s?(?:million|billion|[MK]\b))?|No\. \d+|\d{1,3}-\d{1,3}(?:-\d{1,2})?(?![\w-])|\d+(?:\.\d+)?(?:%| percent\b)|\d+(?:st|nd|rd|th)\b)/g;
 const punch = h => h.split(/(<[^>]+>)/).map((x, i) => i % 2 ? x : x.replace(KEYN, (m, e, k) => e || "<strong class=\"nb\">" + k.replace(/ /g, "\u00a0") + "</strong>")).join("");
-const rich = s => punch(gloss1(s)), gloss1 = s => esc(s).replace(gRe, (m, a, k) => { if (seen.has(k)) return m; seen.add(k); return a + '<button class="g" data-act="gloss" data-k="' + esc(k) + '">' + esc(k) + "</button>"; });
+const rich = s => punch(gloss1(s)), gloss1 = s => esc(s).replace(gRe, (m, a, k) => { if (seen.has(k)) return m; seen.add(k); return a + '<button class="g" data-act="gloss" data-k="' + esc(k) + '">' + esc(k) + "</button>" + (SHORT[k] ? '<i class="gs"> (' + esc(SHORT[k]) + ")</i>" : ""); });
 
 /* Kickoff as a real moment, from "7:00 PM ET". */
 function start(g) {
@@ -172,12 +178,19 @@ function until(g) {
   return Cap(rel(g.date));
 }
 function implied(g) { const m = /([+-]\d{3,})/.exec(txt((lineOf(g && g.odds) || {}).moneyline)); if (!m) return null; const v = +m[1]; return Math.round(100 * (v < 0 ? -v / (-v + 100) : 100 / (v + 100))); }
-function plainLine(o, t) {
-  const c = lineOf(o) || {}, out = [], sp = /([+-]\d+(?:\.\d+)?)\s*$/.exec(txt(c.spread));
-  if (sp) { const n = +sp[1]; out.push(n < 0 ? "Bookmakers expect " + the(t) + " to win by about " + -n + "." : n > 0 ? "Bookmakers expect " + the(t) + " to lose by about " + n + "." : "Bookmakers see a coin flip."); }
-  const tot = /(\d+(?:\.\d+)?)/.exec(txt(c.total)); if (tot) out.push("They expect about " + tot[1] + " total points between the two teams.");
-  return out.join(" ");
+/* What the numbers mean, in one short sentence each. */
+const about = n => { n = Math.abs(n); return n % 1 ? (n < 1 ? "about a point" : "about " + Math.floor(n) + " or " + Math.ceil(n)) : "about " + n; };
+function spreadW(who, v, sport) { // who: "Georgia"; v: "UGA -17.5"
+  const m = /([+-]\d+(?:\.\d+)?)\s*$/.exec(txt(v)); if (/(PK|EVEN)\s*$/i.test(txt(v)) || (m && !+m[1])) return "An even game: neither side is expected to win.";
+  if (!m) return ""; const n = +m[1], unit = sport === "baseball" ? "run" : sport === "hockey" || sport === "soccer" ? "goal" : "point", N = Math.abs(n);
+  if (N >= 100) return m[1] + " is a bet on who wins. " + (n < 0 ? "Minus means " + who + " is the favorite." : "Plus means " + who + " is the underdog.");
+  if (unit !== "point") return m[1] + (n < 0 ? " means the bet only pays if " + who + " wins by " + Math.ceil(N) + " or more." : " means the bet still pays if " + who + " loses by " + Math.floor(N) + ".") ;
+  return m[1] + " means " + who + (n < 0 ? " is expected to win by " : " is expected to lose by ") + about(n) + (N > .5 ? " points" : "") + ".";
 }
+const winW = (who, v) => { const n = +(/([+-]\d{3,})/.exec(txt(v)) || [])[1]; return !n ? "" : n < 0 ? "Bet $" + -n + " on " + who + " to win and you'd make $100. The bigger the minus, the bigger the favorite." : "Bet $100 on " + who + " to win and you'd make $" + n + ". Plus means underdog."; };
+const totW = (v, sport) => { const n = +(/(\d+(?:\.\d+)?)/.exec(txt(v)) || [])[1]; return n ? "Both teams together are expected to score " + about(n) + "." : ""; };
+const who1 = t => t.college || t.sport === "soccer" ? t.nm === "App St" ? "App State" : t.nm : t.nm, isare = (t, s) => t.college || t.sport === "soccer" ? s : s.replace(/ is (?=expected|the)/g, " are ").replace(/ wins by /, " win by ").replace(/ loses by /, " lose by ").replace(/(means|if|Minus means|Plus means|on) (?=[A-Z])/g, "$1 the ");
+const lineW = (o, t) => isare(t, spreadW(who1(t), (lineOf(o) || {}).spread, t.sport));
 
 /* ================= cleaning saved or generated data ================= */
 /* Data comes from web research, so every shape is checked before it is drawn or saved. */
@@ -262,17 +275,20 @@ const MARKS = {
 };
 
 /* ================= navigation ================= */
-const NAV = [["today", "Today"], ["games", "Games"], ...(window.COLLEGE ? [["college", "College"]] : []), ["explore", "Explore"], ["players", "Players"], ["ask", "Ask"]];
+const hasCol = !!window.COLLEGE && SETUP.college(), rich1 = TEAMS.some(t => !t.x);
+const NAV = [["today", "Today"], ["games", "Games"], ...(hasCol ? [["college", "College"]] : []), ...(rich1 ? [["explore", "Explore"], ["players", "Players"]] : []), ["ask", "Ask"], ["setup", "Your setup"]];
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
-  for (const t of TEAMS) { if (h === t.id) return { v: "team", id: t.id, tab: "" }; if (h.startsWith(t.id + "-")) { const tab = h.slice(t.id.length + 1); return { v: "team", id: t.id, tab: (t.tour ? PTABS : TABS)[tab] ? tab : "" }; } }
+  for (const t of TEAMS) { if (h === t.id) return { v: "team", id: t.id, tab: "" }; if (h.startsWith(t.id + "-")) { const tab = h.slice(t.id.length + 1); return { v: "team", id: t.id, tab: tabsOf(t)[tab] || (tab === "all" && !t.tour) ? tab : "" }; } }
   if (window.COLLEGE && /^college(-|$)/.test(h)) return { v: "college" };
+  if (/^league-/.test(h) && SETUP.LG[h.slice(7)]) return { v: "league", id: h.slice(7) };
+  if (h === "more") return { v: "more" };
   return { v: h === "teams" || NAV.some(n => n[0] === h) ? h : "today" };
 }
 function renderNav(r) {
-  const cur = r.v === "team" || r.v === "teams" ? "today" : r.v, a = (n, c) => '<a class="' + c + '" href="#' + n[0] + '"' + (cur === n[0] ? ' aria-current="page"' : "") + ">" + I[n[0]] + "<span>" + (S.web && n[0] === "ask" ? "Search" : n[1]) + "</span></a>";
+  const sim = SETUP.simple(), low = sim ? [["today", "Today"], ["games", "Games"], ["more", "More"]] : NAV.filter(n => n[0] !== "setup" && (hasCol || !rich1 ? n[0] !== "ask" || !rich1 : true)), cur = r.v === "team" || r.v === "teams" || r.v === "league" ? "today" : sim && !low.some(n => n[0] === r.v) ? "more" : r.v, a = (n, c) => '<a class="' + c + '" href="#' + n[0] + '"' + (cur === n[0] ? ' aria-current="page"' : "") + ">" + I[n[0]] + "<span>" + (S.web && n[0] === "ask" ? "Search" : n[1]) + "</span></a>";
   $("sideNav").innerHTML = NAV.map(n => a(n, "navlink")).join("");
-  $("tabbar").innerHTML = NAV.filter(n => !window.COLLEGE || n[0] !== "ask").map(n => a(n, "")).join("");
+  $("tabbar").innerHTML = low.map(n => a(n, "")).join(""); $("tabbar").dataset.n = low.length; $("topSet").innerHTML = I.setup;
   $("sideTeams").innerHTML = TEAMS.map(t => '<a class="tl" href="#' + t.id + '"' + (r.id === t.id ? ' aria-current="page"' : "") + ">" + badge(t) + "<span>" + esc(t.full.replace("Florida State", "FSU")) + '</span><span class="rec">' + esc((S.d[t.id] || {}).record) + "</span></a>").join("");
   $("topAsk").innerHTML = I.ask; document.body.dataset.v = r.v;
 }
@@ -292,7 +308,7 @@ function gameCard(x) {
   const o = opp(g.opponent, t), l = lineOf(g.odds), d = S.d[t.id], tag = x.over ? "div" : "a";
   const la = LOOK.lightOf(t), lo = LOOK.light(o.x ? o.x.c1 : o.c, o.x ? o.x.c2 : "", la.hsl), face = '<span class="face"><span class="us">' + logoOf(t, 54, { dark: 1 }) + "<b>" + esc(t.nm) + "</b><span>" + esc(d.record) + '</span></span><span class="at">' + (g.homeAway === "away" ? "at" : "vs") + '</span><span class="them">' + opLogo(o, 54, { dark: 1 }) + "<b>" + esc(o.nm) + "</b><span>" + esc(recShort(g.opponentRecord)) + "</span></span></span>";
   return "<" + tag + ' class="mu" style="' + LOOK.duo(la, lo) + '"' + (x.over ? "" : ' href="' + href(t.id, "game") + '"') + ' aria-label="' + esc(t.full + " " + vs(g)) + '">' + face + '<span class="info"><span class="when">' + esc(x.over ? "Final" : liveOf(g) ? g.live.us + "-" + g.live.them + ", " + periodWords(t, g.live.short) : whenL(g)) + "<i>" + esc(until(g)) + '</i></span><span class="muted small">' + esc(sportName(t)) + "</span>" + (x.over ? "" : '<span class="small">' + esc(joinDot([placeOf(g), chans(g)])) + "</span>")
-    + (x.over ? '<span class="small">The score isn\'t in your sheet yet.</span>' + (canUp() ? '<button class="btn sm go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") : (g.stakes ? '<span class="small">' + esc(g.stakes) + "</span>" : "") + (l && l.spread ? '<span class="ln"><b>' + esc(l.spread) + "</b><span>" + esc(lineSrc(l)) + "</span></span>" : "")) + "</span></" + tag + ">";
+    + (x.over ? '<span class="small">The score isn\'t in your sheet yet.</span>' + (canUp() ? '<button class="btn sm go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") : (g.stakes ? '<span class="small">' + esc(g.stakes) + "</span>" : "") + (l && l.spread ? '<span class="ln"><b>' + esc(l.spread) + "</b><span>" + esc(lineW(g.odds, t)) + "</span></span>" : "")) + "</span></" + tag + ">";
 }
 /* One row of the team board: form dots are the last five results, newest on the right. */
 function boardRow(t) {
@@ -300,8 +316,8 @@ function boardRow(t) {
   const form = d.schedule.filter(x => /^[WLT]/.test(txt(x.result))).sort((a, b) => (pd(a.date) || 0) - (pd(b.date) || 0)).slice(-5), n = t.tour ? null : nextOf(d), e = t.tour ? d.nextEvent : null, m = t.tour ? null : missed(d), l = n && lineOf(n.odds), lg = d.lastGame;
   const o = n && opp(n.opponent, t), live = n && phase(n) === "live";
   const nx = n ? '<span class="op"><i>' + (n.homeAway === "away" ? "at" : "vs") + "</i> " + esc(o.code) + '</span><span class="wh' + (days(n.date) === 0 ? " now" : "") + '"><b>' + esc(fd(n.date, 1)) + "</b><span>" + (live ? '<em class="on">' + esc(liveOf(n) ? n.live.us + "-" + n.live.them + " " + n.live.short : "On now") + "</em>" : esc(txt(n.time) || "Time TBA")) + "</span></span>" : e ? '<span class="op">Event</span><span class="wh"><b>' + esc(fd(e.startDate, 1)) + "</b><span>" + esc(e.endDate ? "to " + fd(e.endDate, 1) : "") + "</span></span>" : '<span class="op off">Season over</span><span class="wh"></span>';
-  const head = badge(t) + '<span class="tn"><span class="lo">' + esc(t.full) + '</span><span class="sh">' + esc(t.college ? (t.grp === "Florida State" ? "FSU" : t.grp) + " " + t.sport : t.nm) + "</span></span>" + nx + '<span class="rc">' + esc(d.record) + "</span>";
-  const rows = t.tour ? [["Next event", e && joinDot([e.name, fd(e.startDate, 1)])], ["Where", e && placeOf(e)], ["How to watch", e && chans(e, 20)], ["Prize money", e && e.purse], ["Winner gets", e && e.winnerPay], ["What's at stake", e && e.stakes]] : [["Standing", d.standing], ["Right now", d.pulseWord && '<b class="' + pc(d.pulse) + '">' + esc(d.pulseWord) + "</b>" + (d.streak ? ". " + esc(streakText(d.streak)) : ""), 1], ["Last five", form.length && '<span class="form">' + form.map(x => '<i class="' + esc(txt(x.result)[0]) + '"></i>').join("") + '</span><span class="vh">' + form.map(x => ({ W: "win", L: "loss" }[txt(x.result)[0]] || "tie")).join(", ") + "</span>", 1], ["Last game", lg && lg.opponent && joinDot([(txt(lg.result) + " " + txt(lg.score)).trim(), vs(lg), fd(lg.date)])], ["Next game", n ? joinDot([vs(n), whenL(n)]) : d.nextUp], ["Where", n && placeOf(n)], ["How to watch", n && chans(n, 20)], ["What's at stake", n && n.stakes], ["The line", l && l.spread && l.spread + " (" + lineSrc(l) + ")"]];
+  const head = badge(t) + '<span class="tn"><span class="lo">' + esc(t.full) + '</span><span class="sh">' + esc(t.college ? (t.grp === "Florida State" ? "FSU" : t.grp) + " " + (t.what || t.sport) : t.nm) + "</span></span>" + nx + '<span class="rc">' + esc(d.record) + "</span>";
+  const rows = t.tour ? [["Next event", e && joinDot([e.name, fd(e.startDate, 1)])], ["Where", e && placeOf(e)], ["How to watch", e && chans(e, 20)], ["Prize money", e && e.purse], ["Winner gets", e && e.winnerPay], ["What's at stake", e && e.stakes]] : [["Standing", d.standing], ["Right now", d.pulseWord && '<b class="' + pc(d.pulse) + '">' + esc(d.pulseWord) + "</b>" + (d.streak ? ". " + esc(streakText(d.streak)) : ""), 1], ["Last five", form.length && '<span class="form">' + form.map(x => '<i class="' + esc(txt(x.result)[0]) + '"></i>').join("") + '</span><span class="vh">' + form.map(x => ({ W: "win", L: "loss" }[txt(x.result)[0]] || "tie")).join(", ") + "</span>", 1], ["Last game", lg && lg.opponent && joinDot([(txt(lg.result) + " " + txt(lg.score)).trim(), vs(lg), fd(lg.date)])], ["Next game", n ? joinDot([vs(n), whenL(n)]) : d.nextUp], ["Where", n && placeOf(n)], ["How to watch", n && chans(n, 20)], ["What's at stake", n && n.stakes], ["The line", l && l.spread && l.spread + ". " + lineW(n.odds, t)]];
   return "<li>" + fold("t:" + t.id, head, "<p>" + esc(d.tldr) + '</p><dl class="kv">' + rows.filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + (x[2] ? x[1] : esc(x[1])) + "</dd></div>").join("") + '</dl><p class="fa"><a class="btn sm" href="#' + t.id + '">Open ' + esc(t.college ? t.full : t.nm) + I.chev + "</a>" + (m && canUp() ? '<button class="btn sm go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">Get the latest score</button>" : "") + "</p>", "brd") + "</li>";
 }
 const board = ts => '<div class="bhd" aria-hidden="true"><span>Team</span><span>Next</span><span>When</span><span>Record</span></div><ul class="board">' + ts.map(boardRow).join("") + "</ul>";
@@ -324,10 +340,11 @@ const bigTime = s => { const m = /^(\d+:\d+)\s*(.*)$/.exec(txt(s)); return m ? '
 const bigScore = (a, b, done) => '<span class="bnum' + (+a > 99 && +b > 99 ? " wide" : "") + '"><span' + (done && +a < +b ? ' class="lost"' : "") + ">" + esc(a) + '</span><i aria-hidden="true">-</i><span class="vh"> to </span><span' + (done && +b < +a ? ' class="lost"' : "") + ">" + esc(b) + "</span></span>";
 /* Our points first, whatever way round the sheet wrote them. */
 function points(g) { const m = /(\d+)\D+(\d+)/.exec(txt(g.score)); if (!m) return null; const a = Math.max(+m[1], +m[2]), b = Math.min(+m[1], +m[2]); return /^L/.test(txt(g.result)) ? [b, a] : [a, b]; }
-const extra = (t, g) => { const n = strs(g.ls).length, P = t.sport === "baseball" ? 9 : t.lk === "cbb" ? 2 : 4; return n <= P ? "" : t.sport === "baseball" ? " in " + n + " innings" : n - P > 1 ? " in " + (n - P) + " overtimes" : " in overtime"; };
+const perN = t => t.sport === "baseball" ? 9 : t.sport === "hockey" ? 3 : t.lk === "cbb" || t.sport === "soccer" ? 2 : 4;
+const extra = (t, g) => { const n = strs(g.ls).length, P = perN(t); return n <= P ? "" : t.sport === "baseball" ? " in " + n + " innings" : n - P > 1 ? " in " + (n - P) + " overtimes" : " in overtime"; };
 /* Points by quarter, half or inning. */
 function periods(t, o, v) {
-  const A = strs(v && v.ls), B = strs(v && v.lt), P = t.sport === "baseball" ? 9 : t.lk === "cbb" ? 2 : 4, n = Math.max(P, A.length, B.length); if (!A.length && !B.length) return "";
+  const A = strs(v && v.ls), B = strs(v && v.lt), P = perN(t), n = Math.max(P, A.length, B.length); if (!A.length && !B.length) return "";
   const name = i => i < P || t.sport === "baseball" ? i + 1 : n - P > 1 ? i - P + 1 + "OT" : "OT", ix = [...Array(n).keys()].slice(n > 10 ? n - 10 : 0);
   const at = v.live ? Math.max(A.length, B.length) - 1 : -1, ll = LOOK.lightOf(t), lo = LOOK.light(o.x ? o.x.c1 : o.c, o.x ? o.x.c2 : "", ll.hsl);
   return '<table class="qt' + (n > 6 ? " many" : "") + '"><thead><tr><th><span class="vh">Team</span></th>' + ix.map(i => "<th" + (i === at ? ' class="nowq"' : "") + ">" + name(i) + "</th>").join("") + "<th>" + (t.sport === "baseball" ? "R" : "Total") + "</th></tr></thead><tbody>" + [[t.nm, A, v.us, logoOf(t, 26), ll.mid, +v.us < +v.them], [o.nm, B, v.them, opLogo(o, 26), lo.mid, +v.them < +v.us]].map(r => '<tr style="--tm:' + r[4] + '"' + (r[5] ? ' class="beh"' : "") + '><td><span class="qn">' + r[3] + "<span>" + esc(r[0]) + "</span></span></td>" + ix.map(i => r[1][i] == null || r[1][i] === "" ? '<td class="muted">-</td>' : "<td" + (i === at ? ' class="nowq"' : "") + ">" + esc(r[1][i]) + "</td>").join("") + "<td><b>" + esc(r[2]) + "</b></td></tr>").join("") + "</tbody></table>" + (ix[0] ? '<p class="muted small">' + esc(ix[0] === 1 ? "Inning 1 is" : "Innings 1 to " + ix[0] + " are") + " left out to fit. The total counts them.</p>" : "");
@@ -342,7 +359,7 @@ function lead() {
   const sub = v ? '<i class="dot"></i><b>' + esc(periodWords(t, v.detail)) + "</b> <span>" + esc(chan1(g)) + "</span>" : x.done ? "<b>" + esc("Final" + extra(t, g)) + "</b>" : x.over ? "Played " + esc(rel(g.date)) : x.live ? "Should be under way. No live score right now." : g.state === "off" ? "Not being played" : esc(chan1(g)) || "Channel not announced yet";
   return '<article class="lead"><header class="bigg" style="' + LOOK.duo(la, lo) + '">' + logoOf(t, 330, { dark: 1, cls: "wmk wkl" }) + opLogo(o, 330, { dark: 1, cls: "wmk wkr" }) + '<p class="bdate">' + esc(dayLine(g.date)) + '</p><div class="bduo">' + who(logoOf(t, 122, { dark: 1 }), t.nm, d.record, "#" + t.id) + who(opLogo(o, 122, { dark: 1 }), o.nm, or) + '</div><a class="bmid" href="' + href(t.id, "game") + '">' + mid + "<p>" + sub + "</p></a></header>"
     + '<div class="lb">' + periods(t, o, v ? Object.assign({ live: 1 }, v) : (x.done ? { ls: g.ls, lt: g.lt, us: p && p[0], them: p && p[1] } : null)) + '<h2 class="ls">' + punch(esc(x.done ? g.summary || d.tldr : g.stakes || d.tldr)) + "</h2>" + (v && v.last ? '<p class="lk1 lpl"><b>Last play</b>' + esc(v.last) + "</p>" : "") + (!v && !x.done && !x.over && k[0] ? '<p class="lk1"><b>Watch for</b>' + rich(k[0]) + "</p>" : "") + (x.done && d.sayThis[0] ? '<p class="lk1"><b>' + SAYT + "</b>" + rich(d.sayThis[0]) + "</p>" : "")
-    + '<dl class="lfx">' + [["Where", placeOf(g)], ["Watch", chans(g)], ["The line", l && l.spread && !x.done && !x.over ? l.spread + ", " + lineSrc(l) : ""]].filter(z => z[1]).map(z => "<div><dt>" + I[{ Where: "pin", Watch: "tv" }[z[0]] || "line"] + z[0] + "</dt><dd>" + esc(z[1]) + "</dd></div>").join("") + "</dl>" + ((x.over || x.live) && canUp() ? '<button class="btn go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") + '<a class="lgo cta" href="' + href(t.id, "game") + '">' + (x.done ? "Full recap" : v ? "Follow the game" : g.state === "off" ? "Game details" : "Full preview") + I.chev + "</a></div></article>";
+    + '<dl class="lfx">' + [["Where", placeOf(g)], ["Watch", chans(g)], ["The line", l && l.spread && !x.done && !x.over ? l.spread : "", lineW(g.odds, t)]].filter(z => z[1]).map(z => "<div><dt>" + I[{ Where: "pin", Watch: "tv" }[z[0]] || "line"] + z[0] + "</dt><dd>" + esc(z[1]) + (z[2] ? "<small>" + esc(z[2]) + "</small>" : "") + "</dd></div>").join("") + "</dl>" + ((x.over || x.live) && canUp() ? '<button class="btn go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") + '<a class="lgo cta" href="' + href(t.id, "game") + '">' + (x.done ? "Full recap" : v ? "Follow the game" : g.state === "off" ? "Game details" : "Full preview") + I.chev + "</a></div></article>";
 }
 /* The feed writes "7:12 - 3rd Quarter"; people say it the other way round. */
 const periodWords = (t, s) => { const m = /^([\d:.]+)\s*-\s*(.+)$/.exec(txt(s)); return m ? (/^0:00$|^0\.0$/.test(m[1]) ? "End of " + m[2].toLowerCase() : m[2].replace(/ (Quarter|Half)$/, x => x.toLowerCase()) + ", " + m[1]) : txt(s); };
@@ -353,7 +370,7 @@ function teamRows(skip) {
   for (const t of TEAMS) { const d = S.d[t.id]; if (!d || t.id === skip) continue; const g = t.tour ? null : nextOf(d), e = t.tour ? d.nextEvent : null, v = liveOf(g), m = t.tour ? null : missed(d), over = !g && m && days(m.date) >= -3 ? m : null, x = g || over;
     const tour = t.tour && S.tl && S.tl[t.id], on = v || (g && phase(g) === "live") || (tour && tour.on);
     if (!x && !e) { dead.push(t); continue; }
-    const name = t.tour ? t.nm : t.college ? (t.grp === "Florida State" ? "FSU" : t.grp) + " " + t.sport : t.nm, line = x ? (x.homeAway === "away" ? "at\u00a0" : "vs\u00a0") + opp(x.opponent, t).nm : e.name;
+    const name = t.tour ? t.nm : t.college ? (t.grp === "Florida State" ? "FSU" : t.grp) + " " + (t.what || t.sport) : t.nm, line = x ? (x.homeAway === "away" ? "at\u00a0" : "vs\u00a0") + opp(x.opponent, t).nm : e.name;
     const right = v ? '<b class="tsc">' + esc(v.us + "-" + v.them) + '</b><span class="on">' + esc(v.short) + "</span>" : over ? "<b>" + esc(fd(over.date, 1)) + "</b><span>Score on the way</span>" : x ? "<b>" + esc(days(x.date) === 0 ? "Today" : fd(x.date, 1)) + "</b><span" + (on ? ' class="on">On now' : ">" + esc([shortTime(x.time) || "Time not set", chan1(x)].filter(Boolean).join(", "))) + "</span>" : on ? "<b>" + esc((tour.rows[0] || {}).score) + '</b><span class="on">On now</span>' : "<b>" + esc(fd(e.startDate, 1)) + "</b><span>" + esc(e.endDate ? "to " + fd(e.endDate, 1) : "") + "</span>";
     up.push([on ? 0 : +(x && start(x)) || +pd((x || e).date || e.startDate) || 9e15, '<li><a class="trw" href="#' + t.id + '">' + logoOf(t, 44) + '<span class="tl1"><b>' + esc(name) + "</b>" + right.replace(/<span/, '</span><span class="tl2"><span class="top2">' + esc(line) + "</span><span") + "</span>" + I.chev + "</a></li>"]); }
   up.sort((a, b) => a[0] - b[0]);
@@ -363,7 +380,7 @@ const storySig = d => joinDot([d.updatedAt, d.lastGame && d.lastGame.date, slug(
 /* Anything that opens in place. The text is always in the page; S.open remembers what is open across redraws. */
 function fold(k, head, body, cls) { const o = S.open.has(k); return '<div class="fold ' + (cls || "") + (o ? " open" : "") + '"><button class="fh" data-act="fold" data-k="' + esc(k) + '" aria-expanded="' + o + '">' + head + '<span class="pm">' + I.plus + '</span></button><div class="fb"' + (o ? "" : " inert") + "><div>" + body + "</div></div></div>"; }
 /* When, where and how to watch. */
-const sportName = t => t.tour ? t.full : t.college ? (t.sport === "football" ? "College football" : "Men's college basketball") : t.lg;
+const sportName = t => t.tour ? t.full : t.x ? t.lg : t.college ? (t.sport === "football" ? "College football" : "Men's college basketball") : t.lg;
 const whenL = g => !pd(g.date) ? "Date not set" : (days(g.date) === 0 ? "Today (" + fd(g.date, 1) + ")" : fd(g.date, 1)) + (g.opponent ? ", " + (txt(g.time) || "time TBA") : g.time ? ", " + g.time : "");
 const placeOf = g => [g.venue || g.course, g.city || g.location].map(txt).filter((x, i, a) => x && !(i && a[0].includes(x))).join(", ");
 const watchL = g => { const w = objs(g.watch).filter(x => txt(x.name)); return w.length || !txt(g.tv) ? w : [{ name: g.tv, kind: "TV" }]; };
@@ -406,6 +423,7 @@ const firstIds = () => { const a = store.get("first"); return Array.isArray(a) ?
 const wonL = (t, g) => t.full + (/^W/.test(txt(g.result)) ? " beat " : /^L/.test(txt(g.result)) ? " lost to " : " tied ") + txt(g.opponent) + " " + txt(g.score).replace(/-/g, "\u2011");
 function firstL() {
   const F = firstIds(), pick = '<button class="more" data-act="pickfirst">Change</button>';
+  if (!F.length && (SETUP.own() || TEAMS.length < 2)) return "";
   if (!F.length) return '<button class="pickbar" data-act="pickfirst">' + I.star + "<span><b>Pick your teams</b><br><span class=\"muted small\">Their news will always be first on this page.</span></span>" + I.chev + "</button>";
   const used = S.firstUsed = new Set(), n = F.length > 3 ? 2 : 3;
   return sec("Your teams first", F.map(id => { const t = T[id], d = S.d[id], g = nextOf(d), l = d.lastGame, v = liveOf(g), N = d.news.filter(x => txt(x.headline)).slice(0, n); N.forEach(x => used.add(txt(x.headline)));
@@ -433,10 +451,10 @@ function vToday() {
   S.firstUsed = null; const lp = leadPick();
   let h = lead() + (canUp() ? '<p class="fa"><button class="btn sm" data-act="refresh"' + (S.job ? " disabled" : "") + ">" + I.refresh + (S.job ? "Updating" : old.length ? "Update " + old.length : "Update") + "</button></p>" : "");
   h += '<div class="tdg"><div>' + teamRows(lp && lp.t.id) + "</div><div>" + firstL() + rings() + sinceL() + "</div></div>";
-  if (window.COLLEGE) h += COLLEGE.today();
+  if (hasCol) h += COLLEGE.today(); h += OWN.leagues();
   h += q ? sec(SAYT, '<div class="quote"><p>' + esc(q.s) + '</p><div class="row">' + badge(q.t) + '<span class="who">' + esc(q.t.full) + '</span><button class="btn sm" data-act="copy" data-s="' + esc(q.s) + '" aria-label="Copy">' + I.copy + '</button><button class="btn sm" data-act="nextsay">Next' + I.chev + "</button></div></div>") : "";
-  h += sec("Got a few more minutes?", '<ul class="list golist">' + [["lg", "Around the leagues", "NFL, NBA, MLB, college, golf and tennis"], ["quiz", "Do you know your squads?", sv.day === iso() && sv.i >= 5 ? "Done for today: " + sv.right + " of 5" : "Five quick questions" + ((sv.streak || 0) > 1 ? ", " + sv.streak + " days in a row" : "")], ["dates", "Dates to know", nd ? "Next: " + nd.label + (/^[^:]{3,40}: /.test(nd.label) ? "" : " (" + sportName(nd.t) + ")") + ", " + rel(nd.date) : ""]].map(x => '<li><button class="withbadge" data-act="ex" data-k="' + x[0] + '"><span><b>' + x[1] + '</b><br><span class="muted small">' + esc(x[2]) + "</span></span>" + I.chev + "</button></li>").join("") + "</ul>");
-  return h + '<div class="setrow look"><b>Look</b><div class="seg">' + [["dark", "Dark"], ["light", "Light"], ["auto", "Match my phone"]].map(([k, n]) => '<button data-act="theme" data-k="' + k + '" aria-pressed="' + (LOOK.pref() === k) + '">' + n + "</button>").join("") + '</div></div><div class="setrow"><span class="muted small">' + (dates.length ? "Last updated " + esc(rel(dates[dates.length - 1])) + ". " : "") + (S.web ? "Scores, times and lines are live from ESPN" + (S.liveAt ? ", last checked at " + new Date(S.liveAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : S.liveBad ? ", but it isn't answering right now" : "") + ". Everything else updates once a day." : S.guest ? "New scores and news appear here whenever the person who shared this app updates it." : S.sample && !S.search ? "Web search isn't available in this view, so updates are off. Open the app on claude.ai to update." : "") + "</span>" + (canUp() ? '<label for="auto"><input type="checkbox" id="auto" data-act="auto"' + (store.get("auto") ? " checked" : "") + '><span><b>Get the latest automatically</b><br><span class="muted small">When you open the app, Claude looks up scores and news for any team that hasn\'t been updated in 2 days (5 in the offseason). Uses your Claude usage.</span></span></label>' : "") + "</div>";
+  if (rich1) h += sec("Got a few more minutes?", '<ul class="list golist">' + [["lg", "Around the leagues", "NFL, NBA, MLB, college, golf and tennis"], ["quiz", "Do you know your squads?", sv.day === iso() && sv.i >= 5 ? "Done for today: " + sv.right + " of 5" : "Five quick questions" + ((sv.streak || 0) > 1 ? ", " + sv.streak + " days in a row" : "")], ["dates", "Dates to know", nd ? "Next: " + nd.label + (/^[^:]{3,40}: /.test(nd.label) ? "" : " (" + sportName(nd.t) + ")") + ", " + rel(nd.date) : ""]].map(x => '<li><button class="withbadge" data-act="ex" data-k="' + x[0] + '"><span><b>' + x[1] + '</b><br><span class="muted small">' + esc(x[2]) + "</span></span>" + I.chev + "</button></li>").join("") + "</ul>");
+  return h + '<div class="setrow look"><b>View</b><div class="seg"><button data-act="view" data-k="simple" aria-pressed="false">Simple</button><button data-act="view" data-k="full" aria-pressed="true">Everything</button></div></div><div class="setrow look"><b>Look</b><div class="seg">' + [["dark", "Dark"], ["light", "Light"], ["auto", "Match my phone"]].map(([k, n]) => '<button data-act="theme" data-k="' + k + '" aria-pressed="' + (LOOK.pref() === k) + '">' + n + "</button>").join("") + '</div></div><div class="setrow"><span class="muted small">' + (dates.length ? "Last updated " + esc(rel(dates[dates.length - 1])) + ". " : "") + (S.web ? "Scores, times and lines are live from ESPN" + (S.liveAt ? ", last checked at " + new Date(S.liveAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : S.liveBad ? ", but it isn't answering right now" : "") + ". Everything else updates once a day." : S.guest ? "New scores and news appear here whenever the person who shared this app updates it." : S.sample && !S.search ? "Web search isn't available in this view, so updates are off. Open the app on claude.ai to update." : "") + "</span>" + (canUp() ? '<label for="auto"><input type="checkbox" id="auto" data-act="auto"' + (store.get("auto") ? " checked" : "") + '><span><b>Get the latest automatically</b><br><span class="muted small">When you open the app, Claude looks up scores and news for any team that hasn\'t been updated in 2 days (5 in the offseason). Uses your Claude usage.</span></span></label>' : "") + "</div>";
 }
 function keyDates() { const o = [], k = new Set(); for (const t of TEAMS) if (S.d[t.id]) for (const x of S.d[t.id].dates) if (x.label && days(x.date) >= 0) { const key = x.date + slug(x.label).split("-").slice(0, 2).join("-"); if (!k.has(key)) { k.add(key); o.push({ t, date: x.date, label: x.label }); } } return o.sort((a, b) => pd(a.date) - pd(b.date)); }
 const dateRow = x => '<li class="withbadge">' + badge(x.t) + "<span><b>" + esc(x.label) + '</b><br><span class="muted small">' + esc((/^[^:]{3,40}: /.test(x.label) ? "" : sportName(x.t) + ", ") + fd(x.date, 1)) + '</span></span><span class="muted small">' + esc(Cap(rel(x.date))) + "</span></li>";
@@ -474,11 +492,15 @@ function streakText(s) { const m = /^([WL])\s*(\d+)/.exec(txt(s)); return !m ? t
 function tiles(t, d) {
   if (t.tour) return ""; const L = [], k = /^([WLT])\s*(\d+)/.exec(txt(d.streak)), r = /^(No\. \d+|\d+(?:st|nd|rd|th)(?: of \d+)?)\s*(.*)$/.exec(txt(d.ranking));
   if (k) L.push([({ W: "Won", L: "Lost", T: "Tied" })[k[1]] + (+k[2] > 1 ? " " + k[2] : ""), +k[2] === 1 ? "the last game" : "in a row"]); else if (txt(d.streak)) L.push([d.streak, "streak"]);
-  if (r) L.push([r[1], r[2].replace(/^in /, "").replace(/\s*\(.*\)$/, "") || "ranking"]); if (d.pulseWord) L.push([d.pulseWord, "right now"]);
+  const PL = { NET: "in the NCAA's ranking", KenPom: "in the KenPom computer ranking", "ESPN BPI": "in ESPN's computer ranking", "CFP seed, No. 1 AP": "playoff seed, and first in the writers' poll", AP: "in the writers' poll" };
+  if (r) L.push([r[1], PL[r[2].replace(/\s*\(.*\)$/, "")] || r[2].replace(/^in /, "").replace(/\s*\(.*\)$/, "") || "ranking"]); if (d.pulseWord) L.push([d.pulseWord, "right now"]);
   return (L.length ? '<dl class="tiles">' + L.map(x => "<div><dt>" + esc(x[1]) + "</dt><dd>" + esc(x[0]) + "</dd></div>").join("") + "</dl>" : "") + (!r && d.ranking ? '<p class="facts">' + esc(d.ranking) + "</p>" : "");
 }
+/* Box-score shorthand, spelled out. */
+const STATW = [[/(\d+)-(?:of-)?(\d+) (?:FG|shooting)\b/g, "$1 of $2 shots"], [/(\d+)-(\d+) FT\b/g, "$1 of $2 free throws"], [/(\d+)-(\d+) 3PT?\b/g, "$1 of $2 threes"], [/\b(\d+)-(?:of-)?(\d+)(?=, \d+ (?:yds|yards))/g, "$1 of $2 passes"], [/\bpts?\b/gi, "points"], [/\breb\b/gi, "rebounds"], [/\bast\b/gi, "assists"], [/\bstl\b/gi, "steals"], [/\bblk\b/gi, "blocks"], [/\byds?\b/gi, "yards"], [/\b1 TDs?\b/g, "1 touchdown"], [/(\d) TDs?\b/g, "$1 touchdowns"], [/\bTDs\b/g, "touchdowns"], [/\bTD\b/g, "touchdown"], [/\b1 INTs?\b/g, "1 interception"], [/\bINTs?\b/g, "interceptions"], [/\bcar\b/g, "carries"], [/\brec\b/g, "catches"], [/\bIP\b/g, "innings"], [/\bRBIs?\b/g, "runs batted in"], [/\bHR\b/g, "home runs"], [/\bSB\b/g, "steals"], [/\bAVG\b/g, "batting average"], [/\bPPG\b/gi, "points a game"], [/\bRPG\b/gi, "rebounds a game"], [/\bAPG\b/gi, "assists a game"], [/\bSPG\b/gi, "steals a game"], [/\bBPG\b/gi, "blocks a game"], [/(\d) K\b/g, "$1 strikeouts"], [/(\d) BB\b/g, "$1 walks"], [/(\d) R\b/g, "$1 runs"], [/(\d) ER\b/g, "$1 earned runs"]];
+const stat = s => STATW.reduce((a, [r, w]) => a.replace(r, w), txt(s)).replace(/\b1 (points|rebounds|assists|steals|blocks|catches|carries|yards|home runs|strikeouts|walks|runs|earned runs)\b/g, (m, w) => /^\D*1 /.test(m) ? "1 " + ({ catches: "catch", carries: "carry" }[w] || w.replace(/s$/, "")) : m);
 /* A player's line with its first number big: 27 pts, then the rest. */
-const perf = L => { const P = objs(L).filter(p => txt(p.name)); return P.length ? '<ul class="perf">' + P.map(p => { const m = /^(\d+(?:\.\d+)?)\s+([a-z]+)\b[\s,;]*(.*)$/i.exec(txt(p.line)); if (m && m[3] === "each") m[3] = m[1] + " " + m[2] + " each"; return "<li>" + (m ? '<span class="pn"><b>' + esc(m[1]) + "</b><i>" + esc(m[2]) + "</i></span>" : '<span class="pn dash"></span>') + '<span class="pw"><b>' + esc(p.name) + "</b>" + (m ? (m[3] ? "<span>" + punch(esc(m[3])) + "</span>" : "") : "<span>" + punch(esc(p.line)) + "</span>") + "</span></li>"; }).join("") + "</ul>" : ""; };
+const perf = L => { const P = objs(L).filter(p => txt(p.name)); return P.length ? '<ul class="perf">' + P.map(p => { const m = /^(\d+(?:\.\d+)?)\s+([a-z]+)\b[\s,;]*(.*)$/i.exec(stat(p.line)); if (m && m[3] === "each") m[3] = m[1] + " " + m[2] + " each"; return "<li>" + (m ? '<span class="pn"><b>' + esc(m[1]) + "</b><i>" + esc(m[2]) + "</i></span>" : '<span class="pn dash"></span>') + '<span class="pw"><b>' + esc(p.name) + "</b>" + (m ? (m[3] ? "<span>" + punch(esc(m[3])) + "</span>" : "") : "<span>" + punch(esc(stat(p.line))) + "</span>") + "</span></li>"; }).join("") + "</ul>" : ""; };
 function hero(t, d) {
   const b = S.busy[t.id];
   const l = LOOK.lightOf(t);
@@ -487,8 +509,8 @@ function hero(t, d) {
 function vTeam(r) {
   const t = T[r.id], d = S.d[t.id];
   if (!d) return hero(t, clean({ id: t.id, tldr: "No sheet saved yet." })) + '<div style="margin-top:20px">' + gapNote(t, "Nothing is saved for " + t.full + " yet.") + "</div>";
-  const tabs = t.tour ? PTABS : TABS;
-  const body = (t.tour ? { "": pgaHome, sched: tabSched, game: pgaEvents, ranks: pgaRanks, players: tabPlayers, money: pgaMoney } : { "": tabHome, sched: tabSched, game: tabGames, ranks: tabRanks, players: tabPlayers, money: tabMoney, future: tabFuture })[r.tab](t, d);
+  const tabs = tabsOf(t); if (r.tab === "all") r = Object.assign({}, r, { tab: "", all: 1 });
+  const body = (t.tour ? { "": pgaHome, sched: tabSched, game: pgaEvents, ranks: pgaRanks, players: tabPlayers, money: pgaMoney } : { "": tabHome, sched: tabSched, game: tabGames, ranks: t.x ? OWN.stand : tabRanks, players: t.x ? OWN.roster : tabPlayers, money: tabMoney, future: tabFuture })[r.tab](t, d);
   return hero(t, d) + '<nav class="tabs" aria-label="' + esc(t.full) + '" >' + [["", "Overview"], ...Object.entries(tabs)].map(([k, n]) => '<a href="' + href(t.id, k) + '"' + (k === r.tab ? ' aria-current="page"' : "") + ">" + (t.tour && k === "players" ? TW(t).many : n) + "</a>").join("") + '</nav><div style="' + css(t) + '">' + body + "</div>";
 }
 const hitsL = d => d.quickHits.length ? card('<ol class="hits">' + d.quickHits.map((q, i) => '<li><span class="n">' + (i + 1) + "</span><span>" + (q.tag ? '<b class="tag">' + esc(Cap(txt(q.tag).toLowerCase())) + "</b>" : "") + rich(q.text) + "</span></li>").join("") + "</ol>") : "";
@@ -561,7 +583,7 @@ function tabGames(t, d) {
     const ku = strs(g.keysUs), kt = strs(g.keysThem);
     if (ku.length || kt.length) L += sec("Keys to the game", '<div class="cols">' + (ku.length ? card("<h3>" + esc(t.full) + '</h3><ol class="keys">' + ku.map(k => "<li><span>" + rich(k) + "</span></li>").join("") + "</ol>") : "") + (kt.length ? card("<h3>" + esc(g.opponent) + '</h3><ol class="keys">' + kt.map(k => "<li><span>" + rich(k) + "</span></li>").join("") + "</ol>") : "") + "</div>");
     const l = lineOf(o), seenOn = l && (l.via ? "Seen on " + l.via : "") + (l.asOf ? (l.via ? ", " : "As of ") + fd(l.asOf) : "");
-    R += sec("The line", l ? card('<div class="stack"><div class="lsrc"><b>' + esc(l.by ? lineSrc(l) : "Source not recorded") + "</b><span>" + (l.url ? '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(seenOn || "Open source") + "</a>" : esc(seenOn)) + '</span></div><dl class="trio">' + [["Spread", l.spread], ["To win", l.moneyline], ["Total points", l.total]].filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd></div>").join("") + "</dl><p>" + esc(plainLine(o, t)) + "</p>" + (w != null ? chance(w, t) : "")
+    R += sec("The line", l ? card('<div class="stack"><div class="lsrc"><b>' + esc(l.by ? lineSrc(l) : "Source not recorded") + "</b><span>" + (l.url ? '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(seenOn || "Open source") + "</a>" : esc(seenOn)) + '</span></div><dl class="bets">' + [["Winning margin (the spread)", l.spread, lineW(o, t)], ["Who wins (the moneyline)", l.moneyline, isare(t, winW(who1(t), l.moneyline))], [t.sport === "baseball" ? "Total runs" : t.sport === "hockey" || t.sport === "soccer" ? "Total goals" : "Total points", l.total, totW(l.total)]].filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd><p>" + esc(x[2]) + "</p></div>").join("") + "</dl>" + (w != null ? chance(w, t) : "")
       + (bk.length > 1 ? '<div class="scroll"><table><thead><tr><th>Sportsbook</th><th class="n">Spread</th><th class="n">To win</th><th class="n">Total</th></tr></thead><tbody>' + bk.map(b => "<tr><td>" + (url(b.url) ? '<a class="lk" href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.book) + "</a>" : esc(b.book)) + (b.via ? '<br><span class="muted small">via ' + esc(b.via) + "</span>" : "") + "</td>" + ["spread", "moneyline", "total"].map(k => '<td class="n">' + (esc(txt(b[k]).replace(/\s*\(.*?\)/g, "")) || '<span class="muted">not found</span>') + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>" : "") + '<p class="muted small">' + (o.live ? "The DraftKings line comes from ESPN when you open the app. Any others are from the last daily update." : "Claude finds these by searching the web. This is not a live feed, so check the sportsbook for the current number.") + '</p></div>') : card('<p class="muted">No sportsbook line found yet. They usually go up a day or two before the game.</p>'));
   } else if (d.nextUp) L += sec("Next up", card('<p class="lede">' + rich(d.nextUp) + "</p>"));
   R += sec("Last game", lastBox(d)); L += schedBtn(t);
@@ -598,7 +620,7 @@ const dealL = a => a.length ? '<span class="deal">' + a.map(x => "<span><i>" + e
 function pkey(t, p) { return t.id + "|" + txt(p.name); }
 function plCard(t, p) {
   const best = objs(p.ranks).find(r => /all-time|league|national/i.test(r.scope)) || objs(p.ranks)[0];
-  return '<button class="pl" style="--c:' + (t ? edge(t) : "var(--flag)") + '" data-act="player" data-k="' + esc(t ? pkey(t, p) : "|" + p.name) + '"><span class="hd"><span class="nm">' + esc(p.name) + '</span><span class="muted small">' + esc(p.pos) + "</span></span>" + (p.statline ? '<span class="stat">' + esc(p.statline) + "</span>" : "") + (p.role ? '<span class="muted small">' + esc(p.role) + "</span>" : "") + dealL(t ? dealOf(t, p.name) : []) + (p.earned ? '<span class="small prz">' + esc(p.earned) + " won in 2026</span>" : "") + (best ? '<span class="rkb">' + esc(best.text) + "</span>" : "") + "</button>";
+  return '<button class="pl" style="--c:' + (t ? edge(t) : "var(--flag)") + '" data-act="player" data-k="' + esc(t ? pkey(t, p) : "|" + p.name) + '"><span class="hd"><span class="nm">' + esc(p.name) + '</span><span class="muted small">' + esc(p.pos) + "</span></span>" + (p.statline ? '<span class="stat">' + esc(stat(p.statline)) + "</span>" : "") + (p.role ? '<span class="muted small">' + esc(p.role) + "</span>" : "") + dealL(t ? dealOf(t, p.name) : []) + (p.earned ? '<span class="small prz">' + esc(p.earned) + " won in 2026</span>" : "") + (best ? '<span class="rkb">' + esc(best.text) + "</span>" : "") + "</button>";
 }
 /* College teams: former players now in the pros. */
 function proAlumL(t, d) {
@@ -656,7 +678,7 @@ function drawPlayer(k) {
   const rk = objs(p.ranks).slice().sort((a, b) => (order[a.scope] ?? 2) - (order[b.scope] ?? 2)), nm = { team: "On the team", conference: "In the " + (t && t.college ? t.lg : "conference"), league: t && t.college ? "Nationally" : "In the league", national: "Nationally", "all-time": "All-time" }, b = S.busy["p:" + slug(name)];
   $("drawer").dataset.k = k;
   $("drawer").innerHTML = '<div class="bar1"><span style="display:flex;gap:10px;align-items:center;font-weight:600">' + (t ? badge(t) + esc(t.full) : "") + '</span><span style="display:flex;gap:8px"><button class="star" data-act="star" data-k="' + esc(k) + '" aria-pressed="' + !!tr + '" aria-label="' + (tr ? "Stop tracking " : "Track ") + esc(name) + '">' + I.star + '</button><button class="star" data-act="closed" aria-label="Close">' + I.close + '</button></span></div><h2>' + esc(name) + '</h2><p class="muted" style="margin-top:6px">' + esc(joinDot([p.pos, p.role])) + "</p>" + (t && !t.tour ? dealL(dealOf(t, name)) : "")
-    + (p.summary ? '<p class="lede" style="margin-top:14px">' + rich(p.summary) + "</p>" : "") + (p.statline && !objs(p.stats).length ? sec("This season", "<p><b>" + esc(p.statline) + "</b></p>") : "")
+    + (p.summary ? '<p class="lede" style="margin-top:14px">' + rich(p.summary) + "</p>" : "") + (p.statline && !objs(p.stats).length ? sec("This season", "<p><b>" + esc(stat(p.statline)) + "</b></p>") : "")
     + (objs(p.stats).length ? sec("This season", '<div class="scroll"><table><tbody>' + objs(p.stats).map(s => "<tr><td>" + rich(s.label) + '</td><td class="n"><b>' + esc(s.value) + '</b></td><td class="n muted">' + esc(s.rank) + "</td></tr>").join("") + "</tbody></table></div>") : "")
     + (rk.length ? sec("Where that ranks", rk.map(r => '<div class="scope"><b>' + esc(nm[r.scope] || Cap(txt(r.scope))) + "</b><span>" + rich(r.text) + "</span></div>").join("")) : "")
     + playerPay(t, p, name) + backL(t, name) + (strs(p.sayThis).length ? sec(SAYT, '<ul class="say">' + strs(p.sayThis).map(s => "<li><span>" + rich(s) + "</span>" + copyBtn(s) + "</li>").join("") + "</ul>") : "")
@@ -848,8 +870,8 @@ function render(force) {
   const r = route(), a = document.activeElement;
   if (!force && a && a.matches && a.matches("#view input:not([type=checkbox])") && a.value) { S.dirty = true; renderNav(r); return; } // never pull a field from under someone typing
   S.dirty = false; seen = new Set(); renderNav(r); const v = $("view"), sc = [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one")].map(e => e.scrollLeft), was = a && v.contains(a) ? a.id : "";
-  const none = !Object.keys(S.d).length;
-  v.innerHTML = none && r.v !== "ask" ? '<p class="loading">' + (S.failed ? "Your saved teams didn't load. Check your connection and reopen the page." : S.loaded ? "No teams saved yet." : "Loading your teams…") + "</p>" + (!S.loaded && !S.failed ? '<div class="skel" aria-hidden="true"><i></i><i></i><i></i></div>' : "") + (S.loaded && canUp() ? '<button class="btn go" data-act="refresh">Build my teams</button>' : "") : r.v === "team" ? vTeam(r) : { today: vToday, teams: vTeams, explore: vExplore, games: vGames, players: vPlayers, ask: vAsk, college: () => COLLEGE.view() }[r.v]();
+  const none = TEAMS.length && !Object.keys(S.d).length && r.v !== "setup" && r.v !== "league" && r.v !== "more";
+  v.innerHTML = none && r.v !== "ask" ? '<p class="loading">' + (S.failed ? "Your saved teams didn't load. Check your connection and reopen the page." : S.loaded ? "No teams saved yet." : "Loading your teams…") + "</p>" + (!S.loaded && !S.failed ? '<div class="skel" aria-hidden="true"><i></i><i></i><i></i></div>' : "") + (S.loaded && canUp() ? '<button class="btn go" data-act="refresh">Build my teams</button>' : "") : r.v === "team" ? (SETUP.simple() && !r.tab && !T[r.id].tour ? OWN.team(r) : vTeam(r)) : { today: SETUP.simple() ? OWN.today : vToday, teams: vTeams, explore: vExplore, games: vGames, players: vPlayers, ask: vAsk, college: () => COLLEGE.view(), league: () => OWN.league(r.id), more: () => OWN.more(), setup: () => OWN.setup() }[r.v]();
   [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one")].forEach((e, i) => { if (sc[i]) e.scrollLeft = sc[i]; });
   v.querySelectorAll(SIDE).forEach(sideways);
   const cur = v.querySelector(".tabs [aria-current]"); if (cur) { const p = cur.parentNode; if (cur.offsetLeft + cur.offsetWidth > p.scrollLeft + p.clientWidth || cur.offsetLeft < p.scrollLeft) p.scrollLeft = cur.offsetLeft - 40; }
@@ -886,6 +908,7 @@ addEventListener("claude:export", e => { if ($("news") && S.newsAll) e.detail.se
 window.redraw = () => render();
 /* ================= events ================= */
 const ACT = {
+  ...OWN.act,
   theme(b) { LOOK.setTheme(b.dataset.k); render(true); },
   ...(window.COLLEGE ? COLLEGE.act : {}),
   skip(b, e) { e.preventDefault(); $("view").focus(); }, story() { S.story = 0; drawStory(); openD($("story")); }, storyat(b) { S.story = +b.dataset.i; drawStory(); openD($("story")); }, snext() { step(1); if (S.story > storyList().length) $("story").close(); }, sprev() { step(-1); }, closes() { $("story").close(); }, closed() { $("drawer").close(); },

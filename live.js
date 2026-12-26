@@ -4,7 +4,9 @@
   const B = window.ESPN_BASE || "https://site.api.espn.com/apis/site/v2/sports/";
   const F = "football/college-football", H = "basketball/mens-college-basketball";
   const MAP = { braves: ["baseball/mlb", 15], falcons: ["football/nfl", 1], hawks: ["basketball/nba", 1], "fsu-fb": [F, 52], "fsu-bb": [H, 52], "appstate-fb": [F, 2026], "appstate-bb": [H, 2026], "uga-fb": [F, 61], "uga-bb": [H, 61], "bama-fb": [F, 333], "bama-bb": [H, 333], "queens-bb": [H, 2511] };
-  const TOURS = { pga: "golf/pga", atp: "tennis/atp", wta: "tennis/wta" };
+  for (const t of TEAMS) if (t.x) MAP[t.id] = [SETUP.LG[t.lk].p, t.eid];
+  for (const k of Object.keys(MAP)) if (!T[k]) delete MAP[k];
+  const TOURS = { pga: "golf/pga", atp: "tennis/atp", wta: "tennis/wta" }; for (const k of Object.keys(TOURS)) if (!T[k]) delete TOURS[k];
   const ev = {}, results = {}, offs = {}; // the feed's current game per team, and finals the daily sheet doesn't have yet
   let hit = 0, miss0 = 0; // answers and failures since the last check
   const get = async p => { const c = new AbortController(), k = setTimeout(() => c.abort(), 12000); try { const r = await fetch(B + p, { signal: c.signal }); if (!r.ok) throw new Error(r.status); const j = await r.json(); hit++; return j; } catch (e) { miss0++; throw e; } finally { clearTimeout(k); } };
@@ -76,21 +78,35 @@
   const show = id => { if (raw[id]) S.d[id] = lay(id, raw[id]); };
   const clean0 = clean; clean = x => { const d = clean0(x); if (d && MAP[d.id]) { raw[d.id] = d; return lay(d.id, d); } return d; };
 
+  /* A team's season. The feed's shorter "team" page can't be used: it doesn't allow other websites to read it, so a browser refuses the answer. */
+  const kept = {}, season = id => { const k = kept[id]; if (k && Date.now() - k.at < 9e4) return k.p; const u = MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule", mo = new Date().getMonth(), warm = (/mlb/.test(u) && (mo > 9 || mo < 3)) || (/nfl/.test(u) && mo === 7), p = warm ? Promise.all([get(u), get(u + "?seasontype=1").catch(() => ({}))]).then(([a, b]) => Object.assign({}, a, { events: objs(b.events).filter(e => !objs(a.events).some(x => x.id === e.id)).concat(objs(a.events)) })) : get(u); kept[id] = { at: Date.now(), p }; p.catch(() => { delete kept[id]; }); return p; };
+  /* A picked team has no written sheet, so one is made from the feed: season, record, standings and headlines. */
+  const side = {}, V2 = window.ESPN_V2 || "https://site.api.espn.com/apis/v2/sports/";
+  const fetchV2 = async p => { const r = await fetch(V2 + p); if (!r.ok) throw new Error(r.status); return r.json(); };
+  async function build(id, j) {
+    const t = T[id], p = MAP[id][0]; let E = objs(j.events);
+    if (num((j.season || {}).type) === 3) { const b = await get(p + "/teams/" + t.eid + "/schedule?seasontype=2").catch(() => null); if (b) E = objs(b.events).concat(E); }
+    if (E.length) raw[id] = clean0(OWN.sheet(t, j, E.map(e => read(id, e)).filter(Boolean).sort((a, b) => a.date < b.date ? -1 : 1), side[id] || {})); else raw[id] = clean0(OWN.sheet(t, j, [], side[id] || {}));
+    if (!side[id] || Date.now() - side[id].at > 18e5) { const s = side[id] = Object.assign({}, side[id], { at: Date.now() }), grp = isO((j.team || {}).groups) ? j.team.groups.id : "";
+      Promise.all([get(p + "/news?team=" + t.eid + "&limit=20").then(n => { s.news = objs(n.articles); }).catch(() => {}), fetchV2(p + "/standings" + (t.college ? "?group=" + grp : /nfl|mlb/.test(p) ? "?level=3" : "")).then(x => { s.stand = x; }).catch(() => {})]).then(() => { raw[id] = clean0(Object.assign({}, raw[id], OWN.sides(t, s))); show(id); OWN.keep(id, raw[id]); render(); }); }
+    OWN.keep(id, raw[id]);
+  }
+  for (const t of TEAMS) if (t.x) { const k = OWN.kept(t.id), d = k && clean0(k); if (d) { raw[t.id] = d; S.d[t.id] = d; } }
+
   async function one(id) { // which game is next or on, then that game's full line
     if (ev[id] && ev[id].state === "in") { const g = await game(id, ev[id].eid); if (g) ev[id] = g; if (ev[id].state === "in") return; if (ev[id].state === "post") (results[id] ||= {})[ev[id].eid] = ev[id]; }
-    const [lg, n] = MAP[id], t = (await get(lg + "/teams/" + n)).team || {}, e = objs(t.nextEvent)[0];
-    const g0 = e && read(id, e); if (!g0) { ev[id] = null; return; }
+    const j = await season(id); if (T[id].x) { await build(id, j); show(id); } const L = objs(j.events).map(e => read(id, e)).filter(Boolean).sort((a, b) => a.date < b.date ? -1 : 1);
+    const g0 = L.find(g => g.state === "in") || L.find(g => g.state !== "post" && days(g.date) >= 0); if (!g0) { ev[id] = null; return; }
     const full = near(g0.date, iso()) || days(g0.date) < 8 ? await game(id, g0.eid).catch(() => null) : null;
-    ev[id] = full || g0; if (!ev[id].rec && isO(t.record)) ev[id].rec = txt((objs(t.record.items)[0] || {}).summary);
+    ev[id] = full || g0; if (!ev[id].rec && isO(j.team)) ev[id].rec = txt(j.team.recordSummary);
   }
   const game = async (id, eid) => read(id, await get(MAP[id][0] + "/scoreboard/" + eid));
-  /* The feed's "next game" skips ahead the moment a game starts, so one that is on now, or that ended since the
-     last daily update, has to be looked up in the schedule. */
+  /* A game that ended since the last daily update is looked up in the schedule, then read in full. */
   async function gaps(id) {
     const d = raw[id], cur = ev[id]; if (!d || (cur && cur.state === "in")) return;
     const due = x => { if (!x || !x.date || x.result || days(x.date) > 0 || days(x.date) < -10) return false; const s = start(x); return !(s && s > Date.now()) && !(cur && cur.date === x.date) && !Object.values(results[id] || {}).some(r => r.date === x.date) && !(d.lastGame && d.lastGame.date >= x.date); };
     if (![d.nextGame, ...d.schedule].some(due)) return;
-    const L = objs((await get(MAP[id][0] + "/teams/" + MAP[id][1] + "/schedule")).events).map(e => read(id, e)).filter(g => { if (g && g.state === "off") { (offs[id] ||= {})[g.date] = { w: g.offw, o: g.opponent }; return false; } return true; }).filter(g => g && days(g.date) <= 0 && days(g.date) >= -10 && !(results[id] || {})[g.eid] && !(d.lastGame && d.lastGame.date >= g.date));
+    const L = objs((await season(id)).events).map(e => read(id, e)).filter(g => { if (g && g.state === "off") { (offs[id] ||= {})[g.date] = { w: g.offw, o: g.opponent }; return false; } return true; }).filter(g => g && days(g.date) <= 0 && days(g.date) >= -10 && !(results[id] || {})[g.eid] && !(d.lastGame && d.lastGame.date >= g.date));
     for (const g of L) {
       const f = g.state === "pre" && days(g.date) < -1 ? null : await game(id, g.eid).catch(() => null) || g; if (!f) continue;
       if (f.state === "in") ev[id] = f; else if (f.state === "post") (results[id] ||= {})[g.eid] = f;
@@ -118,10 +134,11 @@
     if (busy || !S.loaded) { clearTimeout(timer); timer = setTimeout(() => tick(full), 300); return; } busy = true; full = full || Date.now() - lastFull > 10 * 6e4;
     const ids = Object.keys(MAP), before = JSON.stringify([ev, results, offs, S.tl, S.liveBad]); hit = miss0 = 0; const run = p => p.catch(() => {});
     try {
+      if (full) OWN.pull(get, fetchV2);
       await Promise.all(full ? ids.map(id => run(one(id).then(() => gaps(id)))) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) ev[id] = g; }))));
       if (full || tourOn()) await Promise.all(Object.keys(TOURS).map(id => run(tour(id))));
       if (hit) { S.liveAt = Date.now(); S.liveBad = false; } else if (miss0) { S.liveBad = true; S.liveAt = 0; }
-      if (full && hit) lastFull = Date.now();
+      if (full && hit) lastFull = Date.now(); S.triedLive = true;
       if (before !== JSON.stringify([ev, results, offs, S.tl, S.liveBad])) { ids.forEach(show); render(); }
     } catch (_) { S.liveBad = true; } finally { busy = false; again(); }
   }

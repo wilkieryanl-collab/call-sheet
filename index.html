@@ -16,8 +16,11 @@
 <link rel="preconnect" href="https://a.espncdn.com">
 <link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="look.css">
+<link rel="stylesheet" href="own.css">
 <script src="teams.js"></script>
+<script src="teams2.js"></script>
 <script src="look.js"></script>
+<script src="setup.js"></script>
 </head>
 <body>
 <a class="skip" href="#today" data-act="skip">Skip to content</a>
@@ -32,19 +35,22 @@
       <a class="brand" href="#today"><img class="logo" src="icons/badge.png" alt="" width="46" height="46"><span class="wm" role="img" aria-label="Bloodlines Sports"></span></a>
       <span class="grow"></span>
       <a class="iconbtn" href="#ask" aria-label="Search and ask" id="topAsk"></a>
+      <a class="iconbtn" href="#setup" aria-label="Your setup" id="topSet"></a>
     </header>
     <main id="view" tabindex="-1"><p class="loading">Loading your teams…</p></main>
-    <footer class="foot">Scores, start times and the DraftKings line come live from ESPN. Everything else is gathered by Claude from web searches once a day, so it can be late or wrong. Betting lines are for conversation; check the sportsbook. Salary and NIL figures are published estimates from the outlet named beside them.</footer>
+    <footer class="foot">Scores, start times and the DraftKings line come live from ESPN. The write-ups are gathered by Claude from web searches once a day, so they can be late or wrong. Betting lines are for conversation; check the sportsbook. Salary and NIL figures are published estimates from the outlet named beside them.</footer>
   </div>
   <nav class="tabbar" id="tabbar" aria-label="Main"></nav>
 </div>
 <div class="job" id="job" role="status" aria-live="polite" hidden></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <dialog class="story" id="story" aria-label="Catch me up"></dialog>
+<dialog class="welcome" id="welcome" aria-label="Welcome"></dialog>
 <dialog class="drawer" id="drawer" aria-label="Details"></dialog>
 <script src="web.js"></script>
 <script src="college.js"></script>
 <script src="app.js"></script>
+<script src="own.js"></script>
 <script src="live.js"></script>
 </body>
 </html>

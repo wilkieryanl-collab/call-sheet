@@ -2,12 +2,12 @@
 /* The look: real team logos and the light behind two teams. Loaded before app.js; needs teams.js. */
 window.LOOK = (() => {
   const L = window.TEAMLIST || {}, esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
-  const DIR = { nfl: "nfl", nba: "nba", mlb: "mlb", cfb: "ncaa", cbb: "ncaa", ncaa: "ncaa" }, MINE = { braves: 15, falcons: 1, hawks: 1, fsu: 52, appstate: 2026, uga: 61, bama: 333, queens: 2511 };
+  const DIR = { nfl: "nfl", nba: "nba", mlb: "mlb", cfb: "ncaa", cbb: "ncaa", ncaa: "ncaa", wcbb: "ncaa", nhl: "nhl", wnba: "wnba", mls: "mls", nwsl: "nwsl", epl: "epl", laliga: "laliga", bund: "bund", seriea: "seriea", ligue1: "ligue1", ligamx: "ligamx" }, SOC = new Set(["mls", "nwsl", "epl", "laliga", "bund", "seriea", "ligue1", "ligamx"]), MINE = { braves: 15, falcons: 1, hawks: 1, fsu: 52, appstate: 2026, uga: 61, bama: 333, queens: 2511 };
   const byId = {}, byName = {};
   for (const k in L) { byId[k] = new Map(); for (const [id, ab, sh, loc, nick, c1, c2, kind, file] of L[k]) byId[k].set(String(id), { k, id: String(id), ab, sh, loc, nick, c1, c2, kind, file: file || (k === "ncaa" ? id : ab.toLowerCase()) }); }
   const flat = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/\bst\b\.?(?!\s*(john|bon|jos|pet|fran|mary|thom))/g, "state").replace(/[^a-z0-9]+/g, " ").trim();
   const ALIAS = { "pitt": 221, "ole miss": 145, "uconn": 41, "umass": 113, "ulm": 2433, "nc state": 152, "central florida": 2116, "miami fl": 2390, "miami": 2390, "miami ohio": 193, "miami oh": 193, "southern cal": 30, "louisiana monroe": 2433, "grambling state": 2755 };
-  const names = {}; for (const k in byId) { names[k] = []; for (const t of byId[k].values()) for (const n of k === "ncaa" ? [t.loc + " " + t.nick, t.loc, t.sh] : [t.nick, t.loc + " " + t.nick]) names[k].push([flat(n), t]); names[k].sort((a, b) => b[0].length - a[0].length); }
+  const names = {}; for (const k in byId) { names[k] = []; for (const t of byId[k].values()) for (const n of k === "ncaa" ? [t.loc + " " + t.nick, t.loc, t.sh] : SOC.has(k) ? [t.loc, t.sh] : [t.nick, t.loc + " " + t.nick]) names[k].push([flat(n), t]); names[k].sort((a, b) => b[0].length - a[0].length); }
   /* The team a written name means, or null: the longest place name it starts with. */
   function find(lg, name) {
     const k = DIR[lg]; if (!byId[k]) return null; const key = k + "|" + name; if (key in byName) return byName[key];
@@ -15,7 +15,7 @@ window.LOOK = (() => {
     const al = k === "ncaa" && ALIAS[n], hit = al ? byId[k].get(String(al)) : (names[k].find(x => k === "ncaa" ? n === x[0] || (n.startsWith(x[0] + " ") && flat(x[1].nick).split(" ").pop() === n.split(" ").pop()) : n === x[0] || n.endsWith(" " + x[0])) || [])[1];
     return byName[key] = hit || null;
   }
-  const mine = t => t.tour ? null : (byId[DIR[t.lk]] || new Map()).get(String(MINE[t.id.replace(/-(fb|bb)$/, "")])) || null;
+  const mine = t => t.tour ? null : t.x ? (byId[DIR[t.lk]] || new Map()).get(t.eid) || null : (byId[DIR[t.lk]] || new Map()).get(String(MINE[t.id.replace(/-(fb|bb)$/, "")])) || null;
   const get = (lg, id) => (byId[DIR[lg]] || new Map()).get(String(id)) || null;
 
   /* Logos come from ESPN's picture server. One that doesn't load becomes a circle with the team's letters. */
@@ -23,7 +23,7 @@ window.LOOK = (() => {
   const letters = (code, s, cls) => '<span class="nologo ' + (cls || "") + '" style="width:' + s + "px;height:" + s + "px;font-size:" + Math.round(s * .32) + 'px" aria-hidden="true">' + esc(String(code || "").slice(0, 4)) + "</span>";
   function logo(x, s, o = {}) {
     if (!x) return letters(o.code, s, o.cls);
-    const d = (o.dark || dark()) && x.kind === 1, big = s > 60 ? 500 : 120, u = x.src || "https://a.espncdn.com/combiner/i?img=/i/teamlogos/" + x.k + "/500" + (d ? "-dark" : "") + "/" + x.file + ".png&w=" + big + "&h=" + big + "&transparent=true";
+    const d = (o.dark || dark()) && x.kind === 1, big = s > 60 ? 500 : 120, u = x.src || "https://a.espncdn.com/combiner/i?img=/i/teamlogos/" + (SOC.has(x.k) ? "soccer" : x.k) + "/500" + (d ? "-dark" : "") + "/" + x.file + ".png&w=" + big + "&h=" + big + "&transparent=true";
     if (x.kind === 2 || bad.has(u)) return letters(x.ab || o.code, s, o.cls);
     return '<img class="tlogo ' + (o.cls || "") + '" src="' + esc(u) + '" width="' + s + '" height="' + s + '" alt="" decoding="sync" data-code="' + esc(x.ab || o.code) + '">';
   }
