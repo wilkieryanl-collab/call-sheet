@@ -41,25 +41,25 @@
   const round = g => /First Round/i.test(g.n) ? 0 : /Quarterfinal/i.test(g.n) ? 1 : /Semifinal/i.test(g.n) ? 2 : 3;
   const title = g => str(g.n).replace(/^College Football Playoff (First Round Game|Quarterfinal at the |Semifinal at the |National Championship.*)/, (m, x) => /First/.test(x) ? "" : /National/.test(x) ? "National championship" : "").replace(/^NCAA Men's Basketball Championship - /, "").replace(/ (Pres\.?|Presented) by .*$/i, "").replace(/ - /g, ", ");
   const mineOf = (g, sp) => [g.a, g.b].map(x => MINE[x.id] && MINE[x.id] + "-" + sp).find(id => T[id]);
-  const ink = k => { const n = parseInt(k || "4A5450", 16); return .299 * (n >> 16) + .587 * (n >> 8 & 255) + .114 * (n & 255) > 165 ? "#141816" : "#fff"; };
-  const chip = x => '<span class="cch' + (x.c === "TBD" ? " no" : "") + '"' + (/^[0-9a-f]{6}$/i.test(x.k || "") ? ' style="background:#' + x.k + ";color:" + ink(x.k) + '"' : "") + ">" + esc(x.c) + "</span>";
+  const chip = x => LOOK.logo(x.c === "TBD" ? null : LOOK.get("cbb", x.id), 28, { code: x.c === "TBD" ? "" : x.c, cls: "cch" });
   const dayName = d => { const n = days(d); return n === 0 ? "Today" : n === 1 ? "Tomorrow" : n === -1 ? "Yesterday" : pd(d).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }); };
 
   function row(g, sp, o = {}) {
     const m = mineOf(g, sp), line = x => '<span class="cl' + (over(g) && !x.w ? " lost" : "") + '">' + chip(x) + '<span class="cn">' + (x.r ? '<i><span class="vh">' + (isNcaa(g) || cfp(g) ? "Seed " : "Number ") + "</span>" + x.r + "</i>" : "") + esc(x.n) + (MINE[x.id] ? '<em title="One of your teams">Yours</em>' : "") + "</span>" + (g.s === "in" || over(g) ? '<b class="cs">' + esc(x.s) + "</b>" : '<span class="crec">' + esc(x.rec) + "</span>") + "</span>";
-    const when = on(g) ? '<b class="on">' + esc(g.st) + "</b>" : over(g) ? "<b>" + esc(g.st) + "</b>" : g.s === "off" ? "<b>Called off</b>" : "<b>" + esc(g.t ? etTime(g.t).replace(" ET", "") : "Time TBA") + "</b>";
-    const cap = o.cap === false ? "" : o.cap === "region" ? (/(\w+) Region/.exec(g.n) || [""])[0] : title(g), sub = [o.date ? fd(g.d, 1) : "", over(g) ? "" : str(g.tv).split(", ")[0], on(g) || over(g) ? "" : g.l].filter(Boolean);
+    const st = str(g.st).replace(/^([\d:.]+) - (\w+)$/, "$2, $1"), bx = o.box && !on(g) && !over(g) && g.s !== "off";
+    const when = bx ? "<b>" + esc([fd(g.d), g.t ? etTime(g.t).replace(/:00| ET/g, "") : "", str(g.tv).split(", ")[0]].filter(Boolean).join(", ")) + "</b>" : on(g) ? '<b class="on">' + esc(st) + "</b>" : over(g) ? "<b>" + esc(g.st) + "</b>" : g.s === "off" ? "<b>Called off</b>" : "<b>" + esc(g.t ? etTime(g.t).replace(" ET", "") : "Time TBA") + "</b>";
+    const cap = o.cap === false ? "" : o.cap === "region" ? (/(\w+) Region/.exec(g.n) || [""])[0] : title(g), sub = bx ? [] : [o.date ? fd(g.d, 1) : "", over(g) ? "" : str(g.tv).split(", ")[0], on(g) || over(g) ? "" : g.l].filter(Boolean);
     const head = '<span class="cgm">' + (cap ? '<span class="cap">' + esc(cap) + "</span>" : "") + line(g.a) + line(g.b) + '</span><span class="cw">' + when + sub.map(x => "<span>" + esc(x) + "</span>").join("") + "</span>";
     const kvs = [["When", over(g) ? fd(g.d, 1) : joinDot([fd(g.d, 1), g.t ? etTime(g.t) : "Time not set"])], ["Where", [g.v, g.p].filter(Boolean).join(", ")], ["Watch", over(g) ? "" : g.tv], ["The line", g.l && !over(g) && !on(g) ? g.l + " (ESPN)" : ""], ["Last play", g.lp]].filter(x => x[1]);
     return "<li>" + fold("cg:" + g.i, head, '<dl class="kv">' + kvs.map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd></div>").join("") + '</dl><p class="fa">' + (m ? '<a class="btn sm" href="#' + m + '">Open ' + esc(T[m].full) + I.chev + "</a>" : "") + '<a class="btn sm" href="https://www.espn.com/' + (sp === "fb" ? "college-football" : "mens-college-basketball") + "/game/_/gameId/" + esc(g.i) + '" target="_blank" rel="noopener">Box score at ESPN' + I.out + "</a></p>", "cg") + "</li>";
   }
-  const list = (L, sp, o) => L.length ? '<ul class="cgl">' + L.map(g => row(g, sp, o)).join("") + "</ul>" : "";
+  const list = (L, sp, o) => L.length ? '<ul class="cgl' + (o && o.box ? " box" : "") + '">' + L.map(g => row(g, sp, o)).join("") + "</ul>" : "";
   const byDay = (L, sp, o) => [...new Set(L.map(g => g.d))].map(d => sec(dayName(d), list(L.filter(g => g.d === d), sp, o))).join("");
 
   function vPlayoff() {
     const L = C.cfb.games.filter(cfp), names = ["First round", "Quarterfinals", "Semifinals", "National championship"], say = ["The top four seeds had this round off.", "Win and you're two games from the title.", "The two winners play for it all.", "One game for the title."];
     const live = L.filter(on); let h = '<p class="cintro">Twelve teams, one loss and you\'re out. The small number is each team\'s seed.</p>' + (live.length ? sec("On now", list(live, "fb")) : "");
-    for (const r of [1, 2, 3, 0].sort((a, b) => { const done = r => L.filter(g => round(g) === r).every(over); return done(a) - done(b) || (done(a) ? b - a : a - b); })) { const G = L.filter(g => round(g) === r && !on(g)); if (G.length) h += sec(names[r], '<p class="muted small csay">' + say[r] + "</p>" + list(G, "fb", { date: 1 })); }
+    for (const r of [1, 2, 3, 0].sort((a, b) => { const done = r => L.filter(g => round(g) === r).every(over); return done(a) - done(b) || (done(a) ? b - a : a - b); })) { const G = L.filter(g => round(g) === r && !on(g)); if (G.length) h += sec(names[r], '<p class="muted small csay">' + say[r] + "</p>" + list(G, "fb", { date: 1, box: 1 })); }
     return L.length ? h : '<p class="sec muted">The playoff field is picked in early December.</p>';
   }
   function vBowls() {
@@ -99,7 +99,7 @@
   }
   function view() {
     const { sp, tab } = where(location.hash.slice(1)), k = sp === "fb" ? "cfb" : "cbb";
-    const head = '<div class="ttl"><h1>College</h1></div><div class="seg">' + [["fb", "Football"], ["bb", "Basketball"]].map(([i, n]) => '<button data-act="cgo" data-k="college-' + i + '" aria-pressed="' + (i === sp) + '">' + n + "</button>").join("") + '</div><nav class="tabs ctabs" aria-label="' + (sp === "fb" ? "College football" : "College basketball") + '">' + TAB[sp]().map(([i, n]) => '<a href="#college-' + sp + "-" + i + '"' + (i === tab ? ' aria-current="page"' : "") + ">" + n + "</a>").join("") + "</nav>";
+    const head = '<header class="chd"><h1>College</h1><p>' + (sp === "fb" ? "Bowls, the playoff and the polls" : "Every day, the tournaments and the polls") + '</p></header><div class="seg">' + [["fb", "Football"], ["bb", "Basketball"]].map(([i, n]) => '<button data-act="cgo" data-k="college-' + i + '" aria-pressed="' + (i === sp) + '">' + n + "</button>").join("") + '</div><nav class="tabs ctabs" aria-label="' + (sp === "fb" ? "College football" : "College basketball") + '">' + TAB[sp]().map(([i, n]) => '<a href="#college-' + sp + "-" + i + '"' + (i === tab ? ' aria-current="page"' : "") + ">" + n + "</a>").join("") + "</nav>";
     if (!C[k]) return head + '<p class="sec muted">' + (C.failed ? "The college scores didn't load. Check your connection and try again." : "Getting the games…") + "</p>";
     return head + VIEW[sp + "-" + tab]();
   }

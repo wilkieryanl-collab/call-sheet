@@ -20,6 +20,7 @@
     const st = (c.status || e.status || {}).type || {}, state = /postponed|canceled|suspended/i.test(st.name) ? "off" : st.state, day = c.timeValid === false ? txt(e.date).slice(0, 10) : etDay(e.date);
     const tv = [...new Set(objs(c.broadcasts).flatMap(b => Array.isArray(b.names) ? b.names : isO(b.media) ? [b.media.shortName] : []).map(txt).filter(Boolean))], v = isO(c.venue) ? c.venue : {}, ad = isO(v.address) ? v.address : {};
     const g = { eid: txt(e.id), warm: ((e.seasonType || {}).type || (e.season || {}).type) === 1, state, date: day, time: c.timeValid === false ? null : etTime(e.date), opponent: txt(them.team.displayName), homeAway: c.neutralSite ? "neutral" : us.homeAway, opponentRecord: recOf(them), venue: txt(v.fullName), city: joinPlace(ad), tv, us: pts(us), them: pts(them), rec: recOf(us), detail: txt(st.shortDetail || st.detail), long: txt(st.detail || st.shortDetail), abbr: txt(us.team.abbreviation), opAbbr: txt(them.team.abbreviation) };
+    const lsOf = x => objs(x.linescores).map(p => txt(p.displayValue) || txt(p.value)); g.ls = lsOf(us); g.lt = lsOf(them);
     const o = objs(c.odds)[0], side = us.homeAway === "home" ? "home" : "away";
     if (o) { const p = k => { const z = isO(o[k]) && isO(o[k][side]) ? o[k][side].close || o[k][side].open : null; return z || {}; }, n = num(o.spread), line = txt(p("pointSpread").line) || (n == null ? "" : (x => (x > 0 ? "+" : "") + x)(side === "home" ? n : -n));
       g.odds = { book: txt((o.provider || {}).name) || "DraftKings", via: "ESPN", asOf: iso(), spread: line ? g.abbr + " " + (/^(0|EVEN|PK|\+0|-0)$/i.test(line) ? "PK" : line) : "", moneyline: txt(p("moneyline").odds), total: txt(o.overUnder), url: url((objs(e.links)[0] || {}).href) }; }
@@ -48,7 +49,7 @@
       const facts = { date: f.date, opponent: row ? row.opponent : f.opponent, homeAway: row && row.homeAway || f.homeAway, venue: f.venue, city: f.city, result: res, score };
       d.schedule = row ? d.schedule.map(x => x === row ? Object.assign({}, x, facts) : x) : d.schedule.concat(facts);
       if (!was || !was.date || was.date < f.date || (was.date === f.date && !was.score)) {
-        d.lastGame = Object.assign({}, facts, { summary: f.recap || ({ W: "They won", L: "They lost", T: "They tied" })[res] + " " + score + ".", performers: f.leaders });
+        d.lastGame = Object.assign({}, facts, { summary: f.recap || ({ W: "They won", L: "They lost", T: "They tied" })[res] + " " + score + ".", performers: f.leaders, ls: f.ls, lt: f.lt });
         if (!known) { const m = /^([WLT])\s*(\d+)/.exec(txt(d.streak)); d.streak = res + (m && m[1] === res ? +m[2] + 1 : 1); }
       }
       if (d.nextGame && near(d.nextGame.date, f.date) && sameTeam(d.nextGame.opponent, f.opponent)) d.nextGame = Object.assign({}, d.nextGame, { state: "post", date: f.date });
@@ -61,7 +62,7 @@
       const n = Object.assign({}, base, { state: g.state, date: g.date, time: g.time || base.time || null, opponent: base.opponent || g.opponent, homeAway: g.homeAway === "neutral" ? "neutral" : base.homeAway || g.homeAway, opponentRecord: /^\d+-\d+/.test(g.opponentRecord) ? g.opponentRecord : base.opponentRecord, venue: base.venue || g.venue, city: base.city || g.city, watch: tune(g, base.watch), tv: base.tv || g.tv[0] || null, result: null, score: null });
       if (g.warm) { n.stakes = "An exhibition. It doesn't count in the standings."; n.opponentRecord = ""; }
       if (g.odds && (g.odds.spread || g.odds.total)) { const o = isO(base.odds) ? base.odds : {}; n.odds = Object.assign({}, o, { live: true, asOf: iso(), books: [g.odds, ...objs(o.books).filter(b => !/draftkings/i.test(txt(b.book)))] }); }
-      if (g.state === "in") n.live = { us: g.us, them: g.them, detail: g.long, short: g.detail, last: g.last, leaders: g.leaders };
+      if (g.state === "in") n.live = { us: g.us, them: g.them, detail: g.long, short: g.detail, last: g.last, leaders: g.leaders, ls: g.ls, lt: g.lt };
       d.nextGame = n;
       if (row) d.schedule = d.schedule.map(x => x === row ? Object.assign({}, x, { date: n.date, time: n.time, watch: n.watch, state: g.state }) : x);
     }
