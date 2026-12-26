@@ -26,7 +26,7 @@
     const o = objs(c.odds)[0], side = us.homeAway === "home" ? "home" : "away";
     if (o) { const p = k => { const z = isO(o[k]) && isO(o[k][side]) ? o[k][side].close || o[k][side].open : null; return z || {}; }, n = num(o.spread), line = txt(p("pointSpread").line) || (n == null ? "" : (x => (x > 0 ? "+" : "") + x)(side === "home" ? n : -n));
       g.odds = { book: txt((o.provider || {}).name) || "DraftKings", via: "ESPN", asOf: iso(), spread: line ? g.abbr + " " + (/^(0|EVEN|PK|\+0|-0)$/i.test(line) ? "PK" : line) : "", moneyline: txt(p("moneyline").odds), total: txt(o.overUnder), url: url((objs(e.links)[0] || {}).href) }; }
-    const s = isO(c.situation) ? c.situation : {}; g.last = isO(s.lastPlay) ? txt(s.lastPlay.text).replace(/^\([\d:]+\)\s*/, "") : "";
+    const s = isO(c.situation) ? c.situation : {}; g.last = isO(s.lastPlay) ? txt(s.lastPlay.text).replace(/^\([\d:]+\)\s*/, "").replace(/\(?\b(Shotgun|No Huddle(, Shotgun)?)\b\)?[-, ]*/gi, "") : "";
     g.leaders = objs(c.leaders).concat(objs(us.leaders)).filter(l => !/PerGame|rating/i.test(txt(l.name))).slice(0, 3).map(l => { const w = objs(l.leaders)[0]; return w && isO(w.athlete) ? { name: txt(w.athlete.displayName), line: txt(w.displayValue) + (/[a-z]/i.test(txt(w.displayValue)) ? "" : " " + txt(l.displayName).toLowerCase()) } : null; }).filter(Boolean);
     const hl = objs(c.headlines)[0]; g.recap = hl ? txt(hl.description).replace(/^\s*[\u2014-]\s*/, "") : "";
     return g;
@@ -152,6 +152,15 @@
   function again(ms) { clearTimeout(timer); if (document.visibilityState !== "visible") return; timer = setTimeout(() => tick(), ms || (Object.keys(MAP).some(soon) ? 15000 : TEAMS.some(t => t.x && !S.d[t.id]) ? 12000 : 6e4)); }
   let lastSheets = Date.now();
   document.addEventListener("visibilitychange", () => { if (document.visibilityState !== "visible") { clearTimeout(timer); return; } if (Date.now() - lastSheets > 15 * 6e4) { lastSheets = Date.now(); reloadSheets(); } tick(Date.now() - lastFull > 6e4); });
+  /* The Refresh button: everything again, now, with nothing remembered from a moment ago. */
+  S.renew = async () => {
+    if (S.renewing) return; S.renewing = true; render(true);
+    for (const k in kept) delete kept[k]; for (const k in wire) wire[k].at = 0; for (const k in side) side[k].at = 0; OWN.forget();
+    try { const r = route(), t0 = Date.now(); lastSheets = t0; await Promise.all([reloadSheets().catch(() => {}), window.COLLEGE && COLLEGE.tick ? Promise.resolve(COLLEGE.tick()).catch(() => {}) : 0, r.v === "league" ? OWN.loadNow(r.id) : 0]); while (busy) await new Promise(z => setTimeout(z, 150)); await tick(true);
+      await Promise.all(Object.keys(MAP).filter(id => T[id].x && looking(id)).map(id => season(id).then(j => build(id, j)).then(() => show(id)).catch(() => {}))); // a team in the middle of a game too
+      await new Promise(z => setTimeout(z, Math.max(0, 700 - (Date.now() - t0)))); }
+    finally { S.renewing = false; render(true); toast(S.liveBad ? "ESPN isn't answering right now. Try again in a minute." : "You're up to date"); }
+  };
   S.web = true; S.liveTick = tick; tick(true);
 }
 OWN.start();

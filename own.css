@@ -1,5 +1,6 @@
 /* The welcome, the tour, the simple view, settings and league pages. */
-.gx{font-style:normal;color:var(--ink2);font-weight:400;font-size:.93em}
+.refb{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 0;padding:8px 8px 8px 15px;background:var(--soft);border-radius:14px;color:var(--ink2);font-size:15px}.refb .btn{min-height:44px;gap:8px;background:var(--ink);color:var(--bg);font-weight:650}.refb .btn svg{width:18px;height:18px}.refb .btn[aria-busy] svg{animation:refb 1s linear infinite}@keyframes refb{to{rotate:360deg}}@media (prefers-reduced-motion:reduce){.refb .btn[aria-busy] svg{animation:none}}
+#toast.on{color:var(--bg)}.gx{font-style:normal;color:var(--ink2);font-weight:400;font-size:.93em}
 .iconbtn+.iconbtn{margin-left:4px}
 #tabbar[data-n="3"]{grid-template-columns:repeat(3,1fr)}#tabbar[data-n="4"]{grid-template-columns:repeat(4,1fr)}
 .find{width:100%;height:50px;border-radius:12px;border:1px solid var(--line);background:var(--field);color:var(--ink);font:500 17px/1 var(--body);padding:0 15px;margin:14px 0 6px;-webkit-appearance:none;appearance:none}.find::placeholder{color:var(--ink2);opacity:1}.find:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
@@ -44,3 +45,4 @@ html.wopen{overflow:hidden}.welcome{border:0;padding:0;margin:0;width:100vw;max-
 .bword{font:italic 700 27px/1.1 var(--disp);color:#fff;text-align:center;margin-top:22px}.bigg.plain{min-height:150px}
 .sc1>b i small{font-size:13px;white-space:nowrap}.bwho>span small{display:block;font-size:12.5px;line-height:1.25;opacity:.86;margin-top:2px}
 .more{min-height:44px;margin:-10px 0;padding:0 0 0 14px}.win h2:focus{outline:0}.wcard .add{display:flex;align-items:center;gap:7px;font-weight:600;font-size:15.5px;color:var(--ink)}
+.seg.gseg{margin-top:14px}

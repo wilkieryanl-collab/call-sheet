@@ -15,7 +15,7 @@ window.OWN = (() => {
     const next = E.filter(g => g.state !== "post" && days(g.date) >= 0).map(row), last = done[done.length - 1] || null, D1 = done.filter(g => !g.cup), n = next[0] || null; let k = 0; while (last && k < D1.length && D1[D1.length - 1 - k].result === last.result) k++; if (!k && last) k = 1;
     const rec = txt(T0.recordSummary), st = txt(T0.standingSummary), run = last && k > 2 ? { W: "They've won ", L: "They've lost ", T: "" }[last.result] : "";
     const d = { id: t.id, updatedAt: iso(), record: rec, standing: st, streak: last ? last.result + k : "", phase: n ? "season" : "offseason", seasonLabel: txt((j.season || {}).displayName), schedule: done.concat(next), lastGame: last, nextGame: n,
-      tldr: [last && days(last.date) > -45 ? beat(last) + nm0(last, t) + " " + last.score + " " + (wd(last) === fd(last.date, 1) ? "on " : "") + wd(last) + "." : "", run ? run + k + " in a row." : "", n ? (n.homeAway === "away" ? "Next they visit " : "Next they play ") + nm0(n, t) + " " + (days(n.date) ? "on " + fd(n.date, 1) : "today") + "." : "No more games scheduled yet."].filter(Boolean).join(" ") };
+      tldr: [last && days(last.date) > -45 ? beat(last) + nm0(last, t) + " " + last.score + " " + (wd(last) === fd(last.date, 1) ? "on " : "") + wd(last) + "." : "", run ? run + k + " in a row." : "", n && (E.find(g => g.state === "in") || {}).date === n.date ? "They're playing " + nm0(n, t) + " now." : n ? (n.homeAway === "away" ? "Next they visit " : "Next they play ") + nm0(n, t) + " " + (days(n.date) ? "on " + fd(n.date, 1) : "today") + "." : "No more games scheduled yet."].filter(Boolean).join(" ") };
     return Object.assign(d, sides(t, side));
   }
   const V = (e, ...n) => { for (const k of n) { const s = objs(e.stats).find(s => s.name === k); if (s && txt(s.displayValue)) return txt(s.displayValue).split(",")[0]; } return "-"; };
@@ -99,7 +99,7 @@ window.OWN = (() => {
     let h = '<div class="ttl lgt"><a class="bk pill" href="#today">' + I.back + "Today</a><h1>" + esc(l.n) + "</h1></div>";
     const wrote = S.lgs[k === "atp" || k === "wta" ? "tennis" : k], sm = wrote && !SETUP.simple() ? sec("The big picture", leagueCard(k === "atp" || k === "wta" ? "tennis" : k, wrote, 0)) : wrote ? '<p class="tld lgs">' + punch(esc(wrote.summary)) + "</p>" : "";
     if (l.kind === "tour") return h + sm + (x ? '<p class="fa"><a class="btn go" href="#' + k + '">Open ' + esc(x.nm) + I.chev + "</a></p>" : '<p class="muted">Add ' + esc(l.n) + ' to your leagues to see its events, leaderboards and prize money.</p><p class="fa">' + btn("addlg", k, "Follow " + esc(l.n), "btn go") + "</p>") + (c.news ? sec("Headlines", '<ul class="list news">' + c.news.map(n => newsItem(n)).join("") + "</ul>") : "");
-    const wait = '<p class="muted">' + (c.bad ? "ESPN isn't answering right now. This will fill in when it does." : "Getting the latest from ESPN.") + "</p>";
+    h += bar(); const wait = '<p class="muted">' + (c.bad ? "ESPN isn't answering right now. This will fill in when it does." : "Getting the latest from ESPN.") + "</p>";
     if (l.kind === "event") return h + (c.ev || c.at ? c.bad && !c.ev ? wait : evCard(c.ev) : wait) + (c.news ? sec("Headlines", '<ul class="list news">' + c.news.map(n => newsItem(n)).join("") + "</ul>") : "");
     const tab = (S.lgt || {})[k] || "", G = (c.games || []).concat((c.near || []).filter(g => !(c.games || []).some(x => x.i === g.i)));
     h += '<div class="seg lgseg">' + LTAB.map(([i, n]) => '<button data-act="lgtab" data-k="' + k + '" data-i="' + i + '" aria-pressed="' + (tab === i) + '">' + n + "</button>").join("") + "</div>";
@@ -131,6 +131,9 @@ window.OWN = (() => {
   const leagues = () => SETUP.leagues().filter(k => !(hasCol && !SETUP.simple() && k === "cfb")).map(k => { const c = L[k] || {}, l = LG[k], more = '<a class="more" href="#league-' + k + '">See it all</a>'; if (l.kind === "event") return sec(l.n, c.ev || c.at ? evCard(c.ev, 5) : '<p class="muted">Getting the latest from ESPN.</p>', more);
     const G = (c.games || []).filter(g => g.day === iso() || g.s === "in"), up = (c.games || []).filter(g => g.day > iso()); const show = (G.length ? G : up).slice().sort((a, b) => rank(a, k) - rank(b, k) || (a.t < b.t ? -1 : 1)).slice(0, SETUP.simple() ? 3 : 5);
     return sec(l.n + (G.length ? " today" : ""), show.length ? list(show, k) + legend(show, k) : '<p class="muted">' + (c.games ? "No games coming up." : c.bad ? "ESPN isn't answering right now." : "Getting the latest from ESPN.") + "</p>", more); }).join("");
+  const forget = () => { for (const k in L) { L[k].standAt = L[k].newsAt = L[k].nearAt = 0; } for (const k in R0) delete R0[k]; }, loadNow = k => load(k, true).catch(() => {});
+  /* When it last checked, and a button to check again. */
+  const bar = () => !S.renew ? "" : '<div class="refb"><span>' + (S.renewing ? "Checking for the latest" : S.liveBad ? "ESPN isn't answering right now" : S.liveAt ? "Updated at " + new Date(S.liveAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "Checking for the latest") + '</span><button class="btn" data-act="renew"' + (S.renewing ? ' disabled aria-busy="true"' : "") + ">" + I.refresh + (S.renewing ? "Refreshing" : "Refresh") + "</button></div>";
   function pull(get, v2) { G0 = get; V20 = v2; for (const k of SETUP.leagues()) load(k); const r = route(); if (r.v === "league") load(r.id, true); }
   setInterval(() => { if (document.visibilityState !== "visible" || !G0) return; const r = route(), K = r.v === "league" ? [r.id] : r.v === "today" ? SETUP.leagues() : []; for (const k of K) { const c = L[k] || {}, live1 = (c.games || []).some(g => g.s === "in") || (c.ev && c.ev.st === "in"); if (Date.now() - (c.at || 0) > (live1 ? 2e4 : 12e4)) load(k, r.v === "league"); } }, 1e4);
 
@@ -158,7 +161,8 @@ window.OWN = (() => {
   const when0 = t => { const d = S.d[t.id]; if (!d) return "9998"; const g = t.tour ? d.nextEvent : nextOf(d); return liveOf(g) ? "0" : g ? txt(g.date || g.startDate) || "9997" : "9999"; };
   function today() {
     seen = new Set(); const x = leadPick(), A = TEAMS.slice().sort((a, b) => when0(a) < when0(b) ? -1 : when0(a) > when0(b) ? 1 : 0), F = new Set(firstIds()), B = A.filter(t => F.has(t.id)).concat(A.filter(t => !F.has(t.id)));
-    return lead() + (TEAMS.length ? sec("Your teams", '<ul class="scards">' + B.map(cardS).join("") + "</ul>", '<a class="more" href="#setup">Change</a>') : "") + leagues() + '<section class="sec">' + btn("view", "full", "Show me everything" + I.chev, "btn wide big") + '<p class="muted small ctr">Adds headlines, talking points and more to this page. You can switch back any time.</p></section>';
+    if (!TEAMS.length && !SETUP.leagues().length) return lead() + sec("Pick your teams", '<p class="muted">You aren\'t following anyone yet.</p><p class="fa">' + btn("pickown", "", "Add teams or leagues", "btn go") + btn("bloodlines", "", "Use the Bloodlines setup") + "</p>");
+    return lead().replace("</header>", () => "</header>" + bar()) + (TEAMS.length ? sec("Your teams", '<ul class="scards">' + B.map(cardS).join("") + "</ul>", '<a class="more" href="#setup">Change</a>') : "") + leagues() + '<section class="sec">' + btn("view", "full", "Show me everything" + I.chev, "btn wide big") + '<p class="muted small ctr">Adds headlines, talking points and more to this page. You can switch back any time.</p></section>';
   }
   function team(r) {
     const t = T[r.id], d = S.d[t.id]; if (!d) return vTeam(r); const g = nextOf(d), l = lineOf(g && g.odds), say = d.sayThis[0];
@@ -232,7 +236,7 @@ window.OWN = (() => {
   const finish = tour => { unstash(); SETUP.save(Object.assign(SETUP.pack(W.teams, W.leagues), { view: W.view })); try { sessionStorage.setItem("callsheet.wel", tour ? "tour" : "ready"); } catch (_) {} reload(); };
   const redo = b => { const id = b.dataset.k, A = b.dataset.act === "wteam" ? W.teams : W.leagues, i = A.indexOf(id); if (i < 0) A.push(id); else A.splice(i, 1); b.setAttribute("aria-pressed", i < 0); $("wcount").textContent = count(); if (!W.only) stash(); };
   const preset = () => { const c = SETUP.get(); W.view = c.view; W.kind = c.kind; Object.assign(W, SETUP.picks()); W.q = ""; W.lg = "mine"; };
-  const act = {
+  const act = { renew() { if (S.renew) S.renew(); },
     welcome() { preset(); W.only = false; W.step = "hi"; show(); }, tour() { W.step = "tour"; W.tour = 0; show(); }, pickown() { preset(); W.only = true; W.step = "pick"; show(); },
     bloodlines() { const p = SETUP.picks(); SETUP.save(SETUP.pack([...new Set(Object.keys(SETUP.RICH).concat(p.teams))], [...new Set(SETUP.TOURS.concat(p.leagues))])); reload(); }, addlg(b) { const p = SETUP.picks(); SETUP.save(SETUP.pack(p.teams, [...new Set(p.leagues.concat(b.dataset.k))])); location.reload(); }, addteam(b) { const p = SETUP.picks(); SETUP.save(SETUP.pack([...new Set(p.teams.concat(b.dataset.k))], p.leagues)); location.reload(); },
     view(b) { SETUP.save({ view: b.dataset.k }); if (route().v === "today") scrollTo(0, 0); render(true); },
@@ -249,5 +253,5 @@ window.OWN = (() => {
     $("welcome").addEventListener("close", () => { document.documentElement.classList.remove("wopen"); unstash(); if (history.state && history.state.wel) history.back(); if (SETUP.fresh && !store.get("setup")) { SETUP.save({ kind: "bloodlines", view: "simple" }); render(true); } });
     if (w) { W.step = "ready"; show(); } else if (SETUP.fresh) { let d = null; try { d = JSON.parse(sessionStorage.getItem("callsheet.draft")); } catch (_) {} W.step = "hi"; if (d && d.step) Object.assign(W, d); show(); }
   }
-  return { found, dated, newer, freshNews, sheet, sides, keep, kept, league, leagues, pull, stand, roster, today, team, more, setup, act, start, lgOf, lgName, state: L };
+  return { bar, forget, loadNow, found, dated, newer, freshNews, sheet, sides, keep, kept, league, leagues, pull, stand, roster, today, team, more, setup, act, start, lgOf, lgName, state: L };
 })();

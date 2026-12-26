@@ -10,9 +10,6 @@ For each of the 15 team files (`braves falcons hawks fsu-fb fsu-bb appstate-fb a
 4. Run `node tools/college.js`. It saves the College section: bowls, playoff, polls, conference tournaments and the NCAA tournament. Never edit `data/college.json` by hand.
 5. Set `updatedAt` to today. A team with no game and no news since its last update needs only that check, not a rewrite.
 
-## The afternoon run
-When this runs a second time on the same day, do only the teams that played, play tonight or had real news since the morning: `tldr quickHits sayThis lastGame nextGame news`, records and results, then steps 3 to 5. Leave the rest alone.
-
 ## When a tour year ends
 Run `python3 tools/seasons.py --tours <that year>` once, before the new year's events replace `schedule`.
 
