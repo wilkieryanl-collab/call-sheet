@@ -37,7 +37,10 @@ window.OWN = (() => {
   /* A result the morning write-up hasn't seen yet goes first. */
   function newer(t, d) {
     const l = d.lastGame, n = d.nextGame; if (!l || !l.result) return d; const w = beat(l) + nm0(l, t) + " " + l.score + " " + (wd(l) === fd(l.date, 1) ? "on " : "") + wd(l) + ".", nx = n && n.state !== "post" && n.date > l.date ? (n.homeAway === "away" ? " Next they visit " : " Next they play ") + nm0(n, t) + " " + (days(n.date) ? "on " + fd(n.date, 1) : "today") + "." : "";
-    return Object.assign({}, d, { tldr: w + nx, quickHits: [{ tag: "RESULT", text: w }].concat(objs(d.quickHits).filter(q => !/^(result|next|preview)/i.test(txt(q.tag)))) });
+    /* Anything the morning said about how the team is doing may now be wrong, so only news that a game can't change stays. */
+    const go = opp(l.opponent, t), names = [go.nm, go.x && go.x.loc].filter(Boolean).map(x => x.replace(/[^\w ]/g, ".")).join("|") || "~", bad = new RegExp("\\b(" + names + "|today|tonight|tomorrow|yesterday|next game|this week(end)?|draft order|after the (?:win|loss)|playoffs?|favorites?|seed|undefeated|unbeaten|streak|straight|\\d+-\\d+|(sun|mon|tues|wednes|thurs|fri|satur)days?)\\b", "i");
+    const keep1 = objs(d.quickHits).filter(q => /^(coach|recruit|draft|trade|portal|contract|lockout|award)/i.test(txt(q.tag)) && !bad.test(txt(q.text)));
+    return Object.assign({}, d, { tldr: w + nx, quickHits: [{ tag: "RESULT", text: w }].concat(keep1), sayThis: [], dontSay: "", rivals: [], pulseWord: "", recordDetail: "", nextUp: "", leagueTalk: [], standings: null, ranking: /[A-Z][a-z]{2}\.? \d+\)/.test(txt(d.ranking)) ? d.ranking : "", fit: isO(d.fit) ? Object.assign({}, d.fit, { summary: "", weaknesses: [], strengths: [], titleOdds: "", playoffOdds: "", powerRank: "", tier: null }) : d.fit });
   }
   function sides(t, s) {
     const o = {}, N = about1(t, s.news);
@@ -46,7 +49,7 @@ window.OWN = (() => {
     if (G) o.standings = { group: txt(G.name), columns: cols(t).map(c => c[0]), rows: order(t, objs(G.standings.entries)).map(e => ({ id: String(e.team.id), team: t.college ? txt(e.team.location || e.team.displayName) : txt(e.team.displayName), us: String(e.team.id) === t.eid, values: cols(t).map(c => V(e, c[1])) })) };
     return o;
   }
-  const newsRow = a => ({ headline: txt(a.headline), summary: txt(a.description), source: "ESPN", date: txt(a.published).slice(0, 10), url: txt(((a.links || {}).web || {}).href) });
+  const newsRow = a => ({ headline: txt(a.headline), summary: txt(a.description).replace(/^[\s\u2014\u2013-]+/, "").replace(/\s*\u2014\s*/g, ", "), source: "ESPN", date: txt(a.published).slice(0, 10), url: txt(((a.links || {}).web || {}).href) });
   const keep = (id, d) => { try { localStorage.setItem("callsheet.own." + id, JSON.stringify(Object.assign({}, d, { schedule: objs(d.schedule).slice(0, 170) }))); } catch (_) {} }, kept = id => store.get("own." + id);
 
   /* ---------- whole leagues ---------- */
@@ -137,7 +140,7 @@ window.OWN = (() => {
   const forget = () => { for (const k in L) { L[k].standAt = L[k].newsAt = L[k].nearAt = 0; } for (const k in R0) delete R0[k]; }, loadNow = k => load(k, true).catch(() => {});
   /* When it last checked, and a button to check again. */
   /* About this page only: another page's success never counts here. */
-  const fresh1 = () => { const r = route(), z = r.v === "game" ? BOX.at(r.eid) : r.v === "team" && T[r.id] && !T[r.id].tour ? { ok: (S.okAt || {})[r.id], bad: (S.miss || {})[r.id] } : r.v === "league" ? { ok: (L[r.id] || {}).ok, bad: (L[r.id] || {}).bad } : r.v === "college" && window.COLLEGE ? { ok: S.liveAt, bad: Object.values(COLLEGE.state.bad || {}).some(Boolean) } : { ok: S.liveAt, bad: S.liveBad, some: TEAMS.filter(t => (S.miss || {})[t.id]).length }; return z; };
+  const fresh1 = () => { const r = route(), z = r.v === "game" ? BOX.at(r.eid) : r.v === "team" && T[r.id] && !T[r.id].tour ? { ok: (S.okAt || {})[r.id], bad: (S.miss || {})[r.id] } : r.v === "league" ? { ok: (L[r.id] || {}).ok, bad: (L[r.id] || {}).bad } : r.v === "college" && window.COLLEGE ? { ok: S.liveAt, bad: Object.values(COLLEGE.state.bad || {}).some(Boolean) || S.liveBad } : { ok: S.liveAt, bad: S.liveBad, some: TEAMS.filter(t => (S.miss || {})[t.id]).length }; return z; };
   const said = () => { const z = fresh1(); return navigator.onLine === false ? "You're offline. This will update when you're back on." : z.bad ? "ESPN isn't answering for this page. Try again in a minute." : z.some ? "Some teams didn't update. Try again in a minute." : "You're up to date"; };
   const bar = () => { if (!S.renew) return ""; const z = fresh1(), at = z.ok ? "pdated at " + clock(z.ok) : "";
     return '<div class="refb"><span>' + (S.renewing ? "Checking for the latest" : navigator.onLine === false ? "You're offline" + (at ? ". U" + at : "") : z.bad ? "ESPN isn't answering" + (at ? ". Last u" + at : "") : z.some ? "Some teams didn't update" : at ? "U" + at : "Checking for the latest") + '</span><button class="btn" data-act="renew"' + (S.renewing ? ' disabled aria-busy="true"' : "") + ">" + I.refresh + (S.renewing ? "Refreshing" : "Refresh") + "</button></div>"; };

@@ -60,8 +60,8 @@ const OPP = {
 };
 const OPPL = Object.fromEntries(Object.entries(OPP).map(([k, v]) => [k, v.split(",").map(x => x.split(":"))]));
 function opp(name, t) {
-  const n = txt(name).replace(/^(No\.|#)\s*\d+\s*/, ""), x = LOOK.find(t.lk, name), hit = t.college ? x ? OPPL.college.find(o => o[0] === x.loc) : OPPL.college.find(o => o[0] === n.replace(/\s*\(.*$/, "")) : OPPL[t.sport] && OPPL[t.sport].find(x => n.includes(x[0]));
-  const short = n.replace(/\s*\(.*$/, "");
+  const n = txt(name).replace(/^(No\.|#)\s*\d+\s*/, ""), x = LOOK.find(t.lk, name), hit = t.college ? x ? OPPL.college.find(o => o[0] === x.loc) : /\([A-Z]{2}\)/.test(n) ? null : OPPL.college.find(o => o[0] === n.replace(/\s*\(.*$/, "")) : OPPL[t.sport] && OPPL[t.sport].find(x => n.includes(x[0]));
+  const short = /\([A-Z]{2}\)/.test(n) ? n.replace(/\).*$/, ")") : n.replace(/\s*\(.*$/, "");
   return hit ? { code: hit[1], c: "#" + hit[2], nm: hit[0], x } : x ? { code: x.ab, c: "#" + x.c1, nm: t.college ? (x.loc.length < 25 ? x.loc : x.sh) : x.nick || (x.loc.length < 19 ? x.loc : x.sh), x } : { code: (short.split(/\s+/).length > 1 ? short.split(/\s+/).map(w => w[0]).join("") : short).slice(0, 4).toUpperCase() || "TBD", c: "#4A5450", nm: short || "TBD", x: null };
 }
 
@@ -502,7 +502,7 @@ function vQuiz() {
 }
 
 /* ================= Teams ================= */
-function vTeams() { return '<div class="ttl"><h1>Teams</h1></div><section class="sec first">' + board(TEAMS) + "</section>"; }
+function vTeams() { return '<div class="ttl"><h1>Teams</h1></div>' + OWN.bar() + '<section class="sec first">' + board(TEAMS) + "</section>"; }
 function streakText(s) { const m = /^([WL])\s*(\d+)/.exec(txt(s)); return !m ? txt(s) : (m[1] === "W" ? "Won " : "Lost ") + (m[2] === "1" ? "last game" : m[2] + " straight"); }
 /* Streak, ranking and form as three big facts. */
 function tiles(t, d) {
@@ -617,7 +617,7 @@ function tabRanks(t, d) {
   const f = d.fit || {}, ts = d.teamStats.filter(s => txt(s.value)), pr = s => num(s.rank) && num(s.of) > 1 ? (s.rank - 1) / (s.of - 1) : null;
   const up = ts.filter(s => pr(s) != null && pr(s) < .34), dn = ts.filter(s => pr(s) != null && pr(s) >= .67), md = ts.filter(s => !up.includes(s) && !dn.includes(s));
   const grp = (n, a) => a.length ? sec(n, card(a.map(statRow).join(""))) : "";
-  return '<section class="sec"><div class="card stack"><ol class="ladder" aria-label="Where this team sits">' + TIERS.map(x => "<li" + (x === d.tier ? ' class="on"' : "") + ">" + x + "</li>").join("") + "</ol>" + (f.summary ? '<p class="lede">' + rich(f.summary) + "</p>" : "") + kv([["Power ranking", f.powerRank], ["Title odds", f.titleOdds], ["Playoff odds", f.playoffOdds], ["Strengths", strs(f.strengths).join("; ")], ["Weaknesses", strs(f.weaknesses).join("; ")]]) + '</div></section><div class="cols wide"><div>'
+  return '<section class="sec"><div class="card stack"><ol class="ladder" aria-label="Where this team sits"' + (TIERS.includes(d.tier) ? "" : " hidden") + '>' + TIERS.map(x => "<li" + (x === d.tier ? ' class="on"' : "") + ">" + x + "</li>").join("") + "</ol>" + (f.summary ? '<p class="lede">' + rich(f.summary) + "</p>" : "") + kv([["Power ranking", f.powerRank], ["Title odds", f.titleOdds], ["Playoff odds", f.playoffOdds], ["Strengths", strs(f.strengths).join("; ")], ["Weaknesses", strs(f.weaknesses).join("; ")]]) + '</div></section><div class="cols wide"><div>'
     + grp("What they do well", up) + grp("What hurts them", dn) + grp(up.length || dn.length ? "Everything else" : "Team stats", md) + (ts.length < 4 ? '<div class="sec">' + gapNote(t, "Not many team stats here yet.") + "</div>" : "") + "</div><div>" + sec("Standings", standL(d.standings, t)) + sec("Around the " + (t.college ? t.lg : t.lg === "MLB" ? "majors" : "league"), !t.college && S.lgs[t.lk] ? leagueCard(t.lk, S.lgs[t.lk], S.busy["lg:" + t.lk]) : d.leagueTalk.length ? card('<ul class="say">' + d.leagueTalk.map(s => "<li><span>" + rich(s) + "</span>" + copyBtn(s) + "</li>").join("") + "</ul>") : "") + "</div></div>";
 }
 

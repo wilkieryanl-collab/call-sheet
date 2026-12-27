@@ -41,7 +41,13 @@
 
   /* Lay the feed over the daily sheet. The sheet keeps the previews, keys and stories; the feed wins on facts that move. */
   /* Newer results and headlines than the morning write-up knew about go on top of it. */
-  const lay = (id, d) => { let x = lay0(id, d); if (!x || !T[id]) return x; if (x.late) x = OWN.newer(T[id], x); if (!T[id].x && wire[id] && wire[id].a) x = Object.assign({}, x, { news: OWN.freshNews(T[id], x, wire[id].a) }); return BOX.write(T[id], x); };
+  const std = {}, tot = r => { const m = /^(\d+)-(\d+)(?:-(\d+))?$/.exec(txt(r)); return m ? +m[1] + +m[2] + (+m[3] || 0) : -1; };
+  function recNow(id, x, d) {
+    const m = /^(\d+)-(\d+)(?:-(\d+))?$/.exec(txt(d.record)), N = Object.values(results[id] || {}).filter(g => !g.cup && !g.warm && isFinite(parseInt(g.us)) && !(d.lastGame && d.lastGame.date >= g.date)), v = std[id] || {}; if (!m || !N.length) return x;
+    const c = [+m[1], +m[2], +m[3] || 0]; for (const g of N) c[+g.us > +g.them ? 0 : +g.us < +g.them ? 1 : 2]++; const own = c[0] + "-" + c[1] + (c[2] ? "-" + c[2] : ""), ok = r => tot(r) >= tot(own), r1 = ok(v.rec) ? v.rec : ok(x.record) ? x.record : own;
+    return Object.assign({}, x, { record: r1, standing: ok(v.rec) ? v.st : "" });
+  }
+  const lay = (id, d) => { let x = lay0(id, d); if (!x || !T[id]) return x; if (x.late) x = OWN.newer(T[id], T[id].x ? x : recNow(id, x, d)); if (!T[id].x && wire[id] && wire[id].a) x = Object.assign({}, x, { news: OWN.freshNews(T[id], x, wire[id].a) }); return BOX.write(T[id], x); };
   function lay0(id, d) {
     if (!d) return d;
     d = Object.assign({}, OWN.dated(d));
@@ -101,7 +107,7 @@
 
   async function one(id) { // which game is next or on, then that game's full line
     if (ev[id] && ev[id].state === "in") { const g = await game(id, ev[id].eid); if (g) ev[id] = g; if (ev[id].state === "in") return; if (ev[id].state === "post") (results[id] ||= {})[ev[id].eid] = ev[id]; }
-    const j = await season(id); if (T[id].x) { await build(id, j); show(id); } const L = objs(j.events).map(e => read(id, e)).filter(Boolean).sort((a, b) => a.date < b.date ? -1 : 1); BOX.learn(id, L);
+    const j = await season(id); if (T[id].x) { await build(id, j); show(id); } const L = objs(j.events).map(e => read(id, e)).filter(Boolean).sort((a, b) => a.date < b.date ? -1 : 1); BOX.learn(id, L); std[id] = { rec: txt((j.team || {}).recordSummary), st: txt((j.team || {}).standingSummary) };
     const g0 = L.find(g => g.state === "in") || L.find(g => g.state !== "post" && days(g.date) >= 0); if (!g0) { ev[id] = null; return; }
     const full = near(g0.date, iso()) || days(g0.date) < 8 ? await game(id, g0.eid).catch(() => null) : null;
     ev[id] = full || g0; if (!ev[id].rec && isO(j.team)) ev[id].rec = txt(j.team.recordSummary);

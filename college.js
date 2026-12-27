@@ -118,7 +118,10 @@
   async function saved() { try { const r = await fetch("data/college.json", { cache: "no-cache" }); if (!r.ok) throw 0; const j = await r.json(); if (j.cfb) C.cfb = j.cfb; if (j.cbb) C.cbb = Object.assign(j.cbb, { days: Object.assign(j.cbb.days || {}, C.fresh) }); C.failed = false; } catch (_) { if (!C.cfb) C.failed = true; } draw(); }
   C.fresh = {};
   async function football(full) {
-    if (!C.cfb) return; const t0 = today(), L = C.cfb.games;
+    if (!C.cfb) return; try { await football0(full); C.bad.cfb = 0; } catch (e) { C.bad.cfb = 1; throw e; }
+  }
+  async function football0(full) {
+    const t0 = today(), L = C.cfb.games;
     if (full || L.some(g => g.s !== "post" && g.s !== "off" && g.d < shift(t0, -1))) { const j = await get(FB + "/scoreboard?groups=80&limit=200"), G = readAll(j); if (G.length) { C.cfb.games = put([], G); C.cfb.post = (j.season || {}).type === 3; } return; }
     const D = [...new Set([...L.filter(on).map(g => g.d), ...L.filter(g => g.s === "pre" && g.d <= t0).map(g => g.d)])]; for (const d of D) C.cfb.games = put(C.cfb.games, readAll(await get(FB + "/scoreboard?dates=" + compact(d) + "&groups=80&limit=100")));
   }

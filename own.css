@@ -63,3 +63,4 @@ html.wopen{overflow:hidden}.welcome{border:0;padding:0;margin:0;width:100vw;max-
 .bxn{margin:14px 0 4px;font-size:18px}
 @media(min-width:900px){.bxs{margin:0;padding:0}.bx tr>th:first-child{padding-left:0;width:200px;max-width:220px}.bxg{padding-bottom:24px}}
 .cgl:not(.box) .cl{gap:8px}.cgl:not(.box) .cn{overflow-wrap:anywhere}.cgl:not(.box) .cn em{display:inline-block}@media(max-width:374px){.cgl:not(.box) .cn{font-size:15px}.cgl:not(.box) .cch{width:24px;height:24px}.cgl:not(.box) .crec{font-size:13px}}
+.ladder[hidden]{display:none}

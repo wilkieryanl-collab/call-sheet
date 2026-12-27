@@ -112,7 +112,7 @@ window.BOX = (() => {
   /* One number that both teams share, said plainly. */
   function edge(g, i, us, them) {
     const sp = LG[g.k].s, v = (k, s) => tx(g.teams[s][k]), E = { basketball: [["totalRebounds", "rebounds"], ["totalTurnovers", "turnovers"]], football: [["totalYards", "total yards"], ["turnovers", "turnovers"]], baseball: [["hits", "hits"]], hockey: [["shotsTotal", "shots"]], soccer: [["totalShots", "shots"]] }[sp] || [];
-    const gap = ([k]) => Math.abs(N(v(k, i)) - N(v(k, 1 - i))) / Math.max(1, N(v(k, i)) + N(v(k, 1 - i))), L = E.filter(([k]) => v(k, i) && v(k, 1 - i) && N(v(k, i)) !== N(v(k, 1 - i))).sort((a, b) => gap(b) - gap(a)); if (!L.length) return ""; const [k, w] = L[0]; return us + " had " + v(k, i) + " " + w + " and " + them + " had " + v(k, 1 - i) + ".";
+    const gap = ([k]) => Math.abs(N(v(k, i)) - N(v(k, 1 - i))) / Math.max(1, N(v(k, i)) + N(v(k, 1 - i))), L = E.filter(([k]) => v(k, i) && v(k, 1 - i) && N(v(k, i)) !== N(v(k, 1 - i))).sort((a, b) => gap(b) - gap(a)); if (!L.length) return ""; const [k, w] = L[0]; const one = N(v(k, i)) === 1; return us + " had " + v(k, i) + " " + (one ? w.replace(/s$/, "") : w) + " and " + them + " had " + v(k, 1 - i) + ".";
   }
   const the0 = (t, n) => t.sport === "soccer" || t.college ? n : "the " + n, Up = s => s.replace(/^./, m => m.toUpperCase()), sideOf = (t, g) => g.a.id === String(t.x ? t.eid : own(t)) ? 0 : 1, own = t => (Object.entries(SETUP.RICH).find(x => x[1] === t.id) || ["_"])[0].split("_")[1];
   const hurtL = (L, d) => { const P = new Set(objs(d.players).map(p => txt(p.name))); return L.slice().sort((a, b) => P.has(b.n) - P.has(a.n) || (a.at < b.at ? 1 : -1)); };
@@ -137,7 +137,7 @@ window.BOX = (() => {
     }
     const hg = w.next || (w.last && days(l && l.date) > -4 ? w.last : null);
     if (hg) { const L = hurtL(hg.inj[sideOf(t, hg)], d).filter(x => fresh || x.at > born(d)); if (L.length) hits.push({ tag: fresh ? "INJURIES" : "INJURY UPDATE", text: hurtS(L) }); }
-    if (d.late && !t.x) { const go = opp(l && l.opponent, t), gone = [go.nm, go.x && go.x.loc].filter(Boolean).map(x => x.replace(/[^\w ]/g, ".")).join("|"), old = s => !new RegExp("\\b(" + gone + "|today|tonight|tomorrow|yesterday|this week(end)?|next game|last (game|time out)|(sun|mon|tues|wednes|thurs|fri|satur)days?)\\b", "i").test(s) && !/\b(won|lost|win|loss|losing|winning) (streak|straight|of (their|its) last)/i.test(s) && !(w.rec && w.rec !== d.record && s.includes(w.rec)); o.quickHits = hits.concat(objs(d.quickHits).filter(q => !/^(result|next|preview|today|tonight|injur|form|streak|line)/i.test(txt(q.tag)) && old(txt(q.text)))).slice(0, 8); o.sayThis = say.concat(strs(d.sayThis).filter(old)).slice(0, 5); o.pulseWord = ""; }
+    if (d.late && !t.x) { o.quickHits = hits.concat(objs(d.quickHits).filter(q => !(hits.some(h => h.tag === "RESULT") && q.tag === "RESULT"))).slice(0, 8); o.sayThis = say; }
     else if (t.x) { o.quickHits = hits; o.sayThis = say; } else if (hits.length) o.quickHits = hits.concat(objs(d.quickHits).filter(q => !hits.some(h => h.tag === q.tag)));
     o.fresh = w.at; return o;
   }
@@ -147,7 +147,7 @@ window.BOX = (() => {
     const le = l && l.result && days(l.date) > -9 && (d.late || t.x) ? eid(t, l) : "", ne = n && days(n.date) <= 7 && days(n.date) >= 0 && (all || t.x || d.late) ? eid(t, n) : "";
     if (le) { if (seenG[le] && (seenG[le].recap || Date.now() - seenG[le].got < (all ? 0 : 6e5))) w.last = seenG[le]; else jobs.push(get(t.lk, le).then(g => { if (g) { ok++; if (g.s === "post") { g.got = Date.now(); w.last = seenG[le] = g; } } }).catch(() => {})); }
     if (ne && (all || !w.next || w.next.i !== ne || Date.now() - w.nat > 18e5)) jobs.push(get(t.lk, ne).then(g => { if (g) { ok++; w.next = g; w.nat = Date.now(); } }).catch(() => {})); else if (!ne) w.next = null;
-    if (!jobs.length && !all && (!w.last || W[t.id] && W[t.id].last === w.last)) return; await Promise.all(jobs); if (jobs.length && !ok && !w.last) return; w.rec = txt((raw || {}).record); if (ok || !jobs.length) w.at = Date.now(); W[t.id] = w; return true;
+    if (!jobs.length && !all && (!w.last || W[t.id] && W[t.id].last === w.last)) return; await Promise.all(jobs); if (jobs.length && !ok && !w.last) return; if (ok || !jobs.length) w.at = Date.now(); W[t.id] = w; return true;
   }
   return { at: id => { const x = C[id] || {}; return { ok: x.ok, bad: x.bad }; }, view, load, read, stars, learn, link, href: href1, write, learnUp, forget: () => { for (const k in C) C[k].at = 0; }, act: { boxback() { if (from) history.back(); else location.hash = "today"; }, boxtab(b) { S.boxt = +b.dataset.k; document.querySelectorAll(".bxs").forEach(e => { e.scrollLeft = 0; }); render(); } } };
 })();

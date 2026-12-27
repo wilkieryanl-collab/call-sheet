@@ -11,6 +11,7 @@ window.LOOK = (() => {
   /* The team a written name means, or null: the longest place name it starts with. */
   function find(lg, name) {
     const k = DIR[lg]; if (!byId[k]) return null; const key = k + "|" + name; if (key in byName) return byName[key];
+    const st1 = k === "ncaa" && /\(([A-Z][A-Z])\)/.exec(name); if (st1 && !/OH|FL/.test(st1[1])) { const q = flat(name), z = names[k].find(x => q === x[0] || q.startsWith(x[0] + " ") && x[0].endsWith(" " + st1[1].toLowerCase())); return byName[key] = z ? z[1] : null; }
     const n = flat(String(name).replace(/^(No\.|#)\s*\d+\s*/, "").replace(/\((?!OH|FL|Ohio|Fla)[^)]*\)?.*$/i, "")); if (!n) return null;
     const al = k === "ncaa" && ALIAS[n], hit = al ? byId[k].get(String(al)) : (names[k].find(x => k === "ncaa" ? n === x[0] || (n.startsWith(x[0] + " ") && flat(x[1].nick).split(" ").pop() === n.split(" ").pop()) : n === x[0] || n.endsWith(" " + x[0])) || [])[1];
     return byName[key] = hit || null;
