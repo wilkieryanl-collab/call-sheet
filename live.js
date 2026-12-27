@@ -28,7 +28,7 @@
       g.odds = { book: txt((o.provider || {}).name) || "DraftKings", via: "ESPN", asOf: iso(), spread: line ? g.abbr + " " + (/^(0|EVEN|PK|\+0|-0)$/i.test(line) ? "PK" : line) : "", moneyline: txt(p("moneyline").odds), total: txt(o.overUnder), url: url((objs(e.links)[0] || {}).href) }; }
     const s = isO(c.situation) ? c.situation : {}; g.last = isO(s.lastPlay) ? txt(s.lastPlay.text).replace(/^\([\d:]+\)\s*/, "").replace(/\(?\b(Shotgun|No Huddle(, Shotgun)?)\b\)?[-, ]*/gi, "") : "";
     g.leaders = objs(c.leaders).concat(objs(us.leaders)).filter(l => !/PerGame|rating/i.test(txt(l.name))).slice(0, 3).map(l => { const w = objs(l.leaders)[0]; return w && isO(w.athlete) ? { name: txt(w.athlete.displayName), line: txt(w.displayValue) + (/[a-z]/i.test(txt(w.displayValue)) ? "" : " " + txt(l.displayName).toLowerCase()) } : null; }).filter(Boolean);
-    const hl = objs(c.headlines)[0]; g.recap = hl ? txt(hl.description).replace(/^\s*[\u2014-]\s*/, "") : "";
+    const hl = objs(c.headlines)[0]; g.recap = hl ? txt(hl.description).replace(/^[\s\u2014\u2013-]+/, "") : "";
     return g;
   }
   const joinPlace = a => [a.city, a.state || (a.country === "USA" ? "" : a.country)].map(txt).filter(Boolean).join(", ");
@@ -140,15 +140,15 @@
   const tourOn = () => Object.values(S.tl || {}).some(x => x.on);
   async function tick(full) {
     if (busy || !S.loaded) { clearTimeout(timer); timer = setTimeout(() => tick(full), 300); return; } busy = true; full = full || Date.now() - lastFull > 10 * 6e4 || TEAMS.some(t => t.x && !S.d[t.id]);
-    const ids = Object.keys(MAP).filter(looking), before = JSON.stringify([ev, results, offs, S.tl, S.liveBad]); hit = miss0 = 0; const run = p => p.catch(() => {});
+    const ids = Object.keys(MAP).filter(looking), before = JSON.stringify([ev, results, offs, S.tl, S.liveBad, S.miss]); hit = miss0 = 0; const run = p => p.catch(() => {});
     try {
       if (full) { OWN.pull(get, fetchV2); for (const id of ids) if (!T[id].x && !(wire[id] && Date.now() - wire[id].at < 18e5)) { wire[id] = { at: Date.now(), a: (wire[id] || {}).a }; get(MAP[id][0] + "/news?team=" + MAP[id][1] + "&limit=20").then(n => { wire[id].a = objs(n.articles); show(id); redraw(); }).catch(() => { wire[id].at = 0; }); } }
-      await Promise.all(full ? ids.map(id => one(id).then(() => gaps(id)).then(() => { delete S.miss[id]; }, () => { S.miss[id] = 1; }).then(() => { if (T[id].x && !S.d[id]) redraw(); })) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) ev[id] = g; }))));
+      await Promise.all(full ? ids.map(id => one(id).then(() => gaps(id)).then(() => { delete S.miss[id]; (S.okAt ||= {})[id] = Date.now(); }, () => { S.miss[id] = 1; }).then(() => { if (T[id].x && !S.d[id]) redraw(); })) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) { ev[id] = g; delete S.miss[id]; (S.okAt ||= {})[id] = Date.now(); } }, () => { S.miss[id] = 1; }))));
       if (full || tourOn()) await Promise.all(Object.keys(TOURS).map(id => run(tour(id))));
       if (hit) { S.liveAt = Date.now(); S.liveBad = false; } else if (miss0) { S.liveBad = true; S.liveAt = 0; }
       if (full && hit) story(ids);
       if (full && hit) lastFull = Date.now(); S.triedLive = true;
-      if (before !== JSON.stringify([ev, results, offs, S.tl, S.liveBad])) { ids.forEach(show); render(); }
+      if (before !== JSON.stringify([ev, results, offs, S.tl, S.liveBad, S.miss])) { ids.forEach(show); render(); }
     } catch (_) { S.liveBad = true; } finally { busy = false; again(); }
   }
   /* 15 seconds during a game, a minute otherwise; nothing while the app is in the background. */
@@ -163,7 +163,7 @@
       await Promise.all(Object.keys(MAP).filter(id => T[id].x && looking(id)).map(id => season(id).then(j => build(id, j)).then(() => show(id)).catch(() => {}))); // a team in the middle of a game too
       await Promise.race([story(Object.keys(MAP).filter(looking), true), new Promise(z => setTimeout(z, 12000))]);
       await new Promise(z => setTimeout(z, Math.max(0, 700 - (Date.now() - t0)))); }
-    finally { S.renewing = false; render(true); toast(S.liveBad ? "ESPN isn't answering right now. Try again in a minute." : "You're up to date"); }
+    finally { S.renewing = false; render(true); toast(OWN.said()); }
   };
   S.web = true; S.liveTick = tick; tick(true);
 }

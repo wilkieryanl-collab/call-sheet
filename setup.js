@@ -11,11 +11,16 @@ window.SETUP = (() => {
   };
   /* Teams that come with the full daily write-up. */
   const RICH = { nfl_1: "falcons", nba_1: "hawks", mlb_15: "braves", cfb_52: "fsu-fb", cfb_2026: "appstate-fb", cfb_61: "uga-fb", cfb_333: "bama-fb", cbb_52: "fsu-bb", cbb_2026: "appstate-bb", cbb_61: "uga-bb", cbb_333: "bama-bb", cbb_2511: "queens-bb" }, TOURS = ["pga", "atp", "wta"];
-  const BL = Object.keys(RICH), KEY = "callsheet.setup"; let cur = null; try { cur = JSON.parse(localStorage.getItem(KEY)); } catch (_) {}
+  const BL = Object.keys(RICH), KEY = "callsheet.setup"; let cur = null, unsaved = false; try { cur = JSON.parse(localStorage.getItem(KEY)); } catch (_) {}
+  /* A phone that won't save: the picks last as long as this tab does. */
+  const TAG = "callsheet:"; if (!cur && String(window.name).startsWith(TAG)) { try { cur = JSON.parse(window.name.slice(TAG.length)); unsaved = true; } catch (_) {} }
+  /* Someone who used the app before there was a setup keeps the full view they know. */
+  let old = false; if (!cur) try { old = !localStorage.getItem("callsheet.new") && Object.keys(localStorage).some(k => /^callsheet\./.test(k)); if (!old) localStorage.setItem("callsheet.new", "1"); } catch (_) {}
   const arr = a => Array.isArray(a) ? a.filter(x => typeof x === "string") : [];
   const norm = x => ({ v: 1, kind: x && x.kind === "own" ? "own" : "bloodlines", teams: arr(x && x.teams), leagues: arr(x && x.leagues).filter(k => LG[k]), view: x && x.view === "full" ? "full" : "simple" });
   const fresh = !(cur && cur.v === 1); cur = fresh ? Object.assign(norm(null), { view: "full" }) : norm(cur);
-  const save = x => { cur = norm(Object.assign({}, cur, x)); try { localStorage.setItem(KEY, JSON.stringify(cur)); } catch (_) {} return cur; };
+  const save = x => { cur = norm(Object.assign({}, cur, x)); const j = JSON.stringify(cur), put = () => localStorage.setItem(KEY, j);
+    try { put(); unsaved = false; if (String(window.name).startsWith(TAG)) window.name = ""; } catch (_) { try { for (const k of Object.keys(localStorage)) if (/^callsheet\.own\./.test(k)) localStorage.removeItem(k); put(); unsaved = false; } catch (_) { window.name = TAG + j; unsaved = true; } } return cur; };
 
   const listOf = lg => { const L = window.TEAMLIST || {}, R = L[lg] || (LG[lg] && LG[lg].col ? L.ncaa : null) || []; if (!LG[lg] || !LG[lg].col) return R; const ok = new Set((window.PLAYS || {})[lg]); return R.filter(r => ok.has(String(r[0]))); };
   /* One team in the app's own shape. College rows carry no mascot in their short name, soccer rows no nickname at all. */
@@ -32,7 +37,7 @@ window.SETUP = (() => {
     TEAMS.splice(0, TEAMS.length, ...L);
   }
   const has = id => cur.kind !== "own" || TOURS.includes(id) ? cur.kind !== "own" || cur.leagues.includes(id) : cur.teams.some(x => (RICH[x] || x) === id);
-  return { LG, RICH, TOURS, get: () => cur, save, fresh, listOf, make, shape, has,
+  return { LG, RICH, TOURS, get: () => cur, save, fresh, old, unsaved: () => unsaved, listOf, make, shape, has,
     simple: () => cur.view === "simple", own: () => cur.kind === "own",
     leagues: () => cur.leagues.filter(k => !TOURS.includes(k)),
     /* Everything ticked right now, the Bloodlines teams included, and the other way round: all of those plus extras is still the Bloodlines setup. */

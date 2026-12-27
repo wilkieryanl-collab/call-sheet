@@ -60,10 +60,9 @@ const OPP = {
 };
 const OPPL = Object.fromEntries(Object.entries(OPP).map(([k, v]) => [k, v.split(",").map(x => x.split(":"))]));
 function opp(name, t) {
-  const n = txt(name).replace(/^(No\.|#)\s*\d+\s*/, ""), hit = t.college ? OPPL.college.find(x => n.startsWith(x[0])) : OPPL[t.sport] && OPPL[t.sport].find(x => n.includes(x[0]));
+  const n = txt(name).replace(/^(No\.|#)\s*\d+\s*/, ""), x = LOOK.find(t.lk, name), hit = t.college ? x ? OPPL.college.find(o => o[0] === x.loc) : OPPL.college.find(o => o[0] === n.replace(/\s*\(.*$/, "")) : OPPL[t.sport] && OPPL[t.sport].find(x => n.includes(x[0]));
   const short = n.replace(/\s*\(.*$/, "");
-  const x = LOOK.find(t.lk, name);
-  return hit ? { code: hit[1], c: "#" + hit[2], nm: hit[0], x } : x ? { code: x.ab, c: "#" + x.c1, nm: t.college ? x.sh : x.nick || (x.loc.length < 19 ? x.loc : x.sh), x } : { code: (short.split(/\s+/).length > 1 ? short.split(/\s+/).map(w => w[0]).join("") : short).slice(0, 4).toUpperCase() || "TBD", c: "#4A5450", nm: short || "TBD", x: null };
+  return hit ? { code: hit[1], c: "#" + hit[2], nm: hit[0], x } : x ? { code: x.ab, c: "#" + x.c1, nm: t.college ? (x.loc.length < 25 ? x.loc : x.sh) : x.nick || (x.loc.length < 19 ? x.loc : x.sh), x } : { code: (short.split(/\s+/).length > 1 ? short.split(/\s+/).map(w => w[0]).join("") : short).slice(0, 4).toUpperCase() || "TBD", c: "#4A5450", nm: short || "TBD", x: null };
 }
 
 /* Plain definitions for the jargon fans throw around. Tapped inline. */
@@ -183,6 +182,7 @@ const about = n => { n = Math.abs(n); return n % 1 ? (n < 1 ? "about a point" : 
 function spreadW(who, v, sport) { // who: "Georgia"; v: "UGA -17.5"
   const m = /([+-]\d+(?:\.\d+)?)\s*$/.exec(txt(v)); if (/(PK|EVEN)\s*$/i.test(txt(v)) || (m && !+m[1])) return "An even game: neither side is expected to win.";
   if (!m) return ""; const n = +m[1], unit = sport === "baseball" ? "run" : sport === "hockey" || sport === "soccer" ? "goal" : "point", N = Math.abs(n);
+  if (N >= 100 && sport === "soccer") return winW(who, m[1], sport); // three results, so even the favorite can be a plus
   if (N >= 100) return m[1] + " is a bet on who wins. " + (n < 0 ? "Minus means " + who + " is the favorite." : "Plus means " + who + " is the underdog.");
   if (unit !== "point") { // runs and goals: say exactly when the bet pays
     const tie = sport === "soccer", q = N % 1, up = Math.floor(N) + 1, lo = Math.floor(N);
@@ -193,7 +193,8 @@ function spreadW(who, v, sport) { // who: "Georgia"; v: "UGA -17.5"
   }
   return m[1] + " means " + who + (n < 0 ? " is expected to win by " : " is expected to lose by ") + about(n) + (N > 1 ? " points" : N === 1 ? " point" : "") + ".";
 }
-const winW = (who, v) => { const n = +(/([+-]\d{3,})/.exec(txt(v)) || [])[1]; return !n ? "" : n < 0 ? "Bet $" + -n + " on " + who + " to win and you'd make $100. The bigger the minus, the bigger the favorite." : "Bet $100 on " + who + " to win and you'd make $" + n + ". Plus means underdog."; };
+const winW = (who, v, sport) => { const n = +(/([+-]\d{3,})/.exec(txt(v)) || [])[1]; if (!n) return ""; const pays = n < 0 ? "Bet $" + -n + " on " + who + " to win and you'd make $100." : "Bet $100 on " + who + " to win and you'd make $" + n + ".";
+  return pays + (sport === "soccer" ? " A tie loses the bet." : n <= -125 ? " The bigger the minus, the bigger the favorite." : n < 125 ? " That's close to an even game." : " Plus this big means underdog."); };
 const totW = (v, sport) => { const n = +(/(\d+(?:\.\d+)?)/.exec(txt(v)) || [])[1]; return n ? "Both teams together are expected to score " + about(n) + "." : ""; };
 const who1 = t => t.college || t.sport === "soccer" ? t.nm === "App St" ? "App State" : t.nm : t.nm, isare = (t, s) => t.college || t.sport === "soccer" ? s : s.replace(/(?<!neither side) is (?=expected|the (?:favorite|underdog))/g, " are ").replace(/(?<!who )\b(win|lose|tie)s\b/g, "$1").replace(/(means|if|Minus means|Plus means|on) (?=[A-Z])/g, "$1 the ");
 const lineW = (o, t) => isare(t, spreadW(who1(t), (lineOf(o) || {}).spread, t.sport));
@@ -409,10 +410,11 @@ function vLeague() {
   const chips = '<div class="chips one">' + LEAGUES.map(([id, n]) => '<button data-act="lg" data-k="' + id + '" aria-pressed="' + (k === id) + '">' + n + "</button>").join("") + "</div>";
   return chips + leagueCard(k, l, b);
 }
+const oddsNote = s => /[+-]\d{3,}/.test(s) ? '<p class="muted small">Numbers like +900 are betting odds: a $100 bet would make $900. The bigger the plus, the less likely it is. A minus, like -200, means a favorite: you\'d bet $200 to make $100.</p>' : "";
 function leagueCard(k, l, b) {
   const re = canUp() ? '<button class="more" data-act="lgup" data-k="' + k + '"' + (b ? " disabled" : "") + ">" + (b ? "Updating" : l ? "Update" : "Look it up") + "</button>" : "";
   if (!l) return '<div class="card" style="margin-top:12px"><p class="muted">Nothing saved for ' + esc(LN[k]) + " yet. " + re + "</p></div>";
-  return '<div class="card lgc"><p class="lede">' + rich(l.summary) + '</p><div class="lgi">' + l.items.map(i => "<div><h3>" + esc(i.title) + "</h3><p>" + rich(i.text) + "</p></div>").join("") + '</div><p class="muted small">Updated ' + esc(rel(l.updatedAt)) + ". " + re + "</p></div>";
+  return '<div class="card lgc"><p class="lede">' + rich(l.summary) + '</p><div class="lgi">' + l.items.map(i => "<div><h3>" + esc(i.title) + "</h3><p>" + rich(i.text) + "</p></div>").join("") + '</div>' + oddsNote(l.summary + l.items.map(i => i.text).join(" ")) + '<p class="muted small">Written ' + esc(fd(l.updatedAt, 1)) + ". " + re + "</p></div>";
 }
 function newsAll(f) {
   const all = [], dt = x => +(pd(x.n.date) || 0);
@@ -509,7 +511,7 @@ function tiles(t, d) {
   return (L.length > (t.x ? 1 : 0) ? '<dl class="tiles">' + L.map(x => "<div><dt>" + esc(x[1]) + "</dt><dd>" + esc(x[0]) + "</dd></div>").join("") + "</dl>" : "") + (!r && d.ranking ? '<p class="facts">' + esc(d.ranking) + "</p>" : "");
 }
 /* Box-score shorthand, spelled out. */
-const STATW = [[/(\d+)-?\s?yds? (?=[a-z])/gi, "$1-yard "], [/(\d+)-(?:of-)?(\d+) (?:FG|shooting)\b/g, "$1 of $2 shots"], [/(\d+)-(\d+) FT\b/g, "$1 of $2 free throws"], [/(\d+)-(\d+) 3PT?\b/g, "$1 of $2 threes"], [/\b(\d+)-(?:of-)?(\d+)(?=, \d+ (?:yds|yards))/g, "$1 of $2 passes"], [/\bpts?\b/gi, "points"], [/\breb\b/gi, "rebounds"], [/\bast\b/gi, "assists"], [/\bstl\b/gi, "steals"], [/\bblk\b/gi, "blocks"], [/\byds?\b/gi, "yards"], [/\b1 TDs?\b/g, "1 touchdown"], [/(\d) TDs?\b/g, "$1 touchdowns"], [/\bTDs\b/g, "touchdowns"], [/\bTD\b/g, "touchdown"], [/\b1 INTs?\b/g, "1 interception"], [/\bINTs?\b/g, "interceptions"], [/\bcar\b/gi, "carries"], [/\brec\b/gi, "catches"], [/^(\d+)\/(\d+)(?=, )/, "$1 of $2 passes"], [/\bIP\b/g, "innings"], [/\bRBIs?\b/g, "runs batted in"], [/\bHR\b/g, "home runs"], [/\bSB\b/g, "steals"], [/\bAVG\b/g, "batting average"], [/\bPPG\b/gi, "points a game"], [/\bRPG\b/gi, "rebounds a game"], [/\bAPG\b/gi, "assists a game"], [/\bSPG\b/gi, "steals a game"], [/\bBPG\b/gi, "blocks a game"], [/(\d) K\b/g, "$1 strikeouts"], [/(\d) BB\b/g, "$1 walks"], [/(\d) R\b/g, "$1 runs"], [/(\d) ER\b/g, "$1 earned runs"]];
+const STATW = [[/(\d+)-?\s?yds? (?=[a-z])/gi, "$1-yard "], [/(\d+)-(?:of-)?(\d+) (?:FG|shooting)\b/g, "$1 of $2 shots"], [/(\d+)-(\d+) FT\b/g, "$1 of $2 free throws"], [/(\d+)-(\d+) 3PT?\b/g, "$1 of $2 threes"], [/\b(\d+)-(?:of-)?(\d+)(?=, \d+ (?:yds|yards))/g, "$1 of $2 passes"], [/\bpts?\b/gi, "points"], [/\breb\b/gi, "rebounds"], [/\bast\b/gi, "assists"], [/\bstl\b/gi, "steals"], [/\bblk\b/gi, "blocks"], [/\byds?\b/gi, "yards"], [/\b1 TDs?\b/g, "1 touchdown"], [/(\d) TDs?\b/g, "$1 touchdowns"], [/\bTDs\b/g, "touchdowns"], [/\bTD\b/g, "touchdown"], [/\b1 INTs?\b/g, "1 interception"], [/\bINTs?\b/g, "interceptions"], [/\bcar\b/gi, "carries"], [/\brec\b/gi, "catches"], [/^(\d+)\/(\d+)(?=, )/, "$1 of $2 passes"], [/\bIP\b/g, "innings"], [/\bRBIs?\b/g, "runs batted in"], [/\bHR\b/g, "home runs"], [/\bSB\b/g, "steals"], [/\bAVG\b/g, "batting average"], [/\bYPC\b/g, "yards a carry"], [/\bYPA\b/g, "yards a throw"], [/\brush(?= yards)/g, "rushing"], [/\brecv?(?= yards)/g, "receiving"], [/\bPPG\b/gi, "points a game"], [/\bRPG\b/gi, "rebounds a game"], [/\bAPG\b/gi, "assists a game"], [/\bSPG\b/gi, "steals a game"], [/\bBPG\b/gi, "blocks a game"], [/(\d) K\b/g, "$1 strikeouts"], [/(\d) BB\b/g, "$1 walks"], [/(\d) R\b/g, "$1 runs"], [/(\d) ER\b/g, "$1 earned runs"]];
 const stat = s => STATW.reduce((a, [r, w]) => a.replace(r, w), txt(s)).replace(/\b1 (points|rebounds|assists|steals|blocks|catches|carries|yards|home runs|strikeouts|walks|runs|earned runs|goals|saves)\b/g, (m, w) => /^\D*1 /.test(m) ? "1 " + ({ catches: "catch", carries: "carry" }[w] || w.replace(/s$/, "")) : m);
 /* A player's line with its first number big: 27 pts, then the rest. */
 const clock = n => new Date(n).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
@@ -597,7 +599,7 @@ function tabGames(t, d) {
     const ku = strs(g.keysUs), kt = strs(g.keysThem);
     if (ku.length || kt.length) L += sec("Keys to the game", '<div class="cols">' + (ku.length ? card("<h3>" + esc(t.full) + '</h3><ol class="keys">' + ku.map(k => "<li><span>" + rich(k) + "</span></li>").join("") + "</ol>") : "") + (kt.length ? card("<h3>" + esc(g.opponent) + '</h3><ol class="keys">' + kt.map(k => "<li><span>" + rich(k) + "</span></li>").join("") + "</ol>") : "") + "</div>");
     const l = lineOf(o), seenOn = l && (l.via ? "Seen on " + l.via : "") + (l.asOf ? (l.via ? ", " : "As of ") + fd(l.asOf) : "");
-    R += sec("The line", l ? card('<div class="stack"><div class="lsrc"><b>' + esc(l.by ? lineSrc(l) : "Source not recorded") + "</b><span>" + (l.url ? '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(seenOn || "Open source") + "</a>" : esc(seenOn)) + '</span></div><dl class="bets">' + [["Winning margin (the spread)", l.spread, lineW(o, t)], ["Who wins (the moneyline)", l.moneyline, isare(t, winW(who1(t), l.moneyline))], [t.sport === "baseball" ? "Total runs" : t.sport === "hockey" || t.sport === "soccer" ? "Total goals" : "Total points", l.total, totW(l.total)]].filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd><p>" + esc(x[2]) + "</p></div>").join("") + "</dl>" + (w != null ? chance(w, t) : "")
+    R += sec("The line", l ? card('<div class="stack"><div class="lsrc"><b>' + esc(l.by ? lineSrc(l) : "Source not recorded") + "</b><span>" + (l.url ? '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(seenOn || "Open source") + "</a>" : esc(seenOn)) + '</span></div><dl class="bets">' + [["Winning margin (the spread)", l.spread, lineW(o, t)], ["Who wins (the moneyline)", l.moneyline, isare(t, winW(who1(t), l.moneyline, t.sport))], [t.sport === "baseball" ? "Total runs" : t.sport === "hockey" || t.sport === "soccer" ? "Total goals" : "Total points", l.total, totW(l.total)]].filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd><p>" + esc(x[2]) + "</p></div>").join("") + "</dl>" + (w != null ? chance(w, t) : "")
       + (bk.length > 1 ? '<div class="scroll"><table><thead><tr><th>Sportsbook</th><th class="n">Spread</th><th class="n">To win</th><th class="n">Total</th></tr></thead><tbody>' + bk.map(b => "<tr><td>" + (url(b.url) ? '<a class="lk" href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.book) + "</a>" : esc(b.book)) + (b.via ? '<br><span class="muted small">via ' + esc(b.via) + "</span>" : "") + "</td>" + ["spread", "moneyline", "total"].map(k => '<td class="n">' + (esc(txt(b[k]).replace(/\s*\(.*?\)/g, "")) || '<span class="muted">not found</span>') + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>" : "") + '<p class="muted small">' + (o.live ? "The DraftKings line comes from ESPN when you open the app. Any others are from the last daily update." : "Claude finds these by searching the web. This is not a live feed, so check the sportsbook for the current number.") + '</p></div>') : card('<p class="muted">No sportsbook line found yet. They usually go up a day or two before the game.</p>'));
   } else if (d.nextUp) L += sec("Next up", card('<p class="lede">' + rich(d.nextUp) + "</p>"));
   R += sec("Last game", lastBox(d)); L += schedBtn(t);
@@ -762,7 +764,7 @@ function lookup(q) {
   const w = q.toLowerCase().split(/\s+/).filter(x => x.length > 2); if (!w.length) return []; const out = [];
   const hit = (s, t, tab, title, body, k) => { const l = (s + " " + t.full).toLowerCase(); if (w.every(x => l.includes(x))) out.push({ t, tab, title, body, k }); };
   for (const t of TEAMS) { const d = S.d[t.id]; if (!d) continue;
-    d.players.forEach(p => hit([p.name, p.pos, p.role].join(" "), t, "players", p.name, p.statline || p.role, pkey(t, p)));
+    d.players.forEach(p => hit([p.name, p.pos, p.role].join(" "), t, "players", p.name, stat(p.statline) || p.role, pkey(t, p)));
     for (const [k, n] of Object.entries(t.tour ? { schedule: "Schedule and results" } : { schedule: "Schedule and results", game: "Next game" })) hit(n + " games scores", t, k, t.full + ": " + n.toLowerCase());
     if (d.coach) hit(d.coach.name + " coach manager salary", t, "money", d.coach.name, d.coach.note);
     if (d.coach) objs(d.coach.staff).forEach(c => hit([c.name, c.role || c.title, "coach staff"].join(" "), t, "money", c.name, c.role || c.title));

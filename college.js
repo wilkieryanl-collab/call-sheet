@@ -102,7 +102,7 @@
     const { sp, tab } = where(location.hash.slice(1)), k = sp === "fb" ? "cfb" : "cbb";
     const head = '<header class="chd"><h1>College</h1><p>' + (sp === "fb" ? "Bowls, the playoff and the polls" : "Every day, the tournaments and the polls") + '</p></header><div class="seg">' + [["fb", "Football"], ["bb", "Basketball"]].map(([i, n]) => '<button data-act="cgo" data-k="college-' + i + '" aria-pressed="' + (i === sp) + '">' + n + "</button>").join("") + '</div><nav class="tabs ctabs" aria-label="' + (sp === "fb" ? "College football" : "College basketball") + '">' + TAB[sp]().map(([i, n]) => '<a href="#college-' + sp + "-" + i + '"' + (i === tab ? ' aria-current="page"' : "") + ">" + n + "</a>").join("") + "</nav>";
     if (!C[k]) return head + '<p class="sec muted">' + (C.failed ? "The college scores didn't load. Check your connection and try again." : "Getting the games…") + "</p>";
-    return head + VIEW[sp + "-" + tab]();
+    return head.replace('<div class="seg">', () => OWN.bar() + '<div class="seg gseg">') + VIEW[sp + "-" + tab]();
   }
   /* A short look at the college games worth knowing about, for the Today page. */
   function todayL() {

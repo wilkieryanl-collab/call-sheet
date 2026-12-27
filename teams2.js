@@ -38,6 +38,7 @@
   L.wnba = [
     ["20","ATL","Dream","Atlanta","Dream","e31837","5091cc",1,0],
     ["19","CHI","Sky","Chicago","Sky","5091cd","ffd520",1,0],
+    ["18","CON","Sun","Connecticut","Sun","f05023","0a2240",1,0],
     ["3","DAL","Wings","Dallas","Wings","002b5c","c4d600",1,0],
     ["129689","GS","Valkyries","Golden State","Valkyries","b38fcf","000000",1,0],
     ["4","HOU","Comets","Houston","Comets","ce0e2d","0c2340",1,0],
