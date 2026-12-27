@@ -45,7 +45,13 @@
   function recNow(id, x, d) {
     const m = /^(\d+)-(\d+)(?:-(\d+))?$/.exec(txt(d.record)), N = Object.values(results[id] || {}).filter(g => !g.cup && !g.warm && isFinite(parseInt(g.us)) && !(d.lastGame && d.lastGame.date >= g.date)), v = std[id] || {}; if (!m || !N.length) return x;
     const c = [+m[1], +m[2], +m[3] || 0]; for (const g of N) c[+g.us > +g.them ? 0 : +g.us < +g.them ? 1 : 2]++; const own = c[0] + "-" + c[1] + (c[2] ? "-" + c[2] : ""), ok = r => tot(r) >= tot(own), r1 = ok(v.rec) ? v.rec : ok(x.record) ? x.record : own;
-    return Object.assign({}, x, { record: r1, standing: ok(v.rec) ? v.st : "" });
+    /* The head coach's records move with the team's. */
+    const z = /^(\d+)-(\d+)(?:-(\d+))?$/.exec(r1) || [], dw = z[1] - m[1], dl = z[2] - m[2], up = s => txt(s).replace(/^(\d+)-(\d+)/, (_, a, b) => (+a + dw) + "-" + (+b + dl)), c0 = x.coach, o = { record: r1, standing: ok(v.rec) ? v.st : "" };
+    if (c0 && c0.name && dw >= 0 && dl >= 0) {
+      o.coach = Object.assign({}, c0, { recordHere: up(c0.recordHere) }); const C = (x.people || {}).coaches || {}, k = Object.keys(C).find(n => nkey(n) === nkey(c0.name)), p = k && C[k];
+      if (p) { const car = T[id].college ? "careerCollege" : "careerPro", here = /^\d+-\d+/.exec(txt(p.recordHere)); o.people = Object.assign({}, x.people, { coaches: Object.assign({}, C, { [k]: Object.assign({}, p, { recordHere: up(p.recordHere), [car]: up(p[car]), stops: Array.isArray(p.stops) ? p.stops.map(q => here && q && txt(q.record) === here[0] ? Object.assign({}, q, { record: up(q.record) }) : q) : p.stops }) }) }); }
+    }
+    return Object.assign({}, x, o);
   }
   const lay = (id, d) => { let x = lay0(id, d); if (!x || !T[id]) return x; if (x.late) x = OWN.newer(T[id], T[id].x ? x : recNow(id, x, d)); if (!T[id].x && wire[id] && wire[id].a) x = Object.assign({}, x, { news: OWN.freshNews(T[id], x, wire[id].a) }); return BOX.write(T[id], x); };
   function lay0(id, d) {

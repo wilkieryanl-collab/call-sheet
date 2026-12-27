@@ -563,7 +563,7 @@ function seasonsOf(t, d) {
   if (t.tour) { const y = d.schedule.length && txt(d.schedule[d.schedule.length - 1].date).slice(0, 4); if (y) { const k = L.findIndex(s => s.label === y); if (k >= 0) L.splice(k, 1); L.push({ label: y, note: "", source: "", games: d.schedule.slice() }); } return L.sort((a, b) => a.label < b.label ? -1 : 1); }
   if (!L.length && d.schedule.length) return [{ label: "This season", note: "", source: "", games: d.schedule.filter(s => s.opponent).sort((a, b) => (pd(a.date) || 1e15) - (pd(b.date) || 1e15)) }];
   const used = new Set();
-  for (const s of L) s.games = s.games.map(g => { if (g.result || !g.date) return g; const x = [d.nextGame, ...d.schedule].find(x => x && x.date === g.date && x.opponent && !used.has(x) && key2(x.opponent).some(w => key2(g.opponent).includes(w))); if (!x) return g; used.add(x); return Object.assign({}, g, Object.fromEntries(["result", "score", "time", "tv", "watch", "venue", "city"].filter(k => !blank(x[k])).map(k => [k, x[k]]))); });
+  for (const s of L) s.games = s.games.map(g => { if (g.result || !g.date) return g; const x = [...d.schedule.filter(y => y.result), d.nextGame, ...d.schedule].find(x => x && x.date === g.date && x.opponent && !used.has(x) && key2(x.opponent).some(w => key2(g.opponent).includes(w))); if (!x) return g; used.add(x); return Object.assign({}, g, Object.fromEntries(["result", "score", "time", "tv", "watch", "venue", "city"].filter(k => !blank(x[k])).map(k => [k, x[k]]))); });
   return L;
 }
 const tally = (a, f) => { const G = a.filter(g => !g.cup && /^[WLT]/.test(txt(g.result)) && (!f || f(g))), n = k => G.filter(g => txt(g.result)[0] === k).length; return G.length ? n("W") + "-" + n("L") + (n("T") ? "-" + n("T") : "") : ""; };

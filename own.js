@@ -40,6 +40,14 @@ window.OWN = (() => {
     /* Anything the morning said about how the team is doing may now be wrong, so only news that a game can't change stays. */
     const go = opp(l.opponent, t), names = [go.nm, go.x && go.x.loc].filter(Boolean).map(x => x.replace(/[^\w ]/g, ".")).join("|") || "~", bad = new RegExp("\\b(" + names + "|today|tonight|tomorrow|yesterday|next game|this week(end)?|draft order|after the (?:win|loss)|playoffs?|favorites?|seed|undefeated|unbeaten|streak|straight|\\d+-\\d+|(sun|mon|tues|wednes|thurs|fri|satur)days?)\\b", "i");
     const keep1 = objs(d.quickHits).filter(q => /^(coach|recruit|draft|trade|portal|contract|lockout|award)/i.test(txt(q.tag)) && !bad.test(txt(q.text)));
+    /* The other tabs: drop just the sentences the game has overtaken. */
+    const old = new RegExp("\\b(" + names + "|today|tonight|tomorrow|yesterday|next game|this week(end)?|starts? (sun|mon|tues|wednes|thurs|fri|satur)day|after the (win|loss))\\b(?! today)", "i"), cut = s => /USA Today/.test(txt(s)) ? s : txt(s).split(/(?<=[.!?;])\s+/).filter(x => !old.test(x)).join(" ").replace(/;$/, ".");
+    const trim = (o, K) => { if (!isO(o)) return o; const q = Object.assign({}, o); for (const k of K) if (typeof q[k] === "string") q[k] = cut(q[k]); return q; }, rows = (a, K) => Array.isArray(a) ? a.map(x => trim(x, K)) : a, live = x => !/streak/i.test(txt(x && x.label)) && !/straight wins/i.test(txt(x && x.value));
+    d = Object.assign({}, d, { players: rows(d.players, ["role", "note"]), teamStats: objs(d.teamStats).filter(live), history: objs(d.history).filter(live) });
+    if (isO(d.contracts)) d.contracts = Object.assign({}, d.contracts, { rows: rows(d.contracts.rows, ["note"]) });
+    if (isO(d.pipeline)) d.pipeline = trim(d.pipeline, ["headline", "draftCapital"]);
+    if (isO(d.coach)) { d.coach = trim(d.coach, ["note"]); d.coach.hotSeat = txt(d.coach.hotSeat).split(/,\s+/).filter(x => !/\d+-\d+/.test(x)).join(", "); }
+    if (isO(d.people) && isO(d.people.coaches)) d.people = Object.assign({}, d.people, { coaches: Object.fromEntries(Object.entries(d.people.coaches).map(([k, v]) => [k, trim(v, ["postseason"])])) });
     return Object.assign({}, d, { tldr: w + nx, quickHits: [{ tag: "RESULT", text: w }].concat(keep1), sayThis: [], dontSay: "", rivals: [], pulseWord: "", recordDetail: "", nextUp: "", leagueTalk: [], standings: null, ranking: /[A-Z][a-z]{2}\.? \d+\)/.test(txt(d.ranking)) ? d.ranking : "", fit: isO(d.fit) ? Object.assign({}, d.fit, { summary: "", weaknesses: [], strengths: [], titleOdds: "", playoffOdds: "", powerRank: "", tier: null }) : d.fit });
   }
   function sides(t, s) {
