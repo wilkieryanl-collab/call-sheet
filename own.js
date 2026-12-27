@@ -83,7 +83,7 @@ window.OWN = (() => {
     const when = on1 ? '<b class="on">' + esc(g.d.replace(/^([\d:.]+) - (.+)$/, "$2, $1")) + "</b>" : over1 ? "<b>" + esc(/^FT$/.test(g.d) ? "Final" : g.d) + "</b>" : g.s === "off" ? "<b>Called off</b>" : "<b>" + esc(g.tbd ? "Time not set" : etT(g.t)) + "</b>", who = g.l.startsWith(g.a.ab + " ") ? g.a.n : g.l.startsWith(g.b.ab + " ") ? g.b.n : "";
     const kv1 = [["When", over1 ? fd(g.day, 1) : fd(g.day, 1) + (g.tbd ? "" : ", " + etT(g.t) + " ET")], ["Where", g.v], ["Watch", over1 ? "" : g.tv], ["The line", g.l && who && !over1 && !on1 ? g.l + ". " + spL(k, who, g.l) : ""], ["Last play", g.lp]].filter(x => x[1]);
     const open = x => known(k, x.id) && SETUP.listOf(k).some(r => String(r[0]) === x.id) ? '<a class="btn sm" href="#' + teamId(k, x.id) + '">' + esc(x.n) + I.chev + "</a>" : "";
-    return "<li>" + fold("lg:" + g.i, '<span class="cgm">' + line(g.a) + line(g.b) + '</span><span class="cw">' + when + [over1 ? "" : g.tv.split(", ")[0], over1 || on1 ? "" : g.l].filter(Boolean).map(x => "<span>" + esc(x) + "</span>").join("") + "</span>", '<dl class="kv">' + kv1.map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd></div>").join("") + '</dl><p class="fa">' + open(g.a) + open(g.b) + "</p>", "cg") + "</li>";
+    return "<li>" + fold("lg:" + g.i, '<span class="cgm">' + line(g.a) + line(g.b) + '</span><span class="cw">' + when + [over1 ? "" : g.tv.split(", ")[0], over1 || on1 ? "" : g.l].filter(Boolean).map(x => "<span>" + esc(x) + "</span>").join("") + "</span>", '<dl class="kv">' + kv1.map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd></div>").join("") + '</dl><p class="fa">' + (over1 || on1 ? '<a class="btn sm go" href="#game-' + k + "-" + esc(g.i) + '">Every player\'s stats' + I.chev + "</a>" : "") + open(g.a) + open(g.b) + "</p>", "cg") + "</li>";
   }
   const rank = (g, k) => (g.s === "in" ? 0 : g.s === "pre" ? 10 : 20) + ([g.a, g.b].some(x => TEAMS.includes(T[teamId(k, x.id)])) ? 0 : [g.a, g.b].some(x => x.r > 0 && x.r < 26) ? 1 : 2);
   const list = (G, k) => '<ul class="cgl">' + G.map(g => gRow(g, k)).join("") + "</ul>";
@@ -253,5 +253,5 @@ window.OWN = (() => {
     $("welcome").addEventListener("close", () => { document.documentElement.classList.remove("wopen"); unstash(); if (history.state && history.state.wel) history.back(); if (SETUP.fresh && !store.get("setup")) { SETUP.save({ kind: "bloodlines", view: "simple" }); render(true); } });
     if (w) { W.step = "ready"; show(); } else if (SETUP.fresh) { let d = null; try { d = JSON.parse(sessionStorage.getItem("callsheet.draft")); } catch (_) {} W.step = "hi"; if (d && d.step) Object.assign(W, d); show(); }
   }
-  return { bar, forget, loadNow, found, dated, newer, freshNews, sheet, sides, keep, kept, league, leagues, pull, stand, roster, today, team, more, setup, act, start, lgOf, lgName, state: L };
+  return { teamId, bar, forget, loadNow, found, dated, newer, freshNews, sheet, sides, keep, kept, league, leagues, pull, stand, roster, today, team, more, setup, act, start, lgOf, lgName, state: L };
 })();

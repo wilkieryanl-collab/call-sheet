@@ -41,7 +41,7 @@
 
   /* Lay the feed over the daily sheet. The sheet keeps the previews, keys and stories; the feed wins on facts that move. */
   /* Newer results and headlines than the morning write-up knew about go on top of it. */
-  const lay = (id, d) => { let x = lay0(id, d); if (!x || !T[id]) return x; if (x.late) x = OWN.newer(T[id], x); if (!T[id].x && wire[id] && wire[id].a) x = Object.assign({}, x, { news: OWN.freshNews(T[id], x, wire[id].a) }); return x; };
+  const lay = (id, d) => { let x = lay0(id, d); if (!x || !T[id]) return x; if (x.late) x = OWN.newer(T[id], x); if (!T[id].x && wire[id] && wire[id].a) x = Object.assign({}, x, { news: OWN.freshNews(T[id], x, wire[id].a) }); return BOX.write(T[id], x); };
   function lay0(id, d) {
     if (!d) return d;
     d = Object.assign({}, OWN.dated(d));
@@ -50,7 +50,7 @@
     for (const f of Object.values(T0).sort((a, b) => a.date < b.date ? -1 : 1)) {
       const a = +f.us, b = +f.them; if (!isFinite(a) || !isFinite(b)) continue;
       const res = a > b ? "W" : a < b ? "L" : "T", score = a + "-" + b, row = d.schedule.find(x => x.date === f.date && sameTeam(x.opponent, f.opponent)), known = row && row.result, was = d.lastGame;
-      const facts = { date: f.date, opponent: row ? row.opponent : f.opponent, homeAway: row && row.homeAway || f.homeAway, venue: f.venue, city: f.city, result: res, score };
+      const facts = { date: f.date, opponent: row ? row.opponent : f.opponent, homeAway: row && row.homeAway || f.homeAway, venue: f.venue, city: f.city, result: res, score, eid: f.eid };
       d.schedule = row ? d.schedule.map(x => x === row ? Object.assign({}, x, facts) : x) : d.schedule.concat(facts);
       if (!was || !was.date || was.date < f.date || (was.date === f.date && !was.score)) {
         d.lastGame = Object.assign({}, facts, { opponentRecord: f.opponentRecord, summary: f.recap || ({ W: "They won", L: "They lost", T: "They tied" })[res] + " " + score + ".", performers: f.leaders, ls: f.ls, lt: f.lt });
@@ -70,9 +70,9 @@
       const n = Object.assign({}, base, { state: g.state, date: g.date, time: g.time || base.time || null, opponent: base.opponent || g.opponent, homeAway: g.homeAway === "neutral" ? "neutral" : base.homeAway || g.homeAway, opponentRecord: /^\d+-\d+/.test(g.opponentRecord) ? g.opponentRecord : base.opponentRecord, venue: base.venue || g.venue, city: base.city || g.city, watch: tune(g, base.watch), tv: base.tv || g.tv[0] || null, result: null, score: null });
       if (g.warm) { n.stakes = "An exhibition. It doesn't count in the standings."; n.opponentRecord = ""; }
       if (g.odds && (g.odds.spread || g.odds.total)) { const o = isO(base.odds) ? base.odds : {}; n.odds = Object.assign({}, o, { live: true, asOf: iso(), books: [g.odds, ...objs(o.books).filter(b => !/draftkings/i.test(txt(b.book)))] }); }
-      if (g.state === "in") n.live = { us: g.us, them: g.them, detail: g.long, short: g.detail, last: g.last, leaders: g.leaders, ls: g.ls, lt: g.lt };
-      d.nextGame = n;
-      if (row) d.schedule = d.schedule.map(x => x === row ? Object.assign({}, x, { date: n.date, time: n.time, watch: n.watch, state: g.state }) : x);
+      if (g.state === "in") n.live = { eid: g.eid, us: g.us, them: g.them, detail: g.long, short: g.detail, last: g.last, leaders: g.leaders, ls: g.ls, lt: g.lt };
+      n.eid = g.eid; d.nextGame = n;
+      if (row) d.schedule = d.schedule.map(x => x === row ? Object.assign({}, x, { date: n.date, time: n.time, watch: n.watch, state: g.state, eid: g.eid }) : x);
     }
     return d;
   }
@@ -101,7 +101,7 @@
 
   async function one(id) { // which game is next or on, then that game's full line
     if (ev[id] && ev[id].state === "in") { const g = await game(id, ev[id].eid); if (g) ev[id] = g; if (ev[id].state === "in") return; if (ev[id].state === "post") (results[id] ||= {})[ev[id].eid] = ev[id]; }
-    const j = await season(id); if (T[id].x) { await build(id, j); show(id); } const L = objs(j.events).map(e => read(id, e)).filter(Boolean).sort((a, b) => a.date < b.date ? -1 : 1);
+    const j = await season(id); if (T[id].x) { await build(id, j); show(id); } const L = objs(j.events).map(e => read(id, e)).filter(Boolean).sort((a, b) => a.date < b.date ? -1 : 1); BOX.learn(id, L);
     const g0 = L.find(g => g.state === "in") || L.find(g => g.state !== "post" && days(g.date) >= 0); if (!g0) { ev[id] = null; return; }
     const full = near(g0.date, iso()) || days(g0.date) < 8 ? await game(id, g0.eid).catch(() => null) : null;
     ev[id] = full || g0; if (!ev[id].rec && isO(j.team)) ev[id].rec = txt(j.team.recordSummary);
@@ -133,6 +133,8 @@
     S.tl[id] = { name: txt(e.name), on: M.some(c => stOf(c).state === "in"), status: L.length ? "Today's singles matches" : "", rows: L.map(c => { const P = objs(c.competitors), w = P.find(p => p.winner), o = w ? [w, P.find(p => p !== w)] : P; return { name: nm(o[0]) + (w ? " beat " : " vs. ") + nm(o[1]), sub: joinDot([txt((c.round || {}).displayName), stOf(c).state === "in" ? "On now, " + txt(stOf(c).detail) : stOf(c).state === "pre" ? etTime(c.date) : ""]), score: sets(Object.assign({}, c, { competitors: o })) }; }) };
   }
 
+  /* The write-ups: a few teams at a time, each from its last game's page and its next one's. */
+  async function story(ids, all) { const Q = ids.slice(), run = async () => { let id; while ((id = Q.shift())) { if (await BOX.learnUp(T[id], raw[id] && lay(id, raw[id]), raw[id], all).catch(() => {})) { show(id); redraw(); } } }; await Promise.all([run(), run(), run(), run()]); }
   let busy = false, timer = null, lastFull = 0;
   const soon = id => { const g = ev[id]; if (!g) return false; if (g.state === "in") return true; const n = raw[id] && lay(id, raw[id]).nextGame, s = n && start(n); return g.state === "pre" && s && s - Date.now() < 10 * 6e4 && Date.now() - s < 6 * 36e5; };
   const tourOn = () => Object.values(S.tl || {}).some(x => x.on);
@@ -144,6 +146,7 @@
       await Promise.all(full ? ids.map(id => one(id).then(() => gaps(id)).then(() => { delete S.miss[id]; }, () => { S.miss[id] = 1; }).then(() => { if (T[id].x && !S.d[id]) redraw(); })) : ids.filter(soon).map(id => run(game(id, ev[id].eid).then(g => { if (g) ev[id] = g; }))));
       if (full || tourOn()) await Promise.all(Object.keys(TOURS).map(id => run(tour(id))));
       if (hit) { S.liveAt = Date.now(); S.liveBad = false; } else if (miss0) { S.liveBad = true; S.liveAt = 0; }
+      if (full && hit) story(ids);
       if (full && hit) lastFull = Date.now(); S.triedLive = true;
       if (before !== JSON.stringify([ev, results, offs, S.tl, S.liveBad])) { ids.forEach(show); render(); }
     } catch (_) { S.liveBad = true; } finally { busy = false; again(); }
@@ -155,9 +158,10 @@
   /* The Refresh button: everything again, now, with nothing remembered from a moment ago. */
   S.renew = async () => {
     if (S.renewing) return; S.renewing = true; render(true);
-    for (const k in kept) delete kept[k]; for (const k in wire) wire[k].at = 0; for (const k in side) side[k].at = 0; OWN.forget();
-    try { const r = route(), t0 = Date.now(); lastSheets = t0; await Promise.all([reloadSheets().catch(() => {}), window.COLLEGE && COLLEGE.tick ? Promise.resolve(COLLEGE.tick()).catch(() => {}) : 0, r.v === "league" ? OWN.loadNow(r.id) : 0]); while (busy) await new Promise(z => setTimeout(z, 150)); await tick(true);
+    for (const k in kept) delete kept[k]; for (const k in wire) wire[k].at = 0; for (const k in side) side[k].at = 0; OWN.forget(); BOX.forget();
+    try { const r = route(), t0 = Date.now(); lastSheets = t0; await Promise.all([reloadSheets().catch(() => {}), window.COLLEGE && COLLEGE.tick ? Promise.resolve(COLLEGE.tick()).catch(() => {}) : 0, r.v === "league" ? OWN.loadNow(r.id) : r.v === "game" ? BOX.load(r.id, r.eid, true) : 0]); while (busy) await new Promise(z => setTimeout(z, 150)); await tick(true);
       await Promise.all(Object.keys(MAP).filter(id => T[id].x && looking(id)).map(id => season(id).then(j => build(id, j)).then(() => show(id)).catch(() => {}))); // a team in the middle of a game too
+      await Promise.race([story(Object.keys(MAP).filter(looking), true), new Promise(z => setTimeout(z, 12000))]);
       await new Promise(z => setTimeout(z, Math.max(0, 700 - (Date.now() - t0)))); }
     finally { S.renewing = false; render(true); toast(S.liveBad ? "ESPN isn't answering right now. Try again in a minute." : "You're up to date"); }
   };

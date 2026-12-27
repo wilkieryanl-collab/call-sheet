@@ -7,3 +7,5 @@ Live scores and quick catch-ups for the Braves, Falcons, Hawks, Florida State, A
 - `tools/`: checks to run before any change goes live.
 
 Not affiliated with ESPN or any team or league.
+
+`box.js` is the box score page for any game (`#game-<league>-<ESPN event id>`), live every 15 seconds. It also freshens the daily write-ups from the last game's and next game's pages: by itself after a new result, and for every team when someone taps Refresh.

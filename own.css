@@ -46,3 +46,19 @@ html.wopen{overflow:hidden}.welcome{border:0;padding:0;margin:0;width:100vw;max-
 .sc1>b i small{font-size:13px;white-space:nowrap}.bwho>span small{display:block;font-size:12.5px;line-height:1.25;opacity:.86;margin-top:2px}
 .more{min-height:44px;margin:-10px 0;padding:0 0 0 14px}.win h2:focus{outline:0}.wcard .add{display:flex;align-items:center;gap:7px;font-weight:600;font-size:15.5px;color:var(--ink)}
 .seg.gseg{margin-top:14px}
+
+/* box score */
+.bxb{padding:12px 0 10px}.bxb .pill{border:0;cursor:pointer}.bxl{margin-top:14px}.bxp{margin-top:14px}.bxr{margin-top:6px}
+.bxg{border-radius:18px;padding-top:18px!important;padding-bottom:18px;min-height:0!important}.bxg .bdate{margin-top:0}.bxg .bwho .tlogo{width:84px;height:84px}
+.bxseg{margin-top:12px;display:flex}.bxseg button{flex:1;min-width:max-content}
+.bxs{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;margin:0 -16px;padding:0 16px 0 0}
+.bx{border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;min-width:100%}
+.bx th,.bx td{border-top:1px solid var(--line);padding:9px 0 9px 14px;text-align:right;white-space:nowrap;font-size:16px;line-height:1.25}
+.bx td{min-width:50px}.bx thead th{border-top:0;white-space:normal;vertical-align:bottom;font-weight:500;font-size:13.5px;line-height:1.15;color:var(--ink2);min-width:62px;max-width:84px}
+.bx tr>th:first-child{position:sticky;left:0;z-index:1;background:var(--bg);text-align:left;white-space:normal;width:144px;min-width:144px;max-width:144px;padding-left:16px;padding-right:6px;font-weight:600;box-shadow:1px 0 0 var(--line)}
+.bx tr>th small{color:var(--ink2);font-weight:500;font-size:13px}.bx tbody :is(th,td){color:var(--ink)}.bx td.big,.bx .tot :is(th,td){font-weight:700}
+.bx .bxh th{font-weight:700;font-size:14px;color:var(--ac);padding-top:16px;box-shadow:none}.bx .bxh td{border-top:1px solid var(--line)}
+.dnp{margin-top:10px}.bxw{display:grid;gap:8px;padding:4px 0 10px 18px;list-style:disc}
+.bxt{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.bxt th,.bxt td{padding:10px 0;border-top:1px solid var(--line);text-align:center}.bxt thead :is(th,td){border:0;font-weight:700}.bxt tbody th{font-weight:500;color:var(--ink2);font-size:15px}.bxt td{font-weight:700;font-size:18px;width:27%}.bxt :is(td,th):first-child{text-align:left}.bxt :is(td,th):last-child{text-align:right}
+.bxn{margin:14px 0 4px;font-size:18px}
+@media(min-width:900px){.bxs{margin:0;padding:0}.bx tr>th:first-child{padding-left:0;width:200px;max-width:220px}.bxg{padding-bottom:24px}}
