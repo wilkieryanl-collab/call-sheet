@@ -8,14 +8,16 @@ const I = {
   football: svg('<path d="M4 20C3 13 8 4 20 4c1 7-4 16-16 16z"/><path d="M9.500 14.500l5-5M10.500 11.500l2 2M12.500 9.500l2 2"/>'),
   basketball: svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.600 5.600c3.300 3.300 3.300 9.500 0 12.800M18.400 5.600c-3.300 3.300-3.300 9.500 0 12.800"/>'),
   golf: svg('<path d="M9 20V3l9 4-9 4"/><path d="M4 20c2-2 13-2 16 0"/>'),
-  college: svg('<path d="M7 4h10v5a5 5 0 01-10 0zM7 6H4c0 3 1 4.500 3.500 5M17 6h3c0 3-1 4.500-3.500 5M12 14v4M8 20h8"/>'),
-  today: svg('<path d="M4 20V11M10 20V4M16 20v-7M21 20H3"/>'), teams: svg('<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>'),
-  games: svg('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'), players: svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>'),
+  college: svg('<path d="M3 9.500L12 5l9 4.500-9 4.500zM7 11.800V17c2.800 2.200 7.200 2.200 10 0v-5.200M21 9.500V15"/>', 1.7),
+  today: svg('<rect x="3.500" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/>', 1.7), teams: svg('<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>'),
+  games: svg('<rect x="2.500" y="6" width="19" height="12" rx="2.500"/><path d="M12 6v12M7 10v4M17 10v4"/>', 1.7), players: svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>', 1.7),
   ask: svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'), copy: svg('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 012-2h8"/>'),
   star: svg('<path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/>'), close: svg('<path d="M6 6l12 12M18 6L6 18"/>'),
   sound: svg('<path d="M4 10v4h4l5 4V6L8 10zM17 9c1.500 2 1.500 4 0 6M19.500 6.500c3 3.500 3 7.500 0 11"/>'), stop: svg('<rect x="6" y="6" width="12" height="12" rx="2"/>'),
   out: svg('<path d="M9 5h10v10M19 5L6 18"/>'), back: svg('<path d="M15 5l-7 7 7 7"/>'), chev: svg('<path d="M9 5l7 7-7 7"/>'),
-  explore: svg('<circle cx="12" cy="12" r="9"/><path d="M15.500 8.500l-2 5-5 2 2-5z"/>'), plus: svg('<path d="M12 5v14M5 12h14"/>'),
+  explore: svg('<circle cx="12" cy="12" r="9"/><path d="M15.500 8.500l-2 5-5 2 2-5z"/>', 1.7), plus: svg('<path d="M12 5v14M5 12h14"/>'),
+  pin: svg('<path d="M12 21c4.500-5 7-8.500 7-11.500a7 7 0 10-14 0C5 12.500 7.500 16 12 21z"/><circle cx="12" cy="9.500" r="2.300"/>', 1.8), tv: svg('<rect x="3" y="6" width="18" height="12" rx="2.500"/><path d="M8 21h8"/>', 1.8), line: svg('<path d="M4 17l5-5 4 3 7-8M15 7h5v5"/>', 1.8),
+  setup: svg('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.200"/><circle cx="9" cy="17" r="2.200"/>', 1.8), more: svg('<circle cx="5" cy="12" r="1.300"/><circle cx="12" cy="12" r="1.300"/><circle cx="19" cy="12" r="1.300"/>', 2.2), check: svg('<path d="M5 12.500l4.500 4.500L19 7.500"/>', 2.4),
   play: svg('<path d="M7 4.500v15l12-7.500z"/>'), refresh: svg('<path d="M20 11a8 8 0 10-2 6M20 5v6h-6"/>')
 };
 const TEAMS = [
@@ -35,6 +37,7 @@ const TEAMS = [
   { id: "atp", code: "ATP", lk: "tennis", nm: "Men's tennis", full: "Men's tennis", lg: "ATP Tour", sport: "tennis", c: "#CFE23A", f: "#12210F", t: "#0B6E99", grp: "Tennis", tour: 1 },
   { id: "wta", code: "WTA", lk: "tennis", nm: "Women's tennis", full: "Women's tennis", lg: "WTA Tour", sport: "tennis", c: "#CFE23A", f: "#12210F", t: "#8A4FBF", grp: "Tennis", tour: 1 }
 ];
+if (window.SETUP) SETUP.shape(TEAMS);
 /* The words that differ between the golf and tennis pages. */
 const TW = t => t.sport === "tennis" ? { on: "the " + (t.id === "atp" ? "men's (ATP)" : "women's (WTA)") + " pro tennis tour", one: "Player", many: "Players", team: "Team tennis", around: "Around tennis", purse: "Prize money", pay: "Prize money", grass: "#1F6B45" } : { on: "the PGA Tour", one: "Golfer", many: "Golfers", team: "Team golf", around: "Around golf", purse: "Prize money", pay: "Prize money", grass: "#1F6B45" };
 const LEAGUES = [["nfl", "NFL"], ["nba", "NBA"], ["mlb", "MLB"], ["cfb", "College football"], ["cbb", "College basketball"], ["pga", "PGA Tour"], ["tennis", "Tennis"]];
@@ -44,6 +47,8 @@ const T = Object.fromEntries(TEAMS.map(t => [t.id, t]));
 const CLUBS = TEAMS.filter(t => !t.tour);
 const TIERS = ["Bottom tier", "Rebuilding", "Middle of the pack", "Bubble", "Playoff team", "Title contender"];
 const TABS = { sched: "Schedule", game: "Next game", ranks: "Where they rank", players: "Players", money: "Staff & contracts", future: "Future" };
+const XTABS = { sched: "Schedule", game: "Next game", ranks: "Standings", players: "Players" };
+const tabsOf = t => t.tour ? PTABS : t.x ? XTABS : TABS;
 const PTABS = { sched: "Schedule", game: "Next event", ranks: "Rankings", players: "Golfers", money: "Prize money" };
 
 /* Opponent abbreviations and colors, for matchup cards. */
@@ -55,9 +60,9 @@ const OPP = {
 };
 const OPPL = Object.fromEntries(Object.entries(OPP).map(([k, v]) => [k, v.split(",").map(x => x.split(":"))]));
 function opp(name, t) {
-  const n = txt(name).replace(/^(No\.|#)\s*\d+\s*/, ""), hit = t.college ? OPPL.college.find(x => n.startsWith(x[0])) : OPPL[t.sport] && OPPL[t.sport].find(x => n.includes(x[0]));
-  const short = n.replace(/\s*\(.*$/, "");
-  return hit ? { code: hit[1], c: "#" + hit[2], nm: hit[0] } : { code: (short.split(/\s+/).length > 1 ? short.split(/\s+/).map(w => w[0]).join("") : short).slice(0, 4).toUpperCase() || "TBD", c: "#4A5450", nm: short || "TBD" };
+  const n = txt(name).replace(/^(No\.|#)\s*\d+\s*/, ""), x = LOOK.find(t.lk, name), hit = t.college ? x ? OPPL.college.find(o => o[0] === x.loc) : /\([A-Z]{2}\)/.test(n) ? null : OPPL.college.find(o => o[0] === n.replace(/\s*\(.*$/, "")) : OPPL[t.sport] && OPPL[t.sport].find(x => n.includes(x[0]));
+  const short = /\([A-Z]{2}\)/.test(n) ? n.replace(/\).*$/, ")") : n.replace(/\s*\(.*$/, "");
+  return hit ? { code: hit[1], c: "#" + hit[2], nm: hit[0], x } : x ? { code: x.ab, c: "#" + x.c1, nm: t.college ? (x.loc.length < 25 ? x.loc : x.sh) : x.nick || (x.loc.length < 19 ? x.loc : x.sh), x } : { code: (short.split(/\s+/).length > 1 ? short.split(/\s+/).map(w => w[0]).join("") : short).slice(0, 4).toUpperCase() || "TBD", c: "#4A5450", nm: short || "TBD", x: null };
 }
 
 /* Plain definitions for the jargon fans throw around. Tapped inline. */
@@ -121,7 +126,10 @@ const ord = n => { const v = n % 100; return n + (["th", "st", "nd", "rd"][(v - 
 const pc = p => p >= 60 ? "good" : p >= 40 ? "mid" : "bad";
 const vs = g => ({ away: "at ", neutral: "vs. " }[g.homeAway] || "vs. ") + (txt(g.opponent) || "TBD");
 const css = t => "--c:" + t.c + ";--f:" + t.f + ";--t:" + t.t;
-const badge = (t, cls) => mini(t, cls);
+const PGA = { src: "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500-dark/pgatour.png&w=500&h=500&transparent=true", ab: "PGA" };
+const logoOf = (t, s, o) => LOOK.logo(t.id === "pga" ? PGA : LOOK.mine(t), s, Object.assign({ code: t.code }, o));
+const opLogo = (o, s, x) => LOOK.logo(o.x, s, Object.assign({ code: o.code }, x));
+const badge = (t, cls) => logoOf(t, /md|lg/.test(cls || "") ? 40 : 30, { cls: "mb " + (cls || "") });
 /* The one line to quote for a game: a named sportsbook first, else the published line and where it came from. */
 function lineOf(o) {
   if (!isO(o)) return null; const cut = v => txt(v).replace(/\s*\(.*?\)/g, "").split(",")[0].trim();
@@ -132,7 +140,7 @@ function lineOf(o) {
 }
 const lineSrc = l => l.by ? l.by.replace(/ line( shown)?( on)?/i, m => /on/i.test(m) ? " via" : "") : "source not recorded";
 const slug = s => txt(s).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
-const the = t => t.college || t.tour ? t.full : "the " + t.nm; // "the Falcons", "Georgia football"
+const the = t => t.college || t.tour || t.sport === "soccer" ? t.full : "the " + t.nm; // "the Falcons", "Georgia football"
 const are = t => t.college ? "is" : "are";
 const edge = t => t.t === "#111111" ? t.c : t.t; // the team color that reads on light and dark
 const href = (id, tab) => "#" + id + (tab ? "-" + tab : "");
@@ -141,7 +149,12 @@ const joinDot = a => a.map(txt).filter(Boolean).join(" · ");
 /* Link each glossary term once per screen. */
 let seen = new Set();
 const gRe = new RegExp("(^|[^\\w+#])(" + Object.keys(GLOSS).sort((a, b) => b.length - a.length).map(k => k.replace(/[+]/g, "\\+")).join("|") + ")(?![\\w+])", "g");
-const rich = s => esc(s).replace(gRe, (m, a, k) => { if (seen.has(k)) return m; seen.add(k); return a + '<button class="g" data-act="gloss" data-k="' + esc(k) + '">' + esc(k) + "</button>"; });
+/* Scores, ranks, money and percentages stand out in running text, so a paragraph can be skimmed. */
+/* A few words the first time a term shows up on a page; the full meaning is one tap away. */
+const SHORT = { NET: "the NCAA's own ranking", KenPom: "a computer ranking", "SP+": "a computer rating", FPI: "ESPN's computer rating", CFP: "the college playoff", AP: "the writers' poll", "transfer portal": "where players switch schools", NIL: "pay from endorsements", "luxury tax": "a penalty for a high payroll", "dead money": "pay for players already gone", "cap hit": "one player's share of the salary limit", "net rating": "points better or worse per 100 plays", ERA: "runs allowed per nine innings", OPS: "a hitter's overall number", WAR: "wins a player adds", "farm system": "minor-league players", "play-in": "a mini-tournament for the last spots", FedExCup: "the season points race", buyout: "the cost of ending a contract early", spread: "the expected winning margin", moneyline: "a bet on who wins" };
+const KEYN = /(&#?\w+;)|(?<![\w.-])(\$\d[\d.,]*\d?(?:\s?(?:million|billion|[MK]\b))?|No\. \d+|\d{1,3}-\d{1,3}(?:-\d{1,2})?(?![\w-])|\d+(?:\.\d+)?(?:%| percent\b)|\d+(?:st|nd|rd|th)\b)/g;
+const punch = h => h.split(/(<[^>]+>)/).map((x, i) => i % 2 ? x : x.replace(KEYN, (m, e, k) => e || "<strong class=\"nb\">" + k.replace(/ /g, "\u00a0") + "</strong>")).join("");
+const rich = s => punch(gloss1(s)), gloss1 = s => esc(s).replace(gRe, (m, a, k) => { if (seen.has(k)) return m; seen.add(k); return a + '<button class="g" data-act="gloss" data-k="' + esc(k) + '">' + esc(k) + "</button>" + (SHORT[k] ? '<i class="gx"> (' + esc(SHORT[k]) + ")</i>" : ""); });
 
 /* Kickoff as a real moment, from "7:00 PM ET". */
 function start(g) {
@@ -163,13 +176,29 @@ function until(g) {
   if (n === 0 && s) { const h = (s - Date.now()) / 36e5; return h < 1 ? "Starts within the hour" : "In " + Math.round(h) + (Math.round(h) === 1 ? " hour" : " hours"); }
   return Cap(rel(g.date));
 }
-function implied(g) { const m = /([+-]\d{3,})/.exec(txt((lineOf(g && g.odds) || {}).moneyline)); if (!m) return null; const v = +m[1]; return Math.round(100 * (v < 0 ? -v / (-v + 100) : 100 / (v + 100))); }
-function plainLine(o, t) {
-  const c = lineOf(o) || {}, out = [], sp = /([+-]\d+(?:\.\d+)?)\s*$/.exec(txt(c.spread));
-  if (sp) { const n = +sp[1]; out.push(n < 0 ? "Bookmakers expect " + the(t) + " to win by about " + -n + "." : n > 0 ? "Bookmakers expect " + the(t) + " to lose by about " + n + "." : "Bookmakers see a coin flip."); }
-  const tot = /(\d+(?:\.\d+)?)/.exec(txt(c.total)); if (tot) out.push("They expect about " + tot[1] + " total points between the two teams.");
-  return out.join(" ");
+/* The chance the odds imply, less the bookmaker's cut, and never on the other side of 50 from the spread beside it. */
+function implied(g) { const l = lineOf(g && g.odds) || {}, m = /([+-]\d{3,})/.exec(txt(l.moneyline)); if (!m) return null; const v = +m[1], p = Math.round(100 * (v < 0 ? -v / (-v + 100) : 100 / (v + 100)) / 1.045), s = /([+-]\d+(?:\.\d+)?)\s*$/.exec(txt(l.spread)), n = s && Math.abs(+s[1]) < 100 ? +s[1] : 0; return n < 0 ? Math.max(p, 51) : n > 0 ? Math.min(p, 49) : p; }
+/* What the numbers mean, in one short sentence each. */
+const about = n => { n = Math.abs(n); return n % 1 ? (n < 1 ? "about a point" : "about " + Math.floor(n) + " or " + Math.ceil(n)) : "about " + n; };
+function spreadW(who, v, sport) { // who: "Georgia"; v: "UGA -17.5"
+  const m = /([+-]\d+(?:\.\d+)?)\s*$/.exec(txt(v)); if (/(PK|EVEN)\s*$/i.test(txt(v)) || (m && !+m[1])) return "An even game: neither side is expected to win.";
+  if (!m) return ""; const n = +m[1], unit = sport === "baseball" ? "run" : sport === "hockey" || sport === "soccer" ? "goal" : "point", N = Math.abs(n);
+  if (N >= 100 && sport === "soccer") return winW(who, m[1], sport); // three results, so even the favorite can be a plus
+  if (N >= 100) return m[1] + " is a bet on who wins. " + (n < 0 ? "Minus means " + who + " is the favorite." : "Plus means " + who + " is the underdog.");
+  if (unit !== "point") { // runs and goals: say exactly when the bet pays
+    const tie = sport === "soccer", q = N % 1, up = Math.floor(N) + 1, lo = Math.floor(N);
+    if (q === .25 || q === .75) return m[1] + " splits the bet between " + (n < 0 ? "-" : "+") + (N - .25) + " and " + (n < 0 ? "-" : "+") + (N + .25) + ". " + (n < 0 ? "Minus means " + who + " is the favorite." : "Plus means " + who + " is the underdog.");
+    const back = q ? "" : (n < 0 ? " Winning" : " Losing") + " by exactly " + N + " returns the bet.";
+    if (n < 0) return m[1] + " means the bet only pays if " + who + " wins" + (up > 1 ? " by " + up + " or more." : ".") + back;
+    const most = q ? lo : N - 1; return m[1] + " means the bet still pays if " + who + " wins" + (most ? (tie ? ", ties" : "") + " or loses by " + (most > 1 ? most + " or less." : "1.") : tie ? " or ties." : ".") + back;
+  }
+  return m[1] + " means " + who + (n < 0 ? " is expected to win by " : " is expected to lose by ") + about(n) + (N > 1 ? " points" : N === 1 ? " point" : "") + ".";
 }
+const winW = (who, v, sport) => { const n = /\bEVEN\b/i.test(txt(v)) ? 100 : +(/([+-]\d{3,})/.exec(txt(v)) || [])[1]; if (!n) return ""; const pays = n < 0 ? "Bet $" + -n + " on " + who + " to win and you'd make $100." : "Bet $100 on " + who + " to win and you'd make $" + n + ".";
+  return pays + (sport === "soccer" ? " A tie loses the bet." : n <= -125 ? " The bigger the minus, the bigger the favorite." : n < 125 ? " That's close to an even game." : " Plus this big means underdog."); };
+const totW = (v, sport) => { const n = +(/(\d+(?:\.\d+)?)/.exec(txt(v)) || [])[1]; return n ? "Both teams together are expected to score " + about(n) + "." : ""; };
+const who1 = t => t.college || t.sport === "soccer" ? t.nm === "App St" ? "App State" : t.nm : t.nm, isare = (t, s) => t.college || t.sport === "soccer" ? s : s.replace(/(?<!neither side) is (?=expected|the (?:favorite|underdog))/g, " are ").replace(/(?<!who )\b(win|lose|tie)s\b/g, "$1").replace(/(means|if|Minus means|Plus means|on) (?=[A-Z])/g, "$1 the ");
+const lineW = (o, t) => isare(t, spreadW(who1(t), (lineOf(o) || {}).spread, t.sport));
 
 /* ================= cleaning saved or generated data ================= */
 /* Data comes from web research, so every shape is checked before it is drawn or saved. */
@@ -189,13 +218,13 @@ function clean(x) {
 }
 /* The live score, when the web version's feed has one: our points first. */
 const liveOf = g => g && g.state === "in" && isO(g.live) ? g.live : null;
-const liveBox = (t, g) => { const v = liveOf(g); return v ? sec("On now", card('<div class="stack livebx"><p class="lw good"><i class="dot"></i>' + esc(v.detail) + '</p><dl class="lvs"><div><dt>' + esc(t.college ? t.nm : t.nm) + "</dt><dd>" + esc(v.us) + "</dd></div><div><dt>" + esc(opp(g.opponent, t).nm) + "</dt><dd>" + esc(v.them) + "</dd></div></dl>" + (v.last ? '<p class="small">' + esc(v.last) + "</p>" : "") + kv(objs(v.leaders).map(p => [p.name, p.line])) + '<p class="muted small">Live from ESPN' + (chans(g) ? ". Watch on " + esc(chans(g)) : "") + ".</p></div>")) : ""; };
+const liveBox = (t, g) => { const v = liveOf(g); return v ? sec("On now", card('<div class="stack livebx"><div class="lvn">' + bigScore(v.us, v.them) + '<p><i class="dot"></i><b>' + esc(periodWords(t, v.detail)) + "</b></p></div>" + (periods(t, opp(g.opponent, t), Object.assign({ live: 1 }, v)) || '<p class="muted">' + esc(t.nm + " first, " + opp(g.opponent, t).nm + " second") + "</p>") + (v.last ? '<p class="lk1 lpl"><b>Last play</b>' + esc(v.last) + "</p>" : "") + perf(v.leaders) + BOX.link(t, g, "btn go wide") + '<p class="muted small">Live from ESPN' + (placeOf(g) ? ". At " + esc(placeOf(g)) : "") + (chans(g) ? ". Watch on " + esc(chans(g)) : "") + ".</p></div>")) : ""; };
 /* A tournament under way: leaderboard or today's matches. */
 const liveTour = t => { const v = (S.tl || {})[t.id]; return v && objs(v.rows).length ? sec(v.on ? "On now: " + v.name : v.name, card('<div class="livebx">' + (v.status ? '<p class="lw' + (v.on ? " good" : "") + '">' + (v.on ? '<i class="dot"></i>' : "") + esc(v.status) + "</p>" : "") + '<ul class="list lvt">' + objs(v.rows).map(x => "<li><span>" + (x.pos ? '<i class="muted">' + esc(x.pos) + "</i> " : "") + esc(x.name) + (x.sub ? '<br><span class="muted small">' + esc(x.sub) + "</span>" : "") + "</span><b>" + esc(x.score) + "</b></li>").join("") + '</ul><p class="muted small">Scores from ESPN.</p></div>')) : ""; };
 /* What is actually next: skips a "next game" that has already been played. */
 function nextOf(d) {
   const g = d.nextGame;
-  if (g && phase(g) !== "over") return g;
+  if (g && phase(g) !== "over" && !(g.state === "off" && days(g.date) < 0)) return g;
   const s = d.schedule.filter(x => !x.result && x.date && days(x.date) >= 0 && !(g && x.date === g.date)).sort((a, b) => pd(a.date) - pd(b.date))[0];
   return s || null;
 }
@@ -254,17 +283,24 @@ const MARKS = {
 };
 
 /* ================= navigation ================= */
-const NAV = [["today", "Today"], ["games", "Games"], ...(window.COLLEGE ? [["college", "College"]] : []), ["explore", "Explore"], ["players", "Players"], ["ask", "Ask"]];
+const hasCol = !!window.COLLEGE && SETUP.college(), rich1 = TEAMS.some(t => !t.x);
+const NAV = [["today", "Today"], ["games", "Games"], ...(hasCol ? [["college", "College"]] : []), ...(rich1 ? [["explore", "Explore"], ["players", "Players"]] : []), ["more", "More"], ["ask", "Ask"], ["setup", "Your setup"]];
 function route() {
-  const h = decodeURIComponent(location.hash.slice(1));
-  for (const t of TEAMS) { if (h === t.id) return { v: "team", id: t.id, tab: "" }; if (h.startsWith(t.id + "-")) { const tab = h.slice(t.id.length + 1); return { v: "team", id: t.id, tab: (t.tour ? PTABS : TABS)[tab] ? tab : "" }; } }
+  let h = decodeURIComponent(location.hash.slice(1));
+  for (const k in SETUP.RICH) { const id = SETUP.RICH[k]; if (!T[id] && (h === id || h.startsWith(id + "-"))) h = k + h.slice(id.length); } // a link to a team this person doesn't follow
+  for (const t of TEAMS) { if (h === t.id) return { v: "team", id: t.id, tab: "" }; if (h.startsWith(t.id + "-")) { const tab = h.slice(t.id.length + 1); return { v: "team", id: t.id, tab: tabsOf(t)[tab] || (tab === "all" && !t.tour) ? tab : "" }; } }
   if (window.COLLEGE && /^college(-|$)/.test(h)) return { v: "college" };
+  { const m = /^([a-z0-9]+_\w+?)(?:-(\w+))?$/.exec(h), id = m && (T[SETUP.RICH[m[1]]] ? SETUP.RICH[m[1]] : m[1]); // any other team, opened from its league
+    if (m && (T[id] || (T[id] = SETUP.make(id)))) return { v: "team", id, tab: tabsOf(T[id])[m[2]] || (m[2] === "all" && T[id].x) ? m[2] : "" }; if (m) delete T[id]; }
+  if (/^league-/.test(h) && SETUP.LG[h.slice(7)]) return { v: "league", id: h.slice(7) };
+  { const m = /^game-([a-z0-9]+)-(\d+)$/.exec(h); if (m && SETUP.LG[m[1]] && SETUP.LG[m[1]].kind === "team") return { v: "game", id: m[1], eid: m[2] }; }
+  if (h === "more") return { v: "more" };
   return { v: h === "teams" || NAV.some(n => n[0] === h) ? h : "today" };
 }
 function renderNav(r) {
-  const cur = r.v === "team" || r.v === "teams" ? "today" : r.v, a = (n, c) => '<a class="' + c + '" href="#' + n[0] + '"' + (cur === n[0] ? ' aria-current="page"' : "") + ">" + I[n[0]] + "<span>" + (S.web && n[0] === "ask" ? "Search" : n[1]) + "</span></a>";
+  const sim = SETUP.simple(), low = sim ? [["today", "Today"], ["games", "Games"], ["more", "More"]] : NAV.filter(n => n[0] !== "setup" && n[0] !== (rich1 ? "more" : "ask") && (n[0] !== "ask" || !hasCol)), cur = r.v === "team" || r.v === "teams" || r.v === "league" || r.v === "game" ? "today" : sim && !low.some(n => n[0] === r.v) ? "more" : r.v, a = (n, c) => '<a class="' + c + '" href="#' + n[0] + '"' + (cur === n[0] ? ' aria-current="page"' : "") + ">" + I[n[0]] + "<span>" + (S.web && n[0] === "ask" ? "Search" : n[1]) + "</span></a>";
   $("sideNav").innerHTML = NAV.map(n => a(n, "navlink")).join("");
-  $("tabbar").innerHTML = NAV.filter(n => !window.COLLEGE || n[0] !== "ask").map(n => a(n, "")).join("");
+  $("tabbar").innerHTML = low.map(n => a(n, "")).join(""); $("tabbar").dataset.n = low.length; $("topSet").innerHTML = I.setup;
   $("sideTeams").innerHTML = TEAMS.map(t => '<a class="tl" href="#' + t.id + '"' + (r.id === t.id ? ' aria-current="page"' : "") + ">" + badge(t) + "<span>" + esc(t.full.replace("Florida State", "FSU")) + '</span><span class="rec">' + esc((S.d[t.id] || {}).record) + "</span></a>").join("");
   $("topAsk").innerHTML = I.ask; document.body.dataset.v = r.v;
 }
@@ -280,11 +316,11 @@ function upcoming() {
 }
 function gameCard(x) {
   const { t, g, ev } = x;
-  if (ev) return '<a class="mu" style="' + css(t) + ";--o:#1F6B45" + '" href="' + href(t.id, "game") + '"><span class="face"><span class="us"><b>' + esc(t.code) + '</b><span>Next event</span></span><span class="them"><b class="ev">' + esc(ev.name) + '</b></span></span><span class="info"><span class="when">' + esc(fd(ev.startDate, 1)) + "<i>" + esc(Cap(rel(ev.startDate))) + '</i></span><span class="muted small">' + esc(joinDot([placeOf(ev), chans(ev)])) + "</span>" + (ev.stakes ? '<span class="small">' + esc(ev.stakes) + "</span>" : "") + "</span></a>";
+  if (ev) return '<a class="mu" style="' + LOOK.duo(LOOK.lightOf(t), LOOK.lightOf(t)) + '" href="' + href(t.id, "game") + '"><span class="face"><span class="us">' + logoOf(t, 54, { dark: 1 }) + '</span><span class="them"><b class="ev">' + esc(ev.name) + '</b></span></span><span class="info"><span class="when">' + esc(fd(ev.startDate, 1)) + "<i>" + esc(Cap(rel(ev.startDate))) + '</i></span><span class="muted small">' + esc(joinDot([placeOf(ev), chans(ev)])) + "</span>" + (ev.stakes ? '<span class="small">' + esc(ev.stakes) + "</span>" : "") + "</span></a>";
   const o = opp(g.opponent, t), l = lineOf(g.odds), d = S.d[t.id], tag = x.over ? "div" : "a";
-  const face = '<span class="face"><span class="us"><b>' + t.code + "</b><span>" + esc(joinDot([t.college ? "" : t.nm, d.record])) + '</span></span><span class="at">' + (g.homeAway === "away" ? "at" : "vs") + '</span><span class="them"><b>' + esc(o.code) + "</b><span>" + esc(joinDot([o.nm, /^\d+-\d+/.test(txt(g.opponentRecord)) ? txt(g.opponentRecord).split(" ")[0] : ""])) + "</span></span></span>";
-  return "<" + tag + ' class="mu" style="' + css(t) + ";--o:" + o.c + '"' + (x.over ? "" : ' href="' + href(t.id, "game") + '"') + ' aria-label="' + esc(t.full + " " + vs(g)) + '">' + face + '<span class="info"><span class="when">' + esc(x.over ? "Final" : liveOf(g) ? g.live.us + "-" + g.live.them + ", " + g.live.short : whenL(g)) + "<i>" + esc(until(g)) + '</i></span><span class="muted small">' + esc(sportName(t)) + "</span>" + (x.over ? "" : '<span class="small">' + esc(joinDot([placeOf(g), chans(g)])) + "</span>")
-    + (x.over ? '<span class="small">The score isn\'t in your sheet yet.</span>' + (canUp() ? '<button class="btn sm go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") : (g.stakes ? '<span class="small">' + esc(g.stakes) + "</span>" : "") + (l && l.spread ? '<span class="ln"><b>' + esc(l.spread) + "</b><span>" + esc(lineSrc(l)) + "</span></span>" : "")) + "</span></" + tag + ">";
+  const la = LOOK.lightOf(t), lo = LOOK.light(o.x ? o.x.c1 : o.c, o.x ? o.x.c2 : "", la.hsl), face = '<span class="face"><span class="us">' + logoOf(t, 54, { dark: 1 }) + "<b>" + esc(t.nm) + "</b><span>" + esc(d.record) + '</span></span><span class="at">' + (g.homeAway === "away" ? "at" : "vs") + '</span><span class="them">' + opLogo(o, 54, { dark: 1 }) + "<b>" + esc(o.nm) + "</b><span>" + esc(recShort(g.opponentRecord)) + "</span></span></span>";
+  return "<" + tag + ' class="mu" style="' + LOOK.duo(la, lo) + '"' + (x.over ? "" : ' href="' + href(t.id, "game") + '"') + ' aria-label="' + esc(t.full + " " + vs(g)) + '">' + face + '<span class="info"><span class="when">' + esc(x.over ? "Final" : liveOf(g) ? g.live.us + "-" + g.live.them + ", " + periodWords(t, g.live.short) : whenL(g)) + "<i>" + esc(until(g)) + '</i></span><span class="muted small">' + esc(sportName(t)) + "</span>" + (x.over ? "" : '<span class="small">' + esc(joinDot([placeOf(g), chans(g)])) + "</span>")
+    + (x.over ? '<span class="small">The score isn\'t in your sheet yet.</span>' + (canUp() ? '<button class="btn sm go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") : (g.stakes ? '<span class="small">' + esc(g.stakes) + "</span>" : "") + (l && l.spread ? '<span class="ln"><b>' + esc(l.spread) + "</b><span>" + esc(lineW(g.odds, t)) + "</span></span>" : "")) + "</span></" + tag + ">";
 }
 /* One row of the team board: form dots are the last five results, newest on the right. */
 function boardRow(t) {
@@ -292,8 +328,8 @@ function boardRow(t) {
   const form = d.schedule.filter(x => /^[WLT]/.test(txt(x.result))).sort((a, b) => (pd(a.date) || 0) - (pd(b.date) || 0)).slice(-5), n = t.tour ? null : nextOf(d), e = t.tour ? d.nextEvent : null, m = t.tour ? null : missed(d), l = n && lineOf(n.odds), lg = d.lastGame;
   const o = n && opp(n.opponent, t), live = n && phase(n) === "live";
   const nx = n ? '<span class="op"><i>' + (n.homeAway === "away" ? "at" : "vs") + "</i> " + esc(o.code) + '</span><span class="wh' + (days(n.date) === 0 ? " now" : "") + '"><b>' + esc(fd(n.date, 1)) + "</b><span>" + (live ? '<em class="on">' + esc(liveOf(n) ? n.live.us + "-" + n.live.them + " " + n.live.short : "On now") + "</em>" : esc(txt(n.time) || "Time TBA")) + "</span></span>" : e ? '<span class="op">Event</span><span class="wh"><b>' + esc(fd(e.startDate, 1)) + "</b><span>" + esc(e.endDate ? "to " + fd(e.endDate, 1) : "") + "</span></span>" : '<span class="op off">Season over</span><span class="wh"></span>';
-  const head = badge(t) + '<span class="tn"><span class="lo">' + esc(t.full) + '</span><span class="sh">' + esc(t.tour ? t.nm : t.college ? t.grp : t.nm) + '</span><span class="vh">' + esc(t.college ? " " + t.sport : "") + "</span></span>" + nx + '<span class="rc">' + esc(d.record) + "</span>";
-  const rows = t.tour ? [["Next event", e && joinDot([e.name, fd(e.startDate, 1)])], ["Where", e && placeOf(e)], ["How to watch", e && chans(e, 20)], ["Prize money", e && e.purse], ["Winner gets", e && e.winnerPay], ["What's at stake", e && e.stakes]] : [["Standing", d.standing], ["Right now", d.pulseWord && '<b class="' + pc(d.pulse) + '">' + esc(d.pulseWord) + "</b>" + (d.streak ? ". " + esc(streakText(d.streak)) : ""), 1], ["Last five", form.length && '<span class="form">' + form.map(x => '<i class="' + esc(txt(x.result)[0]) + '"></i>').join("") + '</span><span class="vh">' + form.map(x => ({ W: "win", L: "loss" }[txt(x.result)[0]] || "tie")).join(", ") + "</span>", 1], ["Last game", lg && lg.opponent && joinDot([(txt(lg.result) + " " + txt(lg.score)).trim(), vs(lg), fd(lg.date)])], ["Next game", n ? joinDot([vs(n), whenL(n)]) : d.nextUp], ["Where", n && placeOf(n)], ["How to watch", n && chans(n, 20)], ["What's at stake", n && n.stakes], ["The line", l && l.spread && l.spread + " (" + lineSrc(l) + ")"]];
+  const head = badge(t) + '<span class="tn"><span class="lo">' + esc(t.full) + '</span><span class="sh">' + esc(t.college ? (t.grp === "Florida State" ? "FSU" : t.grp) + " " + (t.what || t.sport) : t.nm) + "</span></span>" + nx + '<span class="rc">' + esc(d.record) + "</span>";
+  const rows = t.tour ? [["Next event", e && joinDot([e.name, fd(e.startDate, 1)])], ["Where", e && placeOf(e)], ["How to watch", e && chans(e, 20)], ["Prize money", e && e.purse], ["Winner gets", e && e.winnerPay], ["What's at stake", e && e.stakes]] : [["Standing", d.standing], ["Right now", d.pulseWord && '<b class="' + pc(d.pulse) + '">' + esc(d.pulseWord) + "</b>" + (d.streak ? ". " + esc(streakText(d.streak)) : ""), 1], ["Last five", form.length && '<span class="form">' + form.map(x => '<i class="' + esc(txt(x.result)[0]) + '"></i>').join("") + '</span><span class="vh">' + form.map(x => ({ W: "win", L: "loss" }[txt(x.result)[0]] || "tie")).join(", ") + "</span>", 1], ["Last game", lg && lg.opponent && joinDot([(txt(lg.result) + " " + txt(lg.score)).trim(), vs(lg), fd(lg.date)])], ["Next game", n ? joinDot([vs(n), whenL(n)]) : d.nextUp], ["Where", n && placeOf(n)], ["How to watch", n && chans(n, 20)], ["What's at stake", n && n.stakes], ["The line", l && l.spread && l.spread + ". " + lineW(n.odds, t)]];
   return "<li>" + fold("t:" + t.id, head, "<p>" + esc(d.tldr) + '</p><dl class="kv">' + rows.filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + (x[2] ? x[1] : esc(x[1])) + "</dd></div>").join("") + '</dl><p class="fa"><a class="btn sm" href="#' + t.id + '">Open ' + esc(t.college ? t.full : t.nm) + I.chev + "</a>" + (m && canUp() ? '<button class="btn sm go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">Get the latest score</button>" : "") + "</p>", "brd") + "</li>";
 }
 const board = ts => '<div class="bhd" aria-hidden="true"><span>Team</span><span>Next</span><span>When</span><span>Record</span></div><ul class="board">' + ts.map(boardRow).join("") + "</ul>";
@@ -301,40 +337,64 @@ const board = ts => '<div class="bhd" aria-hidden="true"><span>Team</span><span>
 function leadPick() {
   const L = [], add = (p, x) => L.push(Object.assign(x, { p }));
   for (const t of CLUBS) { const d = S.d[t.id]; if (!d) continue; const g = nextOf(d), m = missed(d), l = d.lastGame, n = g ? days(g.date) : null;
-    if (g && phase(g) === "live") add(0, { t, g, live: 1 }); else if (g && n === 0) add(1000 + (+(start(g) || 0) / 6e4 % 1440), { t, g });
+    if (g && phase(g) === "live") add(0, { t, g, live: 1 }); else if (g && n === 0 && g.state !== "off") add(1000 + (+(start(g) || 0) / 6e4 % 1440), { t, g });
     else if (g && g.date) add(5000 + n * 10 - (d.nextGame === g ? 1 : 0), { t, g });
     if (l && l.opponent && l.result && days(l.date) >= -1 && days(l.date) <= 0) add(days(l.date) === 0 ? 900 : 3000, { t, g: l, done: 1 }); if (m && days(m.date) >= -1) add(2000, { t, g: m, over: 1 }); }
   for (const t of TEAMS) { const e = t.tour && S.d[t.id] && S.d[t.id].nextEvent; if (e && days(e.endDate || e.startDate) >= 0) add(5000 + Math.max(0, days(e.startDate)) * 10 + 5, { t, ev: e }); }
   return L.sort((a, b) => a.p - b.p)[0];
 }
+const chan1 = g => txt((watchL(g).find(x => !/radio/i.test(x.kind)) || {}).name).replace(/\s*\(.*$/, "");
+const longDay = s => { const d = pd(s); return d ? d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }) : ""; };
+const dayLine = s => { const n = days(s); return (n === 1 ? "Tomorrow, " : n === -1 ? "Yesterday, " : "") + longDay(s); };
+/* What the numbers in a record stand for, in the order this sport writes them. */
+const recKey = (t, r) => { const n = (/^\d+-\d+(-\d+)?/.exec(txt(r)) || [""])[0].split("-").length; return t.tour || n < 2 ? "" : n === 2 ? "wins-losses" : t.sport === "hockey" ? "wins-losses-overtime losses" : t.sport === "soccer" ? "wins-ties-losses" : "wins-losses-ties"; };
+const recShort = r => (/^\d+-\d+(-\d+)?/.exec(txt(r)) || [""])[0];
+/* 7:30 PM ET, with the small letters small. */
+const bigTime = s => { const m = /^(\d+:\d+)\s*(.*)$/.exec(txt(s)); return m ? '<span class="bnum">' + esc(m[1]) + "<small>" + esc(m[2]) + "</small></span>" : '<span class="bnum word">' + (txt(s) ? esc(s) : "Time not set yet") + "</span>"; };
+const bigScore = (a, b, done) => '<span class="bnum' + (+a > 99 && +b > 99 ? " wide" : "") + '"><span' + (done && +a < +b ? ' class="lost"' : "") + ">" + esc(a) + '</span><i aria-hidden="true">-</i><span class="vh"> to </span><span' + (done && +b < +a ? ' class="lost"' : "") + ">" + esc(b) + "</span></span>";
+/* Our points first, whatever way round the sheet wrote them. */
+function points(g) { const m = /(\d+)\D+(\d+)/.exec(txt(g.score)); if (!m) return null; const a = Math.max(+m[1], +m[2]), b = Math.min(+m[1], +m[2]); return /^L/.test(txt(g.result)) ? [b, a] : [a, b]; }
+const perN = t => t.sport === "baseball" ? 9 : t.sport === "hockey" ? 3 : t.lk === "cbb" || t.sport === "soccer" ? 2 : 4;
+const extra = (t, g) => { const n = strs(g.ls).length, P = perN(t); return n <= P ? "" : t.sport === "baseball" ? " in " + n + " innings" : n - P > 1 ? " in " + (n - P) + " overtimes" : " in overtime"; };
+/* Points by quarter, half or inning. */
+function periods(t, o, v) {
+  const A = strs(v && v.ls), B = strs(v && v.lt), P = perN(t), n = Math.max(P, A.length, B.length); if (!A.length && !B.length) return "";
+  const name = i => i < P || t.sport === "baseball" ? i + 1 : n - P > 1 ? i - P + 1 + "OT" : "OT", ix = [...Array(n).keys()].slice(n > 10 ? n - 10 : 0);
+  const at = v.live ? Math.max(A.length, B.length) - 1 : -1, ll = LOOK.lightOf(t), lo = LOOK.light(o.x ? o.x.c1 : o.c, o.x ? o.x.c2 : "", ll.hsl);
+  return '<table class="qt' + (n > 6 ? " many" : "") + '"><thead><tr><th><span class="vh">Team</span></th>' + ix.map(i => "<th" + (i === at ? ' class="nowq"' : "") + ">" + name(i) + "</th>").join("") + "<th>" + (t.sport === "baseball" ? "R" : "Total") + "</th></tr></thead><tbody>" + [[t.nm, A, v.us, logoOf(t, 26), ll.mid, +v.us < +v.them], [o.nm, B, v.them, opLogo(o, 26), lo.mid, +v.them < +v.us]].map(r => '<tr style="--tm:' + r[4] + '"' + (r[5] ? ' class="beh"' : "") + '><td><span class="qn">' + r[3] + "<span>" + esc(r[0]) + "</span></span></td>" + ix.map(i => r[1][i] == null || r[1][i] === "" ? '<td class="muted">-</td>' : "<td" + (i === at ? ' class="nowq"' : "") + ">" + esc(r[1][i]) + "</td>").join("") + "<td><b>" + esc(r[2]) + "</b></td></tr>").join("") + "</tbody></table>" + (ix[0] ? '<p class="muted small">' + esc(ix[0] === 1 ? "Inning 1 is" : "Innings 1 to " + ix[0] + " are") + " left out to fit. The total counts them.</p>" : "");
+}
+/* The top of Today: two real logos in the light of their colors, and the score or the start time. */
 function lead() {
-  const x = leadPick(); if (!x) return ""; const { t, g, ev } = x, d = S.d[t.id];
-  if (ev) return '<article class="lead" style="' + css(t) + '"><div class="lf one"><b>' + esc(ev.name) + '</b></div><div class="lb"><p class="lw">' + esc(joinDot([Cap(rel(ev.startDate)), fd(ev.startDate, 1), ev.course])) + '</p><p class="ls">' + esc(ev.stakes || d.tldr) + "</p>" + (bul(ev)[0] ? '<p class="lk1"><b>Watch for</b>' + rich(bul(ev)[0]) + "</p>" : "") + '<p class="fa"><a class="btn" href="' + href(t.id, "game") + '">See the event' + I.chev + "</a></p></div></article>";
-  const o = opp(g.opponent, t), l = lineOf(g.odds), k = strs(g.keysUs), us = t.college ? t.nm : t.nm;
-  const v = liveOf(g), sc = v ? [0, v.us, v.them] : x.done && /(\d+)\D+(\d+)/.exec(txt(g.score)), hi = sc && Math.max(+sc[1], +sc[2]), lo = sc && Math.min(+sc[1], +sc[2]), won = v ? +v.us >= +v.them : /^W/.test(txt(g.result));
-  const when = x.live ? (v ? v.detail : "Playing now") : x.done ? Cap(rel(g.date)) + "'s result" : x.over ? "Played " + rel(g.date) : whenL(g);
-  return '<article class="lead" style="' + css(t) + ";--o:" + o.c + '"><div class="lf"><div class="us"><b>' + (sc ? won ? hi : lo : t.code) + "</b><span>" + esc(joinDot([us, sc ? "" : d.record])) + '</span></div><div class="them"><b>' + esc(sc ? won ? lo : hi : o.code) + "</b><span>" + esc(joinDot([o.nm, !sc && /^\d+-\d+/.test(txt(g.opponentRecord)) ? txt(g.opponentRecord).split(" ")[0] : ""])) + '</span></div></div><div class="lb"><p class="lw' + (x.live ? " good" : "") + '">' + esc(joinDot([when, x.done || x.over || x.live || until(g) === "Today" ? "" : until(g)])) + '</p><h2 class="ls">' + esc(x.done ? g.summary || d.tldr : g.stakes || d.tldr) + "</h2>" + (x.done ? "" : '<dl class="wq">' + [["Where", placeOf(g)], ["Watch", chans(g)]].filter(z => z[1]).map(z => "<div><dt>" + z[0] + "</dt><dd>" + esc(z[1]) + "</dd></div>").join("") + "</dl>") + (v && v.last ? '<p class="lk1"><b>Last play</b>' + esc(v.last) + "</p>" : "") + (!v && !x.done && !x.over && k[0] ? '<p class="lk1"><b>Watch for</b>' + rich(k[0]) + "</p>" : "") + (x.done && d.sayThis[0] ? '<p class="lk1"><b>' + SAYT + "</b>" + rich(d.sayThis[0]) + "</p>" : "")
-    + '<div class="fa">' + ((x.over || x.live) && canUp() ? '<button class="btn go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") + '<a class="btn' + (x.over || x.live ? "" : " go") + '" href="' + href(t.id, "game") + '">' + (x.done ? "Full recap" : "Full preview") + "</a>" + (l && l.spread && !x.done && !x.over ? '<span class="ll"><b>' + esc(l.spread) + "</b> " + esc(lineSrc(l)) + "</span>" : "") + "</div></div></article>";
+  const x = leadPick(); if (!x) return '<header class="bigg plain"><p class="bdate">' + esc(longDay(iso())) + "</p>" + (TEAMS.some(t => t.x && !S.d[t.id]) ? '<p class="bword">' + (Object.keys(S.miss || {}).length ? "ESPN isn't answering right now" : "Loading your teams") + "</p>" : "") + "</header>"; const { t, g, ev } = x, d = S.d[t.id], la = LOOK.lightOf(t);
+  if (ev) return '<article class="lead"><header class="bigg one" style="' + LOOK.duo(la, la) + '"><p class="bdate">' + esc(longDay(iso())) + '</p><a class="bev" href="' + href(t.id, "game") + '">' + logoOf(t, 92, { dark: 1 }) + "<b>" + esc(ev.name) + "</b><span>" + esc(joinDot([fd(ev.startDate, 1) + (ev.endDate ? " to " + fd(ev.endDate, 1) : ""), chans(ev, 2)])) + '</span></a></header><div class="lb"><h2 class="ls">' + esc(ev.stakes || d.tldr) + "</h2>" + (bul(ev)[0] ? '<p class="lk1"><b>Watch for</b>' + rich(bul(ev)[0]) + "</p>" : "") + '<a class="lgo cta" href="' + href(t.id, "game") + '">See the event' + I.chev + "</a></div></article>";
+  const o = opp(g.opponent, t), lo = LOOK.light(o.x ? o.x.c1 : o.c, o.x ? o.x.c2 : "", la.hsl), l = lineOf(g.odds), k = strs(g.keysUs), v = liveOf(g), p = v ? [v.us, v.them] : x.done ? points(g) : null, or = recShort(g.opponentRecord);
+  const who = (logo, nm, rec, to) => (to ? '<a class="bwho" href="' + to + '">' : '<div class="bwho">') + logo + "<b>" + esc(nm) + "</b><span>" + (esc(rec) || "&nbsp;") + (rec && recKey(t, rec) ? "<small>" + recKey(t, rec) + "</small>" : "") + "</span>" + (to ? "</a>" : "</div>");
+  const mid = p ? bigScore(p[0], p[1], !v) : x.over ? '<span class="bnum word">Score on the way</span>' : bigTime(g.time);
+  const sub = v ? '<i class="dot"></i><b>' + esc(periodWords(t, v.detail)) + "</b> <span>" + esc(chan1(g)) + "</span>" : x.done ? "<b>" + esc("Final" + extra(t, g)) + "</b>" : x.over ? "Played " + esc(rel(g.date)) : x.live ? "Should be under way. No live score right now." : g.state === "off" ? "Not being played" : esc(chan1(g)) || "Channel not announced yet";
+  return '<article class="lead"><header class="bigg" style="' + LOOK.duo(la, lo) + '">' + logoOf(t, 330, { dark: 1, cls: "wmk wkl" }) + opLogo(o, 330, { dark: 1, cls: "wmk wkr" }) + '<p class="bdate">' + esc(dayLine(g.date)) + '</p><div class="bduo">' + who(logoOf(t, 122, { dark: 1 }), t.nm, d.record, "#" + t.id) + who(opLogo(o, 122, { dark: 1 }), o.nm, or) + '</div><a class="bmid" href="' + href(t.id, "game") + '">' + mid + "<p>" + sub + "</p></a></header>"
+    + '<div class="lb">' + periods(t, o, v ? Object.assign({ live: 1 }, v) : (x.done ? { ls: g.ls, lt: g.lt, us: p && p[0], them: p && p[1] } : null)) + '<h2 class="ls">' + punch(esc(x.done ? g.summary || d.tldr : g.stakes || d.tldr)) + "</h2>" + (v && v.last ? '<p class="lk1 lpl"><b>Last play</b>' + esc(v.last) + "</p>" : "") + (!v && !x.done && !x.over && k[0] ? '<p class="lk1"><b>Watch for</b>' + rich(k[0]) + "</p>" : "") + (x.done && d.sayThis[0] ? '<p class="lk1"><b>' + SAYT + "</b>" + rich(d.sayThis[0]) + "</p>" : "")
+    + '<dl class="lfx">' + [["Where", placeOf(g)], ["Watch", chans(g)], [v ? "Line before the game" : "The line", l && l.spread && !x.done && !x.over ? l.spread : "", v ? lineW(g.odds, t).replace(" means ", " meant ").replace(/ (is|are) expected/, (m, w) => (w === "is" ? " was" : " were") + " expected") : lineW(g.odds, t)]].filter(z => z[1]).map(z => "<div><dt>" + I[{ Where: "pin", Watch: "tv" }[z[0]] || "line"] + z[0] + "</dt><dd>" + esc(z[1]) + (z[2] ? "<small>" + esc(z[2]) + "</small>" : "") + "</dd></div>").join("") + "</dl>" + ((x.over || x.live) && canUp() ? '<button class="btn go" data-act="live" data-id="' + t.id + '"' + (S.busy[t.id] ? " disabled" : "") + ">" + (S.busy[t.id] ? "Getting it" : "Get the score") + "</button>" : "") + (v || x.done ? BOX.link(t, g, "btn wide bxl") : "") + '<a class="lgo cta" href="' + href(t.id, "game") + '">' + (x.done ? "Full recap" : v ? "Follow the game" : g.state === "off" ? "Game details" : "Full preview") + I.chev + "</a></div></article>";
+}
+/* The feed writes "7:12 - 3rd Quarter"; people say it the other way round. */
+const periodWords = (t, s) => { const m = /^([\d:.]+)\s*-\s*(.+)$/.exec(txt(s)); return m ? (/^0:00$|^0\.0$/.test(m[1]) ? "End of " + m[2].toLowerCase() : m[2].replace(/ (Quarter|Half)$/, x => x.toLowerCase()) + ", " + m[1]) : txt(s); };
+/* Every team, the soonest game first. One tap opens the team. */
+const shortTime = s => txt(s).replace(/:00/, "").replace(/ ET$/, "");
+function teamRows(skip) {
+  const up = [], dead = [];
+  for (const t of TEAMS) { const d = S.d[t.id]; if (!d || t.id === skip) continue; const g = t.tour ? null : nextOf(d), e = t.tour ? d.nextEvent : null, v = liveOf(g), m = t.tour ? null : missed(d), over = !g && m && days(m.date) >= -3 ? m : null, x = g || over;
+    const tour = t.tour && S.tl && S.tl[t.id], on = v || (g && phase(g) === "live") || (tour && tour.on);
+    if (!x && !e) { dead.push(t); continue; }
+    const name = t.tour ? t.nm : t.college ? (t.grp === "Florida State" ? "FSU" : t.grp) + " " + (t.what || t.sport) : t.nm, line = x ? (x.homeAway === "away" ? "at\u00a0" : "vs\u00a0") + opp(x.opponent, t).nm : e.name;
+    const right = v ? '<b class="tsc">' + esc(v.us + "-" + v.them) + '</b><span class="on">' + esc(v.short) + "</span>" : over ? "<b>" + esc(fd(over.date, 1)) + "</b><span>Score on the way</span>" : x ? "<b>" + esc(days(x.date) === 0 ? "Today" : fd(x.date, 1)) + "</b><span" + (on ? ' class="on">On now' : ">" + esc([shortTime(x.time) || "Time not set", chan1(x)].filter(Boolean).join(", "))) + "</span>" : on ? "<b>" + esc((tour.rows[0] || {}).score) + '</b><span class="on">On now</span>' : "<b>" + esc(fd(e.startDate, 1)) + "</b><span>" + esc(e.endDate ? "to " + fd(e.endDate, 1) : "") + "</span>";
+    up.push([on ? 0 : +(x && start(x)) || +pd((x || e).date || e.startDate) || 9e15, '<li><a class="trw" href="#' + t.id + '">' + logoOf(t, 44) + '<span class="tl1"><b>' + esc(name) + "</b>" + right.replace(/<span/, '</span><span class="tl2"><span class="top2">' + esc(line) + "</span><span") + "</span>" + I.chev + "</a></li>"]); }
+  up.sort((a, b) => a[0] - b[0]);
+  return '<section class="sec trs"><h2 class="vh">Your teams</h2><ul>' + up.map(x => x[1]).join("") + "</ul>" + (dead.length ? '<div class="tov"><h3>Season over</h3><div>' + dead.map(t => '<a href="#' + t.id + '">' + logoOf(t, 34) + "<b>" + esc((t.grp === "Florida State" ? "FSU" : t.college ? t.grp : t.nm)) + "</b><small>" + esc((t.college ? Cap(t.sport) + ", " : "") + txt(S.d[t.id].record)) + "</small></a>").join("") + "</div></div>" : "") + '<a class="lgo" href="#teams">Every team at a glance' + I.chev + "</a></section>";
 }
 const storySig = d => joinDot([d.updatedAt, d.lastGame && d.lastGame.date, slug(d.tldr).slice(0, 30)]);
-/* The team's button is the ball it plays with, in team colors. Seams stop short of the letters so the code stays readable. */
-const BALL = {
-  football: { o: "M2 36C16 5 70 5 84 36C70 67 16 67 2 36Z", b: "M7 36C20 10.500 66 10.500 79 36C66 61.500 20 61.500 7 36Z", y: 41, fs: 23, d: '<path d="M19 26.500Q23 36 19 45.500M67 26.500Q63 36 67 45.500" stroke-width="3"/><path d="M32 51h22M35.500 48v6M40.500 48v6M45.500 48v6M50.500 48v6" stroke-width="1.800"/>' },
-  basketball: { d: '<path d="M43 5v19M43 48v19M12 36h7M67 36h7M22 14.500Q28 19 30.500 25.500M64 14.500Q58 19 55.500 25.500M22 57.500Q28 53 30.500 46.500M64 57.500Q58 53 55.500 46.500" stroke-width="2"/>' },
-  baseball: { d: '<path d="M21.500 14Q32 36 21.500 58M64.500 14Q54 36 64.500 58" stroke-width="1.800"/><path d="M22 21.500l6-2.500M24.500 28l6-1M24.500 44l6 1M22 50.500l6 2.500M64 21.500l-6-2.500M61.500 28l-6-1M61.500 44l-6 1M64 50.500l-6 2.500" stroke-width="1.800"/>', fs: 21 },
-  tennis: { d: '<path d="M17 19.500Q34 36 17 52.500M69 19.500Q52 36 69 52.500" stroke="#fff" stroke-width="3.500"/>', fs: 20 },
-  golf: { d: '<g fill="var(--f)" stroke="none">' + [[43, 11], [33, 13.500], [53, 13.500], [24.500, 19.500], [38, 20], [48, 20], [61.500, 19.500], [43, 61], [33, 58.500], [53, 58.500], [24.500, 52.500], [38, 52], [48, 52], [61.500, 52.500], [18, 29], [68, 29], [18, 43], [68, 43], [29.500, 25], [56.500, 25], [29.500, 47], [56.500, 47]].map(p => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="1.900"/>').join("") + "</g>" }
-};
-const ball = t => {
-  const b = BALL[t.sport], c = (k, r) => b[k] ? '<path d="' + b[k] + '"' : '<circle cx="43" cy="36" r="' + r + '"';
-  return '<svg class="ball" viewBox="0 0 86 72" aria-hidden="true">' + c("o", 34.500) + ' class="rim"/>' + c("b", 30.500) + ' fill="var(--c)"/><g class="seam">' + b.d + '</g><text x="43" y="' + (b.y || 43.500) + '" font-size="' + (b.fs || 23) + '">' + t.code + "</text></svg>";
-};
-const MINI = { football: '<path d="M27 36h32M34 30v12M43 30v12M52 30v12" stroke-width="4"/>', basketball: '<path d="M43 5v62M12 36h62M21 14Q36 36 21 58M65 14Q50 36 65 58" stroke-width="3.500"/>', baseball: '<path d="M24 12Q38 36 24 60M62 12Q48 36 62 60" stroke-width="4"/>', tennis: '<path d="M18 14Q42 36 18 58M68 14Q44 36 68 58" stroke="#fff" stroke-width="6"/>', golf: '<path d="M32 26h.1M54 26h.1M43 36h.1M32 46h.1M54 46h.1M43 18h.1M43 54h.1M22 36h.1M64 36h.1" stroke-width="6"/>' };
-function mini(t, cls) { const k = BALL[t.sport]; return '<svg class="mb ' + (cls || "") + '" style="' + css(t) + ";--e:" + edge(t) + '" viewBox="0 0 86 72" aria-hidden="true">' + (k.o ? '<path d="' + k.o + '"' : '<circle cx="43" cy="36" r="33"') + ' fill="var(--c)" stroke="var(--e)" stroke-width="4"/><g fill="none" stroke="var(--f)" stroke-linecap="round" opacity=".85">' + MINI[t.sport] + "</g></svg>"; }
 /* Anything that opens in place. The text is always in the page; S.open remembers what is open across redraws. */
 function fold(k, head, body, cls) { const o = S.open.has(k); return '<div class="fold ' + (cls || "") + (o ? " open" : "") + '"><button class="fh" data-act="fold" data-k="' + esc(k) + '" aria-expanded="' + o + '">' + head + '<span class="pm">' + I.plus + '</span></button><div class="fb"' + (o ? "" : " inert") + "><div>" + body + "</div></div></div>"; }
 /* When, where and how to watch. */
-const sportName = t => t.tour ? t.full : t.college ? (t.sport === "football" ? "College football" : "Men's college basketball") : t.lg;
+const sportName = t => t.tour ? t.full : t.x ? t.lg : t.college ? (t.sport === "football" ? "College football" : "Men's college basketball") : t.lg;
 const whenL = g => !pd(g.date) ? "Date not set" : (days(g.date) === 0 ? "Today (" + fd(g.date, 1) + ")" : fd(g.date, 1)) + (g.opponent ? ", " + (txt(g.time) || "time TBA") : g.time ? ", " + g.time : "");
 const placeOf = g => [g.venue || g.course, g.city || g.location].map(txt).filter((x, i, a) => x && !(i && a[0].includes(x))).join(", ");
 const watchL = g => { const w = objs(g.watch).filter(x => txt(x.name)); return w.length || !txt(g.tv) ? w : [{ name: g.tv, kind: "TV" }]; };
@@ -345,17 +405,18 @@ function watchBox(g) {
 }
 function rings() {
   const sn = store.get("stories") || {}, L = storyList();
-  return '<div class="rings" role="list"><button class="ring all" role="listitem" data-act="story"><span class="o">' + I.play + "</span><span>Play all</span></button>" + L.map((t, i) => '<button class="ring' + (sn[t.id] === storySig(S.d[t.id]) ? " seen" : "") + '" role="listitem" data-act="storyat" data-i="' + i + '" style="' + css(t) + ";--e:" + edge(t) + '" aria-label="Catch up on ' + esc(t.full) + '">' + ball(t) + "<span>" + esc(t.college ? (t.nm === "Georgia" ? "UGA" : t.nm) + (t.sport === "football" ? " FB" : " BB") : t.tour ? (t.sport === "golf" ? "Golf" : t.nm.split(" ")[0] + " tennis").replace("Women's tennis", "W tennis").replace("Men's tennis", "M tennis") : t.nm) + "</span></button>").join("") + "</div>";
+  return '<section class="sec cm"><header><h2>Catch me up</h2><button class="more" data-act="story">Play all' + I.play + '</button></header><div class="rings" role="list">' + L.map((t, i) => '<button class="ring' + (sn[t.id] === storySig(S.d[t.id]) ? " seen" : "") + '" role="listitem" data-act="storyat" data-i="' + i + '" aria-label="Catch up on ' + esc(t.full) + '"><span class="rl">' + logoOf(t, 46) + "</span><span>" + esc(t.college ? (t.nm === "Georgia" ? "UGA" : t.nm === "Alabama" ? "Bama" : t.nm) + (t.sport === "football" ? " FB" : " BB") : t.tour ? (t.sport === "golf" ? "Golf" : t.nm.split(" ")[0] + " tennis").replace("Women's tennis", "W tennis").replace("Men's tennis", "M tennis") : t.nm) + "</span></button>").join("") + "</div></section>";
 }
 function vLeague() {
   const k = S.lg, l = S.lgs[k], b = S.busy["lg:" + k];
   const chips = '<div class="chips one">' + LEAGUES.map(([id, n]) => '<button data-act="lg" data-k="' + id + '" aria-pressed="' + (k === id) + '">' + n + "</button>").join("") + "</div>";
   return chips + leagueCard(k, l, b);
 }
+const oddsNote = s => /[+-]\d{3,}/.test(s) ? '<p class="muted small">Numbers like +900 are betting odds: a $100 bet would make $900. The bigger the plus, the less likely it is. A minus, like -200, means a favorite: you\'d bet $200 to make $100.</p>' : "";
 function leagueCard(k, l, b) {
   const re = canUp() ? '<button class="more" data-act="lgup" data-k="' + k + '"' + (b ? " disabled" : "") + ">" + (b ? "Updating" : l ? "Update" : "Look it up") + "</button>" : "";
   if (!l) return '<div class="card" style="margin-top:12px"><p class="muted">Nothing saved for ' + esc(LN[k]) + " yet. " + re + "</p></div>";
-  return '<div class="card lgc"><p class="lede">' + rich(l.summary) + '</p><div class="lgi">' + l.items.map(i => "<div><h3>" + esc(i.title) + "</h3><p>" + rich(i.text) + "</p></div>").join("") + '</div><p class="muted small">Updated ' + esc(rel(l.updatedAt)) + ". " + re + "</p></div>";
+  return '<div class="card lgc"><p class="lede">' + rich(l.summary) + '</p><div class="lgi">' + l.items.map(i => "<div><h3>" + esc(i.title) + "</h3><p>" + rich(i.text) + "</p></div>").join("") + '</div>' + oddsNote(l.summary + l.items.map(i => i.text).join(" ")) + '<p class="muted small">Written ' + esc(fd(l.updatedAt, 1)) + ". " + re + "</p></div>";
 }
 function newsAll(f) {
   const all = [], dt = x => +(pd(x.n.date) || 0);
@@ -377,11 +438,12 @@ const firstIds = () => { const a = store.get("first"); return Array.isArray(a) ?
 const wonL = (t, g) => t.full + (/^W/.test(txt(g.result)) ? " beat " : /^L/.test(txt(g.result)) ? " lost to " : " tied ") + txt(g.opponent) + " " + txt(g.score).replace(/-/g, "\u2011");
 function firstL() {
   const F = firstIds(), pick = '<button class="more" data-act="pickfirst">Change</button>';
-  if (!F.length) return '<button class="pickbar" data-act="pickfirst">' + I.star + "<span><b>Pick your teams</b><br><span class=\"muted small\">Their news will always be first on this page.</span></span>" + I.chev + "</button>";
+  if (!F.length && (SETUP.own() || TEAMS.length < 2)) return "";
+  if (!F.length) return '<button class="pickbar" data-act="pickfirst">' + I.star + "<span><b>Whose news comes first?</b><br><span class=\"muted small\">Their news will always be first on this page.</span></span>" + I.chev + "</button>";
   const used = S.firstUsed = new Set(), n = F.length > 3 ? 2 : 3;
   return sec("Your teams first", F.map(id => { const t = T[id], d = S.d[id], g = nextOf(d), l = d.lastGame, v = liveOf(g), N = d.news.filter(x => txt(x.headline)).slice(0, n); N.forEach(x => used.add(txt(x.headline)));
-    const now = v ? "On now: " + v.us + "-" + v.them + " against " + txt(g.opponent) + ", " + v.detail : l && l.opponent && l.result && days(l.date) >= -7 ? wonL(t, l) + ", " + rel(l.date) : "", nx = v ? "" : t.tour ? (d.nextEvent ? "Next: " + joinDot([d.nextEvent.name, fd(d.nextEvent.startDate, 1)]) : "") : g ? "Next: " + joinDot([vs(g), whenL(g)]) : txt(d.nextUp);
-    return '<div class="ft" style="' + css(t) + '"><a class="fth" href="#' + id + '">' + badge(t) + "<b>" + esc(t.full) + '</b><span class="muted">' + esc(d.record) + "</span>" + I.chev + "</a>" + (now ? '<p class="ftn' + (v ? " good" : "") + '">' + esc(now) + "</p>" : "") + (nx ? '<p class="muted small">' + esc(nx) + "</p>" : "") + '<ul class="nws">' + (N.map(x => newsItem(x)).join("") || d.quickHits.slice(0, 2).map(q => '<li class="qh">' + rich(q.text) + "</li>").join("")) + "</ul></div>"; }).join(""), pick);
+    const now = v ? "On now: " + v.us + "-" + v.them + " against " + txt(g.opponent) + ", " + periodWords(t, v.detail) : l && l.opponent && l.result && days(l.date) >= -7 ? wonL(t, l) + ", " + rel(l.date) : "", nx = v ? "" : t.tour ? (d.nextEvent ? "Next: " + joinDot([d.nextEvent.name, fd(d.nextEvent.startDate, 1)]) : "") : g ? "Next: " + joinDot([vs(g), whenL(g)]) : txt(d.nextUp);
+    return '<div class="ft" style="' + css(t) + '"><a class="fth" href="#' + id + '">' + badge(t) + "<b>" + esc(t.full) + '</b><span class="muted">' + esc(d.record) + "</span>" + I.chev + "</a>" + (now ? '<p class="ftn' + (v ? " on" : "") + '">' + esc(now) + "</p>" : "") + (nx ? '<p class="muted small">' + esc(nx) + "</p>" : "") + '<ul class="nws">' + (N.map(x => newsItem(x)).join("") || d.quickHits.slice(0, 2).map(q => '<li class="qh">' + rich(q.text) + "</li>").join("")) + "</ul></div>"; }).join(""), pick);
 }
 /* Every team's recent results, then what else is new. */
 function sinceL() {
@@ -401,13 +463,14 @@ function drawPick() {
 }
 function vToday() {
   const old = staleAll(), sy = sayings(), q = sy[(S.sayN + Math.floor(Date.now() / 864e5)) % (sy.length || 1)], dates = TEAMS.map(t => S.d[t.id] && S.d[t.id].updatedAt).filter(Boolean).sort(), nd = keyDates()[0], sv = store.get("quiz") || {};
-  let h = '<div class="ttl day"><h1>' + esc(new Date().toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" })) + "</h1>" + (canUp() ? '<button class="btn sm" data-act="refresh"' + (S.job ? " disabled" : "") + ">" + I.refresh + (S.job ? "Updating" : old.length ? "Update " + old.length : "Update") + "</button>" : "") + "</div>" + rings();
-  S.firstUsed = null; const lp = leadPick(), hot1 = lp && lp.live;
-  h += '<div class="tdg"><div>' + (hot1 ? lead() : "") + firstL() + sinceL() + "</div><div>" + (hot1 ? "" : lead()) + '<section class="sec first"><h2 class="vh">Your teams</h2>' + board(TEAMS) + "</section></div></div>";
-  if (window.COLLEGE) h += COLLEGE.today();
+  S.firstUsed = null; const lp = leadPick();
+  let h = lead().replace("</header>", () => "</header>" + OWN.bar()) + (canUp() ? '<p class="fa"><button class="btn sm" data-act="refresh"' + (S.job ? " disabled" : "") + ">" + I.refresh + (S.job ? "Updating" : old.length ? "Update " + old.length : "Update") + "</button></p>" : "");
+  h += '<div class="tdg"><div>' + teamRows(lp && lp.t.id) + "</div><div>" + firstL() + rings() + sinceL() + "</div></div>";
+  if (hasCol) h += COLLEGE.today(); h += OWN.leagues();
   h += q ? sec(SAYT, '<div class="quote"><p>' + esc(q.s) + '</p><div class="row">' + badge(q.t) + '<span class="who">' + esc(q.t.full) + '</span><button class="btn sm" data-act="copy" data-s="' + esc(q.s) + '" aria-label="Copy">' + I.copy + '</button><button class="btn sm" data-act="nextsay">Next' + I.chev + "</button></div></div>") : "";
-  h += sec("Got a few more minutes?", '<ul class="list golist">' + [["lg", "Around the leagues", "NFL, NBA, MLB, college, golf and tennis"], ["quiz", "Do you know your squads?", sv.day === iso() && sv.i >= 5 ? "Done for today: " + sv.right + " of 5" : "Five quick questions" + ((sv.streak || 0) > 1 ? ", " + sv.streak + " days in a row" : "")], ["dates", "Dates to know", nd ? "Next: " + nd.label + (/^[^:]{3,40}: /.test(nd.label) ? "" : " (" + sportName(nd.t) + ")") + ", " + rel(nd.date) : ""]].map(x => '<li><button class="withbadge" data-act="ex" data-k="' + x[0] + '"><span><b>' + x[1] + '</b><br><span class="muted small">' + esc(x[2]) + "</span></span>" + I.chev + "</button></li>").join("") + "</ul>");
-  return h + '<div class="setrow"><span class="muted small">' + (dates.length ? "Last updated " + esc(rel(dates[dates.length - 1])) + ". " : "") + (S.web ? "Scores, times and lines are live from ESPN" + (S.liveAt ? ", last checked at " + new Date(S.liveAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : S.liveBad ? ", but it isn't answering right now" : "") + ". Everything else updates once a day." : S.guest ? "New scores and news appear here whenever the person who shared this app updates it." : S.sample && !S.search ? "Web search isn't available in this view, so updates are off. Open the app on claude.ai to update." : "") + "</span>" + (canUp() ? '<label for="auto"><input type="checkbox" id="auto" data-act="auto"' + (store.get("auto") ? " checked" : "") + '><span><b>Get the latest automatically</b><br><span class="muted small">When you open the app, Claude looks up scores and news for any team that hasn\'t been updated in 2 days (5 in the offseason). Uses your Claude usage.</span></span></label>' : "") + "</div>";
+  if (rich1) h += sec("Got a few more minutes?", '<ul class="list golist">' + [["lg", "Around the leagues", "NFL, NBA, MLB, college, golf and tennis"], ["quiz", "Do you know your squads?", sv.day === iso() && sv.i >= 5 ? "Done for today: " + sv.right + " of 5" : "Five quick questions" + ((sv.streak || 0) > 1 ? ", " + sv.streak + " days in a row" : "")], ["dates", "Dates to know", nd ? "Next: " + nd.label + (/^[^:]{3,40}: /.test(nd.label) ? "" : " (" + sportName(nd.t) + ")") + ", " + rel(nd.date) : ""]].map(x => '<li><button class="withbadge" data-act="ex" data-k="' + x[0] + '"><span><b>' + x[1] + '</b><br><span class="muted small">' + esc(x[2]) + "</span></span>" + I.chev + "</button></li>").join("") + "</ul>");
+  h += sec("Any league", '<ul class="deep"><li><a href="#more"><span><b>Every league and team</b><span>Scores, standings and headlines for all of them</span></span>' + I.chev + "</a></li></ul>");
+  return h + '<div class="setrow look"><b>View</b><div class="seg"><button data-act="view" data-k="simple" aria-pressed="false">Simple</button><button data-act="view" data-k="full" aria-pressed="true">Everything</button></div></div><div class="setrow look"><b>Look</b><div class="seg">' + [["dark", "Dark"], ["light", "Light"], ["auto", "Match my phone"]].map(([k, n]) => '<button data-act="theme" data-k="' + k + '" aria-pressed="' + (LOOK.pref() === k) + '">' + n + "</button>").join("") + '</div></div><div class="setrow"><span class="muted small">' + (dates.length ? "Last updated " + esc(rel(dates[dates.length - 1])) + ". " : "") + (S.web ? "Scores, times and lines are live from ESPN" + (S.liveAt ? ", last checked at " + new Date(S.liveAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : S.liveBad ? ", but it isn't answering right now" : "") + ". Everything else updates once a day." : S.guest ? "New scores and news appear here whenever the person who shared this app updates it." : S.sample && !S.search ? "Web search isn't available in this view, so updates are off. Open the app on claude.ai to update." : "") + "</span>" + (canUp() ? '<label for="auto"><input type="checkbox" id="auto" data-act="auto"' + (store.get("auto") ? " checked" : "") + '><span><b>Get the latest automatically</b><br><span class="muted small">When you open the app, Claude looks up scores and news for any team that hasn\'t been updated in 2 days (5 in the offseason). Uses your Claude usage.</span></span></label>' : "") + "</div>";
 }
 function keyDates() { const o = [], k = new Set(); for (const t of TEAMS) if (S.d[t.id]) for (const x of S.d[t.id].dates) if (x.label && days(x.date) >= 0) { const key = x.date + slug(x.label).split("-").slice(0, 2).join("-"); if (!k.has(key)) { k.add(key); o.push({ t, date: x.date, label: x.label }); } } return o.sort((a, b) => pd(a.date) - pd(b.date)); }
 const dateRow = x => '<li class="withbadge">' + badge(x.t) + "<span><b>" + esc(x.label) + '</b><br><span class="muted small">' + esc((/^[^:]{3,40}: /.test(x.label) ? "" : sportName(x.t) + ", ") + fd(x.date, 1)) + '</span></span><span class="muted small">' + esc(Cap(rel(x.date))) + "</span></li>";
@@ -439,32 +502,57 @@ function vQuiz() {
 }
 
 /* ================= Teams ================= */
-function vTeams() { return '<div class="ttl"><h1>Teams</h1></div><section class="sec first">' + board(TEAMS) + "</section>"; }
+function vTeams() { return '<div class="ttl"><h1>Teams</h1></div>' + OWN.bar() + '<section class="sec first">' + board(TEAMS) + "</section>"; }
 function streakText(s) { const m = /^([WL])\s*(\d+)/.exec(txt(s)); return !m ? txt(s) : (m[1] === "W" ? "Won " : "Lost ") + (m[2] === "1" ? "last game" : m[2] + " straight"); }
+/* Streak, ranking and form as three big facts. */
+function tiles(t, d) {
+  if (t.tour) return ""; const L = [], k = /^([WLT])\s*(\d+)/.exec(txt(d.streak)), r = /^(No\. \d+|\d+(?:st|nd|rd|th)(?: of \d+)?)\s*(.*)$/.exec(txt(d.ranking));
+  if (k) L.push([({ W: "Won", L: "Lost", T: "Tied" })[k[1]] + (+k[2] > 1 ? " " + k[2] : ""), +k[2] === 1 ? "the last game" : "in a row"]); else if (txt(d.streak)) L.push([d.streak, "streak"]);
+  const PL = { NET: "in the NCAA's ranking", KenPom: "in the KenPom computer ranking", "ESPN BPI": "in ESPN's computer ranking", "CFP seed, No. 1 AP": "playoff seed, and first in the writers' poll", AP: "in the writers' poll" };
+  if (r) L.push([r[1], PL[r[2].replace(/\s*\(.*\)$/, "")] || r[2].replace(/^in /, "").replace(/\s*\(.*\)$/, "") || "ranking"]); if (d.pulseWord) L.push([d.pulseWord, "right now"]);
+  return (L.length > (t.x ? 1 : 0) ? '<dl class="tiles">' + L.map(x => "<div><dt>" + esc(x[1]) + "</dt><dd>" + esc(x[0]) + "</dd></div>").join("") + "</dl>" : "") + (!r && d.ranking ? '<p class="facts">' + esc(d.ranking) + "</p>" : "");
+}
+/* Box-score shorthand, spelled out. */
+const STATW = [[/(\d+)-?\s?yds? (?=[a-z])/gi, "$1-yard "], [/(\d+)-(?:of-)?(\d+) (?:FG|shooting)\b/g, "$1 of $2 shots"], [/(\d+)-(\d+) FT\b/g, "$1 of $2 free throws"], [/(\d+)-(\d+) 3PT?\b/g, "$1 of $2 threes"], [/\b(\d+)-(?:of-)?(\d+)(?=, \d+ (?:yds|yards))/g, "$1 of $2 passes"], [/\bpts?\b/gi, "points"], [/\breb\b/gi, "rebounds"], [/\bast\b/gi, "assists"], [/\bstl\b/gi, "steals"], [/\bblk\b/gi, "blocks"], [/\byds?\b/gi, "yards"], [/\b1 TDs?\b/g, "1 touchdown"], [/(\d) TDs?\b/g, "$1 touchdowns"], [/\bTDs\b/g, "touchdowns"], [/\bTD\b/g, "touchdown"], [/\b1 INTs?\b/g, "1 interception"], [/\bINTs?\b/g, "interceptions"], [/\bcar\b/gi, "carries"], [/\brec\b/gi, "catches"], [/^(\d+)\/(\d+)(?=, )/, "$1 of $2 passes"], [/\bIP\b/g, "innings"], [/\bRBIs?\b/g, "runs batted in"], [/\bHR\b/g, "home runs"], [/\bSB\b/g, "steals"], [/\bAVG\b/g, "batting average"], [/\bYPC\b/g, "yards a carry"], [/\bYPA\b/g, "yards a throw"], [/\brush(?= yards)/g, "rushing"], [/\brecv?(?= yards)/g, "receiving"], [/\bPPG\b/gi, "points a game"], [/\bRPG\b/gi, "rebounds a game"], [/\bAPG\b/gi, "assists a game"], [/\bSPG\b/gi, "steals a game"], [/\bBPG\b/gi, "blocks a game"], [/(\d) K\b/g, "$1 strikeouts"], [/(\d) BB\b/g, "$1 walks"], [/(\d) R\b/g, "$1 runs"], [/(\d) ER\b/g, "$1 earned runs"]];
+const stat = s => STATW.reduce((a, [r, w]) => a.replace(r, w), txt(s)).replace(/\b1 (points|rebounds|assists|steals|blocks|catches|carries|yards|home runs|strikeouts|walks|runs|earned runs|goals|saves)\b/g, (m, w) => /^\D*1 /.test(m) ? "1 " + ({ catches: "catch", carries: "carry" }[w] || w.replace(/s$/, "")) : m);
+/* A player's line with its first number big: 27 pts, then the rest. */
+const clock = n => new Date(n).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+const perf = L => { const P = objs(L).filter(p => txt(p.name)); return P.length ? '<ul class="perf">' + P.map(p => { const m = /^(\d+(?:\.\d+)?)\s+(of \d+|[a-z]+)\b[\s,;]*(.*)$/i.exec(stat(p.line)); if (m && m[3] === "each") m[3] = m[1] + " " + m[2] + " each"; return "<li>" + (m ? '<span class="pn"><b>' + esc(m[1]) + "</b><i>" + esc(m[2]) + "</i></span>" : '<span class="pn dash"></span>') + '<span class="pw"><b>' + esc(p.name) + "</b>" + (m ? (m[3] ? "<span>" + punch(esc(m[3])) + "</span>" : "") : "<span>" + punch(esc(stat(p.line))) + "</span>") + "</span></li>"; }).join("") + "</ul>" : ""; };
 function hero(t, d) {
   const b = S.busy[t.id];
-  return '<header class="hero"><div class="hbar"><a href="#today" class="hb" aria-label="Back to all teams">' + I.back + "</a><span></span>" + (S.tts ? '<button class="hb" data-act="listen" data-id="' + t.id + '" aria-label="' + (S.speaking ? "Stop reading" : "Listen") + '">' + (S.speaking ? I.stop : I.sound) + "</button>" : "") + (canUp() ? '<button class="hb wide" data-act="live" data-id="' + t.id + '"' + (b ? " disabled" : "") + ">" + I.refresh + (b ? "Updating" : "Update") + "</button>" : "") + '</div><div class="row1"><span class="hball" style="' + css(t) + ";--e:" + edge(t) + '">' + ball(t) + "</span><h1>" + esc(t.full) + '</h1><span class="r">' + esc(d.record) + '</span></div><p class="tld">' + esc(d.tldr) + '</p><p class="facts">' + (t.tour ? [d.seasonLabel] : [d.standing, d.ranking, streakText(d.streak)]).concat("Updated " + (days(d.updatedAt) > 0 ? "today" : rel(d.updatedAt))).filter(x => txt(x)).map(x => "<span>" + esc(x) + "</span>").join("") + "</p></header>";
+  const l = LOOK.lightOf(t);
+  return '<header class="hero" style="' + LOOK.duo(l, l) + '">' + logoOf(t, 330, { dark: 1, cls: "wmk wt" }) + '<div class="hbar"><a href="#today" class="hb bk">' + I.back + "Today</a><span></span>" + (S.tts ? '<button class="hb" data-act="listen" data-id="' + t.id + '" aria-label="' + (S.speaking ? "Stop reading" : "Listen") + '">' + (S.speaking ? I.stop : I.sound) + "</button>" : "") + (canUp() ? '<button class="hb wide" data-act="live" data-id="' + t.id + '"' + (b ? " disabled" : "") + ">" + I.refresh + (b ? "Updating" : "Update") + "</button>" : "") + '<a href="#ask" class="hb sr" aria-label="Search">' + I.ask + '</a><a href="#setup" class="hb sr" aria-label="Your setup">' + I.setup + '</a></div><div class="row1">' + logoOf(t, 84, { dark: 1 }) + '<div><h1' + (t.full.length > 15 ? ' class="long"' : "") + ">" + esc(t.full) + "</h1><p>" + esc([d.record, t.tour ? d.seasonLabel : d.standing].map(txt).filter(Boolean).join(", ")) + '</p></div></div></header><div class="hsub"><p class="tld">' + punch(esc(d.tldr)) + "</p>" + tiles(t, d) + '<p class="facts">' + (TEAMS.includes(t) ? "" : '<button class="btn go sm" data-act="addteam" data-k="' + t.id + '">Follow this team</button> ') + '<a class="lgl" href="#' + OWN.lgOf(t) + '">' + esc(OWN.lgName(t)) + I.chev + '</a></p>' + OWN.bar() + '<p class="facts"' + (t.x ? " hidden" : "") + '>' + esc((d.fresh && d.late ? "Write-up refreshed at " + clock(d.fresh) : "Write-up from " + (days(d.updatedAt) > 0 ? "today" : rel(d.updatedAt)) + (d.fresh ? ", checked for news at " + clock(d.fresh) : "")) + ((m => m ? ". Ranking: " + m[1] : "")(/^(?:No\. )?\d.*\((.*)\)$/.exec(txt(d.ranking))))) + "</p></div>";
 }
 function vTeam(r) {
   const t = T[r.id], d = S.d[t.id];
+  if (!d && t.x) { if (window.OWN.visit) OWN.visit(t.id); return hero(t, clean({ id: t.id, tldr: S.miss && S.miss[t.id] ? "ESPN has no page for this team right now. Try again later." : "Getting the latest from ESPN." })); }
   if (!d) return hero(t, clean({ id: t.id, tldr: "No sheet saved yet." })) + '<div style="margin-top:20px">' + gapNote(t, "Nothing is saved for " + t.full + " yet.") + "</div>";
-  const tabs = t.tour ? PTABS : TABS;
-  const body = (t.tour ? { "": pgaHome, sched: tabSched, game: pgaEvents, ranks: pgaRanks, players: tabPlayers, money: pgaMoney } : { "": tabHome, sched: tabSched, game: tabGames, ranks: tabRanks, players: tabPlayers, money: tabMoney, future: tabFuture })[r.tab](t, d);
-  return hero(t, d) + '<nav class="tabs" aria-label="' + esc(t.full) + '" style="--tabc:' + edge(t) + '">' + [["", "Overview"], ...Object.entries(tabs)].map(([k, n]) => '<a href="' + href(t.id, k) + '"' + (k === r.tab ? ' aria-current="page"' : "") + ">" + (t.tour && k === "players" ? TW(t).many : n) + "</a>").join("") + '</nav><div style="' + css(t) + '">' + body + "</div>";
+  const tabs = tabsOf(t); if (r.tab === "all") r = Object.assign({}, r, { tab: "", all: 1 });
+  const body = (t.tour ? { "": pgaHome, sched: tabSched, game: pgaEvents, ranks: pgaRanks, players: tabPlayers, money: pgaMoney } : { "": tabHome, sched: tabSched, game: tabGames, ranks: t.x ? OWN.stand : tabRanks, players: t.x ? OWN.roster : tabPlayers, money: tabMoney, future: tabFuture })[r.tab](t, d);
+  return hero(t, d) + '<nav class="tabs" aria-label="' + esc(t.full) + '" >' + [["", "Overview"], ...Object.entries(tabs)].map(([k, n]) => '<a href="' + href(t.id, k) + '"' + (k === r.tab ? ' aria-current="page"' : "") + ">" + (t.tour && k === "players" ? TW(t).many : n) + "</a>").join("") + '</nav><div style="' + css(t) + '">' + body + "</div>";
 }
 const hitsL = d => d.quickHits.length ? card('<ol class="hits">' + d.quickHits.map((q, i) => '<li><span class="n">' + (i + 1) + "</span><span>" + (q.tag ? '<b class="tag">' + esc(Cap(txt(q.tag).toLowerCase())) + "</b>" : "") + rich(q.text) + "</span></li>").join("") + "</ol>") : "";
 const sayL = d => d.sayThis.length ? card('<ul class="say">' + d.sayThis.map(s => "<li><span>" + rich(s) + "</span>" + copyBtn(s) + "</li>").join("") + "</ul>" + (d.dontSay ? '<p class="dont" style="margin-top:10px"><b>Skip this take.</b> ' + rich(d.dontSay) + "</p>" : "")) : "";
 const srcL = d => { const s = d.sources.filter(x => url(x.url)); return s.length ? '<details class="sec"><summary class="more" style="cursor:pointer">Where this came from</summary><div class="srcs">' + s.map(x => '<a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.title || x.url) + "</a>").join("") + "</div></details>" : ""; };
-const rivalL = d => d.rivals.length ? card('<ul class="list">' + d.rivals.map(x => "<li><b>" + esc(x.name) + "</b>" + (x.record ? ' <span class="muted">' + esc(x.record) + "</span>" : "") + "<br>" + rich(x.line) + "</li>").join("") + "</ul>") : "";
+const rivalL = d => d.rivals.length ? card('<ul class="list">' + d.rivals.map(x => '<li class="riv">' + LOOK.logo(LOOK.find((T[d.id] || {}).lk, x.name), 38, { code: "" }) + "<div><b>" + esc(x.name) + "</b>" + (x.record ? ' <span class="muted">' + esc(x.record) + "</span>" : "") + "<p>" + rich(x.line) + "</p></div></li>").join("") + "</ul>") : "";
 const newsL = d => d.news.length ? card('<ul class="list news">' + d.news.map(n => newsItem(n)).join("") + "</ul>") : "";
-function lastBox(d) { const g = d.lastGame; return g ? card('<div class="stack"><div style="display:flex;gap:12px;align-items:center"><span class="res ' + esc(txt(g.result)[0]) + '">' + esc(g.result) + '</span><span class="vshead" style="font-size:36px">' + esc(g.score) + "</span></div><p><b>" + esc(vs(g)) + '</b> <span class="muted">' + esc(fd(g.date, 1)) + "</span></p>" + (g.summary ? "<p>" + rich(g.summary) + "</p>" : "") + kv(objs(g.performers).map(p => [p.name, p.line])) + "</div>") : ""; }
-function nextMini(t, d) { const g = nextOf(d);
-  if (!g) return d.nextUp ? card('<p class="lede">' + rich(d.nextUp) + "</p>") : "";
-  const w = implied(g); return card('<a class="stack" href="' + href(t.id, "game") + '"><span class="vshead" style="font-size:34px">' + esc(vs(g)) + '</span><span class="muted">' + esc(whenL(g)) + '</span><span class="small">' + esc(joinDot([placeOf(g), chans(g)])) + "</span>" + (w != null ? chance(w, t) : "") + '<span class="more">See the keys and the line</span></a>'); }
+function lastBox(d) {
+  const g = d.lastGame, t = T[d.id]; if (!g) return ""; const o = opp(g.opponent, t), p = points(g), la = LOOK.lightOf(t), lo = LOOK.light(o.x ? o.x.c1 : o.c, o.x ? o.x.c2 : "", la.hsl), w = { W: "Won", L: "Lost", T: "Tied" }[txt(g.result)[0]];
+  return '<div class="gcard" style="' + LOOK.duo(la, lo) + '"><span class="gs">' + logoOf(t, 52, { dark: 1 }) + "<span>" + esc(t.nm) + '</span></span><span class="gm"><small>' + esc([w, fd(g.date, 1)].filter(Boolean).join(" ")) + "</small>" + (p ? bigScore(p[0], p[1], 1) : '<span class="bnum word">' + esc(g.score) + "</span>") + "<small>" + ({ away: "Away", neutral: "Neutral site" }[g.homeAway] || "Home") + '</small></span><span class="gs">' + opLogo(o, 52, { dark: 1 }) + "<span>" + esc(o.nm) + '</span></span></div><div class="stack">' + (g.summary ? "<p>" + rich(g.summary) + "</p>" : "") + perf(g.performers) + BOX.link(t, g) + "</div>";
+}
+const nextMini = (t, d) => d.nextUp ? card('<p class="lede">' + rich(d.nextUp) + "</p>") : "";
 const chance = (w, t) => '<div class="chance"><div class="t"><i style="width:' + w + '%"></i></div><span class="small">The odds give ' + esc(the(t)) + " about a " + w + "% chance</span></div>";
+/* The next game in one line, big. */
+function nextStrip(t, d) { const g = nextOf(d); if (!g || liveOf(g)) return ""; const w = implied(g), o = opp(g.opponent, t), la = LOOK.lightOf(t), lo = LOOK.light(o.x ? o.x.c1 : o.c, o.x ? o.x.c2 : "", la.hsl);
+  return '<section class="sec"><header><h2>Next up</h2></header><a class="gcard" style="' + LOOK.duo(la, lo) + '" href="' + href(t.id, "game") + '" aria-label="' + esc(vs(g) + ", " + whenL(g)) + '"><span class="gs">' + logoOf(t, 52, { dark: 1 }) + "<span>" + esc(t.nm) + '</span></span><span class="gm"><small>' + esc((days(g.date) === 0 ? "Today, " : "") + fd(g.date, 1)) + "</small>" + bigTime(g.time) + "<small>" + esc(chan1(g) || "Channel not set") + '</small></span><span class="gs">' + opLogo(o, 52, { dark: 1 }) + "<span>" + esc((g.homeAway === "away" ? "at " : "") + o.nm) + "</span></span></a>" + (placeOf(g) || chans(g) ? '<p class="gsub">' + esc(joinDot([placeOf(g), chans(g)])) + "</p>" : "") + (w != null ? '<div class="nsc">' + chance(w, t) + "</div>" : "") + "</section>"; }
+/* The last five results as bars: up for a win, down for a loss, as tall as the margin. */
+function lastFive(t, d) {
+  const G = d.schedule.filter(x => /^[WLT]/.test(txt(x.result)) && points(x)).sort((a, b) => (pd(a.date) || 0) - (pd(b.date) || 0)).slice(-5); if (G.length < 3) return ""; const M = G.map(g => { const p = points(g); return p[0] - p[1]; }), top = Math.max(...M.map(Math.abs), 1), H = m => Math.max(5, Math.round(Math.abs(m) / top * 44)), bar = LOOK.lightOf(t).bar;
+  return '<section class="sec l5"><header><h2>Last five</h2><span class="muted">won or lost by</span></header><ul class="bars" style="grid-template-columns:repeat(' + G.length + ',1fr)">' + G.map((g, i) => { const m = M[i], h = H(m), o = opp(g.opponent, t); return '<li aria-label="' + esc((m > 0 ? "Beat " : m < 0 ? "Lost to " : "Tied ") + o.nm + " " + txt(g.score) + ", " + fd(g.date, 1)) + '"><b style="top:' + (m > 0 ? 66 - h - 21 : 45) + 'px"' + (m > 0 ? "" : ' class="muted"') + ">" + (m > 0 ? "+" : m < 0 ? "\u2212" : "") + Math.abs(m) + '</b><i style="height:' + h + "px;top:" + (m > 0 ? 66 - h : 67) + "px;background:" + (m > 0 ? bar : "var(--loss)") + '"></i>' + opLogo(o, 26) + "<small>" + esc(fd(g.date)) + "</small></li>"; }).join("") + "</ul></section>";
+}
 function tabHome(t, d) {
-  return liveBox(t, nextOf(d)) + '<div class="cols wide"><div>' + sec("Quick hits", hitsL(d)) + sec(SAYT, sayL(d)) + sec("Headlines", newsL(d)) + "</div><div>"
-    + sec("Next up", nextMini(t, d)) + sec("Last game", lastBox(d)) + schedBtn(t) + sec("If you run into a rival fan", rivalL(d)) + sec("For the record", d.history.length ? card(kv(d.history.map(x => [x.label, x.value]))) : "") + "</div></div>" + srcL(d);
+  return liveBox(t, nextOf(d)) + nextStrip(t, d) + lastFive(t, d) + '<div class="cols wide"><div>' + sec("Quick hits", hitsL(d)) + sec(SAYT, sayL(d)) + sec("Headlines", newsL(d)) + "</div><div>"
+    + (nextOf(d) ? "" : sec("Next up", nextMini(t, d))) + sec("Last game", lastBox(d)) + schedBtn(t) + sec("If you run into a rival fan", rivalL(d)) + sec("For the record", d.history.length ? card(kv(d.history.map(x => [x.label, x.value]))) : "") + "</div></div>" + srcL(d);
 }
 function gameRow(s, k, lead, title, extra) { return "<li>" + fold(k, (lead || "") + '<span class="gt"><b>' + title + '</b><span class="muted small">' + esc(joinDot([s.result ? fd(s.date, 1) : whenL(s), placeOf(s)])) + "</span>" + (s.purse ? '<span class="small prz">' + "Prize money: " + esc(s.purse) + "</span>" : "") + "</span>" + (s.result ? '<span class="sc"><span class="res ' + esc(txt(s.result)[0]) + '">' + esc(s.result) + "</span>" + esc(s.score) + "</span>" : "<span></span>"), (s.result ? '<dl class="kv ww"><div><dt>Where</dt><dd>' + (esc(placeOf(s)) || "Not recorded") + "</dd></div></dl>" : watchBox(s)) + (extra || ""), "gr" + (lead ? "" : " nl")) + "</li>"; }
 /* Whole seasons with results. The saved list comes from ESPN; live and newer facts from the sheet go on top. */
@@ -475,10 +563,10 @@ function seasonsOf(t, d) {
   if (t.tour) { const y = d.schedule.length && txt(d.schedule[d.schedule.length - 1].date).slice(0, 4); if (y) { const k = L.findIndex(s => s.label === y); if (k >= 0) L.splice(k, 1); L.push({ label: y, note: "", source: "", games: d.schedule.slice() }); } return L.sort((a, b) => a.label < b.label ? -1 : 1); }
   if (!L.length && d.schedule.length) return [{ label: "This season", note: "", source: "", games: d.schedule.filter(s => s.opponent).sort((a, b) => (pd(a.date) || 1e15) - (pd(b.date) || 1e15)) }];
   const used = new Set();
-  for (const s of L) s.games = s.games.map(g => { if (g.result || !g.date) return g; const x = [d.nextGame, ...d.schedule].find(x => x && x.date === g.date && x.opponent && !used.has(x) && key2(x.opponent).some(w => key2(g.opponent).includes(w))); if (!x) return g; used.add(x); return Object.assign({}, g, Object.fromEntries(["result", "score", "time", "tv", "watch", "venue", "city"].filter(k => !blank(x[k])).map(k => [k, x[k]]))); });
+  for (const s of L) s.games = s.games.map(g => { if (g.result || !g.date) return g; const x = [...d.schedule.filter(y => y.result), d.nextGame, ...d.schedule].find(x => x && x.date === g.date && x.opponent && !used.has(x) && key2(x.opponent).some(w => key2(g.opponent).includes(w))); if (!x) return g; used.add(x); return Object.assign({}, g, Object.fromEntries(["result", "score", "time", "tv", "watch", "venue", "city"].filter(k => !blank(x[k])).map(k => [k, x[k]]))); });
   return L;
 }
-const tally = (a, f) => { const G = a.filter(g => /^[WLT]/.test(txt(g.result)) && (!f || f(g))), n = k => G.filter(g => txt(g.result)[0] === k).length; return G.length ? n("W") + "-" + n("L") + (n("T") ? "-" + n("T") : "") : ""; };
+const tally = (a, f) => { const G = a.filter(g => !g.cup && /^[WLT]/.test(txt(g.result)) && (!f || f(g))), n = k => G.filter(g => txt(g.result)[0] === k).length; return G.length ? n("W") + "-" + n("L") + (n("T") ? "-" + n("T") : "") : ""; };
 const doneG = g => !!(g.result || g.winner || g.note === "Canceled");
 function tabSched(t, d) {
   const L = seasonsOf(t, d); if (!L.length) return '<p class="muted">No schedule saved yet.</p>';
@@ -491,7 +579,7 @@ function tabSched(t, d) {
   if (!t.tour && s.games.length > 40) { // a long season opens on the current month
     const past = s.games.filter(doneG), at = nx && past.length ? mk(nx) : past.length ? mk(past[past.length - 1]) : M[0], kk = t.id + lab; pick = (S.mon ||= {})[kk] && ["All", ...M].includes(S.mon[kk]) ? S.mon[kk] : at;
     h += '<div class="chips one mons">' + ["All", ...M].map(m => '<button data-act="mon" data-k="' + esc(m) + '" data-s="' + esc(kk) + '" aria-pressed="' + (m === pick) + '">' + esc(m === "All" ? "Full season" : m) + "</button>").join("") + "</div>"; if (pick !== "All") list = s.games.filter(g => mk(g) === pick); }
-  const row = t.tour ? g => tourRow(t, g, g === nx) : g => gameRow(g, "s:" + t.id + txt(g.date) + slug(g.opponent) + txt(g.score), "", esc(vs(g)) + (g === nx ? ' <span class="tagk nxt">Next</span>' : "") + (g.note ? ' <span class="tagk">' + esc(g.note) + "</span>" : ""));
+  const row = t.tour ? g => tourRow(t, g, g === nx) : g => gameRow(g, "s:" + t.id + txt(g.date) + slug(g.opponent) + txt(g.score), opLogo(opp(g.opponent, t), 30), esc(vs(g)) + (g === nx ? ' <span class="tagk nxt">Next</span>' : "") + (g.note ? ' <span class="tagk">' + esc(g.note) + "</span>" : ""), g.result || g.state === "in" ? (b => b && '<p class="fa">' + b + "</p>")(BOX.link(t, g, "btn sm")) : "");
   const ul = a => '<ul class="nws">' + a.map(row).join("") + "</ul>";
   if (pick === "All" && s.games.length > 20) h += M.map(m => { const a = s.games.filter(g => mk(g) === m), w = t.tour ? "" : tally(a); return '<h3 class="subh mh">' + esc(m) + (w ? ' <span class="muted">' + w + "</span>" : "") + "</h3>" + ul(a); }).join("");
   else h += (pick !== "All" && tally(list) ? '<h3 class="subh mh">' + esc(pick) + ' <span class="muted">' + tally(list) + "</span></h3>" : "") + ul(list);
@@ -513,7 +601,7 @@ function tabGames(t, d) {
     const ku = strs(g.keysUs), kt = strs(g.keysThem);
     if (ku.length || kt.length) L += sec("Keys to the game", '<div class="cols">' + (ku.length ? card("<h3>" + esc(t.full) + '</h3><ol class="keys">' + ku.map(k => "<li><span>" + rich(k) + "</span></li>").join("") + "</ol>") : "") + (kt.length ? card("<h3>" + esc(g.opponent) + '</h3><ol class="keys">' + kt.map(k => "<li><span>" + rich(k) + "</span></li>").join("") + "</ol>") : "") + "</div>");
     const l = lineOf(o), seenOn = l && (l.via ? "Seen on " + l.via : "") + (l.asOf ? (l.via ? ", " : "As of ") + fd(l.asOf) : "");
-    R += sec("The line", l ? card('<div class="stack"><div class="lsrc"><b>' + esc(l.by ? lineSrc(l) : "Source not recorded") + "</b><span>" + (l.url ? '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(seenOn || "Open source") + "</a>" : esc(seenOn)) + '</span></div><dl class="trio">' + [["Spread", l.spread], ["To win", l.moneyline], ["Total points", l.total]].filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd></div>").join("") + "</dl><p>" + esc(plainLine(o, t)) + "</p>" + (w != null ? chance(w, t) : "")
+    R += sec("The line", l ? card('<div class="stack"><div class="lsrc"><b>' + esc(l.by ? lineSrc(l) : "Source not recorded") + "</b><span>" + (l.url ? '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(seenOn || "Open source") + "</a>" : esc(seenOn)) + '</span></div><dl class="bets">' + [["Winning margin (the spread)", l.spread, lineW(o, t)], ["Who wins (the moneyline)", l.moneyline, isare(t, winW(who1(t), l.moneyline, t.sport))], [t.sport === "baseball" ? "Total runs" : t.sport === "hockey" || t.sport === "soccer" ? "Total goals" : "Total points", l.total, totW(l.total)]].filter(x => x[1]).map(x => "<div><dt>" + x[0] + "</dt><dd>" + esc(x[1]) + "</dd><p>" + esc(x[2]) + "</p></div>").join("") + "</dl>" + (w != null ? chance(w, t) : "")
       + (bk.length > 1 ? '<div class="scroll"><table><thead><tr><th>Sportsbook</th><th class="n">Spread</th><th class="n">To win</th><th class="n">Total</th></tr></thead><tbody>' + bk.map(b => "<tr><td>" + (url(b.url) ? '<a class="lk" href="' + esc(b.url) + '" target="_blank" rel="noopener">' + esc(b.book) + "</a>" : esc(b.book)) + (b.via ? '<br><span class="muted small">via ' + esc(b.via) + "</span>" : "") + "</td>" + ["spread", "moneyline", "total"].map(k => '<td class="n">' + (esc(txt(b[k]).replace(/\s*\(.*?\)/g, "")) || '<span class="muted">not found</span>') + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>" : "") + '<p class="muted small">' + (o.live ? "The DraftKings line comes from ESPN when you open the app. Any others are from the last daily update." : "Claude finds these by searching the web. This is not a live feed, so check the sportsbook for the current number.") + '</p></div>') : card('<p class="muted">No sportsbook line found yet. They usually go up a day or two before the game.</p>'));
   } else if (d.nextUp) L += sec("Next up", card('<p class="lede">' + rich(d.nextUp) + "</p>"));
   R += sec("Last game", lastBox(d)); L += schedBtn(t);
@@ -529,7 +617,7 @@ function tabRanks(t, d) {
   const f = d.fit || {}, ts = d.teamStats.filter(s => txt(s.value)), pr = s => num(s.rank) && num(s.of) > 1 ? (s.rank - 1) / (s.of - 1) : null;
   const up = ts.filter(s => pr(s) != null && pr(s) < .34), dn = ts.filter(s => pr(s) != null && pr(s) >= .67), md = ts.filter(s => !up.includes(s) && !dn.includes(s));
   const grp = (n, a) => a.length ? sec(n, card(a.map(statRow).join(""))) : "";
-  return '<section class="sec"><div class="card stack"><ol class="ladder" aria-label="Where this team sits">' + TIERS.map(x => "<li" + (x === d.tier ? ' class="on"' : "") + ">" + x + "</li>").join("") + "</ol>" + (f.summary ? '<p class="lede">' + rich(f.summary) + "</p>" : "") + kv([["Power ranking", f.powerRank], ["Title odds", f.titleOdds], ["Playoff odds", f.playoffOdds], ["Strengths", strs(f.strengths).join("; ")], ["Weaknesses", strs(f.weaknesses).join("; ")]]) + '</div></section><div class="cols wide"><div>'
+  return '<section class="sec"><div class="card stack"><ol class="ladder" aria-label="Where this team sits"' + (TIERS.includes(d.tier) ? "" : " hidden") + '>' + TIERS.map(x => "<li" + (x === d.tier ? ' class="on"' : "") + ">" + x + "</li>").join("") + "</ol>" + (f.summary ? '<p class="lede">' + rich(f.summary) + "</p>" : "") + kv([["Power ranking", f.powerRank], ["Title odds", f.titleOdds], ["Playoff odds", f.playoffOdds], ["Strengths", strs(f.strengths).join("; ")], ["Weaknesses", strs(f.weaknesses).join("; ")]]) + '</div></section><div class="cols wide"><div>'
     + grp("What they do well", up) + grp("What hurts them", dn) + grp(up.length || dn.length ? "Everything else" : "Team stats", md) + (ts.length < 4 ? '<div class="sec">' + gapNote(t, "Not many team stats here yet.") + "</div>" : "") + "</div><div>" + sec("Standings", standL(d.standings, t)) + sec("Around the " + (t.college ? t.lg : t.lg === "MLB" ? "majors" : "league"), !t.college && S.lgs[t.lk] ? leagueCard(t.lk, S.lgs[t.lk], S.busy["lg:" + t.lk]) : d.leagueTalk.length ? card('<ul class="say">' + d.leagueTalk.map(s => "<li><span>" + rich(s) + "</span>" + copyBtn(s) + "</li>").join("") + "</ul>") : "") + "</div></div>";
 }
 
@@ -550,7 +638,7 @@ const dealL = a => a.length ? '<span class="deal">' + a.map(x => "<span><i>" + e
 function pkey(t, p) { return t.id + "|" + txt(p.name); }
 function plCard(t, p) {
   const best = objs(p.ranks).find(r => /all-time|league|national/i.test(r.scope)) || objs(p.ranks)[0];
-  return '<button class="pl" style="--c:' + (t ? edge(t) : "var(--flag)") + '" data-act="player" data-k="' + esc(t ? pkey(t, p) : "|" + p.name) + '"><span class="hd"><span class="nm">' + esc(p.name) + '</span><span class="muted small">' + esc(p.pos) + "</span></span>" + (p.statline ? '<span class="stat">' + esc(p.statline) + "</span>" : "") + (p.role ? '<span class="muted small">' + esc(p.role) + "</span>" : "") + dealL(t ? dealOf(t, p.name) : []) + (p.earned ? '<span class="small prz">' + esc(p.earned) + " won in 2026</span>" : "") + (best ? '<span class="rkb">' + esc(best.text) + "</span>" : "") + "</button>";
+  return '<button class="pl" style="--c:' + (t ? edge(t) : "var(--flag)") + '" data-act="player" data-k="' + esc(t ? pkey(t, p) : "|" + p.name) + '"><span class="hd"><span class="nm">' + esc(p.name) + '</span><span class="muted small">' + esc(p.pos) + "</span></span>" + (p.statline ? '<span class="stat">' + esc(stat(p.statline)) + "</span>" : "") + (p.role ? '<span class="muted small">' + esc(p.role) + "</span>" : "") + dealL(t ? dealOf(t, p.name) : []) + (p.earned ? '<span class="small prz">' + esc(p.earned) + " won in 2026</span>" : "") + (best ? '<span class="rkb">' + esc(best.text) + "</span>" : "") + "</button>";
 }
 /* College teams: former players now in the pros. */
 function proAlumL(t, d) {
@@ -608,7 +696,7 @@ function drawPlayer(k) {
   const rk = objs(p.ranks).slice().sort((a, b) => (order[a.scope] ?? 2) - (order[b.scope] ?? 2)), nm = { team: "On the team", conference: "In the " + (t && t.college ? t.lg : "conference"), league: t && t.college ? "Nationally" : "In the league", national: "Nationally", "all-time": "All-time" }, b = S.busy["p:" + slug(name)];
   $("drawer").dataset.k = k;
   $("drawer").innerHTML = '<div class="bar1"><span style="display:flex;gap:10px;align-items:center;font-weight:600">' + (t ? badge(t) + esc(t.full) : "") + '</span><span style="display:flex;gap:8px"><button class="star" data-act="star" data-k="' + esc(k) + '" aria-pressed="' + !!tr + '" aria-label="' + (tr ? "Stop tracking " : "Track ") + esc(name) + '">' + I.star + '</button><button class="star" data-act="closed" aria-label="Close">' + I.close + '</button></span></div><h2>' + esc(name) + '</h2><p class="muted" style="margin-top:6px">' + esc(joinDot([p.pos, p.role])) + "</p>" + (t && !t.tour ? dealL(dealOf(t, name)) : "")
-    + (p.summary ? '<p class="lede" style="margin-top:14px">' + rich(p.summary) + "</p>" : "") + (p.statline && !objs(p.stats).length ? sec("This season", "<p><b>" + esc(p.statline) + "</b></p>") : "")
+    + (p.summary ? '<p class="lede" style="margin-top:14px">' + rich(p.summary) + "</p>" : "") + (p.statline && !objs(p.stats).length ? sec("This season", "<p><b>" + esc(stat(p.statline)) + "</b></p>") : "")
     + (objs(p.stats).length ? sec("This season", '<div class="scroll"><table><tbody>' + objs(p.stats).map(s => "<tr><td>" + rich(s.label) + '</td><td class="n"><b>' + esc(s.value) + '</b></td><td class="n muted">' + esc(s.rank) + "</td></tr>").join("") + "</tbody></table></div>") : "")
     + (rk.length ? sec("Where that ranks", rk.map(r => '<div class="scope"><b>' + esc(nm[r.scope] || Cap(txt(r.scope))) + "</b><span>" + rich(r.text) + "</span></div>").join("")) : "")
     + playerPay(t, p, name) + backL(t, name) + (strs(p.sayThis).length ? sec(SAYT, '<ul class="say">' + strs(p.sayThis).map(s => "<li><span>" + rich(s) + "</span>" + copyBtn(s) + "</li>").join("") + "</ul>") : "")
@@ -667,10 +755,10 @@ function vGames() {
     for (const s of all) { if (!s.date || !s.opponent) continue; const full = d.nextGame && d.nextGame.date === s.date ? d.nextGame : s, n = days(s.date);
       if (s.result) past.push({ t, date: s.date, title: t.full + " " + vs(s), s }); else if (n >= 0 && phase(full) !== "over") up.push({ t, date: s.date, title: t.full + " " + vs(s), s: full }); } }
   up.sort((a, b) => pd(a.date) - pd(b.date)); past.sort((a, b) => pd(b.date) - pd(a.date));
-  const row = x => gameRow(x.s, "c:" + x.t.id + x.date + slug(x.title), badge(x.t), esc(x.title), '<p class="fa"><a class="btn sm" href="' + href(x.t.id, "game") + '">' + (x.t.tour ? "All events" : "Preview and keys") + I.chev + "</a></p>");
+  const row = x => gameRow(x.s, "c:" + x.t.id + x.date + slug(x.title), badge(x.t), esc(x.title), '<p class="fa">' + (x.s.result || x.s.state === "in" ? BOX.link(x.t, x.s, "btn sm") : "") + '<a class="btn sm" href="' + href(x.t.id, "game") + '">' + (x.t.tour ? "All events" : "Preview and keys") + I.chev + "</a></p>");
   const byDay = a => { const g = new Map(); for (const x of a) g.set(x.date, [...(g.get(x.date) || []), x]); const all = [...g]; return all.slice(0, S.nd).map(([k, v]) => { const n = days(k); return sec(n === 0 ? "Today" : n === 1 ? "Tomorrow" : n === -1 ? "Yesterday" : pd(k).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }), card('<ul class="list">' + v.map(row).join("") + "</ul>")); }).join("") + (all.length > S.nd ? '<button class="btn wide" data-act="dmore">Show more days</button>' : ""); };
   const kd = keyDates();
-  return '<div class="ttl"><h1>Games</h1></div><div class="seg">' + [["up", "Coming up"], ["past", "Results"], ["dates", "Key dates"]].map(([k, n]) => '<button data-act="gseg" data-k="' + k + '" aria-pressed="' + (S.games === k) + '">' + n + "</button>").join("") + "</div>" + (S.games === "up" ? (upcoming().length ? sec("Up next", '<div class="scroller" tabindex="0" aria-label="Upcoming games">' + upcoming().map(gameCard).join("") + "</div>") : "") + byDay(up) || '<p class="sec muted">No games on the calendar.</p>' : S.games === "past" ? byDay(past) : kd.length ? '<div class="sec">' + card('<ul class="list">' + kd.map(dateRow).join("") + "</ul>") + "</div>" : '<p class="sec muted">No dates saved yet.</p>');
+  return '<div class="ttl"><h1>Games</h1></div>' + OWN.bar() + '<div class="seg gseg">' + [["up", "Coming up"], ["past", "Results"], ["dates", "Key dates"]].map(([k, n]) => '<button data-act="gseg" data-k="' + k + '" aria-pressed="' + (S.games === k) + '">' + n + "</button>").join("") + "</div>" + (S.games === "up" ? (upcoming().length ? sec("Up next", '<div class="scroller" tabindex="0" aria-label="Upcoming games">' + upcoming().map(gameCard).join("") + "</div>") : "") + byDay(up) || '<p class="sec muted">No games on the calendar.</p>' : S.games === "past" ? byDay(past) : kd.length ? '<div class="sec">' + card('<ul class="list">' + kd.map(dateRow).join("") + "</ul>") + "</div>" : '<p class="sec muted">No dates saved yet.</p>');
 }
 
 /* ================= Ask: search the sheets instantly, or put it to Claude ================= */
@@ -678,14 +766,16 @@ function lookup(q) {
   const w = q.toLowerCase().split(/\s+/).filter(x => x.length > 2); if (!w.length) return []; const out = [];
   const hit = (s, t, tab, title, body, k) => { const l = (s + " " + t.full).toLowerCase(); if (w.every(x => l.includes(x))) out.push({ t, tab, title, body, k }); };
   for (const t of TEAMS) { const d = S.d[t.id]; if (!d) continue;
-    d.players.forEach(p => hit([p.name, p.pos, p.role].join(" "), t, "players", p.name, p.statline || p.role, pkey(t, p)));
+    d.players.forEach(p => hit([p.name, p.pos, p.role].join(" "), t, "players", p.name, stat(p.statline) || p.role, pkey(t, p)));
+    for (const [k, n] of Object.entries(t.tour ? { schedule: "Schedule and results" } : { schedule: "Schedule and results", game: "Next game" })) hit(n + " games scores", t, k, t.full + ": " + n.toLowerCase());
     if (d.coach) hit(d.coach.name + " coach manager salary", t, "money", d.coach.name, d.coach.note);
+    if (d.coach) objs(d.coach.staff).forEach(c => hit([c.name, c.role || c.title, "coach staff"].join(" "), t, "money", c.name, c.role || c.title));
     d.quickHits.forEach(x => hit(x.text + " " + x.tag, t, "", x.text)); d.sayThis.forEach(x => hit(x, t, "", x)); d.news.forEach(n => hit(n.headline + " " + n.why, t, "", n.headline, n.why));
     d.teamStats.forEach(s => hit(s.label + " stats", t, "ranks", s.label + ": " + txt(s.value), num(s.rank) ? ord(+s.rank) + " in " + txt(s.scope) : ""));
     if (d.pipeline) objs(d.pipeline.draftProspects).forEach(p => hit(p.name + " draft prospect", t, "future", p.name, p.projection)); }
   return out.slice(0, 7);
 }
-const lookupHtml = () => { const r = S.draft.trim().length > 2 ? lookup(S.draft) : []; return r.length ? sec("Already in your sheets", card('<ul class="list">' + r.map(x => '<li><a class="withbadge" ' + (x.k ? 'href="#ask" data-act="player" data-k="' + esc(x.k) + '"' : 'href="' + href(x.t.id, x.tab) + '"') + ">" + badge(x.t) + "<span><b>" + esc(x.title) + "</b>" + (x.body ? '<br><span class="muted small">' + esc(x.body) + "</span>" : "") + "</span></a></li>").join("") + "</ul>")) : ""; };
+const lookupHtml = () => { const r = S.draft.trim().length > 2 ? lookup(S.draft) : []; const fnd = S.draft.trim().length > 1 ? OWN.found(S.draft) : "", F1 = fnd ? sec("Teams and leagues", '<ul class="tlist">' + fnd + "</ul>") : ""; return F1 + (r.length ? sec(S.web ? "Found on your teams" : "Already in your sheets", card('<ul class="list">' + r.map(x => '<li><a class="withbadge" ' + (x.k ? 'href="#ask" data-act="player" data-k="' + esc(x.k) + '"' : 'href="' + href(x.t.id, x.tab) + '"') + ">" + badge(x.t) + "<span><b>" + esc(x.title) + "</b>" + (x.body ? '<br><span class="muted small">' + esc(x.body) + "</span>" : "") + "</span></a></li>").join("") + "</ul>")) : S.draft.trim().length > 2 && !fnd ? '<p class="sec muted">Nothing found for "' + esc(S.draft.trim()) + '". Try just a team or a last name.</p>' : ""); };
 function prompts() {
   const o = [], live = upcoming().find(x => x.g && !x.over); if (live) o.push("Get me ready to watch " + the(live.t) + " " + vs(live.g) + ". What should I look for?");
   const rv = TEAMS.map(t => [t, S.d[t.id] && S.d[t.id].rivals[0]]).filter(x => x[1]); if (rv.length) { const x = rv[new Date().getDate() % rv.length]; o.push("I'm seeing a " + txt(x[1].name) + " fan tonight. Give me three things to say as a " + (x[0].college ? x[0].full : x[0].nm) + " fan."); }
@@ -715,10 +805,10 @@ const storyList = () => TEAMS.filter(t => S.d[t.id]);
 function drawStory() {
   const L = storyList(), i = S.story, end = i >= L.length, t = end ? TEAMS[0] : L[i], d = S.d[t.id], el = $("story"), prog = '<div class="prog" aria-hidden="true">' + L.map((_, k) => '<i class="' + (k <= i ? "on" : "") + '"></i>').join("") + "</div>";
   const cl = '<button data-act="closes" aria-label="Close">' + I.close + "</button>";
-  if (end) { el.innerHTML = '<div class="card1" tabindex="-1" autofocus style="--c:var(--field);--f:#F4F7F2;--t:#FFC83D">' + prog + '<div class="ctl"><span></span>' + cl + '</div><div class="body" style="justify-content:center"><p class="rec" style="font-size:76px">You\'re caught up.</p><p class="big">Now prove it. Five quick questions, all from what you just read.</p></div><div class="nav"><button class="btn go opent" data-act="squiz">Take the quiz</button><button class="btn" data-act="sprev">Back</button><button class="btn" data-act="closes">Done</button></div></div>'; return; }
+  if (end) { el.innerHTML = '<div class="card1" tabindex="-1" autofocus style="--c:#14161b;--f:#fff;--m1:#2b3444;--e1:#161b25">' + prog + '<div class="ctl"><span></span>' + cl + '</div><div class="body" style="justify-content:center"><p class="rec" style="font-size:44px">You\'re caught up.</p><p class="big">Now prove it. Five quick questions, all from what you just read.</p></div><div class="nav"><button class="btn go opent" data-act="squiz">Take the quiz</button><button class="btn" data-act="sprev">Back</button><button class="btn" data-act="closes">Done</button></div></div>'; return; }
   { const sn = store.get("stories") || {}; sn[t.id] = storySig(d); store.set("stories", sn); }
   const g = nextOf(d), ev = d.nextEvent, nx = t.tour ? (ev ? "Next: " + ev.name + ", " + fd(ev.startDate) : "") : g ? "Next: " + vs(g) + ", " + (days(g.date) < 2 ? rel(g.date) : fd(g.date)) + (g.time ? " at " + g.time : "") : txt(d.nextUp);
-  el.innerHTML = '<div class="card1" tabindex="-1" autofocus style="' + css(t) + (t.sport === "tennis" ? ";--c:#17391F;--f:#DDF04A" : "") + '">' + prog + '<div class="ctl"><span>' + (I[t.sport] || '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.5 5.8a9 9 0 0 1 0 12.4M18.5 5.8a9 9 0 0 0 0 12.4"/></svg>') + esc(t.full) + "</span>" + (S.tts ? '<button data-act="slisten" aria-label="' + (S.speaking ? "Stop reading" : "Read these aloud") + '">' + (S.speaking ? I.stop : I.sound) + "</button>" : "") + cl + '</div><div class="body">' + (d.record ? '<p class="rec">' + esc(d.record) + "</p>" : "") + '<p class="big">' + esc(d.tldr) + "</p><ul>" + d.quickHits.slice(0, 2).map(q => "<li>" + esc(q.text) + "</li>").join("") + (nx ? "<li><b>" + esc(nx) + "</b></li>" : "") + "</ul>" + (d.sayThis[0] ? '<p class="sayit"><b>' + SAYT + ".</b> " + esc(d.sayThis[0]) + "</p>" : "") + '</div><div class="nav"><button class="btn go opent" data-act="sopen" data-id="' + t.id + '">Open Team Page' + I.chev + '</button><button class="btn" data-act="sprev"' + (i ? "" : " disabled") + '>Back</button><button class="btn" data-act="snext">' + (i + 1 < L.length ? "Next: " + esc(L[i + 1].college ? L[i + 1].nm + " " + L[i + 1].sport : L[i + 1].nm) : "Finish") + "</button></div></div>";
+  el.innerHTML = '<div class="card1" tabindex="-1" autofocus style="--c:#14161b;--f:#fff;' + LOOK.duo(LOOK.lightOf(t), LOOK.lightOf(t)) + '">' + logoOf(t, 330, { dark: 1, cls: "wmk ws" }) + prog + '<div class="ctl"><span>' + logoOf(t, 38, { dark: 1 }) + esc(t.full) + "</span>" + (S.tts ? '<button data-act="slisten" aria-label="' + (S.speaking ? "Stop reading" : "Read these aloud") + '">' + (S.speaking ? I.stop : I.sound) + "</button>" : "") + cl + '</div><div class="body">' + (d.record ? '<p class="rec">' + esc(d.record) + "</p>" : "") + '<p class="big">' + esc(d.tldr) + "</p><ul>" + d.quickHits.slice(0, 2).map(q => "<li>" + esc(q.text) + "</li>").join("") + (nx ? "<li><b>" + esc(nx) + "</b></li>" : "") + "</ul>" + (d.sayThis[0] ? '<p class="sayit"><b>' + SAYT + ".</b> " + esc(d.sayThis[0]) + "</p>" : "") + '</div><div class="nav"><button class="btn go opent" data-act="sopen" data-id="' + t.id + '">Open Team Page' + I.chev + '</button><button class="btn" data-act="sprev"' + (i ? "" : " disabled") + '>Back</button><button class="btn" data-act="snext">' + (i + 1 < L.length ? "Next: " + esc(L[i + 1].college ? L[i + 1].nm + " " + L[i + 1].sport : L[i + 1].nm) : "Finish") + "</button></div></div>";
   fitStory();
 }
 /* Shrinks a long story one step at a time until all of it fits, so nothing is cut off. */
@@ -797,13 +887,14 @@ let toastT; function toast(s, ms) { const el = $("toast"); el.textContent = s; e
 function render(force) {
   const r = route(), a = document.activeElement;
   if (!force && a && a.matches && a.matches("#view input:not([type=checkbox])") && a.value) { S.dirty = true; renderNav(r); return; } // never pull a field from under someone typing
-  S.dirty = false; seen = new Set(); renderNav(r); const v = $("view"), sc = [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one")].map(e => e.scrollLeft), was = a && v.contains(a) ? a.id : "";
-  const none = !Object.keys(S.d).length;
-  v.innerHTML = none && r.v !== "ask" ? '<p class="loading">' + (S.failed ? "Your saved teams didn't load. Check your connection and reopen the page." : S.loaded ? "No teams saved yet." : "Loading your teams…") + "</p>" + (!S.loaded && !S.failed ? '<div class="skel" aria-hidden="true"><i></i><i></i><i></i></div>' : "") + (S.loaded && canUp() ? '<button class="btn go" data-act="refresh">Build my teams</button>' : "") : r.v === "team" ? vTeam(r) : { today: vToday, teams: vTeams, explore: vExplore, games: vGames, players: vPlayers, ask: vAsk, college: () => COLLEGE.view() }[r.v]();
-  [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one")].forEach((e, i) => { if (sc[i]) e.scrollLeft = sc[i]; });
+  S.dirty = false; seen = new Set(); renderNav(r); const v = $("view"), sc = [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one,.bxs")].map(e => e.scrollLeft), was = a && v.contains(a) ? a.id : "";
+  const none = TEAMS.some(t => !t.x) && !Object.keys(S.d).length && r.v !== "setup" && r.v !== "league" && r.v !== "game" && r.v !== "more";
+  v.innerHTML = none && r.v !== "ask" ? '<p class="loading">' + (S.failed ? "Your saved teams didn't load. Check your connection and reopen the page." : S.loaded ? "No teams saved yet." : "Loading your teams…") + "</p>" + (!S.loaded && !S.failed ? '<div class="skel" aria-hidden="true"><i></i><i></i><i></i></div>' : "") + (S.loaded && canUp() ? '<button class="btn go" data-act="refresh">Build my teams</button>' : "") : r.v === "team" ? (SETUP.simple() && !r.tab && !T[r.id].tour ? OWN.team(r) : vTeam(r)) : { today: SETUP.simple() ? OWN.today : vToday, teams: vTeams, explore: vExplore, games: vGames, players: vPlayers, ask: vAsk, college: () => COLLEGE.view(), league: () => OWN.league(r.id), game: () => BOX.view(r), more: () => OWN.more(), setup: () => OWN.setup() }[r.v]();
+  [...v.querySelectorAll(".tabs,.scroller,.rings,.chips.one,.bxs")].forEach((e, i) => { if (sc[i]) e.scrollLeft = sc[i]; });
   v.querySelectorAll(SIDE).forEach(sideways);
   const cur = v.querySelector(".tabs [aria-current]"); if (cur) { const p = cur.parentNode; if (cur.offsetLeft + cur.offsetWidth > p.scrollLeft + p.clientWidth || cur.offsetLeft < p.scrollLeft) p.scrollLeft = cur.offsetLeft - 40; }
   v.querySelectorAll(SIDE).forEach(arrows);
+  { const lt = r.v === "team" ? T[r.id] : r.v === "today" ? (leadPick() || {}).t : null, c = lt ? LOOK.accent(lt) : r.v === "college" ? "var(--gold)" : LOOK.dark() ? "#ff5a66" : "#c8102e"; document.body.style.setProperty("--ac", c); document.body.style.setProperty("--cta", lt ? LOOK.lightOf(lt).mid : "#c8102e"); }
   if (was && $(was)) $(was).focus({ preventScroll: true });
 }
 /* Sideways rows: swipe on touch; with a mouse, drag the row or use the arrow buttons, which show only while there is more that way. */
@@ -823,14 +914,20 @@ function endDrag() { if (drag) drag.el.classList.remove("dragging"); drag = null
 document.addEventListener("pointerup", endDrag); document.addEventListener("pointercancel", endDrag);
 document.addEventListener("click", e => { if (dragged) { dragged = false; e.preventDefault(); e.stopPropagation(); } }, true); // letting go of a drag must not open what is under it
 document.addEventListener("dragstart", e => { if (e.target.closest && e.target.closest(SIDE)) e.preventDefault(); });
-let lastR = null;
-addEventListener("hashchange", () => { const r = route(), same = lastR && r.v === "team" && lastR.v === "team" && r.id === lastR.id; for (const d of ["story", "drawer"]) if ($(d).open) $(d).close();
+let lastR = null, hereK = location.hash, tapped = 0; const spots = {};
+addEventListener("scroll", () => { if (location.hash === hereK) spots[hereK] = scrollY; }, { passive: true });
+document.addEventListener("click", e => { const a = e.target.closest && e.target.closest("a,button"); tapped = a && a.matches(".bk") ? 0 : Date.now(); }, true);
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+addEventListener("hashchange", () => { const r = route(), same = lastR && r.v === "team" && lastR.v === "team" && r.id === lastR.id, back = Date.now() - tapped > 900; for (const d of ["story", "drawer"]) if ($(d).open) $(d).close();
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, go = () => { render(true);
-  if (same) { const tb = document.querySelector(".hs.stick"); if (tb && scrollY > tb.offsetTop) scrollTo(0, document.querySelector(".hero").offsetTop + document.querySelector(".hero").offsetHeight); } else scrollTo(0, 0); lastR = r; }; if (document.startViewTransition && !calm && !same) { const v = document.startViewTransition(go); for (const k of ["ready", "finished"]) if (v[k]) v[k].catch(() => {}); } else go(); });
+  if (same) { const tb = document.querySelector(".hs.stick"); if (tb && scrollY > tb.offsetTop) scrollTo(0, document.querySelector(".hero").offsetTop + document.querySelector(".hero").offsetHeight); } else scrollTo(0, back ? spots[location.hash] || 0 : 0); lastR = r; hereK = location.hash; }; if (document.startViewTransition && !calm && !same) { const v = document.startViewTransition(go); for (const k of ["ready", "finished"]) if (v[k]) v[k].catch(() => {}); } else go(); });
 addEventListener("claude:export", e => { if ($("news") && S.newsAll) e.detail.setRows("#news", S.newsAll.map(({ t, n }) => ({ Team: t.full, Headline: txt(n.headline), Summary: txt(n.summary || n.why), Source: txt(n.source), Date: txt(n.date), Link: txt(n.url) }))); });
 
+window.redraw = () => render();
 /* ================= events ================= */
 const ACT = {
+  ...OWN.act, ...BOX.act,
+  theme(b) { LOOK.setTheme(b.dataset.k); render(true); },
   ...(window.COLLEGE ? COLLEGE.act : {}),
   skip(b, e) { e.preventDefault(); $("view").focus(); }, story() { S.story = 0; drawStory(); openD($("story")); }, storyat(b) { S.story = +b.dataset.i; drawStory(); openD($("story")); }, snext() { step(1); if (S.story > storyList().length) $("story").close(); }, sprev() { step(-1); }, closes() { $("story").close(); }, closed() { $("drawer").close(); },
   lg(b) { S.lg = b.dataset.k; render(); }, lgup(b) { refresh(["lg:" + b.dataset.k]); }, nf(b) { S.nf = b.dataset.k; S.nn = 10; render(); }, nmore() { S.nn += 10; render(); }, ex(b) { S.ex = b.dataset.k; if (route().v === "explore") render(); else location.hash = "explore"; },
