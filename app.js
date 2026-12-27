@@ -176,7 +176,8 @@ function until(g) {
   if (n === 0 && s) { const h = (s - Date.now()) / 36e5; return h < 1 ? "Starts within the hour" : "In " + Math.round(h) + (Math.round(h) === 1 ? " hour" : " hours"); }
   return Cap(rel(g.date));
 }
-function implied(g) { const m = /([+-]\d{3,})/.exec(txt((lineOf(g && g.odds) || {}).moneyline)); if (!m) return null; const v = +m[1]; return Math.round(100 * (v < 0 ? -v / (-v + 100) : 100 / (v + 100))); }
+/* The chance the odds imply, less the bookmaker's cut, and never on the other side of 50 from the spread beside it. */
+function implied(g) { const l = lineOf(g && g.odds) || {}, m = /([+-]\d{3,})/.exec(txt(l.moneyline)); if (!m) return null; const v = +m[1], p = Math.round(100 * (v < 0 ? -v / (-v + 100) : 100 / (v + 100)) / 1.045), s = /([+-]\d+(?:\.\d+)?)\s*$/.exec(txt(l.spread)), n = s && Math.abs(+s[1]) < 100 ? +s[1] : 0; return n < 0 ? Math.max(p, 51) : n > 0 ? Math.min(p, 49) : p; }
 /* What the numbers mean, in one short sentence each. */
 const about = n => { n = Math.abs(n); return n % 1 ? (n < 1 ? "about a point" : "about " + Math.floor(n) + " or " + Math.ceil(n)) : "about " + n; };
 function spreadW(who, v, sport) { // who: "Georgia"; v: "UGA -17.5"
@@ -193,7 +194,7 @@ function spreadW(who, v, sport) { // who: "Georgia"; v: "UGA -17.5"
   }
   return m[1] + " means " + who + (n < 0 ? " is expected to win by " : " is expected to lose by ") + about(n) + (N > 1 ? " points" : N === 1 ? " point" : "") + ".";
 }
-const winW = (who, v, sport) => { const n = +(/([+-]\d{3,})/.exec(txt(v)) || [])[1]; if (!n) return ""; const pays = n < 0 ? "Bet $" + -n + " on " + who + " to win and you'd make $100." : "Bet $100 on " + who + " to win and you'd make $" + n + ".";
+const winW = (who, v, sport) => { const n = /\bEVEN\b/i.test(txt(v)) ? 100 : +(/([+-]\d{3,})/.exec(txt(v)) || [])[1]; if (!n) return ""; const pays = n < 0 ? "Bet $" + -n + " on " + who + " to win and you'd make $100." : "Bet $100 on " + who + " to win and you'd make $" + n + ".";
   return pays + (sport === "soccer" ? " A tie loses the bet." : n <= -125 ? " The bigger the minus, the bigger the favorite." : n < 125 ? " That's close to an even game." : " Plus this big means underdog."); };
 const totW = (v, sport) => { const n = +(/(\d+(?:\.\d+)?)/.exec(txt(v)) || [])[1]; return n ? "Both teams together are expected to score " + about(n) + "." : ""; };
 const who1 = t => t.college || t.sport === "soccer" ? t.nm === "App St" ? "App State" : t.nm : t.nm, isare = (t, s) => t.college || t.sport === "soccer" ? s : s.replace(/(?<!neither side) is (?=expected|the (?:favorite|underdog))/g, " are ").replace(/(?<!who )\b(win|lose|tie)s\b/g, "$1").replace(/(means|if|Minus means|Plus means|on) (?=[A-Z])/g, "$1 the ");
@@ -285,7 +286,8 @@ const MARKS = {
 const hasCol = !!window.COLLEGE && SETUP.college(), rich1 = TEAMS.some(t => !t.x);
 const NAV = [["today", "Today"], ["games", "Games"], ...(hasCol ? [["college", "College"]] : []), ...(rich1 ? [["explore", "Explore"], ["players", "Players"]] : []), ["more", "More"], ["ask", "Ask"], ["setup", "Your setup"]];
 function route() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  let h = decodeURIComponent(location.hash.slice(1));
+  for (const k in SETUP.RICH) { const id = SETUP.RICH[k]; if (!T[id] && (h === id || h.startsWith(id + "-"))) h = k + h.slice(id.length); } // a link to a team this person doesn't follow
   for (const t of TEAMS) { if (h === t.id) return { v: "team", id: t.id, tab: "" }; if (h.startsWith(t.id + "-")) { const tab = h.slice(t.id.length + 1); return { v: "team", id: t.id, tab: tabsOf(t)[tab] || (tab === "all" && !t.tour) ? tab : "" }; } }
   if (window.COLLEGE && /^college(-|$)/.test(h)) return { v: "college" };
   { const m = /^([a-z0-9]+_\w+?)(?:-(\w+))?$/.exec(h), id = m && (T[SETUP.RICH[m[1]]] ? SETUP.RICH[m[1]] : m[1]); // any other team, opened from its league

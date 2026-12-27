@@ -13,7 +13,7 @@ window.SETUP = (() => {
   const RICH = { nfl_1: "falcons", nba_1: "hawks", mlb_15: "braves", cfb_52: "fsu-fb", cfb_2026: "appstate-fb", cfb_61: "uga-fb", cfb_333: "bama-fb", cbb_52: "fsu-bb", cbb_2026: "appstate-bb", cbb_61: "uga-bb", cbb_333: "bama-bb", cbb_2511: "queens-bb" }, TOURS = ["pga", "atp", "wta"];
   const BL = Object.keys(RICH), KEY = "callsheet.setup"; let cur = null, unsaved = false; try { cur = JSON.parse(localStorage.getItem(KEY)); } catch (_) {}
   /* A phone that won't save: the picks last as long as this tab does. */
-  const TAG = "callsheet:"; if (!cur && String(window.name).startsWith(TAG)) { try { cur = JSON.parse(window.name.slice(TAG.length)); unsaved = true; } catch (_) {} }
+  const TAG = "callsheet:", told = /^callsheet!:/.test(String(window.name)); if (told) window.name = window.name.replace("!", ""); if (!cur && String(window.name).startsWith(TAG)) { try { cur = JSON.parse(window.name.slice(TAG.length)); unsaved = true; } catch (_) {} }
   /* Someone who used the app before there was a setup keeps the full view they know. */
   let old = false; if (!cur) try { old = !localStorage.getItem("callsheet.new") && Object.keys(localStorage).some(k => /^callsheet\./.test(k)); if (!old) localStorage.setItem("callsheet.new", "1"); } catch (_) {}
   const arr = a => Array.isArray(a) ? a.filter(x => typeof x === "string") : [];
@@ -37,7 +37,7 @@ window.SETUP = (() => {
     TEAMS.splice(0, TEAMS.length, ...L);
   }
   const has = id => cur.kind !== "own" || TOURS.includes(id) ? cur.kind !== "own" || cur.leagues.includes(id) : cur.teams.some(x => (RICH[x] || x) === id);
-  return { LG, RICH, TOURS, get: () => cur, save, fresh, old, unsaved: () => unsaved, listOf, make, shape, has,
+  return { LG, RICH, TOURS, get: () => cur, save, fresh, old, told, tell: () => { if (unsaved) window.name = window.name.replace(/^callsheet:/, "callsheet!:"); }, unsaved: () => unsaved, listOf, make, shape, has,
     simple: () => cur.view === "simple", own: () => cur.kind === "own",
     leagues: () => cur.leagues.filter(k => !TOURS.includes(k)),
     /* Everything ticked right now, the Bloodlines teams included, and the other way round: all of those plus extras is still the Bloodlines setup. */
