@@ -384,6 +384,14 @@
  },
  "news": [
   {
+   "date": "2026-12-26",
+   "headline": "Falcons elevate QB Daniel Jones to active roster",
+   "source": "Southern Sports Today",
+   "summary": "Atlanta moved Daniel Jones up from the practice squad, the group of extra players who train with the team, so he can start Sunday against Tampa Bay. Receiver Antwane Wells Jr. came up too. It will be the first time Jones has played for the Falcons. Bijan Robinson and Drake London are both out.",
+   "url": "https://www.southernsportstoday.com/2026/12/26/falcons-elevate-qb-daniel-jones-to-active-roster/",
+   "why": "He is the fourth quarterback to start for Atlanta this season."
+  },
+  {
    "date": "2026-12-25",
    "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
    "source": "ESPN",
@@ -414,18 +422,10 @@
    "summary": "Daniel Jones will start at quarterback Sunday against Tampa Bay, even though Andy Dalton just led a comeback win. Coach Kevin Stefanski said Jones has been in Atlanta long enough to be \"comfortable in what we're doing.\" Jones signed three weeks ago after the Colts waived him. He went 3-8 there with seven touchdowns and 13 interceptions. Stefanski did not commit to him beyond this week.",
    "url": "https://www.usnews.com/news/sports/articles/2026-12-22/falcons-announce-jones-will-make-1st-start-at-quarterback-after-daltons-3-touchdown-game-in-win",
    "why": "It is a late-season audition for the 2027 quarterback job."
-  },
-  {
-   "date": "2026-12-21",
-   "headline": "Falcons RB Bijan Robinson has no structural damage in knee",
-   "source": "ESPN",
-   "summary": "Scans on Bijan Robinson's knee showed no structural damage, coach Kevin Stefanski said Monday. The star running back still has swelling and stiffness, so he is day to day and no decision has been made about Sunday's game against Tampa Bay. Top receiver Drake London is also in doubt because he is in the concussion protocol. If Robinson sits, Brian Robinson Jr. is the likely lead back.",
-   "url": "https://www.espn.com/nfl/story/_/id/50850083/falcons-rb-bijan-robinson-no-structural-damage-knee",
-   "why": "Atlanta is eliminated, so there is little reason to rush either star back."
   }
  ],
  "nextGame": {
-  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is a field goal favorite and won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. He will not have his two best weapons, because Bijan Robinson (knee) and Drake London (concussion) are both out. Brian Robinson Jr. is expected to be the lead back. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving and safety Antoine Winfield Jr. are also out Sunday.",
+  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is favored by 3.5 points, so it is expected to win by about 3 or 4. The Bucs won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. He will not have his two best weapons, because Bijan Robinson (knee) and Drake London (concussion) are both out. Brian Robinson Jr. is expected to be the lead back. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving and safety Antoine Winfield Jr. are also out Sunday.",
   "date": "2026-12-27",
   "homeAway": "home",
   "keysThem": [
@@ -439,14 +439,14 @@
    "Find receivers. With Drake London out, rookie Zachariah Branch and Kyle Pitts must carry the passing game."
   ],
   "odds": {
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-27",
    "books": [
     {
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "book": "DraftKings",
-     "moneyline": "+144",
-     "spread": "ATL +3",
-     "total": "41.5",
+     "moneyline": "+152",
+     "spread": "ATL +3.5",
+     "total": "40.5",
      "url": "https://www.espn.com/nfl/game/_/gameId/401873146",
      "via": "ESPN"
     },
@@ -461,9 +461,9 @@
     }
    ],
    "consensus": {
-    "moneyline": "ATL +144",
-    "spread": "ATL +3",
-    "total": "41.5"
+    "moneyline": "ATL +152",
+    "spread": "ATL +3.5",
+    "total": "40.5"
    },
    "source": "DraftKings line shown on ESPN",
    "sourceUrl": "https://www.espn.com/nfl/game/_/gameId/401873146"
@@ -785,11 +785,11 @@
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Beat Washington 22-21 on Sunday. Andy Dalton hit rookie Zachariah Branch for 29 yards on fourth down with 25 seconds left, then Chris Blair caught the two-point winner."
+   "text": "Beat Washington 22-21 on Dec. 20. Andy Dalton hit rookie Zachariah Branch for 29 yards on fourth down with 25 seconds left, then Chris Blair caught the two-point winner."
   },
   {
    "tag": "INJURY",
-   "text": "Bijan Robinson (knee) and Drake London (concussion) are both out Sunday against Tampa Bay. Brian Robinson Jr. is expected to be the lead back."
+   "text": "Bijan Robinson (knee) and Drake London (concussion) are both out today against Tampa Bay. Brian Robinson Jr. is expected to be the lead back."
   },
   {
    "tag": "PLAYOFFS",
@@ -1200,7 +1200,7 @@
  ],
  "tier": "Bottom tier",
  "tldr": "Year one under Kevin Stefanski is a 4-10 washout, but a wild comeback in Washington ended a six-game skid, and Daniel Jones now gets a start at quarterback.",
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-27",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",

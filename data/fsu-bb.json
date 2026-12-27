@@ -230,7 +230,7 @@
   }
  ],
  "nextGame": {
-  "brief": "FSU opens ACC play at home against an 11-2 Syracuse team. The Seminoles have a week to fix the turnovers that nearly cost them against Bethune-Cookman. Robinson's availability is the big question, because the offense leaned entirely on Rancik and Taylor without him. DraftKings has it close to even, with FSU favored by 1.5 points.",
+  "brief": "FSU opens ACC play at home against an 11-2 Syracuse team. The Seminoles have a week to fix the turnovers that nearly cost them against Bethune-Cookman. Robinson's availability is the big question, because the offense leaned entirely on Rancik and Taylor without him. Oddsmakers see it as close to even. Syracuse is now favored by 1.5 points, so it is expected to win by only a point or two.",
   "date": "2026-12-29",
   "homeAway": "home",
   "keysThem": [
@@ -244,21 +244,21 @@
    "Find a third scorer; only Rancik and Taylor reached double figures against Bethune-Cookman."
   ],
   "odds": {
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-27",
    "books": [
     {
-     "asOf": "2026-12-25",
+     "asOf": "2026-12-27",
      "book": "DraftKings",
-     "moneyline": "-113",
-     "spread": "FSU -1.5",
+     "moneyline": "-105",
+     "spread": "FSU +1.5",
      "total": "160.5",
      "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918093",
      "via": "ESPN"
     }
    ],
    "consensus": {
-    "moneyline": "FSU -113",
-    "spread": "FSU -1.5",
+    "moneyline": "FSU -105",
+    "spread": "FSU +1.5",
     "total": "160.5"
    },
    "source": "DraftKings line shown on ESPN",
@@ -1597,7 +1597,7 @@
  ],
  "tier": "Bubble",
  "tldr": "FSU is 10-4 with a star scorer in Sebastian Rancik, but it has no big win and needed a last-second three to beat 2-11 Bethune-Cookman.",
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-27",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "FSU does not publish what it pays players, so the figures here are outside estimates of market value, not actual contracts.",
