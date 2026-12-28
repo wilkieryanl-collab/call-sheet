@@ -2,32 +2,44 @@
  "id": "nfl",
  "items": [
   {
-   "text": "San Francisco is 13-1 and ranked first almost everywhere. Buffalo is 12-2 after rallying from 14 points down to beat Chicago 34-28. Denver, Chicago and Detroit are all 11-3.",
+   "text": "San Francisco and Buffalo lead at 13-2. The Chiefs beat the 49ers 20-9 on Sunday, ending a seven-game winning streak. Buffalo won 24-20 in Denver on Christmas. Chicago is 12-3, and Denver, Jacksonville and Detroit are right behind.",
    "title": "The title race"
   },
   {
-   "text": "The 49ers, Bills, Jaguars and Panthers have clinched. Jacksonville is 10-4. Carolina started 3-5, then won five of six to take the NFC South, the Falcons' division.",
+   "text": "The 49ers, Bills, Jaguars and Panthers have won their divisions. Chicago, Detroit and Denver have also clinched playoff spots. Carolina is 9-6 and won the NFC South, the Falcons' division.",
    "title": "Divisions already won"
   },
   {
-   "text": "49ers quarterback Brock Purdy is the runaway favorite, at -1000 on DraftKings, and Buffalo's Josh Allen is next at +900. Joe Burrow fell from +450 to +4000 after Carolina beat his Bengals 45-20.",
+   "text": "It is a real race again. 49ers quarterback Brock Purdy threw two interceptions Sunday and slipped to -240, still the favorite. Buffalo's Josh Allen jumped to +210. Seattle receiver Jaxon Smith-Njigba is a distant third at +1500.",
    "title": "The MVP race"
   },
   {
-   "text": "The Steelers released Aaron Rodgers on November 25 after he publicly criticized coach Mike McCarthy. Replacement Mason Rudolph has now hurt his hamstring, so Will Howard makes his first NFL start this week. Pittsburgh is still 8-5-1 and in the wild-card hunt.",
+   "text": "The Steelers released Aaron Rodgers in November, and replacement Mason Rudolph got hurt. Will Howard made his first start Sunday, threw four interceptions and was benched for Drew Allar in a 16-6 home loss to Carolina. Pittsburgh is 8-6-1.",
    "title": "Pittsburgh's quarterback mess"
   },
   {
-   "text": "Losing matters too, because the worst record earns the first draft pick. Miami is 1-13 and the Chargers are 2-12, and they play each other Sunday. Atlanta currently sits eighth.",
+   "text": "The worst record earns the first draft pick. Miami is 1-14 after losing 22-20 to the Chargers and is almost certain to get it. Tennessee and the Chargers are 3-12. Atlanta is in line for about the seventh pick.",
    "title": "The race for No. 1"
   },
   {
-   "text": "Christmas Day has three games: Packers at Bears, Bills at Broncos and Rams at Seahawks. Bills at Broncos could decide the AFC's top seed. Detroit and Chicago then meet in Week 17 with the NFC North at stake.",
+   "text": "The Giants play at Detroit on Monday night. The game of next weekend is Detroit at Chicago on Sunday, January 3, with the NFC North title at stake. The Falcons host the Saints that day.",
    "title": "What is coming next"
   }
  ],
  "name": "NFL",
  "sources": [
+  {
+   "title": "CBS Sports: Updated playoff picture",
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/"
+  },
+  {
+   "title": "Yahoo Sports: Steelers' Howard throws 4 interceptions",
+   "url": "https://sports.yahoo.com/nfl/live/steelers-panthers-score-live-updates-highlights-stats-week-16-will-howard-164700973.html"
+  },
+  {
+   "title": "SI: Draft order after Week 16",
+   "url": "https://www.si.com/nfl/2027-nfl-draft-order-week-16-dolphins-loss-to-chargers-all-but-secures-no-1-pick"
+  },
   {
    "title": "Yahoo Sports: Playoff picture after Week 15",
    "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-week-15-130221761.html"
@@ -57,6 +69,6 @@
    "url": "https://sports.yahoo.com/nfl/articles/nfl-teams-play-christmas-guide-110840682.html"
   }
  ],
- "summary": "Three weeks remain, and San Francisco and Buffalo have been the two best teams. Four division titles are already settled, but the top playoff seeds are not. The loudest story off the field is the mess at quarterback in Pittsburgh.",
- "updatedAt": "2026-12-23"
+ "summary": "Two weeks remain. San Francisco and Buffalo are both 13-2, but the 49ers just lost to Kansas City. Four of the eight division titles are still open, and the AFC wild-card race, for the last playoff spots, is a mess.",
+ "updatedAt": "2026-12-28"
 }

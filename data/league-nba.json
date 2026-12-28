@@ -2,19 +2,19 @@
  "id": "nba",
  "items": [
   {
-   "text": "Boston is 21-8 and took over No. 1 in NBA.com's rankings after winning the NBA Cup, the in-season tournament. San Antonio is 25-6 and the Lakers are 23-6. Miami is 20-9 with Giannis Antetokounmpo.",
+   "text": "San Antonio is 28-6 and has won 11 of its last 12. The Lakers are 24-8 and Houston is 22-9. Boston leads the East at 23-8 after winning the NBA Cup, the in-season tournament. Philadelphia is next in the East at 21-11.",
    "title": "Who is best"
   },
   {
-   "text": "San Antonio's Victor Wembanyama leads NBA.com's MVP Ladder. Luka Doncic of the Lakers is second, scoring about 36 points a game. Antetokounmpo is also in the top five, averaging about 27 points and 13 rebounds.",
+   "text": "San Antonio's Victor Wembanyama leads NBA.com's MVP Ladder, but he sprained his left ankle on Christmas and sat out Sunday. Luka Doncic of the Lakers is second, followed by Giannis Antetokounmpo and Boston's Jayson Tatum.",
    "title": "The MVP race"
   },
   {
-   "text": "The Bucks are 5-26. The league also fined them $15 million and took their 2031 and 2032 first-round picks for getting around salary cap rules with Gary Trent Jr.'s contract. General manager Jon Horst is reportedly out.",
+   "text": "The Bucks are 5-28. The league also fined them $15 million and took their 2031 and 2032 first-round picks for getting around salary cap rules with Gary Trent Jr.'s contract. General manager Jon Horst is reportedly out.",
    "title": "Milwaukee's collapse"
   },
   {
-   "text": "Oklahoma City is only 15-14 with Jalen Williams and Chet Holmgren hurt. New York, which reached last season's Finals, is 15-14 too. Dallas is a pleasant surprise at 17-11 behind Cooper Flagg.",
+   "text": "New York, which won last season's title, is only 16-16. Oklahoma City is 18-14. Dallas is a pleasant surprise at 19-11 behind Cooper Flagg.",
    "title": "Surprise strugglers"
   },
   {
@@ -22,12 +22,16 @@
    "title": "The big trade name"
   },
   {
-   "text": "Christmas has five games: Spurs at Knicks, Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves and Nuggets at Warriors. Spurs at Knicks is a Finals rematch, and LeBron James returns to Los Angeles with the 76ers.",
+   "text": "The Spurs beat the Knicks 93-91 on Christmas in a Finals rematch, and Boston crushed Miami 131-85. Teams now have about six weeks to make trades. Atlanta hosts Chicago on Tuesday and Milwaukee on New Year's Eve.",
    "title": "What is coming next"
   }
  ],
  "name": "NBA",
  "sources": [
+  {
+   "title": "AP via ESPN: Spurs 132, Hawks 96",
+   "url": "https://www.espn.com/nba/recap?gameId=401910202"
+  },
   {
    "title": "NBA.com: Power Rankings, Week 10",
    "url": "https://www.nba.com/news/power-rankings-2026-27-week-10"
@@ -61,6 +65,6 @@
    "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
   }
  ],
- "summary": "Boston, San Antonio and the Lakers are setting the pace about a third of the way in. Miami has surged with Giannis Antetokounmpo, while his old team, Milwaukee, has fallen apart. Trade talk is heating up before the February 11 deadline.",
- "updatedAt": "2026-12-23"
+ "summary": "San Antonio has the best record in the league at 28-6, with Boston, the Lakers and Houston next. Miami has improved with Giannis Antetokounmpo, while his old team, Milwaukee, has fallen apart. Trade talk is heating up before the February 11 deadline.",
+ "updatedAt": "2026-12-28"
 }

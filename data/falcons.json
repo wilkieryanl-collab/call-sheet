@@ -2,10 +2,10 @@
  "coach": {
   "buyout": null,
   "contractThrough": "2030",
-  "hotSeat": "Warm, 4-10 in his first year",
+  "hotSeat": "Warm, 4-11 in his first year",
   "name": "Kevin Stefanski",
   "note": "Hired January 2026 on a five-year deal after six seasons with Cleveland. Ryan, Cunningham and Stefanski are all in year one together.",
-  "recordHere": "4-10",
+  "recordHere": "4-11",
   "salary": "About $14M a year (reported)",
   "salaryRank": null,
   "since": "2026",
@@ -282,26 +282,26 @@
  ],
  "id": "falcons",
  "lastGame": {
-  "date": "2026-12-20",
-  "homeAway": "away",
-  "opponent": "Washington Commanders",
+  "date": "2026-12-27",
+  "homeAway": "home",
+  "opponent": "Tampa Bay Buccaneers",
   "performers": [
    {
-    "line": "24-37, 309 yds, 3 TD, 1 INT",
-    "name": "Andy Dalton"
+    "line": "20 of 31 passes, 196 yards, 1 interception",
+    "name": "Daniel Jones"
    },
    {
-    "line": "29-yd go-ahead TD catch on 4th down",
-    "name": "Zachariah Branch"
+    "line": "5 catches, 77 yards",
+    "name": "Jahan Dotson"
    },
    {
-    "line": "23 car, 68 yds, left with knee injury",
-    "name": "Bijan Robinson"
+    "line": "3 field goals, including a team-record 64-yarder",
+    "name": "Jake Moody"
    }
   ],
-  "result": "W",
-  "score": "22-21",
-  "summary": "Down 21-14 late, Dalton threw a 29-yard fourth-down touchdown to Zachariah Branch with 25 seconds left and Atlanta went for two and got it. First win since Oct. 25."
+  "result": "L",
+  "score": "9-26",
+  "summary": "Baker Mayfield completed his first 14 passes and Tampa Bay scored on its first five drives. Atlanta ran for only 33 yards without Bijan Robinson. Daniel Jones was sacked four times in his first Falcons start."
  },
  "leagueTalk": [
   "San Francisco is 13-1 on a seven-game winning streak and sits No. 1 in the power rankings.",
@@ -384,6 +384,22 @@
  },
  "news": [
   {
+   "date": "2026-12-27",
+   "headline": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
+   "source": "ESPN",
+   "summary": "Coach Kevin Stefanski is sticking with Daniel Jones, and the team says he is expected to start the last two games. Jones completed 20 of 31 passes for 196 yards with no touchdowns and one interception Sunday. Stefanski said Jones \"performed well\" and put more of the blame on the running game.",
+   "url": "https://www.espn.com/nfl/story/_/id/50895352/falcons-qb-daniel-jones-expected-start-week-17",
+   "why": "These games help decide whether Jones is part of the 2027 plan."
+  },
+  {
+   "date": "2026-12-27",
+   "headline": "Mayfield completes first 14 passes as Buccaneers shut down Falcons 26-9 to complete season sweep",
+   "source": "AP via ESPN",
+   "summary": "Tampa Bay beat Atlanta 26-9 for its second win over the Falcons this season. Baker Mayfield completed his first 14 passes, and Sean Tucker ran for 125 yards. Atlanta gained just 199 yards, its fewest of the season, and never reached the end zone. Jake Moody's 64-yard field goal is the longest in Falcons history.",
+   "url": "https://www.espn.com/nfl/recap?gameId=401873146",
+   "why": "The loss moved Atlanta up to around the No. 7 draft pick."
+  },
+  {
    "date": "2026-12-26",
    "headline": "Falcons elevate QB Daniel Jones to active roster",
    "source": "Southern Sports Today",
@@ -406,90 +422,60 @@
    "summary": "Bijan Robinson sat out again Thursday with his knee injury. Tests found no structural damage, and the team calls him day to day. Drake London was limited and is still in the concussion protocol. Guard Chris Lindstrom and defensive lineman Gervon Dexter were back to full practice. Game statuses come out Friday.",
    "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day",
    "why": "If he misses Friday too, expect Brian Robinson Jr. to carry the ball Sunday."
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Bucs, out of playoff chase, place Wirfs, Vea on IR",
-   "source": "Bay News 9",
-   "summary": "Tampa Bay put left tackle Tristan Wirfs and nose tackle Vita Vea on injured reserve Wednesday, ending their seasons. Both have knee injuries and both had started all 14 games. The Bucs were knocked out of the playoff race by Sunday's 32-20 loss to New Orleans. Safety Antoine Winfield Jr. returned to practice after more than a month out.",
-   "url": "https://baynews9.com/fl/tampa/news/2026/12/23/bucs--out-of-playoff-chase--place-wirfs--veta-on-ir",
-   "why": "Sunday's opponent will be missing two full-time starters on the line."
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Falcons Announce Jones Will Make 1st Start at Quarterback After Dalton's 3-Touchdown Game in Win",
-   "source": "U.S. News & World Report",
-   "summary": "Daniel Jones will start at quarterback Sunday against Tampa Bay, even though Andy Dalton just led a comeback win. Coach Kevin Stefanski said Jones has been in Atlanta long enough to be \"comfortable in what we're doing.\" Jones signed three weeks ago after the Colts waived him. He went 3-8 there with seven touchdowns and 13 interceptions. Stefanski did not commit to him beyond this week.",
-   "url": "https://www.usnews.com/news/sports/articles/2026-12-22/falcons-announce-jones-will-make-1st-start-at-quarterback-after-daltons-3-touchdown-game-in-win",
-   "why": "It is a late-season audition for the 2027 quarterback job."
   }
  ],
  "nextGame": {
-  "brief": "Two teams with losing records meet in Atlanta. Tampa Bay is favored by 3.5 points, so it is expected to win by about 3 or 4. The Bucs won the first meeting 16-0 on Nov. 1, when the Falcons had four turnovers. Daniel Jones makes his first start for Atlanta. He will not have his two best weapons, because Bijan Robinson (knee) and Drake London (concussion) are both out. Brian Robinson Jr. is expected to be the lead back. Tampa Bay just lost left tackle Tristan Wirfs and nose tackle Vita Vea for the season, and running back Bucky Irving and safety Antoine Winfield Jr. are also out Sunday.",
-  "date": "2026-12-27",
+  "brief": "Neither team can make the playoffs, but the Saints arrive hot. They have won two in a row and just beat Arizona 41-16 behind three touchdown passes from backup quarterback Spencer Rattler. Their usual starter, Tyler Shough, has a shoulder injury. Atlanta won the first meeting 45-24 in New Orleans on Oct. 5. Daniel Jones is expected to start again. New Orleans is favored by 3 points, so it is expected to win by about a field goal.",
+  "date": "2027-01-03",
   "homeAway": "home",
   "keysThem": [
-   "Baker Mayfield must clean it up after two interceptions in the loss to New Orleans.",
-   "Fill two big holes. Tristan Wirfs and Vita Vea started all 14 games and are now on injured reserve.",
-   "Pressure Daniel Jones, who threw 13 interceptions in 11 starts for the Colts this season."
+   "Feed Chris Olave. He has 89 catches for 1,333 yards.",
+   "Keep Spencer Rattler comfortable after a three-touchdown game.",
+   "Start fast. Atlanta fell behind 20-6 by halftime against Tampa Bay."
   ],
   "keysUs": [
-   "Protect the ball. Atlanta had four turnovers in the first meeting, and Daniel Jones has been prone to interceptions this year.",
-   "Convert on third down. Atlanta went 0 for 12 in the first meeting.",
-   "Find receivers. With Drake London out, rookie Zachariah Branch and Kyle Pitts must carry the passing game."
+   "Run the ball better. Atlanta had just 33 rushing yards against Tampa Bay.",
+   "Protect Daniel Jones. He was sacked four times Sunday, and Carl Granderson has 11.5 sacks for the Saints.",
+   "Score touchdowns. The Falcons settled for three field goals last time."
   ],
   "odds": {
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "books": [
     {
-     "asOf": "2026-12-27",
+     "asOf": "2026-12-28",
      "book": "DraftKings",
-     "moneyline": "+152",
-     "spread": "ATL +3.5",
-     "total": "40.5",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873146",
+     "moneyline": "+135",
+     "spread": "ATL +3",
+     "total": "44.5",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873164",
      "via": "ESPN"
-    },
-    {
-     "asOf": "2026-12-22",
-     "book": "bet365",
-     "moneyline": "+132",
-     "spread": "ATL +2.5",
-     "total": "42.5",
-     "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
-     "via": "Fox Sports"
     }
    ],
    "consensus": {
-    "moneyline": "ATL +152",
-    "spread": "ATL +3.5",
-    "total": "40.5"
+    "moneyline": "ATL +135",
+    "spread": "ATL +3",
+    "total": "44.5"
    },
    "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/nfl/game/_/gameId/401873146"
+   "sourceUrl": "https://www.espn.com/nfl/game/_/gameId/401873164"
   },
-  "opponent": "Tampa Bay Buccaneers",
-  "opponentRecord": "5-9",
-  "stakes": "Both teams are eliminated. Atlanta wants payback for a 16-0 loss in Tampa, and draft position is in play.",
+  "opponent": "New Orleans Saints",
+  "opponentRecord": "5-10",
+  "stakes": "It is the last home game of the season and a rivalry game. The loser could finish last in the division, though losing also helps draft position.",
   "time": "1:00 PM ET",
-  "tv": "CBS",
+  "tv": "FOX",
   "venue": "Mercedes-Benz Stadium",
   "city": "Atlanta, GA",
   "watch": [
    {
-    "name": "CBS",
+    "name": "FOX",
     "kind": "TV",
-    "note": null
+    "note": "WAGA FOX 5 in Atlanta"
    },
    {
-    "name": "Paramount+",
+    "name": "FOX One",
     "kind": "Streaming",
-    "note": "Subscription needed; shows your local CBS game"
-   },
-   {
-    "name": "Fubo",
-    "kind": "Streaming",
-    "note": "Live TV subscription; carries CBS"
+    "note": "Subscription needed; only where the game airs on TV"
    },
    {
     "name": "NFL Sunday Ticket",
@@ -547,7 +533,7 @@
    ],
    "rank": "B+ (CBS Sports), B (ClutchPoints), B- (Lineups)"
   },
-  "draftCapital": "Eight 2027 picks: own first (currently about No. 8), two seconds (own and Jacksonville's), a third, a fourth, two sixths and a seventh; fifth was traded to Chicago.",
+  "draftCapital": "Eight 2027 picks: own first (currently about No. 7), two seconds (own and Jacksonville's), a third, a fourth, two sixths and a seventh; fifth was traded to Chicago.",
   "draftProspects": [
    {
     "name": "Avieon Terrell",
@@ -607,7 +593,7 @@
     }
    ],
    "role": "The offense's engine and the NFL's highest-paid running back.",
-   "statline": "258 car, 1,219 rush yds, 7 TD, 4.7 YPC",
+   "statline": "258 carries, 1,219 rushing yards, 7 touchdowns, 4.7 yards per carry",
    "stats": [
     {
      "label": "Rush yards",
@@ -645,8 +631,8 @@
      "text": "9th in the NFL in receiving yards (Fox Sports)"
     }
    ],
-   "role": "True No. 1 receiver; in concussion protocol this week.",
-   "statline": "72 rec, 1,123 yds, 3 TD",
+   "role": "True No. 1 receiver; missed Sunday's game with a concussion.",
+   "statline": "72 catches, 1,123 yards, 3 touchdowns",
    "stats": [
     {
      "label": "Receiving yards",
@@ -675,8 +661,8 @@
      "text": "Atlanta's fourth starting quarterback of 2026"
     }
    ],
-   "role": "Starts Sunday in place of Andy Dalton after signing three weeks ago.",
-   "statline": "With the Colts in 2026: 3-8 as starter, 1,974 yds, 7 TD, 13 INT",
+   "role": "Expected to start the final two games after signing Dec. 1.",
+   "statline": "With Atlanta: 1 start, 196 yards, 0 touchdowns, 1 interception. With the Colts in 2026: 1,974 yards, 7 touchdowns, 13 interceptions",
    "stats": [
     {
      "label": "Yards with Colts",
@@ -711,7 +697,7 @@
     }
    ],
    "role": "Former top-10 pick on injured reserve. His 2027 status is the big question.",
-   "statline": "161-264, 1,905 yds, 10 TD, 10 INT",
+   "statline": "161 of 264 passes, 1,905 yards, 10 touchdowns, 10 interceptions",
    "stats": [
     {
      "label": "Pass yards",
@@ -746,7 +732,7 @@
     }
    ],
    "role": "Red-zone target and second option in the passing game.",
-   "statline": "45 rec, 418 yds, 5 TD",
+   "statline": "48 catches, 454 yards, 5 touchdowns",
    "stats": [
     {
      "label": "Receiving TD",
@@ -756,12 +742,12 @@
     {
      "label": "Catches",
      "rank": null,
-     "value": "45"
+     "value": "48"
     },
     {
      "label": "Receiving yards",
      "rank": null,
-     "value": "418"
+     "value": "454"
     }
    ]
   },
@@ -780,28 +766,28 @@
    "stats": []
   }
  ],
- "pulse": 24,
+ "pulse": 18,
  "pulseWord": "Sliding",
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Beat Washington 22-21 on Dec. 20. Andy Dalton hit rookie Zachariah Branch for 29 yards on fourth down with 25 seconds left, then Chris Blair caught the two-point winner."
+   "text": "Lost 26-9 at home to Tampa Bay on Sunday. The Falcons never reached the end zone and gained a season-low 199 yards. Jake Moody set a team record with a 64-yard field goal."
   },
   {
    "tag": "INJURY",
-   "text": "Bijan Robinson (knee) and Drake London (concussion) are both out today against Tampa Bay. Brian Robinson Jr. is expected to be the lead back."
+   "text": "Bijan Robinson (knee) and Drake London (concussion) both missed Sunday's loss. There is no word yet on whether they can play against New Orleans this Sunday."
   },
   {
    "tag": "PLAYOFFS",
-   "text": "Atlanta is eliminated and headed for a ninth straight losing season. Carolina clinched the NFC South at 8-6, its second division title in a row."
+   "text": "Atlanta is out of the playoff race and will finish with a ninth straight losing season. Carolina has already won the NFC South, the Falcons' division."
   },
   {
    "tag": "ROSTER",
-   "text": "Daniel Jones replaces Andy Dalton on Sunday and becomes Atlanta's fourth starting quarterback this year. Michael Penix Jr. is on injured reserve with a left shoulder sprain and could return for the finale."
+   "text": "Daniel Jones is expected to start the final two games. He threw for 196 yards with one interception Sunday. Michael Penix Jr. (left shoulder) can return for the season finale at Carolina."
   },
   {
    "tag": "DRAFT",
-   "text": "The Falcons are around No. 8 in the 2027 draft order after the win, down from No. 5. They also hold Jacksonville's second-round pick."
+   "text": "The Falcons are in line for about the No. 7 pick in the 2027 draft after Sunday's loss. They also hold Jacksonville's second-round pick."
   },
   {
    "tag": "TRADE",
@@ -809,8 +795,8 @@
   }
  ],
  "ranking": "28th of 32 (Sharp Football)",
- "record": "4-10",
- "recordDetail": "1-2 division, 4-5 conference, 0-5 vs AFC",
+ "record": "4-11",
+ "recordDetail": "1-3 division, 4-6 conference, 0-5 vs AFC",
  "rivals": [
   {
    "line": "Two straight division titles and a 45-20 rout of the Bengals. Bryce Young looks real. See you in Charlotte on Jan. 10.",
@@ -829,7 +815,7 @@
   }
  ],
  "sayThis": [
-  "The offense is the problem: under 19 points a game, near the bottom of the NFL, and among the league's worst on third down and in turnovers.",
+  "The offense is the problem. It scores about 18 points a game, near the bottom of the NFL, and it is among the league's worst at turnovers and at converting third downs.",
   "Bijan Robinson is still a star. He is fifth in the NFL with 1,219 rushing yards, and his August extension pays him $22.25 million a year.",
   "The pass rush that set a franchise sack record in 2025 vanished: Jalon Walker tore his ACL in camp and James Pearce Jr. was suspended eight games.",
   "The real story is the offseason: a top-10 pick, two second-rounders, around $107 million or more in cap space, and a decision to make on Penix."
@@ -884,8 +870,8 @@
    "date": "2026-12-27",
    "homeAway": "home",
    "opponent": "Tampa Bay Buccaneers",
-   "result": null,
-   "score": null,
+   "result": "L",
+   "score": "9-26",
    "venue": "Mercedes-Benz Stadium",
    "city": "Atlanta, GA",
    "time": "1:00 PM ET",
@@ -1015,7 +1001,7 @@
    ]
   }
  ],
- "seasonLabel": "2026 season, Week 16",
+ "seasonLabel": "2026 season, Week 17",
  "sources": [
   {
    "title": "Falcons 22-21 Commanders recap (ESPN)",
@@ -1058,7 +1044,7 @@
    "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games"
   }
  ],
- "standing": "3rd in NFC South, eliminated",
+ "standing": "4th in NFC South, eliminated",
  "standings": {
   "columns": [
    "W",
@@ -1073,9 +1059,9 @@
     "team": "Carolina Panthers",
     "us": false,
     "values": [
-     "8",
+     "9",
      "6",
-     ".571",
+     ".600",
      "-",
      "4-1"
     ]
@@ -1084,11 +1070,22 @@
     "team": "Tampa Bay Buccaneers",
     "us": false,
     "values": [
-     "5",
+     "6",
      "9",
-     ".357",
+     ".400",
      "3",
-     "2-2"
+     "3-2"
+    ]
+   },
+   {
+    "team": "New Orleans Saints",
+    "us": false,
+    "values": [
+     "5",
+     "10",
+     ".333",
+     "4",
+     "1-3"
     ]
    },
    {
@@ -1096,26 +1093,15 @@
     "us": true,
     "values": [
      "4",
-     "10",
-     ".286",
-     "4",
-     "1-2"
-    ]
-   },
-   {
-    "team": "New Orleans Saints",
-    "us": false,
-    "values": [
-     "4",
-     "10",
-     ".286",
-     "4",
+     "11",
+     ".267",
+     "5",
      "1-3"
     ]
    }
   ]
  },
- "streak": "W1",
+ "streak": "L1",
  "teamStats": [
   {
    "confOf": null,
@@ -1123,9 +1109,9 @@
    "confScope": null,
    "label": "Points per game",
    "of": 32,
-   "rank": 28,
+   "rank": null,
    "scope": "NFL",
-   "value": "18.7"
+   "value": "18.1"
   },
   {
    "confOf": null,
@@ -1183,9 +1169,9 @@
    "confScope": null,
    "label": "Third-down conversion rate",
    "of": 32,
-   "rank": 32,
+   "rank": null,
    "scope": "NFL",
-   "value": "32.7%"
+   "value": "32.8%"
   },
   {
    "confOf": null,
@@ -1199,8 +1185,8 @@
   }
  ],
  "tier": "Bottom tier",
- "tldr": "Year one under Kevin Stefanski is a 4-10 washout, but a wild comeback in Washington ended a six-game skid, and Daniel Jones now gets a start at quarterback.",
- "updatedAt": "2026-12-27",
+ "tldr": "Atlanta is 4-11 in Kevin Stefanski's first year after a 26-9 home loss to Tampa Bay on Sunday. Daniel Jones did not lead a touchdown drive in his first start, but he keeps the job for the last two games.",
+ "updatedAt": "2026-12-28",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",
@@ -1571,7 +1557,7 @@
     "salary": null,
     "contract": "Practice squad deal, terms not reported",
     "through": null,
-    "note": "Signed December 1 after leaving the Colts. Starts Sunday.",
+    "note": "Signed December 1 after leaving the Colts. Expected to start the final two games.",
     "source": "AJC"
    },
    {
@@ -2668,8 +2654,8 @@
   "coaches": {
    "Kevin Stefanski": {
     "hometown": "Philadelphia, Pennsylvania",
-    "recordHere": "4-10 since 2026",
-    "careerPro": "49-66 as an NFL head coach",
+    "recordHere": "4-11 since 2026",
+    "careerPro": "49-67 as an NFL head coach",
     "careerCollege": null,
     "postseason": "1-2 in the playoffs with Cleveland",
     "stops": [
@@ -2677,7 +2663,7 @@
       "years": "2026-now",
       "team": "Atlanta Falcons",
       "role": "Head coach",
-      "record": "4-10",
+      "record": "4-11",
       "note": null
      },
      {
@@ -4598,8 +4584,8 @@
      "homeAway": "home",
      "venue": "Mercedes-Benz Stadium",
      "city": "Atlanta, GA",
-     "time": "1:00 PM ET",
-     "tv": "CBS"
+     "result": "L",
+     "score": "9-26"
     },
     {
      "date": "2027-01-03",

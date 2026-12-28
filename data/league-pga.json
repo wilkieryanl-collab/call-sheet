@@ -10,11 +10,11 @@
    "title": "Four different major winners"
   },
   {
-   "text": "The Saudi-backed rival filed for bankruptcy in September, owing stars like Jon Rahm and Bryson DeChambeau millions. Both plan to play in Europe in 2027. The PGA Tour says it has no plans to offer LIV players a way back.",
+   "text": "The Saudi-backed rival filed for bankruptcy in September, owing stars like Jon Rahm and Bryson DeChambeau millions. Both plan to play in Europe in 2027. Patrick Reed, who left LIV earlier, earned his way back and returns to the PGA Tour in January.",
    "title": "LIV Golf falls apart"
   },
   {
-   "text": "Tiger Woods, who missed all of the 2026 majors, returned this month at his own event in the Bahamas. He finished last among the 19 players who completed it, 34 shots behind Scheffler. It was his first start since the 2024 British Open.",
+   "text": "Tiger Woods, who missed all of the 2026 majors, returned this month at his own event in the Bahamas and finished last. He is now using a one-time exemption to keep his playing rights for 2027, which lets him enter more tournaments if he wants.",
    "title": "Tiger tries again"
   },
   {
@@ -28,6 +28,14 @@
  ],
  "name": "PGA Tour",
  "sources": [
+  {
+   "title": "Tiger Woods to use exemption in 2027 (ESPN)",
+   "url": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments"
+  },
+  {
+   "title": "Patrick Reed's return (The Sports Leader)",
+   "url": "https://www.thesportsleader.com/2026/12/17/patrick-reed-making-pga-tour-return-at-american-express-sentry/"
+  },
   {
    "title": "Scheffler wins fifth straight Player of the Year (AP)",
    "url": "https://www.adn.com/sports/national-sports/2026/12/16/scottie-scheffler-joins-tiger-as-only-players-to-win-pga-tour-player-of-the-year-5-straight-times/"
@@ -54,5 +62,5 @@
   }
  ],
  "summary": "The tour is on its holiday break until Jan. 21. Scottie Scheffler is still far ahead of everyone, rival league LIV Golf is in bankruptcy, and 2027 is the last season before a major overhaul.",
- "updatedAt": "2026-12-23"
+ "updatedAt": "2026-12-28"
 }

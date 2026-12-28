@@ -1,7 +1,7 @@
 {
  "id": "tennis",
  "name": "Tennis",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-28",
  "summary": "Both tours are on a short holiday break. Alexander Zverev and Elena Rybakina finished 2026 at No. 1, each for the first time and each with two major titles. The new season starts January 1 in Australia.",
  "items": [
   {
@@ -10,11 +10,11 @@
   },
   {
    "title": "Rybakina owns the hard courts",
-   "text": "Elena Rybakina beat Aryna Sabalenka in the finals of both the Australian Open and the U.S. Open. Behind her, 19-year-old Mirra Andreeva won the French Open and the WTA Finals."
+   "text": "Elena Rybakina beat Aryna Sabalenka in the finals of both the Australian Open and the U.S. Open. Behind her, 19-year-old Mirra Andreeva won the French Open and the WTA Finals, then beat Sabalenka on Sunday to win an exhibition in South Korea."
   },
   {
    "title": "Sinner is out for Melbourne",
-   "text": "Jannik Sinner went 44-3 before a knee injury ended his season. He had surgery and will miss the Australian Open, which starts January 17. That makes Carlos Alcaraz the clear betting favorite."
+   "text": "Jannik Sinner went 44-3 before a knee injury ended his season. He had surgery and will miss the Australian Open, which starts January 17. Jack Draper and Matteo Berrettini are out too. Carlos Alcaraz is the clear betting favorite."
   },
   {
    "title": "Americans are close",
@@ -30,6 +30,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Andreeva wins in Korea (Korea Times)",
+   "url": "https://www.koreatimes.co.kr/sports/20261227/world-no-2-andreeva-defeats-3rd-ranked-sabalenka-to-win-s-korea-exhibition"
+  },
+  {
+   "title": "Draper out of the Australian Open (Malay Mail)",
+   "url": "https://www.malaymail.com/news/sports/2026/12/25/former-world-no-4-draper-withdraws-from-australian-open-as-bone-bruising-recovery-continues/248423"
+  },
   {
    "title": "Tennis Majors 2027 calendar",
    "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"

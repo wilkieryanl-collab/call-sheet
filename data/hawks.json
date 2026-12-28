@@ -5,7 +5,7 @@
   "hotSeat": "Safe: signed multi-year extension June 2026",
   "name": "Quin Snyder",
   "note": "Extended in June 2026 on undisclosed terms after a 46-36 season. He has made the playoffs twice in Atlanta and is 4-8 in playoff games.",
-  "recordHere": "150-147",
+  "recordHere": "150-148",
   "salary": "About $8M a year (reported, 2023 deal)",
   "salaryRank": null,
   "since": "2023",
@@ -174,26 +174,26 @@
  ],
  "id": "hawks",
  "lastGame": {
-  "date": "2026-12-26",
-  "homeAway": "home",
-  "opponent": "Charlotte Hornets",
+  "date": "2026-12-27",
+  "homeAway": "away",
+  "opponent": "San Antonio Spurs",
   "performers": [
    {
-    "line": "29 points, 8 rebounds",
-    "name": "Onyeka Okongwu"
+    "line": "16 points, 10-for-10 on free throws",
+    "name": "Jalen Wilson"
    },
    {
-    "line": "22 points (season high), 14 rebounds, 4 assists",
+    "line": "13 points, 8 rebounds",
     "name": "Dyson Daniels"
    },
    {
-    "line": "19 points, 4 threes",
-    "name": "Lu Dort"
+    "line": "13 points, 5 assists, 3 steals",
+    "name": "Kingston Flemings"
    }
   ],
   "result": "L",
-  "score": "107-111",
-  "summary": "Atlanta led by four at halftime but scored only 41 points after the break. Naz Reid put Charlotte ahead with 1:05 left, and the Hawks could not answer. Atlanta had won the first two meetings by 47 and 14."
+  "score": "96-132",
+  "summary": "The Spurs led 65-41 at halftime and by as many as 34 in the third quarter. Nickeil Alexander-Walker made only 1 of 14 shots. Atlanta was playing for the second day in a row."
  },
  "leagueTalk": [
   "Victor Wembanyama leads NBA.com's MVP Ladder, averaging about 32 points and 12 rebounds for a Spurs team that is 25-6.",
@@ -272,6 +272,14 @@
  },
  "news": [
   {
+   "date": "2026-12-27",
+   "headline": "With Wembanyama out with sprained ankle, Harper, Castle lead Spurs past Hawks, 132-96",
+   "source": "AP via ESPN",
+   "summary": "San Antonio beat the Hawks by 36 points, Atlanta's worst loss of the season. Dylan Harper scored 26 and Stephon Castle 24 for the Spurs, who own the NBA's best record at 28-6. Victor Wembanyama sat out with a sprained ankle. Jalen Wilson led Atlanta with 16 points. The Hawks trailed 65-41 at halftime.",
+   "url": "https://www.espn.com/nba/recap?gameId=401910202",
+   "why": "Two losses in two days dropped Atlanta from 4th to 5th in the East."
+  },
+  {
    "date": "2026-12-26",
    "headline": "Naz Reid scores season-high 31 points, hits late go-ahead basket as Hornets edge Hawks 111-107",
    "source": "AP via ESPN",
@@ -302,58 +310,30 @@
    "summary": "The Hawks shot 59.5 percent, their best of the season, and beat Detroit 129-102. Lu Dort scored a season-high 27, Onyeka Okongwu had 21 and Nickeil Alexander-Walker added 19. Atlanta scored 80 points in the first half. Rookie Kingston Flemings was ejected late in the third quarter after a shoving match. Detroit was playing its second road game in two nights and was missing Cade Cunningham and Jalen Duren.",
    "url": "https://www.espn.com/nba/recap?gameId=401910172",
    "why": "It pushed Detroit back to 1.5 games behind Atlanta in the East."
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "New Anthony Davis Rumors Reveal Why Hawks Haven't 'Firmly Decided' to Trade for Wizards' Star",
-   "source": "Bleacher Report",
-   "summary": "The Hawks keep coming up as a possible trade partner for Washington big man Anthony Davis, but NBA insider Jake Fischer reports they have not firmly decided to chase him. Part of the hesitation is the cost of the contract extension he would want. Davis' camp is said to like Atlanta, and the Wizards hope to send him to a competitive team. The trade deadline is February 11.",
-   "url": "https://bleacherreport.com/articles/25548335-new-anthony-davis-rumors-reveal-why-hawks-havent-firmly-decided-trade-wizards-star",
-   "why": "It would be the season's biggest swing, and it hinges on his next contract."
   }
  ],
  "nextGame": {
-  "brief": "This is a tough spot. The Hawks play for the second day in a row, on the road, against the team with the best record in the West. The big question is Victor Wembanyama, who sprained his left ankle in Friday's 93-91 win over the Knicks and is listed as doubtful. The Spurs will also be without guard De'Aaron Fox and forward Keldon Johnson. Atlanta is still missing Jalen Johnson and CJ McCollum. San Antonio is favored by 5.5 points, so it is expected to win by about 5 or 6.",
-  "date": "2026-12-27",
-  "homeAway": "away",
+  "brief": "This is a game Atlanta should win, but that was true against Charlotte too. The Bulls are 13-18 and have lost three of their last five. They did beat the Hawks 125-117 in overtime on Nov. 13, when Norman Powell scored 33. Atlanta is still without Jalen Johnson and CJ McCollum, and Corey Kispert is listed as out too. Chicago will be without big man Jalen Smith.",
+  "date": "2026-12-29",
+  "homeAway": "home",
   "keysThem": [
-   "Wear Atlanta down. The Spurs did not play Saturday, and the Hawks did.",
-   "Find scoring without De'Aaron Fox and maybe without Victor Wembanyama.",
-   "Keep Onyeka Okongwu in check. He just scored 29 against Charlotte."
+   "Let Josh Giddey run the show. He averages almost 9 assists and had a triple-double (at least 10 points, rebounds and assists) in the first meeting.",
+   "Make Atlanta shoot from outside, where it has struggled all season.",
+   "Grab rebounds as a group, with Jalen Smith out."
   ],
   "keysUs": [
-   "Attack the basket if Victor Wembanyama sits. He is the main reason teams avoid it.",
-   "Finish better. Atlanta scored just 41 points in the second half against Charlotte.",
-   "Use the bench. Tired legs are a real worry on the second day in a row."
+   "Slow down Norman Powell. He leads Chicago with about 21 points a game and scored 33 in the first meeting.",
+   "Start making threes again. Atlanta hit just 9 of 40 in San Antonio.",
+   "Get Nickeil Alexander-Walker going after he made 1 of 14 shots Sunday."
   ],
-  "odds": {
-   "asOf": "2026-12-27",
-   "books": [
-    {
-     "asOf": "2026-12-27",
-     "book": "DraftKings",
-     "moneyline": "+188",
-     "spread": "ATL +5.5",
-     "total": "220.5",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910202",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "ATL +188",
-    "spread": "ATL +5.5",
-    "total": "220.5"
-   },
-   "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/nba/game/_/gameId/401910202"
-  },
-  "opponent": "San Antonio Spurs",
-  "opponentRecord": "27-6",
-  "stakes": "Atlanta is 4th in the East, half a game ahead of Detroit and 1.5 behind Philadelphia and Miami.",
+  "odds": null,
+  "opponent": "Chicago Bulls",
+  "opponentRecord": "13-18",
+  "stakes": "A chance to stop a two-game skid. Atlanta is 5th in the East, half a game behind Detroit and one ahead of Orlando.",
   "time": "7:00 PM ET",
   "tv": "Atlanta News First",
-  "venue": "Frost Bank Center",
-  "city": "San Antonio, TX",
+  "venue": "State Farm Arena",
+  "city": "Atlanta, GA",
   "watch": [
    {
     "name": "Atlanta News First (WANF)",
@@ -448,7 +428,7 @@
     }
    ],
    "role": "Franchise player and top-paid Hawk; out with an ankle sprain.",
-   "statline": "19.7 pts, 8.9 reb, 6.2 ast",
+   "statline": "19.7 points, 8.9 rebounds, 6.2 assists per game",
    "stats": [
     {
      "label": "PPG",
@@ -478,22 +458,22 @@
     }
    ],
    "role": "Leading scorer, carrying the offense during the injuries.",
-   "statline": "20.7 pts, 3.3 reb, 2.8 ast",
+   "statline": "20.1 points, 3.4 rebounds, 3.0 assists per game",
    "stats": [
     {
      "label": "PPG",
      "rank": "1st on Hawks",
-     "value": "20.7"
+     "value": "20.1"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "3.3"
+     "value": "3.4"
     },
     {
      "label": "APG",
      "rank": null,
-     "value": "2.8"
+     "value": "3.0"
     }
    ]
   },
@@ -512,7 +492,7 @@
     }
    ],
    "role": "Best perimeter defender in the league by steals.",
-   "statline": "9.5 pts, 8.3 reb, 5.8 ast, 2.9 stl",
+   "statline": "9.6 points, 8.4 rebounds, 5.7 assists, 2.9 steals per game",
    "stats": [
     {
      "label": "SPG",
@@ -522,17 +502,17 @@
     {
      "label": "RPG",
      "rank": null,
-     "value": "8.3"
+     "value": "8.4"
     },
     {
      "label": "APG",
      "rank": null,
-     "value": "5.8"
+     "value": "5.7"
     },
     {
      "label": "PPG",
      "rank": null,
-     "value": "9.5"
+     "value": "9.6"
     }
    ]
   },
@@ -546,13 +526,13 @@
      "text": "25th in NBA in rebounds per game (ESPN)"
     }
    ],
-   "role": "Starting center; had 28 and 10 against the Thunder.",
-   "statline": "14.4 pts, 7.9 reb, 2.6 ast, 48.5% FG",
+   "role": "Starting center; scored 29 against Charlotte on Dec 26.",
+   "statline": "15.3 points, 7.9 rebounds, 2.7 assists per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "14.4"
+     "value": "15.3"
     },
     {
      "label": "RPG",
@@ -562,12 +542,12 @@
     {
      "label": "APG",
      "rank": null,
-     "value": "2.6"
+     "value": "2.7"
     },
     {
      "label": "FG%",
      "rank": null,
-     "value": "48.5%"
+     "value": "49.7%"
     }
    ]
   },
@@ -582,7 +562,7 @@
     }
    ],
    "role": "Veteran guard on a one-year, $21M deal; out with calf strain.",
-   "statline": "14.5 pts in 14 games",
+   "statline": "14.5 points per game in 14 games",
    "stats": [
     {
      "label": "PPG",
@@ -607,35 +587,35 @@
     }
    ],
    "role": "Rookie guard, No. 8 pick in the 2026 draft out of Houston.",
-   "statline": "7.3 pts, 4.3 ast through his first 15 games",
+   "statline": "9.1 points, 5.2 assists per game in 27 games",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "7.3"
+     "value": "9.1"
     },
     {
      "label": "APG",
      "rank": null,
-     "value": "4.3"
+     "value": "5.2"
     }
    ]
   }
  ],
- "pulse": 67,
- "pulseWord": "Rising",
+ "pulse": 60,
+ "pulseWord": "Steady",
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Lost 111-107 at home to Charlotte on Saturday. Naz Reid scored 31 for the Hornets, including the go-ahead basket with 1:05 left. Nickeil Alexander-Walker missed a tying three in the final seconds."
+   "text": "Lost 132-96 at San Antonio on Sunday, their most lopsided loss of the season. The Spurs did it without injured star Victor Wembanyama. Atlanta made only 9 of 40 three-pointers."
   },
   {
    "tag": "INJURY",
-   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are still out. Johnson, hurt Dec 12, is due to be checked again in the next few days."
+   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are still listed as out. Johnson has been out since Dec 12, and the team has not said when he will return."
   },
   {
-   "tag": "TODAY",
-   "text": "At San Antonio tonight, 7:00 PM ET. The Spurs are 27-6, the best record in the West. Their star, Victor Wembanyama, is doubtful with a sprained left ankle."
+   "tag": "NEXT UP",
+   "text": "Chicago visits Tuesday at 7:00 PM ET. The Bulls are 13-18 but beat Atlanta 125-117 in overtime in November. Milwaukee, the worst team in the East, comes to town Thursday."
   },
   {
    "tag": "TRADE",
@@ -651,8 +631,8 @@
   }
  ],
  "ranking": "No. 7 power ranking (Deseret News, Dec 21)",
- "record": "18-12",
- "recordDetail": "8-7 home, 10-5 road",
+ "record": "18-13",
+ "recordDetail": "8-7 home, 10-6 road",
  "rivals": [
   {
    "line": "You knocked us out in six last spring, so enjoy it. Right now we are 4th in the East and you are 7th.",
@@ -802,8 +782,8 @@
    "date": "2026-12-27",
    "homeAway": "away",
    "opponent": "San Antonio Spurs",
-   "result": null,
-   "score": null,
+   "result": "L",
+   "score": "96-132",
    "time": "7:00 PM ET",
    "venue": "Frost Bank Center",
    "city": "San Antonio, TX",
@@ -1458,7 +1438,7 @@
    "score": null
   }
  ],
- "seasonLabel": "2026-27 season, 30 games in",
+ "seasonLabel": "2026-27 season, 31 games in",
  "sources": [
   {
    "title": "Thunder 120-110 Hawks final score - ESPN",
@@ -1501,7 +1481,7 @@
    "url": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s"
   }
  ],
- "standing": "4th in East, 2nd in Southeast",
+ "standing": "5th in East, 2nd in Southeast",
  "standings": {
   "columns": [
    "W",
@@ -1525,10 +1505,10 @@
     "team": "Philadelphia 76ers",
     "us": false,
     "values": [
-     "20",
+     "21",
      "11",
-     ".645",
-     "3"
+     ".656",
+     "2.5"
     ]
    },
    {
@@ -1536,24 +1516,24 @@
     "us": false,
     "values": [
      "20",
-     "11",
-     ".645",
-     "3"
-    ]
-   },
-   {
-    "team": "Atlanta Hawks",
-    "us": true,
-    "values": [
-     "18",
      "12",
-     ".600",
-     "4.5"
+     ".625",
+     "3.5"
     ]
    },
    {
     "team": "Detroit Pistons",
     "us": false,
+    "values": [
+     "19",
+     "13",
+     ".594",
+     "4.5"
+    ]
+   },
+   {
+    "team": "Atlanta Hawks",
+    "us": true,
     "values": [
      "18",
      "13",
@@ -1565,30 +1545,30 @@
     "team": "Orlando Magic",
     "us": false,
     "values": [
-     "16",
+     "17",
      "14",
-     ".533",
-     "6.5"
+     ".548",
+     "6"
     ]
    },
    {
     "team": "New York Knicks",
     "us": false,
     "values": [
-     "15",
      "16",
-     ".484",
-     "8"
+     "16",
+     ".500",
+     "7.5"
     ]
    },
    {
     "team": "Cleveland Cavaliers",
     "us": false,
     "values": [
-     "14",
+     "15",
      "17",
-     ".452",
-     "9"
+     ".469",
+     "8.5"
     ]
    },
    {
@@ -1596,9 +1576,9 @@
     "us": false,
     "values": [
      "14",
-     "17",
-     ".452",
-     "9"
+     "18",
+     ".438",
+     "9.5"
     ]
    },
    {
@@ -1615,10 +1595,10 @@
     "team": "Charlotte Hornets",
     "us": false,
     "values": [
-     "12",
+     "13",
      "18",
-     ".400",
-     "10.5"
+     ".419",
+     "10"
     ]
    },
    {
@@ -1636,9 +1616,9 @@
     "us": false,
     "values": [
      "12",
-     "19",
-     ".387",
-     "11"
+     "20",
+     ".375",
+     "11.5"
     ]
    },
    {
@@ -1646,9 +1626,9 @@
     "us": false,
     "values": [
      "12",
-     "20",
-     ".375",
-     "11.5"
+     "21",
+     ".364",
+     "12"
     ]
    },
    {
@@ -1656,14 +1636,14 @@
     "us": false,
     "values": [
      "5",
-     "27",
-     ".156",
-     "18.5"
+     "28",
+     ".152",
+     "19"
     ]
    }
   ]
  },
- "streak": "L1",
+ "streak": "L2",
  "teamStats": [
   {
    "confOf": 15,
@@ -1711,9 +1691,9 @@
    "confScope": "East",
    "label": "Points per game",
    "of": 30,
-   "rank": 13,
+   "rank": null,
    "scope": "NBA",
-   "value": "113.7"
+   "value": "113.4"
   },
   {
    "confOf": 15,
@@ -1723,7 +1703,7 @@
    "of": 30,
    "rank": null,
    "scope": "NBA",
-   "value": "33.1%"
+   "value": "32.9%"
   },
   {
    "confOf": 15,
@@ -1731,9 +1711,9 @@
    "confScope": "East",
    "label": "Effective field goal percentage",
    "of": 30,
-   "rank": 23,
+   "rank": null,
    "scope": "NBA",
-   "value": "52.8%"
+   "value": "52.2%"
   },
   {
    "confOf": 15,
@@ -1747,8 +1727,8 @@
   }
  ],
  "tier": "Playoff team",
- "tldr": "Atlanta lost 111-107 at home to Charlotte on Saturday, but is still 4th in the East. Jalen Johnson and CJ McCollum are hurt, and a trip to San Antonio comes Sunday night.",
- "updatedAt": "2026-12-27",
+ "tldr": "Atlanta lost two games in two days, including a 132-96 blowout in San Antonio on Sunday, and slipped to 5th in the East. Jalen Johnson and CJ McCollum are still hurt.",
+ "updatedAt": "2026-12-28",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "NBA salaries are widely tracked, but outlets differ slightly on a few players because of bonuses, and two-way pay was not listed.",
@@ -2347,8 +2327,8 @@
   "coaches": {
    "Quin Snyder": {
     "hometown": "Mercer Island, Washington",
-    "recordHere": "150-147 since 2023",
-    "careerPro": "522-411 as an NBA head coach",
+    "recordHere": "150-148 since 2023",
+    "careerPro": "522-412 as an NBA head coach",
     "careerCollege": "126-91 as a college head coach",
     "postseason": "4-8 in the playoffs here",
     "stops": [
@@ -2356,7 +2336,7 @@
       "years": "2023-now",
       "team": "Atlanta Hawks",
       "role": "Head coach",
-      "record": "150-147",
+      "record": "150-148",
       "note": "Southeast Division title in 2025-26"
      },
      {
@@ -4288,8 +4268,8 @@
      "homeAway": "away",
      "venue": "Frost Bank Center",
      "city": "San Antonio, TX",
-     "time": "7:00 PM ET",
-     "tv": "NBA League Pass, DAZN SAS"
+     "result": "L",
+     "score": "96-132"
     },
     {
      "date": "2026-12-29",

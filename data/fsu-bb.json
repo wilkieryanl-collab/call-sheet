@@ -244,22 +244,22 @@
    "Find a third scorer; only Rancik and Taylor reached double figures against Bethune-Cookman."
   ],
   "odds": {
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "books": [
     {
-     "asOf": "2026-12-27",
+     "asOf": "2026-12-28",
      "book": "DraftKings",
-     "moneyline": "-105",
+     "moneyline": "-101",
      "spread": "FSU +1.5",
-     "total": "160.5",
+     "total": "158.5",
      "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918093",
      "via": "ESPN"
     }
    ],
    "consensus": {
-    "moneyline": "FSU -105",
+    "moneyline": "FSU -101",
     "spread": "FSU +1.5",
-    "total": "160.5"
+    "total": "158.5"
    },
    "source": "DraftKings line shown on ESPN",
    "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918093"
@@ -1597,7 +1597,7 @@
  ],
  "tier": "Bubble",
  "tldr": "FSU is 10-4 with a star scorer in Sebastian Rancik, but it has no big win and needed a last-second three to beat 2-11 Bethune-Cookman.",
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "FSU does not publish what it pays players, so the figures here are outside estimates of market value, not actual contracts.",
