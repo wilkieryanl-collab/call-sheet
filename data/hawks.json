@@ -272,6 +272,22 @@
  },
  "news": [
   {
+   "date": "2026-12-28",
+   "headline": "Jalen Johnson will miss at least another week",
+   "source": "Yahoo Sports",
+   "summary": "The Hawks said Monday that Jalen Johnson has started working on the court again, but he is not ready to play. The team will check his sprained left ankle again in about 7 to 10 days. He has been out since Dec. 12. Guard CJ McCollum could be back sooner. He is questionable for Tuesday's game against Chicago after missing about six weeks with a calf strain.",
+   "url": "https://sports.yahoo.com/nba/articles/jalen-johnson-miss-least-another-000031818.html",
+   "why": "Atlanta has to get through at least a few more games without its best player."
+  },
+  {
+   "date": "2026-12-28",
+   "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
+   "source": "ESPN",
+   "summary": "ESPN writes that a trade of Washington star Anthony Davis looks like a matter of when, not if. It lists Atlanta among five teams that could make a deal, along with Philadelphia, Golden State, Portland and Toronto. These are ideas from ESPN, not reported talks. The trade deadline is February 11.",
+   "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
+   "why": "Atlanta keeps showing up on the short list for the biggest name on the market."
+  },
+  {
    "date": "2026-12-27",
    "headline": "With Wembanyama out with sprained ankle, Harper, Castle lead Spurs past Hawks, 132-96",
    "source": "AP via ESPN",
@@ -294,26 +310,10 @@
    "summary": "San Antonio listed Victor Wembanyama as doubtful for Sunday's game against Atlanta. He sprained his left ankle in Friday's 93-91 win over the Knicks in New York. The Spurs will update his status before the game.",
    "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-listed-doubtful-sundays-001321765.html",
    "why": "The Spurs are 27-6, but they are far easier to score on without him."
-  },
-  {
-   "date": "2026-12-25",
-   "headline": "Hawks Rule Out Jalen Johnson, CJ McCollum Again vs. Hornets",
-   "source": "Yahoo Sports",
-   "summary": "The Hawks will be without Jalen Johnson and CJ McCollum again when Charlotte visits Saturday afternoon. Johnson has not played since he sprained his left ankle in the first quarter at Portland on Dec. 12. McCollum has a strained left calf. Aaron Wiggins, Mouhamed Gueye and Asa Newell are also out.",
-   "url": "https://sports.yahoo.com/nba/articles/hawks-rule-jalen-johnson-cj-004328355.html",
-   "why": "Lu Dort and Onyeka Okongwu have to keep filling the scoring gap."
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Hawks torch Pistons 129-102 behind season-best shooting and Lu Dort's 27 points",
-   "source": "AP via ESPN",
-   "summary": "The Hawks shot 59.5 percent, their best of the season, and beat Detroit 129-102. Lu Dort scored a season-high 27, Onyeka Okongwu had 21 and Nickeil Alexander-Walker added 19. Atlanta scored 80 points in the first half. Rookie Kingston Flemings was ejected late in the third quarter after a shoving match. Detroit was playing its second road game in two nights and was missing Cade Cunningham and Jalen Duren.",
-   "url": "https://www.espn.com/nba/recap?gameId=401910172",
-   "why": "It pushed Detroit back to 1.5 games behind Atlanta in the East."
   }
  ],
  "nextGame": {
-  "brief": "This is a game Atlanta should win, but that was true against Charlotte too. The Bulls are 13-18 and have lost three of their last five. They did beat the Hawks 125-117 in overtime on Nov. 13, when Norman Powell scored 33. Atlanta is still without Jalen Johnson and CJ McCollum, and Corey Kispert is listed as out too. Chicago will be without big man Jalen Smith.",
+  "brief": "This is a game Atlanta should win, but that was true against Charlotte too. The Bulls are 13-18 and have lost three of their last five. They did beat the Hawks 125-117 in overtime on Nov. 13, when Norman Powell scored 33. Jalen Johnson is out again for Atlanta, but CJ McCollum and Corey Kispert are both questionable, so they might play. Chicago is missing Caleb Wilson (hand) and Jalen Smith (calf), and center Nic Claxton (foot) is questionable. Atlanta is favored by 5.5 points, so it is expected to win by about 5 or 6.",
   "date": "2026-12-29",
   "homeAway": "home",
   "keysThem": [
@@ -326,7 +326,27 @@
    "Start making threes again. Atlanta hit just 9 of 40 in San Antonio.",
    "Get Nickeil Alexander-Walker going after he made 1 of 14 shots Sunday."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2026-12-29",
+   "books": [
+    {
+     "asOf": "2026-12-29",
+     "book": "DraftKings",
+     "moneyline": "-204",
+     "spread": "ATL -5.5",
+     "total": "232.5",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910211",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "ATL -204",
+    "spread": "ATL -5.5",
+    "total": "232.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/nba/game/_/gameId/401910211"
+  },
   "opponent": "Chicago Bulls",
   "opponentRecord": "13-18",
   "stakes": "A chance to stop a two-game skid. Atlanta is 5th in the East, half a game behind Detroit and one ahead of Orlando.",
@@ -611,11 +631,11 @@
   },
   {
    "tag": "INJURY",
-   "text": "Jalen Johnson (left ankle) and CJ McCollum (left calf) are still listed as out. Johnson has been out since Dec 12, and the team has not said when he will return."
+   "text": "Jalen Johnson (left ankle) is back to light work on the court but will miss at least another week. CJ McCollum (left calf) is questionable tonight, which means he might play for the first time in about six weeks."
   },
   {
-   "tag": "NEXT UP",
-   "text": "Chicago visits Tuesday at 7:00 PM ET. The Bulls are 13-18 but beat Atlanta 125-117 in overtime in November. Milwaukee, the worst team in the East, comes to town Thursday."
+   "tag": "TODAY",
+   "text": "Chicago visits tonight at 7:00 PM ET. Atlanta is favored by 5.5 points, so it is expected to win by about 5 or 6. The Bulls are 13-18 but beat the Hawks 125-117 in overtime in November."
   },
   {
    "tag": "TRADE",
@@ -1495,9 +1515,9 @@
     "team": "Boston Celtics",
     "us": false,
     "values": [
-     "23",
+     "24",
      "8",
-     ".742",
+     ".750",
      "-"
     ]
    },
@@ -1508,7 +1528,7 @@
      "21",
      "11",
      ".656",
-     "2.5"
+     "3"
     ]
    },
    {
@@ -1518,7 +1538,7 @@
      "20",
      "12",
      ".625",
-     "3.5"
+     "4"
     ]
    },
    {
@@ -1528,7 +1548,7 @@
      "19",
      "13",
      ".594",
-     "4.5"
+     "5"
     ]
    },
    {
@@ -1538,7 +1558,7 @@
      "18",
      "13",
      ".581",
-     "5"
+     "5.5"
     ]
    },
    {
@@ -1548,7 +1568,7 @@
      "17",
      "14",
      ".548",
-     "6"
+     "6.5"
     ]
    },
    {
@@ -1558,7 +1578,7 @@
      "16",
      "16",
      ".500",
-     "7.5"
+     "8"
     ]
    },
    {
@@ -1566,9 +1586,9 @@
     "us": false,
     "values": [
      "15",
-     "17",
-     ".469",
-     "8.5"
+     "18",
+     ".455",
+     "9.5"
     ]
    },
    {
@@ -1578,7 +1598,7 @@
      "14",
      "18",
      ".438",
-     "9.5"
+     "10"
     ]
    },
    {
@@ -1588,7 +1608,7 @@
      "13",
      "18",
      ".419",
-     "10"
+     "10.5"
     ]
    },
    {
@@ -1598,16 +1618,16 @@
      "13",
      "18",
      ".419",
-     "10"
+     "10.5"
     ]
    },
    {
     "team": "Toronto Raptors",
     "us": false,
     "values": [
-     "12",
+     "13",
      "19",
-     ".387",
+     ".406",
      "11"
     ]
    },
@@ -1618,7 +1638,7 @@
      "12",
      "20",
      ".375",
-     "11.5"
+     "12"
     ]
    },
    {
@@ -1628,7 +1648,7 @@
      "12",
      "21",
      ".364",
-     "12"
+     "12.5"
     ]
    },
    {
@@ -1638,7 +1658,7 @@
      "5",
      "28",
      ".152",
-     "19"
+     "19.5"
     ]
    }
   ]
@@ -1728,7 +1748,7 @@
  ],
  "tier": "Playoff team",
  "tldr": "Atlanta lost two games in two days, including a 132-96 blowout in San Antonio on Sunday, and slipped to 5th in the East. Jalen Johnson and CJ McCollum are still hurt.",
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "NBA salaries are widely tracked, but outlets differ slightly on a few players because of bonuses, and two-way pay was not listed.",

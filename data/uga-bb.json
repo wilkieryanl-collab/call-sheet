@@ -234,7 +234,7 @@
   }
  ],
  "nextGame": {
-  "brief": "Georgia closes its holiday homestand against North Florida on Tuesday night. The Bulldogs have won 44 straight home games against non-conference teams and beat the Ospreys 90-77 in their 2024 meeting. The thing to watch is rebounding, because SEC play starts four days later at Ole Miss.",
+  "brief": "Georgia closes its holiday homestand against North Florida on Tuesday night. The Bulldogs have won 44 straight home games against non-conference teams and beat the Ospreys 90-77 in their 2024 meeting. The thing to watch is rebounding, because SEC play starts four days later at Ole Miss. Georgia is favored by 25.5 points, so it is expected to win easily.",
   "date": "2026-12-29",
   "homeAway": "home",
   "keysThem": [
@@ -247,7 +247,27 @@
    "Keep moving the ball. Georgia had 17 assists on 26 baskets last time out.",
    "Defend with effort for 40 minutes, which is what White asked for."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2026-12-29",
+   "books": [
+    {
+     "asOf": "2026-12-29",
+     "book": "DraftKings",
+     "moneyline": "-6400",
+     "spread": "UGA -25.5",
+     "total": "168.5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906790",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "UGA -6400",
+    "spread": "UGA -25.5",
+    "total": "168.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906790"
+  },
   "opponent": "North Florida Ospreys",
   "opponentRecord": "9-6",
   "stakes": "Last tune-up before SEC play starts Jan. 2 at Ole Miss.",
@@ -1345,7 +1365,7 @@
  ],
  "tier": "Bubble",
  "tldr": "Georgia is 10-3 with a big win at North Carolina, but lost to Cincinnati, UCF and Duke. SEC play starts Jan. 2 at Ole Miss.",
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Georgia does not publish what it pays players. Only two players had a published value, and both are outside estimates and not actual contracts.",

@@ -281,6 +281,14 @@
  },
  "news": [
   {
+   "date": "2026-12-27",
+   "headline": "Alabama football DB Bray Hubbard declares for NFL draft",
+   "source": "Yahoo Sports",
+   "summary": "Safety Bray Hubbard announced Sunday that he is skipping his last season of college eligibility to enter the 2027 NFL draft. He started all 13 games, was third on the team in tackles and was a team captain. In better news for Alabama, left tackle Jackson Lloyd and center Racin Delgatty re-signed for 2027.",
+   "url": "https://sports.yahoo.com/nfl/articles/alabama-football-db-bray-hubbard-223842982.html",
+   "why": "Alabama will need at least four new starters among its defensive backs next season."
+  },
+  {
    "date": "2026-12-24",
    "headline": "Sources: CB Dijon Lee Jr. to enter transfer portal after two seasons at Alabama",
    "source": "ESPN",
@@ -319,14 +327,6 @@
    "summary": "Weis ran Lane Kiffin's offenses at three schools. Alabama fired Ryan Grubb from the job on December 7, and Grubb is now headed to TCU.",
    "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
    "why": "Alabama took a top play caller from a rival, and now has a new voice for its young quarterback."
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "Alabama re-signs Keelon Russell, Lotzeir Brooks for '27 season",
-   "source": "ESPN",
-   "summary": "The starting quarterback and one of the top receivers both agreed to stay for 2027.",
-   "url": "https://www.espn.com/college-football/story/_/id/50754701/alabama-re-signs-starting-qb-keelon-russell-27-season",
-   "why": "Keeping the quarterback was the most important job of the offseason."
   }
  ],
  "nextGame": null,
@@ -401,6 +401,12 @@
     "note": "Accepted a Senior Bowl invite",
     "pos": "DL",
     "projection": null
+   },
+   {
+    "name": "Bray Hubbard",
+    "note": "Team captain. Declared December 27",
+    "pos": "S",
+    "projection": null
    }
   ],
   "headline": "The quarterback is set for 2027, but the recruiting class ranks far below Alabama's usual standard.",
@@ -417,7 +423,7 @@
     "AK Dear, RB",
     "Chris Booker, OL"
    ],
-   "summary": "The portal runs January 4 to 13. Players can only announce plans until then. Alabama has re-signed Russell, Brooks, running backs Trae'shawn Brown, Daniel Hill and EJ Crowell, linebacker Luke Metz, kicker Conor Talty and punter Alex Asparuhov."
+   "summary": "The portal runs January 4 to 13. Players can only announce plans until then. Alabama has re-signed Russell, Brooks, running backs Trae'shawn Brown, Daniel Hill and EJ Crowell, tackle Jackson Lloyd, center Racin Delgatty, linebacker Luke Metz, kicker Conor Talty and punter Alex Asparuhov."
   }
  },
  "players": [
@@ -651,7 +657,7 @@
      "text": "Preseason first-team All-SEC"
     }
    ],
-   "role": "Senior captain who played in the bowl when others sat out.",
+   "role": "Team captain. Leaving for the NFL draft.",
    "statline": "72 tackles, 1 sack, 2 INT",
    "stats": [
     {
@@ -693,7 +699,7 @@
   },
   {
    "tag": "DRAFT",
-   "text": "Receiver Ryan Coleman-Williams, cornerback Zabien Brown and lineman Devan Thompkins are headed to the NFL draft. Edge rusher Yhonzae Pierre is expected to join them."
+   "text": "Safety and team captain Bray Hubbard is the latest to leave for the NFL draft. Receiver Ryan Coleman-Williams, cornerback Zabien Brown and lineman Devan Thompkins are going too, and edge rusher Yhonzae Pierre is expected to."
   },
   {
    "tag": "RECRUITING",
@@ -1192,7 +1198,7 @@
  ],
  "tier": "Playoff hopeful",
  "tldr": "Alabama went 10-3, missed the playoff after losing to Auburn, and won the Gasparilla Bowl. DeBoer and quarterback Keelon Russell are back in 2027 with a new offensive coordinator.",
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "contracts": {
   "asOf": "2026-12-26",
   "note": "Alabama does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",
@@ -1228,7 +1234,7 @@
     "name": "Jackson Lloyd",
     "pos": "LT",
     "salary": "$962K estimate",
-    "contract": null,
+    "contract": "Re-signed for 2027",
     "through": "Sophomore",
     "note": "Third-team All-SEC by the coaches",
     "source": "The NIL Standard"
@@ -1239,7 +1245,7 @@
     "salary": "$876K estimate",
     "contract": null,
     "through": "Senior",
-    "note": "Team captain",
+    "note": "Team captain. Declared for the NFL draft on December 27",
     "source": "The NIL Standard"
    },
    {

@@ -277,6 +277,14 @@
  },
  "news": [
   {
+   "date": "2026-12-27",
+   "headline": "App State Transfer Portal Tracker",
+   "source": "A to Z Sports",
+   "summary": "A national transfer tracker lists 10 App State players planning to leave when the portal opens Jan. 4. The biggest names are receiver Sam Pickett III and two first-team All-Sun Belt defenders, pass rusher Caleb Sandstrom and linebacker Colton Phares. On3 also lists Sandstrom. The school has not announced any departures, and players can change their minds.",
+   "url": "https://atozsports.com/cfb-roster-builder/teams/app-state/transfer-portal/",
+   "why": "Losing its best pass rusher and top tackler would leave big holes on defense."
+  },
+  {
    "date": "2026-12-21",
    "headline": "Jaquari Lewis' 3 touchdowns lead App State to first bowl win since 2023",
    "source": "The Appalachian",
@@ -307,14 +315,6 @@
    "summary": "Sam Pickett III, App State's top receiver, plans to enter the transfer portal, according to ESPN's Max Olson, who cited the player's agent. Pickett came from Samford, a smaller-division program, and caught 50 passes for 727 yards and four touchdowns in his only season in Boone. He has three seasons of eligibility left. No new school has been reported, and the portal does not open until Jan. 4.",
    "url": "https://heavy.com/sports/college-football/app-state-50-catch-wr-makes-transfer-decision/",
    "why": "Replacing him is the first big job of the offseason."
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "Jaguars Edge Mountaineers In Regular-Season Finale",
-   "source": "App State Athletics",
-   "summary": "App State lost 20-13 at South Alabama to finish the regular season 7-5 overall and 4-4 in the Sun Belt. The Mountaineers rallied from 10-0 down to tie it at 13, but Keenan Phillips ran in the winning score with 1:46 left. Malachi Singleton completed 22 of 28 passes for 240 yards, but he threw two interceptions in the end zone, including one in the final seconds.",
-   "url": "https://appstatesports.com/news/2026/11/27/football-jaguars-edge-mountaineers-in-regular-season-finale.aspx",
-   "why": "It is why an 8-5 team finished only mid-pack in its league."
   }
  ],
  "nextGame": null,
@@ -358,9 +358,11 @@
   "portal": {
    "in": [],
    "out": [
-    "Sam Pickett III, WR (plans to enter)"
+    "Sam Pickett III, WR (plans to enter)",
+    "Caleb Sandstrom, EDGE (reported)",
+    "Colton Phares, LB (reported)"
    ],
-   "summary": "The window runs Jan. 4 to 13. Top receiver Sam Pickett III plans to leave. App State added 35 transfers last cycle."
+   "summary": "The window runs Jan. 4 to 13. Top receiver Sam Pickett III plans to leave, and transfer trackers also list star defenders Caleb Sandstrom and Colton Phares. App State added 35 transfers last cycle."
   }
  },
  "players": [
@@ -452,7 +454,7 @@
      "text": "Only Sun Belt linebacker with 90-plus tackles and two interceptions"
     }
    ],
-   "role": "Tackling machine in the middle of the defense.",
+   "role": "Tackling machine in the middle of the defense. Listed as planning to transfer.",
    "statline": "99 tackles, 2 INT, 1 forced fumble before bowl",
    "stats": [
     {
@@ -482,7 +484,7 @@
      "text": "First-team All-Sun Belt"
     }
    ],
-   "role": "Top pass rusher.",
+   "role": "Top pass rusher. Listed as planning to transfer.",
    "statline": "7 sacks, 9 tackles for loss before bowl",
    "stats": [
     {
@@ -569,7 +571,7 @@
   },
   {
    "tag": "PORTAL",
-   "text": "Leading receiver Sam Pickett III plans to enter the portal, per ESPN's Max Olson. He had 727 yards and has three seasons left."
+   "text": "Several key players are listed as planning to transfer when the portal opens Jan. 4. They include receiver Sam Pickett III, pass rusher Caleb Sandstrom and linebacker Colton Phares. The last two were first-team All-Sun Belt."
   },
   {
    "tag": "AWARD",
@@ -895,7 +897,7 @@
  ],
  "tier": "Middle of the pack",
  "tldr": "App State went from 5-8 to 8-5 in Dowell Loggains' second year and capped it by routing Middle Tennessee 45-10 in the Myrtle Beach Bowl.",
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "App State does not publish what it pays players, so the only dollar figure here is an outside market estimate, and the list shows class year instead.",
@@ -933,7 +935,7 @@
     "salary": null,
     "contract": null,
     "through": "Redshirt junior",
-    "note": "First-team All-Sun Belt",
+    "note": "First-team All-Sun Belt; listed as planning to transfer",
     "source": "Ourlads"
    },
    {
@@ -942,7 +944,7 @@
     "salary": null,
     "contract": null,
     "through": "Redshirt junior",
-    "note": "First-team All-Sun Belt",
+    "note": "First-team All-Sun Belt; listed as planning to transfer",
     "source": "Ourlads"
    },
    {
