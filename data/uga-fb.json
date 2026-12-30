@@ -242,6 +242,14 @@
  },
  "news": [
   {
+   "date": "2026-12-29",
+   "headline": "CFP Availability Report: Latest on Georgia injuries for Peach Bowl vs. BYU",
+   "source": "Yahoo Sports",
+   "summary": "Georgia's first official injury report for the Peach Bowl was mostly good news. Running back Nate Frazier, who missed the SEC title game, is not on it, so he is expected to play. Linebacker Amaris Williams is questionable as he returns from a torn ACL. BYU listed five starters as out. More reports come out before Friday's game.",
+   "url": "https://sports.yahoo.com/college-football/articles/cfp-availability-report-latest-georgia-011554754.html",
+   "why": "Georgia is as healthy as it has been in weeks, and BYU is not."
+  },
+  {
    "date": "2026-12-24",
    "headline": "Status of Georgia RB in doubt for BYU game",
    "source": "Yahoo Sports",
@@ -272,18 +280,10 @@
    "summary": "Running back Nate Frazier is \"doing great,\" according to Kirby Smart, but the coach would not say whether he will play against BYU. Frazier was hurt in the regular-season finale against Georgia Tech after three carries, and Georgia won the SEC title without him. He has 578 rushing yards and 11 touchdowns this season. Smart said the official injury report should offer more detail when it comes out before the game.",
    "url": "https://www.saturdaydownsouth.com/news/college-football/kirby-smart-shares-encouraging-news-on-nate-frazier-declines-to-update-georgia-rbs-status-for-peach-bowl/",
    "why": "Georgia won without him, but he is its most proven scorer on the ground."
-  },
-  {
-   "date": "2026-12-20",
-   "headline": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
-   "source": "ESPN via ABC7 Chicago",
-   "summary": "Georgia opened as a 17.5-point favorite over BYU, the widest gap of the four quarterfinals. ESPN's research team says it is the second-largest point spread ever for a playoff game in the second round or later. Notre Dame is next at 10 points over Iowa. Miami is the smallest favorite, by just 1.5 over Utah. Georgia and BYU kick off Jan. 1 at 4 p.m. ET in Atlanta.",
-   "url": "https://abc7chicago.com/post/georgia-notre-dame-texas-miami-favored-cfp-quarterfinals/20182096/",
-   "why": "Anything short of a comfortable win over BYU would count as a surprise."
   }
  ],
  "nextGame": {
-  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite, so it is expected to win by about 17 or 18. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away. BYU will be without injured defensive lineman Bodie Schoonover, and right tackle Bott Mulitalo is in doubt after leaving the Indiana game with a leg injury.",
+  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite, so it is expected to win by about 17 or 18. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away. BYU listed five starters as out on the first injury report, including two offensive linemen, while Georgia's starters are all available.",
   "date": "2027-01-01",
   "homeAway": "neutral",
   "keysThem": [
@@ -309,7 +309,7 @@
      "via": "FanDuel Research"
     },
     {
-     "asOf": "2026-12-25",
+     "asOf": "2026-12-30",
      "book": "DraftKings",
      "moneyline": "UGA -900, BYU +600",
      "spread": "UGA -17.5",
@@ -680,7 +680,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Running back Nate Frazier (ankle) is practicing, but Chauncey Bowens (foot) is doubtful. Georgia has not said if starting safety Rasean Dinkins will play after a speeding arrest on Christmas Day. The first official injury report is due Tuesday."
+   "text": "Good news before the Peach Bowl: all of Georgia's starters are available, per On3. Running back Nate Frazier is not on the first official injury report. Linebacker Amaris Williams (knee) is questionable. BYU listed five starters as out."
   }
  ],
  "ranking": "No. 1 CFP seed, No. 1 AP",
@@ -1062,7 +1062,7 @@
  ],
  "tier": "Title contender",
  "tldr": "SEC champs for the third straight year, No. 1 overall CFP seed, and title favorite. Next: BYU in the Peach Bowl quarterfinal on Jan. 1 in Atlanta.",
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-30",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Georgia does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",

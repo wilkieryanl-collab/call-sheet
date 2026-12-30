@@ -5,7 +5,7 @@
   "hotSeat": "Safe: year two of a rebuild",
   "name": "Luke Loucks",
   "note": "Former FSU point guard and NBA assistant. He went 18-15 last season, with an FSU rookie-coach record 10 ACC wins, and has a $1.7 million staff pool.",
-  "recordHere": "28-19",
+  "recordHere": "29-19",
   "salary": "$2.175M in 2026-27",
   "salaryRank": null,
   "since": "2025",
@@ -134,22 +134,26 @@
  ],
  "id": "fsu-bb",
  "lastGame": {
-  "date": "2026-12-22",
+  "date": "2026-12-29",
   "homeAway": "home",
-  "opponent": "Bethune-Cookman Wildcats",
+  "opponent": "Syracuse Orange",
   "performers": [
    {
-    "line": "30 pts, 11 reb, 13-16 FT",
-    "name": "Sebastian Rancik"
+    "line": "30 points (season high), 7 rebounds, 10-of-15 shooting",
+    "name": "Kam Taylor"
    },
    {
-    "line": "21 pts, game-winning three",
-    "name": "Kam Taylor"
+    "line": "15 points, 6 assists",
+    "name": "Anthony Robinson II"
+   },
+   {
+    "line": "6 points, 6 rebounds, 2 blocks",
+    "name": "Marcis Ponder"
    }
   ],
   "result": "W",
-  "score": "76-73",
-  "summary": "FSU trailed by 10 in the second half before Kam Taylor's three with 0.9 seconds left. The Seminoles made 27 of 32 free throws."
+  "score": "67-53",
+  "summary": "FSU fell behind 9-1, led by three at halftime and was up only 52-50 with under five minutes left. Then the Seminoles scored 15 of the last 18 points. They did it without leading scorer Sebastian Rancik."
  },
  "leagueTalk": [
   "Pitt is the surprise of the ACC at 13-1, one season after going 13-20. Its last non-conference game was a 92-49 rout of Cleveland State.",
@@ -197,6 +201,14 @@
  },
  "news": [
   {
+   "date": "2026-12-29",
+   "headline": "Taylor scores season-high 30 points, leads Florida State over Syracuse 67-53 in an ACC opener",
+   "source": "AP via ESPN",
+   "summary": "Kam Taylor scored 30 points as FSU beat Syracuse 67-53 in Tallahassee. The Seminoles were without Sebastian Rancik, the ACC's leading scorer, who has an ankle injury. Syracuse got within 52-50 with 4:51 left before FSU went on an 11-1 run. Syracuse had won nine in a row.",
+   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401918093",
+   "why": "It is FSU's best win of the season, and it came without its best player."
+  },
+  {
    "date": "2026-12-28",
    "headline": "Florida State leading scorer Sebastian Rancik listed as doubtful",
    "source": "On3",
@@ -227,61 +239,33 @@
    "summary": "Injuries have thinned Florida State's lineup. Shon Abaev is out for the season with an ankle injury. Lead guard Anthony Robinson II dislocated his shoulder against Dayton on Dec. 5, and freshman guard Martay Barnes hurt an ankle against Texas A&M a week later. Robinson returned to face Houston on Dec. 20 but sat out the next game, and coach Luke Loucks said he probably should not have played that weekend.",
    "url": "https://fieldlevelmedia.com/ncaab/injury-riddled-florida-state-welcomes-jacksonville/",
    "why": "Robinson's health is the biggest question before the ACC opener against Syracuse."
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "FSU men's basketball in the initial NCAA NET rankings",
-   "source": "247Sports",
-   "summary": "Florida State was No. 55 in the season's first NET rankings, the NCAA's own rating system, which helps decide who makes the NCAA Tournament. The Seminoles were marked down for a weak schedule. They have since lost to Texas A&M and Houston and slipped to No. 77 as of Dec. 21. League play, which begins Dec. 29 against 11-2 Syracuse, offers the best chance to climb back.",
-   "url": "https://247sports.com/college/florida-state/article/fsu-mens-basketball-in-the-initial-ncaa-net-rankings-294049898/",
-   "why": "This number shapes whether FSU gets a tournament invitation."
   }
  ],
  "nextGame": {
-  "brief": "FSU opens ACC play at home against Syracuse, which is 11-2 and has won nine in a row. The big worry is Sebastian Rancik, the ACC's leading scorer at almost 22 points a game. He hurt an ankle against Bethune-Cookman and is doubtful, meaning he is unlikely to play. Guard Anthony Robinson II (shoulder) is expected back. Syracuse has two players listed as questionable, Sadiq White and Aiden Tobiason. Syracuse is favored by 2.5 points, so it is expected to win by about 2 or 3.",
-  "date": "2026-12-29",
-  "homeAway": "home",
+  "brief": "FSU gets a week off before a two-game trip to California. Cal is 11-3 and has won four in a row, though against easy opponents. Guard Nojus Indrusaitis leads the Bears with 17 points a game. The big question is Sebastian Rancik's ankle. FSU just showed it can win without him, but doing that on the road is harder. It is a late one, 9:00 PM ET.",
+  "date": "2027-01-06",
+  "homeAway": "away",
   "keysThem": [
-   "Attack a team that may be missing its best player. Without Sebastian Rancik, load up on Kam Taylor.",
-   "Pressure the ball, especially if Anthony Robinson II is still out.",
-   "Attack the paint, where Bethune-Cookman outscored FSU 36-26."
+   "Get Nojus Indrusaitis going. He scores 17 points a game.",
+   "Use the home floor, where Cal is 9-2.",
+   "Make FSU's other scorers beat you if Sebastian Rancik sits."
   ],
   "keysUs": [
-   "Protect the ball after giving up 47 points off turnovers in two games.",
-   "Replace Sebastian Rancik's points if he sits. Kam Taylor scored 21 last time out and has to lead the way.",
-   "Find a third scorer; only Rancik and Taylor reached double figures against Bethune-Cookman."
+   "Get Sebastian Rancik healthy. He leads the ACC with 21.6 points a game.",
+   "Bring the defense. FSU held Syracuse to 53 points.",
+   "Keep Kam Taylor attacking after his 30-point night."
   ],
-  "odds": {
-   "asOf": "2026-12-29",
-   "books": [
-    {
-     "asOf": "2026-12-29",
-     "book": "DraftKings",
-     "moneyline": "+114",
-     "spread": "FSU +2.5",
-     "total": "153.5",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918093",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "FSU +114",
-    "spread": "FSU +2.5",
-    "total": "153.5"
-   },
-   "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918093"
-  },
-  "opponent": "Syracuse Orange",
-  "opponentRecord": "11-2",
-  "stakes": "The ACC opener, and a chance to beat a team with a strong record.",
-  "time": "6:00 PM ET",
-  "tv": "ACC Network",
-  "venue": "Donald L. Tucker Center",
-  "city": "Tallahassee, FL",
+  "odds": null,
+  "opponent": "California Golden Bears",
+  "opponentRecord": "11-3",
+  "stakes": "A chance to start 2-0 in the ACC.",
+  "time": "9:00 PM ET",
+  "tv": "ESPNU",
+  "venue": "Haas Pavilion",
+  "city": "Berkeley, CA",
   "watch": [
    {
-    "name": "ACC Network",
+    "name": "ESPNU",
     "kind": "TV",
     "note": "Cable, satellite or live TV streaming package needed"
    },
@@ -377,18 +361,18 @@
      "text": "Leads FSU in scoring"
     }
    ],
-   "role": "Colorado transfer and go-to scorer.",
-   "statline": "About 21.1 pts, 5.6 reb per game; career-high 31 vs Texas A&M",
+   "role": "Colorado transfer and go-to scorer. Missed the Syracuse game with an ankle injury.",
+   "statline": "21.6 points, 6.4 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": "1st in ACC",
-     "value": "21.1"
+     "value": "21.6"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "5.6"
+     "value": "6.4"
     }
    ]
   },
@@ -399,21 +383,21 @@
    "ranks": [
     {
      "scope": "team",
-     "text": "Scored 19 and 21 in his last two games"
+     "text": "Scored 21 and 30 in his last two games"
     }
    ],
-   "role": "UNC Asheville transfer who hit the winner against Bethune-Cookman.",
-   "statline": "12.0 pts, 3.0 reb per game through 10 games",
+   "role": "UNC Asheville transfer who scored 30 against Syracuse.",
+   "statline": "14.1 points, 3.4 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "12.0"
+     "value": "14.1"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "3.0"
+     "value": "3.4"
     },
     {
      "label": "SPG",
@@ -427,23 +411,23 @@
    "name": "Anthony Robinson II",
    "pos": "G",
    "ranks": [],
-   "role": "Missouri transfer and lead guard; missed the Dec. 22 game.",
-   "statline": "12.3 pts, 4.1 reb, 1.7 stl in his first 9 games",
+   "role": "Missouri transfer and lead guard, back from a shoulder injury.",
+   "statline": "11.7 points, 4.3 rebounds, 3.8 assists per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "12.3"
+     "value": "11.7"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "4.1"
+     "value": "4.3"
     },
     {
      "label": "SPG",
      "rank": null,
-     "value": "1.7"
+     "value": "1.6"
     }
    ]
   },
@@ -483,22 +467,17 @@
     }
    ],
    "role": "Freshman center and the team's best rebounder.",
-   "statline": "8.3 pts, 9.5 reb per game through 10 games",
+   "statline": "7.5 points, 8.4 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "8.3"
+     "value": "7.5"
     },
     {
      "label": "RPG",
      "rank": "1st on team",
-     "value": "9.5"
-    },
-    {
-     "label": "Blocks",
-     "rank": null,
-     "value": "7"
+     "value": "8.4"
     }
    ]
   },
@@ -508,43 +487,43 @@
    "pos": "F",
    "ranks": [],
    "role": "Frontcourt depth who rebounds and defends.",
-   "statline": "6.4 pts, 4.2 reb per game through 10 games",
+   "statline": "6.1 points, 4.3 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "6.4"
+     "value": "6.1"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "4.2"
+     "value": "4.3"
     }
    ]
   }
  ],
- "pulse": 54,
- "pulseWord": "Shaky",
+ "pulse": 64,
+ "pulseWord": "Rising",
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Kam Taylor's three with 0.9 seconds left beat Bethune-Cookman 76-73 on Dec. 22, after FSU trailed by 10 in the second half."
+   "text": "Beat Syracuse 67-53 at home on Tuesday to open ACC play. Kam Taylor scored a season-high 30, and FSU closed on a 15-3 run. It ended Syracuse's nine-game winning streak."
   },
   {
    "tag": "TREND",
-   "text": "Sebastian Rancik had 30 points and 11 rebounds in the escape, his first double-double at FSU. He was leading the ACC at about 21 points a game."
+   "text": "Defense carried the night. Syracuse made only 19 of 59 shots and 3 of 20 threes."
   },
   {
    "tag": "INJURY",
-   "text": "Leading scorer Sebastian Rancik is doubtful tonight, meaning unlikely to play, after hurting an ankle against Bethune-Cookman. Guard Anthony Robinson II (shoulder) will probably play. Shon Abaev (ankle) is out for the season."
+   "text": "Leading scorer Sebastian Rancik missed the Syracuse game with an ankle injury, and there is no return date yet. Guard Anthony Robinson II is back from a shoulder injury. Shon Abaev (ankle) is out for the season."
   },
   {
    "tag": "PLAYOFFS",
-   "text": "FSU has slid from 55th to 82nd in the NCAA's NET rankings since Dec. 7. It has lost all four games against top competition."
+   "text": "FSU was 82nd in the NCAA's NET rankings, the ratings used to help pick the March Madness field, as of Dec. 23. Beating an 11-2 Syracuse team should help."
   },
   {
    "tag": "SCHEDULE",
-   "text": "ACC play opens Dec. 29 at home against 11-2 Syracuse, followed by January trips to California and Stanford."
+   "text": "Next up is a trip to California: at Cal on Jan. 6, then at Stanford. Cal is 11-3 and 9-2 at home."
   },
   {
    "tag": "TREND",
@@ -552,8 +531,8 @@
   }
  ],
  "ranking": "No. 82 NET (Dec. 23)",
- "record": "10-4",
- "recordDetail": "0-0 ACC; 0-4 against Florida, Tennessee, Texas A&M and Houston",
+ "record": "11-4",
+ "recordDetail": "1-0 ACC; 0-4 against Florida, Tennessee, Texas A&M and Houston",
  "rivals": [
   {
    "line": "You beat us and you beat Florida A&M by 61, so fair enough. But Duke showed the rest of the country how to do it, 74-63.",
@@ -567,8 +546,8 @@
   }
  ],
  "sayThis": [
-  "FSU is 10-0 against everyone else but 0-4 against Florida, Tennessee, Texas A&M and Houston. That gap is the whole story so far.",
-  "Free throws saved them against Bethune-Cookman. FSU made 27 of 32 and still needed a shot with 0.9 seconds left.",
+  "FSU is 11-0 against everyone else but 0-4 against Florida, Tennessee, Texas A&M and Houston. Beating Syracuse is the best win so far.",
+  "Kam Taylor scored 30 with the team's best player sitting out. A week earlier he hit the shot that beat Bethune-Cookman with 0.9 seconds left.",
   "Rancik passed on the 2026 NBA Draft to come to Tallahassee. Bleacher Report's 2027 mock draft has him going 33rd.",
   "Loucks won 10 ACC games last season, the most ever by a first-year FSU coach. A repeat would put this team back in the tournament talk."
  ],
@@ -622,8 +601,8 @@
    "date": "2026-12-29",
    "homeAway": "home",
    "opponent": "Syracuse",
-   "result": null,
-   "score": null,
+   "result": "W",
+   "score": "67-53",
    "time": "6:00 PM ET",
    "venue": "Donald L. Tucker Center",
    "city": "Tallahassee, FL",
@@ -1333,7 +1312,7 @@
    ]
   }
  ],
- "seasonLabel": "2026-27 season, ACC play starts Dec. 29",
+ "seasonLabel": "2026-27 season, ACC play under way",
  "sources": [
   {
    "title": "Seminoles fall to third-ranked Cougars (Seminoles.com)",
@@ -1376,14 +1355,38 @@
    "url": "https://www.on3.com/teams/florida-state-seminoles/news/fsu-contract-details-luke-loucks-letter-of-understanding"
   }
  ],
- "standing": "0-0 in ACC, tied for 11th in overall record",
+ "standing": "1-0 in ACC, tied for 1st",
  "standings": {
   "columns": [
    "CONF",
    "ALL"
   ],
-  "group": "ACC (by overall record, through Dec. 22)",
+  "group": "ACC (through Dec. 29)",
   "rows": [
+   {
+    "team": "Virginia",
+    "us": false,
+    "values": [
+     "1-0",
+     "13-1"
+    ]
+   },
+   {
+    "team": "Miami",
+    "us": false,
+    "values": [
+     "1-0",
+     "12-3"
+    ]
+   },
+   {
+    "team": "Florida State",
+    "us": true,
+    "values": [
+     "1-0",
+     "11-4"
+    ]
+   },
    {
     "team": "Pitt",
     "us": false,
@@ -1393,11 +1396,11 @@
     ]
    },
    {
-    "team": "Virginia",
+    "team": "SMU",
     "us": false,
     "values": [
      "0-0",
-     "12-1"
+     "12-2"
     ]
    },
    {
@@ -1409,23 +1412,7 @@
     ]
    },
    {
-    "team": "SMU",
-    "us": false,
-    "values": [
-     "0-0",
-     "11-2"
-    ]
-   },
-   {
-    "team": "Syracuse",
-    "us": false,
-    "values": [
-     "0-0",
-     "11-2"
-    ]
-   },
-   {
-    "team": "California",
+    "team": "Boston College",
     "us": false,
     "values": [
      "0-0",
@@ -1433,7 +1420,7 @@
     ]
    },
    {
-    "team": "Miami",
+    "team": "California",
     "us": false,
     "values": [
      "0-0",
@@ -1457,23 +1444,7 @@
     ]
    },
    {
-    "team": "Boston College",
-    "us": false,
-    "values": [
-     "0-0",
-     "10-3"
-    ]
-   },
-   {
-    "team": "Florida State",
-    "us": true,
-    "values": [
-     "0-0",
-     "10-4"
-    ]
-   },
-   {
-    "team": "NC State",
+    "team": "Stanford",
     "us": false,
     "values": [
      "0-0",
@@ -1505,14 +1476,6 @@
     ]
    },
    {
-    "team": "Stanford",
-    "us": false,
-    "values": [
-     "0-0",
-     "9-4"
-    ]
-   },
-   {
     "team": "Georgia Tech",
     "us": false,
     "values": [
@@ -1521,26 +1484,42 @@
     ]
    },
    {
+    "team": "Syracuse",
+    "us": false,
+    "values": [
+     "0-1",
+     "11-3"
+    ]
+   },
+   {
+    "team": "NC State",
+    "us": false,
+    "values": [
+     "0-1",
+     "10-5"
+    ]
+   },
+   {
     "team": "Clemson",
     "us": false,
     "values": [
-     "0-0",
-     "7-7"
+     "0-1",
+     "7-8"
     ]
    }
   ]
  },
- "streak": "W1",
+ "streak": "W2",
  "teamStats": [
   {
    "confOf": null,
    "confRank": null,
    "confScope": "ACC",
-   "label": "Points per game (10-game span)",
+   "label": "Points per game",
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "86.0"
+   "value": "85.3"
   },
   {
    "confOf": null,
@@ -1550,7 +1529,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "73.8"
+   "value": "72.4"
   },
   {
    "confOf": null,
@@ -1604,8 +1583,8 @@
   }
  ],
  "tier": "Bubble",
- "tldr": "FSU is 10-4 but has no big win yet. ACC play opens Tuesday against Syracuse, and star scorer Sebastian Rancik is doubtful with an ankle injury.",
- "updatedAt": "2026-12-29",
+ "tldr": "FSU won its ACC opener 67-53 over Syracuse on Tuesday without star scorer Sebastian Rancik. Kam Taylor scored 30. The Seminoles are 11-4 and head to California next week.",
+ "updatedAt": "2026-12-30",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "FSU does not publish what it pays players, so the figures here are outside estimates of market value, not actual contracts.",
@@ -1999,16 +1978,16 @@
   "coaches": {
    "Luke Loucks": {
     "hometown": "Clearwater, Florida",
-    "recordHere": "28-19 since 2025",
+    "recordHere": "29-19 since 2025",
     "careerPro": null,
-    "careerCollege": "28-19 as a college head coach",
+    "careerCollege": "29-19 as a college head coach",
     "postseason": null,
     "stops": [
      {
       "years": "2025-present",
       "team": "Florida State",
       "role": "Head coach",
-      "record": "28-19",
+      "record": "29-19",
       "note": "Went 18-15 with 10 ACC wins in year one"
      },
      {
@@ -2952,8 +2931,8 @@
      "homeAway": "home",
      "venue": "Donald L. Tucker Center",
      "city": "Tallahassee, FL",
-     "time": "6:00 PM ET",
-     "tv": "ACC Network"
+     "result": "W",
+     "score": "67-53"
     },
     {
      "date": "2027-01-06",

@@ -484,6 +484,14 @@
  },
  "news": [
   {
+   "date": "2026-12-29",
+   "headline": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
+   "source": "ESPN",
+   "summary": "Bryson DeChambeau reached a settlement in LIV Golf's bankruptcy case and no longer owes the league any service. Reports say he gave up a claim of about $15 million and keeps the rights to his Crushers team brand. The deal does not get him back on the PGA Tour. He plans to play on the DP World Tour in 2027.",
+   "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf",
+   "why": "One of golf's biggest draws is free, but there is still no date for a PGA Tour return."
+  },
+  {
    "date": "2026-12-23",
    "headline": "Tiger Woods to use exemption in '27, opening the door for more tournament play",
    "source": "ESPN",
@@ -514,14 +522,6 @@
    "summary": "Scottie Scheffler was voted PGA Tour Player of the Year for the fifth season in a row. Only Tiger Woods, from 1999 through 2003, has matched that streak. Scheffler won three times, including the Tour Championship that decides the FedExCup, and finished in the top 25 in 19 of his 20 starts. He did not win a major in 2026. Norway's Kristoffer Reitan was named Rookie of the Year.",
    "url": "https://www.adn.com/sports/national-sports/2026/12/16/scottie-scheffler-joins-tiger-as-only-players-to-win-pga-tour-player-of-the-year-5-straight-times/",
    "why": "Tour members do the voting, so this is his rivals calling him the best."
-  },
-  {
-   "date": "2026-12-13",
-   "headline": "Greyson Sigg birdies final hole, joins five players to earn 2027 PGA Tour cards at Q-School",
-   "source": "Golf Channel",
-   "summary": "Former Georgia Bulldog Greyson Sigg made birdie on his very last hole to earn a PGA Tour card for 2027. Q-School is the pressure-packed tournament where only a few players win a place on tour, and Sigg took the last one at 11 under after a closing 68. He had wrist surgery in May and missed more than six months. Rico Hoey won the event at 14 under.",
-   "url": "https://www.golfchannel.com/pga-tour/news/greyson-sigg-birdies-final-hole-joins-five-players-to-earn-2027-pga-tour-cards-at-q-school",
-   "why": "One more Georgia golfer to follow on tour when the season opens in January."
   }
  ],
  "nextEvent": {
@@ -762,7 +762,7 @@
   },
   {
    "tag": "LIV",
-   "text": "Bryson DeChambeau and Jon Rahm will play on the DP World Tour in 2027 after LIV Golf's collapse. Patrick Reed is coming back to the PGA Tour in January."
+   "text": "Bryson DeChambeau settled with bankrupt LIV Golf and is free of his contract. He will play in Europe on the DP World Tour in 2027, as will Jon Rahm. Patrick Reed is coming back to the PGA Tour in January."
   },
   {
    "tag": "Schedule",
@@ -2281,7 +2281,7 @@
  ],
  "teamGolf": "The United States beat the Internationals 17-13 at Medinah in September for its 11th straight Presidents Cup. The Ryder Cup is September 17 to 19, 2027 at Adare Manor in Ireland, with Jim Furyk captaining the Americans and Luke Donald leading Europe.",
  "tldr": "The tour is on holiday break. Scottie Scheffler owns golf again, LIV Golf has filed for bankruptcy, and the 2027 season opens January 21 in California.",
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-30",
  "people": {
   "asOf": "2026-12-24",
   "players": {

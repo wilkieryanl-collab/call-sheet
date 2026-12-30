@@ -425,7 +425,7 @@
   }
  ],
  "nextGame": {
-  "brief": "Neither team can make the playoffs, but the Saints arrive hot. They have won two in a row and just beat Arizona 41-16 behind three touchdown passes from backup quarterback Spencer Rattler. Their usual starter, Tyler Shough, has a shoulder injury. Atlanta won the first meeting 45-24 in New Orleans on Oct. 5. Daniel Jones is expected to start again. New Orleans is favored by 3 points, so it is expected to win by about a field goal. Bijan Robinson and Drake London missed the last game, but the team says they will play if healthy.",
+  "brief": "Neither team can make the playoffs, but the Saints arrive hot. They have won two in a row and just beat Arizona 41-16 behind three touchdown passes from backup quarterback Spencer Rattler. Their usual starter, Tyler Shough, has been ruled out with a shoulder injury. Atlanta won the first meeting 45-24 in New Orleans on Oct. 5. Daniel Jones is expected to start again. New Orleans is favored by 3 points, so it is expected to win by about a field goal. Bijan Robinson and Drake London missed the last game, but the team says they will play if healthy.",
   "date": "2027-01-03",
   "homeAway": "home",
   "keysThem": [
@@ -439,12 +439,12 @@
    "Score touchdowns. The Falcons settled for three field goals last time."
   ],
   "odds": {
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "books": [
     {
-     "asOf": "2026-12-29",
+     "asOf": "2026-12-30",
      "book": "DraftKings",
-     "moneyline": "+134",
+     "moneyline": "+130",
      "spread": "ATL +3",
      "total": "44.5",
      "url": "https://www.espn.com/nfl/game/_/gameId/401873164",
@@ -452,7 +452,7 @@
     }
    ],
    "consensus": {
-    "moneyline": "ATL +134",
+    "moneyline": "ATL +130",
     "spread": "ATL +3",
     "total": "44.5"
    },
@@ -1186,7 +1186,7 @@
  ],
  "tier": "Bottom tier",
  "tldr": "Atlanta is 4-11 in Kevin Stefanski's first year after a 26-9 home loss to Tampa Bay on Sunday. Daniel Jones did not lead a touchdown drive in his first start, but he keeps the job for the last two games.",
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-30",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",

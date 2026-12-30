@@ -3,7 +3,7 @@
   "name": "Nate Oats",
   "title": "Head coach",
   "since": "2019",
-  "recordHere": "178-78",
+  "recordHere": "179-78",
   "contract": "Extension through March 2032, signed in April 2026",
   "contractThrough": "2032",
   "salary": "$7.25M for 2026-27",
@@ -150,26 +150,26 @@
  ],
  "id": "bama-bb",
  "lastGame": {
-  "date": "2026-12-21",
-  "homeAway": "neutral",
-  "opponent": "Iowa Hawkeyes",
+  "date": "2026-12-29",
+  "homeAway": "home",
+  "opponent": "Samford Bulldogs",
   "performers": [
    {
-    "line": "23 pts, four threes, 4 assists",
-    "name": "Amari Allen"
-   },
-   {
-    "line": "17 pts on 7-of-10 shooting, 4 assists, 3 steals",
+    "line": "22 points, 4 assists",
     "name": "Aden Holloway"
    },
    {
-    "line": "14 pts on 6-of-8 shooting",
-    "name": "Brandon Garrison"
+    "line": "21 points (career high), 4 steals",
+    "name": "Anderson Diaz"
+   },
+   {
+    "line": "17 points, 11 rebounds, 4 assists",
+    "name": "Qayden Samuels"
    }
   ],
-  "result": "L",
-  "score": "69-76",
-  "summary": "Iowa led almost the whole way in Des Moines. Alabama was outrebounded 40-26 and made only 10 of 17 free throws, while Iowa made 26 of 33."
+  "result": "W",
+  "score": "82-64",
+  "summary": "Alabama led 46-28 at halftime and was never in trouble. It won the rebounding battle 46-32, a week after getting crushed on the boards by Iowa. Amari Allen sat out with a sprained ankle."
  },
  "leagueTalk": [
   "Texas and Vanderbilt are both 13-0 and LSU is 12-0, so three SEC teams are still unbeaten.",
@@ -208,6 +208,22 @@
  },
  "news": [
   {
+   "date": "2026-12-29",
+   "headline": "Holloway scores 22 points, Diaz adds season-high 21, and Alabama beats Samford 82-64",
+   "source": "AP via ESPN",
+   "summary": "Alabama closed its warm-up schedule with an 82-64 win over Samford. Aden Holloway scored 22 and Anderson Diaz had 21 points and four steals. Qayden Samuels added 17 points and 11 rebounds off the bench. The Tide outrebounded Samford 46-32.",
+   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401906768",
+   "why": "Alabama fixed its rebounding for a night, just before SEC play."
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Amari Allen update: Latest on Alabama guard after missing Samford game",
+   "source": "On3",
+   "summary": "Amari Allen missed his first game of the season Tuesday with a sprained ankle. Coach Nate Oats said it has been slower to heal than Allen's past sprains but he does not think it is a bad one. No decision has been made on Saturday's game at Mississippi State.",
+   "url": "https://www.on3.com/teams/alabama-crimson-tide/news/amari-allen-update-latest-on-alabama-guard-after-missing-samford-game/",
+   "why": "Allen leads Alabama in rebounds and assists and scores 16 points a game."
+  },
+  {
    "date": "2026-12-21",
    "headline": "Cooper Koch, Isaia Howard help Iowa hold off Alabama 76-69",
    "source": "AP via ESPN",
@@ -230,66 +246,30 @@
    "summary": "Alabama won 102-91 at South Florida for its second straight win. Aden Holloway and Drew Fielder each scored 24, and Amari Allen had 22. Holloway hit six threes and had 74 points over the last three games. Alabama used an 8-0 run in the second half to go up 74-59.",
    "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401906766",
    "why": "It is Alabama's only win so far on an opponent's home court."
-  },
-  {
-   "date": "2026-12-12",
-   "headline": "Aden Holloway erupts for 30 as Alabama weathers Hall's 40, upsets St. John's",
-   "source": "ESPN",
-   "summary": "Alabama beat No. 7 St. John's 90-83 in Birmingham to end a three-game losing streak. Aden Holloway scored a career-high 30 points and Amari Allen added 25. Keyshawn Hall had 40 for St. John's and cut the lead to one with under eight minutes left. Holloway then scored 11 of Alabama's next 14 points to put it away.",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50764522/aden-holloway-drops-career-best-30-alabama-upsets-st-johns",
-   "why": "This is the best win Alabama has, and it will count in March."
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "No. 1 Houston fends off Alabama behind Dedan Thomas' 26 second-half points",
-   "source": "ESPN",
-   "summary": "Top-ranked Houston beat Alabama 84-78 at Madison Square Garden in New York. Dedan Thomas Jr. scored all 26 of their points after halftime. Alabama missed 18 threes in a row at one point but still got within five late. Aden Holloway scored 20, and Amari Allen had 15 points and 10 rebounds. It was Alabama's third straight loss.",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50727511/dedan-thomas-scores-26-no-1-houston-fends-alabama",
-   "why": "Alabama hung with the No. 1 team even on a cold shooting night."
   }
  ],
  "nextGame": {
-  "brief": "Alabama is back home for the first time since Nov. 17 to face Samford on Tuesday night. ESPN's computer gives the Tide a 97 percent chance to win. Samford is not a pushover, though. It won 92-81 at Georgia Tech in November and also has a road win at UAB. Alabama is favored by 25.5 points, so oddsmakers expect a blowout.",
-  "date": "2026-12-29",
-  "homeAway": "home",
-  "opponent": "Samford Bulldogs",
-  "opponentRecord": "8-5",
-  "stakes": "Last tune-up before SEC play starts Jan. 2 at Mississippi State.",
-  "time": "10:00 PM ET",
+  "brief": "Alabama opens SEC play at Mississippi State, which is 10-4 and unbeaten at home. Guard Josh Hubbard is one of the league's best scorers at 18.2 points a game. The big question is whether Amari Allen can play on his sprained ankle. He leads Alabama in rebounds and assists. Alabama has lost five of its last nine games, so a road win would settle some nerves.",
+  "date": "2027-01-02",
+  "homeAway": "away",
+  "opponent": "Mississippi State Bulldogs",
+  "opponentRecord": "10-4",
+  "stakes": "The SEC opener on the road, with unbeaten LSU waiting three days later.",
+  "time": "6:00 PM ET",
   "tv": "SEC Network",
-  "venue": "Coleman Coliseum",
-  "city": "Tuscaloosa, AL",
+  "venue": "Humphrey Coliseum",
+  "city": "Starkville, MS",
   "keysUs": [
-   "Win the boards after losing them 40-26 to Iowa.",
-   "Guard the paint. Samford makes 62 percent of its two-point shots.",
-   "Make free throws. Alabama was 10 of 17 in the last game."
+   "Contain Josh Hubbard, who scores 18.2 points a game.",
+   "Keep rebounding. Alabama won the boards 46-32 against Samford after a bad night against Iowa.",
+   "Get Amari Allen back, or get another big game from Anderson Diaz."
   ],
   "keysThem": [
-   "Get Cooper Noard going. They lead Samford with 17.5 points a game.",
-   "Keep taking care of the ball. Samford turns it over fewer than 10 times a game.",
-   "Run Alabama off the three-point line. The Tide make almost 12 threes a game."
+   "Run everything through Josh Hubbard.",
+   "Pound the boards with Tristan Reed, who averages 8.1 rebounds.",
+   "Protect the home floor. Mississippi State is 7-0 there."
   ],
-  "odds": {
-   "asOf": "2026-12-29",
-   "books": [
-    {
-     "asOf": "2026-12-29",
-     "book": "DraftKings",
-     "moneyline": "-8700",
-     "spread": "ALA -25.5",
-     "total": "168.5",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906768",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "ALA -8700",
-    "spread": "ALA -25.5",
-    "total": "168.5"
-   },
-   "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906768"
-  },
+  "odds": null,
   "watch": [
    {
     "name": "SEC Network",
@@ -373,22 +353,22 @@
     }
    ],
    "role": "Senior guard, top scorer and deadliest shooter.",
-   "statline": "16.7 points per game",
+   "statline": "17.2 points, 3.6 assists per game",
    "stats": [
     {
      "label": "PPG",
      "rank": "1st on team",
-     "value": "16.7"
+     "value": "17.2"
     },
     {
      "label": "3PT%",
-     "rank": "37 of 73",
-     "value": "50.7"
+     "rank": "40 of 82",
+     "value": "48.8"
     },
     {
      "label": "APG",
      "rank": "2nd on team",
-     "value": "3.5"
+     "value": "3.6"
     },
     {
      "label": "Season high",
@@ -447,17 +427,17 @@
     }
    ],
    "role": "Senior big who can shoot. Transferred from Boise State.",
-   "statline": "9.8 points, 4.3 rebounds per game",
+   "statline": "9.6 points, 4.6 rebounds per game",
    "stats": [
     {
      "label": "PPG",
-     "rank": "3rd on team",
-     "value": "9.8"
+     "rank": "4th on team",
+     "value": "9.6"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "4.3"
+     "value": "4.6"
     },
     {
      "label": "Season high",
@@ -481,17 +461,17 @@
     }
    ],
    "role": "Freshman scorer who gets to the free throw line.",
-   "statline": "9.7 points, 4.2 rebounds per game",
+   "statline": "10.2 points, 4.6 rebounds per game",
    "stats": [
     {
      "label": "PPG",
-     "rank": "4th on team",
-     "value": "9.7"
+     "rank": "3rd on team",
+     "value": "10.2"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "4.2"
+     "value": "4.6"
     },
     {
      "label": "Season high",
@@ -511,22 +491,22 @@
     }
    ],
    "role": "Senior center who finishes inside. Transferred from Kentucky.",
-   "statline": "9.3 points, 4.4 rebounds per game",
+   "statline": "9.4 points, 4.7 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": "5th on team",
-     "value": "9.3"
+     "value": "9.4"
     },
     {
      "label": "RPG",
      "rank": "2nd on team",
-     "value": "4.4"
+     "value": "4.7"
     },
     {
      "label": "FG%",
-     "rank": "50 of 93",
-     "value": "53.8"
+     "rank": "54 of 99",
+     "value": "54.5"
     }
    ]
   },
@@ -541,32 +521,32 @@
     }
    ],
    "role": "Sophomore forward who has started eight games.",
-   "statline": "7.8 points, 3.4 rebounds per game",
+   "statline": "7.6 points, 3.2 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "7.8"
+     "value": "7.6"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "3.4"
+     "value": "3.2"
     },
     {
      "label": "Last game",
      "rank": null,
-     "value": "4 pts"
+     "value": "5 pts"
     }
    ]
   }
  ],
- "pulse": 50,
+ "pulse": 54,
  "pulseWord": "Shaky",
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Lost to Iowa 76-69 on Dec. 21 in Des Moines. Amari Allen scored 23, but Iowa won the rebounding battle 40-26."
+   "text": "Beat Samford 82-64 at home on Tuesday. Aden Holloway scored 22 and Anderson Diaz had a career-high 21 in place of the injured Amari Allen."
   },
   {
    "tag": "RESULT",
@@ -574,11 +554,11 @@
   },
   {
    "tag": "INJURIES",
-   "text": "Tarris Bouie, Keitenn Bristow, Jaxon Richardson and Jamarion Davis-Fleming all missed the last two games."
+   "text": "Amari Allen missed Tuesday's game with a sprained ankle. Coach Nate Oats does not think it is serious, but Allen's status for Saturday is undecided. Jaxon Richardson and Jamarion Davis-Fleming returned."
   },
   {
    "tag": "SCHEDULE",
-   "text": "SEC play opens Jan. 2 at 9-4 Mississippi State. Unbeaten LSU, ranked No. 4, comes to Tuscaloosa three days later."
+   "text": "SEC play opens Saturday at 10-4 Mississippi State. Unbeaten LSU, ranked No. 4, comes to Tuscaloosa on Tuesday, Jan. 5."
   },
   {
    "tag": "RECRUITING",
@@ -586,12 +566,12 @@
   },
   {
    "tag": "TREND",
-   "text": "Alabama scores 88.6 points a game but gives up 82.8. It has allowed at least 83 in eight of its 13 games."
+   "text": "Alabama scores 88.1 points a game but gives up 81.4. Holding Samford to 64 was a step forward."
   }
  ],
  "ranking": "No. 30 ESPN BPI (Dec. 23)",
- "record": "8-5",
- "recordDetail": "0-0 SEC, 5-0 at home",
+ "record": "9-5",
+ "recordDetail": "0-0 SEC, 6-0 at home",
  "rivals": [
   {
    "line": "Alabama beat you twice last season, 96-92 at your place and 96-84 in Tuscaloosa. See you there Jan. 30.",
@@ -610,9 +590,9 @@
   }
  ],
  "sayThis": [
-  "Aden Holloway is making half their threes. That is 37 of 73.",
+  "Aden Holloway is making almost half his threes. That is 40 of 82.",
   "The losses are Baylor, Miami twice, No. 1 Houston and Iowa. None of them came at home.",
-  "Offense is not the problem. Alabama gives up almost 83 points a game.",
+  "Offense is not the problem. Alabama gives up more than 81 points a game.",
   "They beat No. 7 St. John's even though Keyshawn Hall scored 40."
  ],
  "schedule": [
@@ -737,8 +717,8 @@
    "date": "2026-12-29",
    "homeAway": "home",
    "opponent": "Samford",
-   "result": null,
-   "score": null,
+   "result": "W",
+   "score": "82-64",
    "time": "10:00 PM ET",
    "tv": "SEC Network",
    "watch": [
@@ -1291,7 +1271,7 @@
    "city": "Auburn, AL"
   }
  ],
- "seasonLabel": "2026-27 season, one game before SEC play",
+ "seasonLabel": "2026-27 season, SEC play starts Jan. 2",
  "sources": [
   {
    "title": "2026-27 schedule (ESPN)",
@@ -1355,94 +1335,94 @@
   "group": "SEC (before league play)",
   "rows": [
    {
-    "team": "Texas",
+    "team": "LSU",
     "values": [
      "0-0",
      "13-0"
+    ]
+   },
+   {
+    "team": "Texas",
+    "values": [
+     "0-0",
+     "14-0"
     ]
    },
    {
     "team": "Vanderbilt",
     "values": [
      "0-0",
-     "13-0"
-    ]
-   },
-   {
-    "team": "LSU",
-    "values": [
-     "0-0",
-     "12-0"
+     "14-0"
     ]
    },
    {
     "team": "Ole Miss",
     "values": [
      "0-0",
-     "12-1"
+     "13-1"
     ]
    },
    {
     "team": "Texas A&M",
     "values": [
      "0-0",
-     "12-1"
+     "13-1"
     ]
    },
    {
     "team": "Florida",
     "values": [
      "0-0",
-     "11-2"
+     "12-2"
     ]
    },
    {
     "team": "South Carolina",
     "values": [
      "0-0",
-     "11-2"
+     "12-2"
     ]
    },
    {
     "team": "Georgia",
     "values": [
      "0-0",
-     "10-3"
+     "11-3"
     ]
    },
    {
     "team": "Kentucky",
     "values": [
      "0-0",
-     "10-3"
+     "11-3"
     ]
    },
    {
     "team": "Tennessee",
     "values": [
      "0-0",
-     "10-3"
+     "11-3"
     ]
    },
    {
     "team": "Arkansas",
     "values": [
      "0-0",
-     "9-4"
+     "10-4"
     ]
    },
    {
     "team": "Auburn",
     "values": [
      "0-0",
-     "9-4"
+     "10-4"
     ]
    },
    {
     "team": "Mississippi State",
     "values": [
      "0-0",
-     "9-4"
+     "10-4"
     ]
    },
    {
@@ -1450,14 +1430,14 @@
     "us": true,
     "values": [
      "0-0",
-     "8-5"
+     "9-5"
     ]
    },
    {
     "team": "Oklahoma",
     "values": [
      "0-0",
-     "8-5"
+     "9-5"
     ]
    },
    {
@@ -1469,7 +1449,7 @@
    }
   ]
  },
- "streak": "L1",
+ "streak": "W1",
  "teamStats": [
   {
    "confOf": 16,
@@ -1479,7 +1459,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "88.6"
+   "value": "88.1"
   },
   {
    "confOf": 16,
@@ -1489,7 +1469,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "82.8"
+   "value": "81.4"
   },
   {
    "confOf": 16,
@@ -1543,8 +1523,8 @@
   }
  ],
  "tier": "Bubble",
- "tldr": "Alabama is 8-5. It beat No. 7 St. John's but has lost five of its last eight, including 76-69 to Iowa. SEC play starts Jan. 2 at Mississippi State.",
- "updatedAt": "2026-12-29",
+ "tldr": "Alabama is 9-5 after beating Samford 82-64 on Tuesday without injured star Amari Allen. SEC play starts Saturday at Mississippi State.",
+ "updatedAt": "2026-12-30",
  "contracts": {
   "asOf": "2026-12-26",
   "note": "Alabama does not publish what it pays players. Only Amari Allen had a published value, and it is an outside estimate and not an actual contract.",
@@ -1867,16 +1847,16 @@
   "coaches": {
    "Nate Oats": {
     "hometown": "Watertown, Wisconsin",
-    "recordHere": "178-78 since 2019",
+    "recordHere": "179-78 since 2019",
     "careerPro": null,
-    "careerCollege": "274-121 as a college head coach",
+    "careerCollege": "275-121 as a college head coach",
     "postseason": "Six straight NCAA tournament trips here, with a 13-6 record. Four straight Sweet 16s and the 2024 Final Four.",
     "stops": [
      {
       "years": "2019-present",
       "team": "Alabama",
       "role": "Head coach",
-      "record": "178-78",
+      "record": "179-78",
       "note": "Final Four in 2024"
      },
      {
@@ -2622,8 +2602,8 @@
      "homeAway": "home",
      "venue": "Coleman Coliseum",
      "city": "Tuscaloosa, AL",
-     "time": "10:00 PM ET",
-     "tv": "SEC Network"
+     "result": "W",
+     "score": "82-64"
     },
     {
      "date": "2027-01-02",

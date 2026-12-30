@@ -5,7 +5,7 @@
   "hotSeat": "Safe, two straight NCAA Tournament trips",
   "name": "Mike White",
   "note": "In his fifth season in Athens. His extension, announced in September 2025, adds a $100,000 raise every year.",
-  "recordHere": "88-60",
+  "recordHere": "89-60",
   "salary": "About $4.0M for 2026-27 (contract via AJC)",
   "salaryRank": null,
   "since": "2022",
@@ -130,26 +130,26 @@
  ],
  "id": "uga-bb",
  "lastGame": {
-  "date": "2026-12-20",
+  "date": "2026-12-29",
   "homeAway": "home",
-  "opponent": "Gardner-Webb Runnin' Bulldogs",
+  "opponent": "North Florida Ospreys",
   "performers": [
    {
-    "line": "20 pts (season high), 7-of-10 shooting",
-    "name": "Marcus Millender"
+    "line": "21 points, 6 rebounds",
+    "name": "Kanon Catchings"
    },
    {
-    "line": "12 pts, first 7 of the game",
-    "name": "Kareem Stagg"
+    "line": "17 points, 6 assists",
+    "name": "Blue Cain"
    },
    {
-    "line": "10 pts each",
-    "name": "Blue Cain and Kanon Catchings"
+    "line": "16 points, 5 assists, 4 steals, 4 threes",
+    "name": "Freddie Dilione V"
    }
   ],
   "result": "W",
-  "score": "71-50",
-  "summary": "Georgia hit 12 threes, had 11 steals and won inside 26-12, but lost the rebounding battle 37-27."
+  "score": "106-61",
+  "summary": "Georgia led by 12 at halftime and blew it open with a 12-0 run early in the second half. The Bulldogs made 18 threes and had 18 steals."
  },
  "leagueTalk": [
   "Texas and Vanderbilt are both 13-0 and LSU is 11-0, so three SEC teams are still unbeaten.",
@@ -193,6 +193,14 @@
  },
  "news": [
   {
+   "date": "2026-12-29",
+   "headline": "Kanon Catchings scores 21 in Georgia's 106-61 win over North Florida",
+   "source": "AP via ESPN",
+   "summary": "Georgia finished its warm-up schedule with a 106-61 rout of North Florida. Kanon Catchings scored 21, Blue Cain added 17 and Freddie Dilione V had 16. The Bulldogs set season highs with 26 assists and 18 steals. They are 44-0 at home against teams from outside the SEC under Mike White.",
+   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401906790",
+   "why": "Georgia heads into SEC play on a four-game winning streak."
+  },
+  {
    "date": "2026-12-20",
    "headline": "Marcus Millender scores 20 on 7-of-10 shooting, Georgia beats Gardner-Webb 71-50",
    "source": "AP via ABC News",
@@ -223,63 +231,35 @@
    "summary": "No. 6 Duke beat Georgia 74-63 at Madison Square Garden in New York. Duke freshman Joaquim Boumtje Boumtje had 21 points and 11 rebounds, his first double-double. Kanon Catchings led Georgia with 15 points and Blue Cain had 13. The Bulldogs were within three at halftime, but they made only 20 of 61 shots and were outrebounded 47-31. Georgia has won all three games it has played since.",
    "url": "https://abc11.com/post/boumtje-leads-no-6-duke-past-georgia-74-63-jimmy-classic-msg-5th-straight-win/20135708/",
    "why": "Georgia hung around with a top-10 team but was beaten badly on the boards."
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "Where every SEC team ranks in the initial NET rankings for 2026-27",
-   "source": "Saturday Down South",
-   "summary": "Georgia came in at No. 74 when the NCAA released its first NET rankings of the season on Dec. 7. The NET is the computer rating that helps the selection committee pick and seed teams for March Madness. A spot in the 70s usually leaves a team with work to do. The good news is that the rating updates all season, and the SEC schedule offers plenty of chances to climb, starting Jan. 2 at Ole Miss.",
-   "url": "https://www.saturdaydownsouth.com/news/college-basketball/where-every-sec-team-ranks-in-the-initial-net-rankings-for-2026-27/",
-   "why": "This is the number to watch if Georgia wants a third straight NCAA Tournament trip."
   }
  ],
  "nextGame": {
-  "brief": "Georgia closes its holiday homestand against North Florida on Tuesday night. The Bulldogs have won 44 straight home games against non-conference teams and beat the Ospreys 90-77 in their 2024 meeting. The thing to watch is rebounding, because SEC play starts four days later at Ole Miss. Georgia is favored by 25.5 points, so it is expected to win easily.",
-  "date": "2026-12-29",
-  "homeAway": "home",
+  "brief": "This is where the season gets serious. Ole Miss is 13-1, ranked No. 19 and has not lost at home. Its last five wins all came by 18 points or more. Corey Stephenson leads a balanced offense with 14 points a game, and guard Adam Clark sets it up. All three of Georgia's losses came away from home, so this is a real test before No. 2 Texas visits on Jan. 5.",
+  "date": "2027-01-02",
+  "homeAway": "away",
   "keysThem": [
-   "Attack the glass, where Georgia just got beaten by a 4-10 team.",
-   "Take care of the ball. Georgia had 11 steals in its last game.",
-   "Run shooters off the line. Georgia made 12 threes against Gardner-Webb."
+   "Share the scoring. Corey Stephenson leads the team, but with only 14.3 points a game.",
+   "Let Adam Clark run the offense. He averages 5.3 assists.",
+   "Feed off the home crowd. Ole Miss is 7-0 at home."
   ],
   "keysUs": [
-   "Win the boards after losing them 37-27 to Gardner-Webb.",
-   "Keep moving the ball. Georgia had 17 assists on 26 baskets last time out.",
-   "Defend with effort for 40 minutes, which is what White asked for."
+   "Handle the road. All three losses came away from Athens, though Georgia did win at North Carolina.",
+   "Get Kanon Catchings good looks. He leads Georgia with 16.4 points a game.",
+   "Keep forcing mistakes. Georgia had 18 steals against North Florida."
   ],
-  "odds": {
-   "asOf": "2026-12-29",
-   "books": [
-    {
-     "asOf": "2026-12-29",
-     "book": "DraftKings",
-     "moneyline": "-6400",
-     "spread": "UGA -25.5",
-     "total": "168.5",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906790",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "UGA -6400",
-    "spread": "UGA -25.5",
-    "total": "168.5"
-   },
-   "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906790"
-  },
-  "opponent": "North Florida Ospreys",
-  "opponentRecord": "9-6",
-  "stakes": "Last tune-up before SEC play starts Jan. 2 at Ole Miss.",
-  "time": "7:00 PM ET",
-  "tv": "SEC Network+",
-  "venue": "Stegeman Coliseum",
-  "city": "Athens, GA",
+  "odds": null,
+  "opponent": "Ole Miss Rebels",
+  "opponentRecord": "13-1",
+  "stakes": "The SEC opener, and a chance for a big road win against a ranked team.",
+  "time": "1:00 PM ET",
+  "tv": "SEC Network",
+  "venue": "The Sandy and John Black Pavilion",
+  "city": "Oxford, MS",
   "watch": [
    {
-    "name": "SEC Network+",
-    "kind": "Streaming",
-    "note": "Online only, shown inside the ESPN app"
+    "name": "SEC Network",
+    "kind": "TV",
+    "note": "Cable, satellite or live TV streaming"
    },
    {
     "name": "ESPN app",
@@ -349,17 +329,17 @@
     }
    ],
    "role": "Junior forward and Georgia's leading scorer.",
-   "statline": "16.1 points per game",
+   "statline": "16.4 points, 5.9 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": "1st on team",
-     "value": "16.1"
+     "value": "16.4"
     },
     {
-     "label": "RPG (first 9 games)",
+     "label": "RPG",
      "rank": null,
-     "value": "6.6"
+     "value": "5.9"
     },
     {
      "label": "Season high",
@@ -379,15 +359,15 @@
     }
    ],
    "role": "Senior guard and second scoring option.",
-   "statline": "14.4 points per game",
+   "statline": "14.6 points, 5.1 rebounds, 3.1 assists per game",
    "stats": [
     {
      "label": "PPG",
      "rank": "2nd on team",
-     "value": "14.4"
+     "value": "14.6"
     },
     {
-     "label": "APG (first 9 games)",
+     "label": "APG",
      "rank": null,
      "value": "3.1"
     }
@@ -408,12 +388,12 @@
     }
    ],
    "role": "Senior point guard who runs the offense.",
-   "statline": "3.0 assists per game",
+   "statline": "12.3 points, 3.1 assists per game",
    "stats": [
     {
      "label": "APG",
      "rank": null,
-     "value": "3.0"
+     "value": "3.1"
     },
     {
      "label": "Season high",
@@ -433,17 +413,17 @@
     }
    ],
    "role": "Sophomore starter who finishes at the rim.",
-   "statline": "9.4 points per game through 9 team games",
+   "statline": "9.5 points per game",
    "stats": [
     {
-     "label": "PPG (early season)",
+     "label": "PPG",
      "rank": null,
-     "value": "9.4"
+     "value": "9.5"
     },
     {
      "label": "Last game",
      "rank": null,
-     "value": "12 pts"
+     "value": "3 pts"
     }
    ]
   },
@@ -458,17 +438,17 @@
     }
    ],
    "role": "Senior transfer from Ole Miss and the top rebounder.",
-   "statline": "5.2 points, 6.3 rebounds per game through 9 games",
+   "statline": "4.8 points, 5.8 rebounds per game",
    "stats": [
     {
-     "label": "RPG (first 9 games)",
+     "label": "RPG",
      "rank": null,
-     "value": "6.3"
+     "value": "5.8"
     },
     {
-     "label": "PPG (first 9 games)",
+     "label": "PPG",
      "rank": null,
-     "value": "5.2"
+     "value": "4.8"
     },
     {
      "label": "FG%",
@@ -478,12 +458,12 @@
    ]
   }
  ],
- "pulse": 60,
- "pulseWord": "Steady",
+ "pulse": 66,
+ "pulseWord": "Rising",
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Beat Gardner-Webb 71-50 on Dec. 20. Marcus \"Smurf\" Millender scored a season-high 20 and Georgia hit 12 of 27 threes."
+   "text": "Beat North Florida 106-61 on Tuesday. Kanon Catchings scored 21 and Blue Cain had 17. Georgia set season highs with 26 assists and 18 steals."
   },
   {
    "tag": "RECRUITING",
@@ -491,7 +471,7 @@
   },
   {
    "tag": "SCHEDULE",
-   "text": "SEC play opens Jan. 2 at 11-1 Ole Miss. Unbeaten Texas, ranked No. 2, comes to Athens right after that."
+   "text": "SEC play opens Saturday at 13-1 Ole Miss, ranked No. 19. Unbeaten Texas, ranked No. 2, comes to Athens on Tuesday, Jan. 5."
   },
   {
    "tag": "RESULT",
@@ -503,12 +483,12 @@
   },
   {
    "tag": "COACHING",
-   "text": "White was not happy after the last win. Gardner-Webb, a 4-10 team, beat Georgia 37-27 on the boards."
+   "text": "Coach Mike White had called out the team's rebounding and effort after the previous win. Georgia answered by winning the boards 43-32."
   }
  ],
  "ranking": "No. 70 NET (Dec. 23)",
- "record": "10-3",
- "recordDetail": "0-0 SEC, 11 straight home wins",
+ "record": "11-3",
+ "recordDetail": "0-0 SEC, 12 straight home wins",
  "rivals": [
   {
    "line": "That is four in a row for Georgia, including the one in your own gym in November.",
@@ -529,7 +509,7 @@
  "sayThis": [
   "Georgia won at North Carolina, 78-70. That is the win that will matter in March.",
   "All three losses came away from home: Cincinnati by two, then UCF and Duke by double digits.",
-  "Rebounding is the worry. Gardner-Webb, a 4-10 team, beat Georgia on the glass 37-27.",
+  "Rebounding was the worry, but Georgia won that battle 43-32 against North Florida. Ole Miss will be a much tougher check.",
   "AJ Williams is a huge get. He is a consensus top-five recruit and he chose Georgia over BYU and Auburn."
  ],
  "schedule": [
@@ -580,8 +560,8 @@
    "date": "2026-12-29",
    "homeAway": "home",
    "opponent": "North Florida",
-   "result": null,
-   "score": null,
+   "result": "W",
+   "score": "106-61",
    "time": "7:00 PM ET",
    "tv": "SEC Network+",
    "venue": "Stegeman Coliseum",
@@ -1134,7 +1114,7 @@
    ]
   }
  ],
- "seasonLabel": "2026-27 season, one game before SEC play",
+ "seasonLabel": "2026-27 season, SEC play starts Jan. 2",
  "sources": [
   {
    "title": "Georgia basketball wins, but Mike White wants more before SEC play (AJC)",
@@ -1186,52 +1166,52 @@
   "group": "SEC (before league play)",
   "rows": [
    {
-    "team": "Texas",
+    "team": "LSU",
     "values": [
      "0-0",
      "13-0"
+    ]
+   },
+   {
+    "team": "Texas",
+    "values": [
+     "0-0",
+     "14-0"
     ]
    },
    {
     "team": "Vanderbilt",
     "values": [
      "0-0",
-     "13-0"
-    ]
-   },
-   {
-    "team": "LSU",
-    "values": [
-     "0-0",
-     "11-0"
-    ]
-   },
-   {
-    "team": "Texas A&M",
-    "values": [
-     "0-0",
-     "12-1"
+     "14-0"
     ]
    },
    {
     "team": "Ole Miss",
     "values": [
      "0-0",
-     "11-1"
+     "13-1"
+    ]
+   },
+   {
+    "team": "Texas A&M",
+    "values": [
+     "0-0",
+     "13-1"
     ]
    },
    {
     "team": "Florida",
     "values": [
      "0-0",
-     "11-2"
+     "12-2"
     ]
    },
    {
     "team": "South Carolina",
     "values": [
      "0-0",
-     "10-2"
+     "12-2"
     ]
    },
    {
@@ -1239,78 +1219,78 @@
     "us": true,
     "values": [
      "0-0",
-     "10-3"
-    ]
-   },
-   {
-    "team": "Tennessee",
-    "values": [
-     "0-0",
-     "10-3"
+     "11-3"
     ]
    },
    {
     "team": "Kentucky",
     "values": [
      "0-0",
-     "9-3"
+     "11-3"
     ]
    },
    {
-    "team": "Mississippi State",
+    "team": "Tennessee",
     "values": [
      "0-0",
-     "9-4"
+     "11-3"
     ]
    },
    {
     "team": "Arkansas",
     "values": [
      "0-0",
-     "8-4"
+     "10-4"
     ]
    },
    {
     "team": "Auburn",
     "values": [
      "0-0",
-     "8-4"
+     "10-4"
     ]
    },
    {
-    "team": "Oklahoma",
+    "team": "Mississippi State",
     "values": [
      "0-0",
-     "8-4"
+     "10-4"
     ]
    },
    {
     "team": "Alabama",
     "values": [
      "0-0",
-     "8-5"
+     "9-5"
+    ]
+   },
+   {
+    "team": "Oklahoma",
+    "values": [
+     "0-0",
+     "9-5"
     ]
    },
    {
     "team": "Missouri",
     "values": [
      "0-0",
-     "7-6"
+     "8-6"
     ]
    }
   ]
  },
- "streak": "W3",
+ "streak": "W4",
  "teamStats": [
   {
    "confOf": 16,
    "confRank": null,
    "confScope": "SEC",
-   "label": "Points per game (first 9 games)",
+   "label": "Points per game",
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "83.0"
+   "value": "83.5"
   },
   {
    "confOf": 16,
@@ -1340,7 +1320,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "11"
+   "value": "12"
   },
   {
    "confOf": 16,
@@ -1364,8 +1344,8 @@
   }
  ],
  "tier": "Bubble",
- "tldr": "Georgia is 10-3 with a big win at North Carolina, but lost to Cincinnati, UCF and Duke. SEC play starts Jan. 2 at Ole Miss.",
- "updatedAt": "2026-12-29",
+ "tldr": "Georgia is 11-3 after a 106-61 win over North Florida on Tuesday. The real test starts Saturday, when SEC play opens at 13-1 Ole Miss.",
+ "updatedAt": "2026-12-30",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Georgia does not publish what it pays players. Only two players had a published value, and both are outside estimates and not actual contracts.",
@@ -1700,16 +1680,16 @@
   "coaches": {
    "Mike White": {
     "hometown": "Dunedin, Florida",
-    "recordHere": "88-60 since 2022",
+    "recordHere": "89-60 since 2022",
     "careerPro": null,
-    "careerCollege": "331-188 as a college head coach",
+    "careerCollege": "332-188 as a college head coach",
     "postseason": "Two NCAA tournament trips here, both first-round losses. 6-6 all-time in the NCAA tournament.",
     "stops": [
      {
       "years": "2022-present",
       "team": "Georgia",
       "role": "Head coach",
-      "record": "88-60",
+      "record": "89-60",
       "note": "NCAA tournament in 2025 and 2026"
      },
      {
@@ -2583,8 +2563,8 @@
      "homeAway": "home",
      "venue": "Stegeman Coliseum",
      "city": "Athens, GA",
-     "time": "7:00 PM ET",
-     "tv": "SECN+"
+     "result": "W",
+     "score": "106-61"
     },
     {
      "date": "2027-01-02",
@@ -2601,7 +2581,8 @@
      "homeAway": "home",
      "venue": "Stegeman Coliseum",
      "city": "Athens, GA",
-     "time": "9:00 PM ET"
+     "time": "9:00 PM ET",
+     "tv": "ESPNU"
     },
     {
      "date": "2027-01-09",
