@@ -384,6 +384,22 @@
  },
  "news": [
   {
+   "date": "2026-12-30",
+   "headline": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17",
+   "source": "ESPN",
+   "summary": "Bijan Robinson says he will play Sunday against New Orleans. He practiced fully Wednesday after missing the Tampa Bay loss with a knee injury, his first missed game of the season. Receiver Drake London was limited in practice and is still in the concussion protocol.",
+   "url": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
+   "why": "The Falcons ran for only 33 yards without him."
+  },
+  {
+   "date": "2026-12-30",
+   "headline": "Falcons promote QB Daniel Jones to 53-man roster",
+   "source": "Field Level Media",
+   "summary": "Atlanta signed Daniel Jones to its main roster Wednesday. He had been on the practice squad and had used up the number of times a team can call a player up from it. He is expected to make his second start Sunday. The open spot came from defensive back Billy Bowman Jr. going on injured reserve.",
+   "url": "https://fieldlevelmedia.com/news/falcons-promote-qb-daniel-jones-to-53-man-roster/",
+   "why": "It clears the way for Jones to finish the season as the starter."
+  },
+  {
    "date": "2026-12-28",
    "headline": "Stefanski: Bijan and London will play if healthy",
    "source": "NBC Sports",
@@ -406,26 +422,10 @@
    "summary": "Tampa Bay beat Atlanta 26-9 for its second win over the Falcons this season. Baker Mayfield completed his first 14 passes, and Sean Tucker ran for 125 yards. Atlanta gained just 199 yards, its fewest of the season, and never reached the end zone. Jake Moody's 64-yard field goal is the longest in Falcons history.",
    "url": "https://www.espn.com/nfl/recap?gameId=401873146",
    "why": "The loss moved Atlanta up to around the No. 7 draft pick."
-  },
-  {
-   "date": "2026-12-26",
-   "headline": "Falcons elevate QB Daniel Jones to active roster",
-   "source": "Southern Sports Today",
-   "summary": "Atlanta moved Daniel Jones up from the practice squad, the group of extra players who train with the team, so he can start Sunday against Tampa Bay. Receiver Antwane Wells Jr. came up too. It will be the first time Jones has played for the Falcons. Bijan Robinson and Drake London are both out.",
-   "url": "https://www.southernsportstoday.com/2026/12/26/falcons-elevate-qb-daniel-jones-to-active-roster/",
-   "why": "He is the fourth quarterback to start for Atlanta this season."
-  },
-  {
-   "date": "2026-12-25",
-   "headline": "Falcons without star RB Bijan Robinson, WR Drake London vs. Buccaneers",
-   "source": "ESPN",
-   "summary": "The Falcons ruled out Bijan Robinson and Drake London for Sunday's game against Tampa Bay. Robinson did not practice all week with a knee injury and will miss his first game of the season. London practiced on a limited basis but has not been cleared from his concussion. Defensive back Billy Bowman Jr. is out too.",
-   "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
-   "why": "Daniel Jones makes his first Atlanta start without the team's two best playmakers."
   }
  ],
  "nextGame": {
-  "brief": "Neither team can make the playoffs, but the Saints arrive hot. They have won two in a row and just beat Arizona 41-16 behind three touchdown passes from backup quarterback Spencer Rattler. Their usual starter, Tyler Shough, has been ruled out with a shoulder injury. Atlanta won the first meeting 45-24 in New Orleans on Oct. 5. Daniel Jones is expected to start again. New Orleans is favored by 3 points, so it is expected to win by about a field goal. Bijan Robinson and Drake London missed the last game, but the team says they will play if healthy.",
+  "brief": "Neither team can make the playoffs, but the Saints arrive hot. They have won two in a row and just beat Arizona 41-16 behind three touchdown passes from backup quarterback Spencer Rattler. Their usual starter, Tyler Shough, has been ruled out with a shoulder injury. Atlanta won the first meeting 45-24 in New Orleans on Oct. 5. Daniel Jones is expected to start again. New Orleans is favored by 2.5 points, so it is expected to win by about 2 or 3. Bijan Robinson says he will play after missing last week's loss. Drake London is still working his way back from a concussion.",
   "date": "2027-01-03",
   "homeAway": "home",
   "keysThem": [
@@ -439,22 +439,22 @@
    "Score touchdowns. The Falcons settled for three field goals last time."
   ],
   "odds": {
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "books": [
     {
-     "asOf": "2026-12-30",
+     "asOf": "2026-12-31",
      "book": "DraftKings",
-     "moneyline": "+130",
-     "spread": "ATL +3",
-     "total": "44.5",
+     "moneyline": "+119",
+     "spread": "ATL +2.5",
+     "total": "45.5",
      "url": "https://www.espn.com/nfl/game/_/gameId/401873164",
      "via": "ESPN"
     }
    ],
    "consensus": {
-    "moneyline": "ATL +130",
-    "spread": "ATL +3",
-    "total": "44.5"
+    "moneyline": "ATL +119",
+    "spread": "ATL +2.5",
+    "total": "45.5"
    },
    "source": "DraftKings line shown on ESPN",
    "sourceUrl": "https://www.espn.com/nfl/game/_/gameId/401873164"
@@ -775,7 +775,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Bijan Robinson (knee) and Drake London (concussion) will play Sunday if they are healthy, coach Kevin Stefanski said. Robinson is day to day, and the team expects to know more Wednesday."
+   "text": "Bijan Robinson practiced fully Wednesday and says he will play Sunday after missing one game with a knee injury. Drake London was limited and is still going through the concussion protocol."
   },
   {
    "tag": "PLAYOFFS",
@@ -783,7 +783,7 @@
   },
   {
    "tag": "ROSTER",
-   "text": "Daniel Jones is expected to start the final two games. He threw for 196 yards with one interception Sunday. Michael Penix Jr. (left shoulder) can return for the season finale at Carolina."
+   "text": "Daniel Jones was signed to the main 53-man roster Wednesday and is expected to start the final two games. Michael Penix Jr. (left shoulder) can return for the season finale at Carolina."
   },
   {
    "tag": "DRAFT",
@@ -1186,7 +1186,7 @@
  ],
  "tier": "Bottom tier",
  "tldr": "Atlanta is 4-11 in Kevin Stefanski's first year after a 26-9 home loss to Tampa Bay on Sunday. Daniel Jones did not lead a touchdown drive in his first start, but he keeps the job for the last two games.",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Most NFL contracts are public, and the pay shown is each player's 2026 salary cap charge unless the row says otherwise.",
@@ -1555,9 +1555,9 @@
     "name": "Daniel Jones",
     "pos": "QB",
     "salary": null,
-    "contract": "Practice squad deal, terms not reported",
+    "contract": "On the 53-man roster, terms not reported",
     "through": null,
-    "note": "Signed December 1 after leaving the Colts. Expected to start the final two games.",
+    "note": "Joined the practice squad December 1 after leaving the Colts. Signed to the main roster December 30.",
     "source": "AJC"
    },
    {
@@ -1666,7 +1666,7 @@
     "entered": "2019 draft, round 1, pick 6, Giants",
     "deal": {
      "years": "1 year",
-     "kind": "Practice squad deal, terms not reported"
+     "kind": "On the 53-man roster, terms not reported"
     },
     "source": {
      "title": "Duke Athletics",

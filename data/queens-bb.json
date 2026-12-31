@@ -234,7 +234,7 @@
   "venue": "Curry Arena",
   "city": "Charlotte, NC",
   "stakes": "First home game in two weeks, and a chance to bounce back before league play starts Jan. 9.",
-  "brief": "These two know each other well. Queens beat Austin Peay 90-83 in last season's ASUN semifinals, before the Governors left for the United Athletic Conference. This one does not count in the league standings. Guard Zyree Collins is the player to stop. Collins averages 23.7 points and just scored 32 against Lipscomb. Queens is 3-0 at home and Austin Peay is 0-5 on the road.",
+  "brief": "These two know each other well. Queens beat Austin Peay 90-83 in last season's ASUN semifinals, before the Governors left for the United Athletic Conference. This one does not count in the league standings. Guard Zyree Collins is the player to stop. Collins averages 23.7 points and just scored 32 against Lipscomb. Queens is 3-0 at home and Austin Peay is 0-5 on the road. Queens is favored by 6.5 points, so it is expected to win by about 6 or 7.",
   "keysUs": [
    "Make someone other than Zyree Collins beat you.",
    "Clean up the defensive glass after giving up 15 offensive rebounds at West Georgia.",
@@ -245,7 +245,27 @@
    "Win the boards with Rashaud Marshall, who leads the team at 6.7 rebounds a game.",
    "Slow the game down and hit some threes. They shoot just 25 percent from deep."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2026-12-31",
+   "books": [
+    {
+     "asOf": "2026-12-31",
+     "book": "DraftKings",
+     "moneyline": "-296",
+     "spread": "QUC -6.5",
+     "total": "163.5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917960",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "QUC -296",
+    "spread": "QUC -6.5",
+    "total": "163.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917960"
+  },
   "watch": [
    {
     "name": "ESPN+ (now also called ESPN Select)",
@@ -1246,7 +1266,7 @@
  ],
  "tier": "Conference favorite",
  "tldr": "Queens is 8-8 and was picked to win the ASUN. The offense is fun. The defense just gave up 63 points in one half and blew a 17-point lead at West Georgia.",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "contracts": {
   "asOf": "2026-12-26",
   "note": "Queens is a private school that does not publish what it pays players, and no outlet has reported figures for this roster. The list shows class year instead.",

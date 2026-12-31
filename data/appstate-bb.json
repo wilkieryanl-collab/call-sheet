@@ -213,7 +213,7 @@
   }
  ],
  "nextGame": {
-  "brief": "App State opens its Sun Belt home slate against Troy, which won the league's regular season last year but has started 0-2 in conference play and is 6-8 overall. Guard Jacoi Hutchinson leads the Trojans and scored 24 in their last league loss. Troy has been leaning on about seven players, so App State's depth could matter late. If the Mountaineers shoot even average, their defense should give them a real chance to start 2-0.",
+  "brief": "App State opens its Sun Belt home slate against Troy, which won the league's regular season last year but has started 0-2 in conference play and is 6-8 overall. Guard Jacoi Hutchinson leads the Trojans and scored 24 in their last league loss. Troy has been leaning on about seven players, so App State's depth could matter late. If the Mountaineers shoot even average, their defense should give them a real chance to start 2-0. App State is favored by 8.5 points, so it is expected to win by about 8 or 9.",
   "date": "2026-12-31",
   "homeAway": "home",
   "keysThem": [
@@ -226,7 +226,27 @@
    "Finish: they led Grambling State by 11 and lost.",
    "Get Lytch and the bigs going on the glass."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2026-12-31",
+   "books": [
+    {
+     "asOf": "2026-12-31",
+     "book": "DraftKings",
+     "moneyline": "-463",
+     "spread": "APP -8.5",
+     "total": "136.5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911957",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "APP -463",
+    "spread": "APP -8.5",
+    "total": "136.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911957"
+  },
   "opponent": "Troy",
   "opponentRecord": "6-8",
   "stakes": "Sun Belt home opener against last season's regular-season champion, now 0-2 in the league.",
@@ -1288,7 +1308,7 @@
  ],
  "tier": "Middle of the pack",
  "tldr": "App State is 9-5 and 1-0 in the Sun Belt. The defense travels, but a blown 11-point lead at Grambling State soured the final nonconference game.",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "App State does not publish what it pays players and no outlet has reported figures for this roster, so the list shows class year instead.",
@@ -2493,7 +2513,8 @@
      "homeAway": "away",
      "venue": "Chartway Arena",
      "city": "Norfolk, VA",
-     "time": "7:00 PM ET"
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-01-16",

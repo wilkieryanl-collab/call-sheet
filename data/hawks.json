@@ -273,6 +273,14 @@
  "news": [
   {
    "date": "2026-12-29",
+   "headline": "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
+   "source": "ESPN",
+   "summary": "Golden State agreed to a trade for Washington star Anthony Davis. The Wizards get Draymond Green, Kristaps Porzingis, Moses Moody and a first-round pick. Atlanta had been linked to Davis for weeks, and one report said the Hawks were in the mix before Washington took the Warriors' offer. Davis makes $58.4 million this season.",
+   "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+   "why": "Atlanta keeps its players and picks, and can still make a different move before Feb. 11."
+  },
+  {
+   "date": "2026-12-29",
    "headline": "Nickeil Alexander-Walker helps Hawks to 112-111 win over Bulls with 17-point fourth quarter",
    "source": "AP via ESPN",
    "summary": "The Hawks beat Chicago 112-111 to end a two-game losing streak. Nickeil Alexander-Walker scored 28 points, 17 of them in the fourth quarter. Dyson Daniels had 18 points and 15 rebounds. CJ McCollum played for the first time since mid-November and had 2 points in 18 minutes. Jalen Johnson was out again.",
@@ -286,14 +294,6 @@
    "summary": "The Hawks said Monday that Jalen Johnson has started working on the court again, but he is not ready to play. The team will check his sprained left ankle again in about 7 to 10 days. He has been out since Dec. 12. Guard CJ McCollum could be back sooner. He is questionable for Tuesday's game against Chicago after missing about six weeks with a calf strain.",
    "url": "https://sports.yahoo.com/nba/articles/jalen-johnson-miss-least-another-000031818.html",
    "why": "Atlanta has to get through at least a few more games without its best player."
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
-   "source": "ESPN",
-   "summary": "ESPN writes that a trade of Washington star Anthony Davis looks like a matter of when, not if. It lists Atlanta among five teams that could make a deal, along with Philadelphia, Golden State, Portland and Toronto. These are ideas from ESPN, not reported talks. The trade deadline is February 11.",
-   "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-   "why": "Atlanta keeps showing up on the short list for the biggest name on the market."
   },
   {
    "date": "2026-12-27",
@@ -313,7 +313,7 @@
   }
  ],
  "nextGame": {
-  "brief": "The Bucks have fallen apart. They are 5-29, have lost their last five games and are 1-16 on the road. Myles Turner (knee) and Jaime Jaquez Jr. (ankle) are out, and Ryan Rollins and Kyle Kuzma are day to day. Atlanta is still without Jalen Johnson and Aaron Wiggins, but CJ McCollum is back. Note the early start: 3:00 PM on New Year's Eve.",
+  "brief": "The Bucks have fallen apart. They are 5-29, have lost their last five games and are 1-16 on the road. Myles Turner, Jaime Jaquez Jr., Ryan Rollins and Kyle Kuzma are all out with injuries. Atlanta is favored by 10.5 points, so it is expected to win by about 10 or 11. Atlanta is still without Jalen Johnson and Aaron Wiggins, but CJ McCollum is back. Note the early start: 3:00 PM on New Year's Eve.",
   "date": "2026-12-31",
   "homeAway": "home",
   "keysThem": [
@@ -326,10 +326,30 @@
    "Keep taking the ball away. The Hawks had 17 steals against Chicago.",
    "Work CJ McCollum back in. He missed five of six shots in his first game since November."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2026-12-31",
+   "books": [
+    {
+     "asOf": "2026-12-31",
+     "book": "DraftKings",
+     "moneyline": "-438",
+     "spread": "ATL -10.5",
+     "total": "228.5",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910227",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "ATL -438",
+    "spread": "ATL -10.5",
+    "total": "228.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/nba/game/_/gameId/401910227"
+  },
   "opponent": "Milwaukee Bucks",
   "opponentRecord": "5-29",
-  "stakes": "Atlanta is tied with Detroit for 4th in the East. These are the games a good team has to win.",
+  "stakes": "Atlanta is 5th in the East, half a game behind Miami and Detroit. These are the games a good team has to win.",
   "time": "3:00 PM ET",
   "tv": "Atlanta News First",
   "venue": "State Farm Arena",
@@ -614,12 +634,12 @@
    "text": "CJ McCollum returned Tuesday after missing 17 games with a calf strain and played 18 minutes. Jalen Johnson (left ankle) and Aaron Wiggins (Achilles) will be checked again in about a week."
   },
   {
-   "tag": "NEXT UP",
-   "text": "Milwaukee visits Thursday at 3:00 PM ET, an early New Year's Eve start. The Bucks are 5-29, the worst record in the East, and 1-16 on the road. Dallas comes to town Saturday."
+   "tag": "TODAY",
+   "text": "Milwaukee visits today at 3:00 PM ET, an early New Year's Eve start. Atlanta is favored by 10.5 points, so it is expected to win by about 10 or 11. The Bucks are 5-29 and missing four regulars."
   },
   {
    "tag": "TRADE",
-   "text": "Anthony Davis' camp likes Atlanta, but Jake Fischer reports the Hawks have not firmly decided to chase the Wizards star, partly because of what his next contract would cost."
+   "text": "Anthony Davis is off the market. Washington agreed to send the star to Golden State on Tuesday for Draymond Green, Kristaps Porzingis, Moses Moody and a first-round pick. Atlanta had been linked to him for weeks."
   },
   {
    "tag": "INJURY",
@@ -654,7 +674,7 @@
   "This is a defense-first team now. They rank sixth in defensive rating, and Dyson Daniels leads the NBA in steals at about 2.9 per game.",
   "They play as fast as anyone, but shooting holds them back. Before their Dec 23 win over Detroit, they were last in the NBA at making three-pointers.",
   "Nickeil Alexander-Walker is the leading scorer at about 20 a night, and he has carried them while Jalen Johnson is out.",
-  "They have roughly $70 million in expiring contracts before the Feb 11 deadline, which is why their name is in the Anthony Davis rumors."
+  "They missed out on Anthony Davis, who went to Golden State. But they still have roughly $70 million in expiring contracts to trade before the Feb 11 deadline, so the shopping may not be over."
  ],
  "schedule": [
   {
@@ -1481,7 +1501,7 @@
    "url": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s"
   }
  ],
- "standing": "4th in East, 2nd in Southeast",
+ "standing": "5th in East, 2nd in Southeast",
  "standings": {
   "columns": [
    "W",
@@ -1495,9 +1515,9 @@
     "team": "Boston Celtics",
     "us": false,
     "values": [
-     "24",
+     "25",
      "8",
-     ".750",
+     ".758",
      "-"
     ]
    },
@@ -1506,9 +1526,9 @@
     "us": false,
     "values": [
      "22",
-     "11",
-     ".667",
-     "2.5"
+     "12",
+     ".647",
+     "3.5"
     ]
    },
    {
@@ -1518,7 +1538,17 @@
      "20",
      "13",
      ".606",
-     "4.5"
+     "5"
+    ]
+   },
+   {
+    "team": "Detroit Pistons",
+    "us": false,
+    "values": [
+     "20",
+     "13",
+     ".606",
+     "5"
     ]
    },
    {
@@ -1528,17 +1558,7 @@
      "19",
      "13",
      ".594",
-     "5"
-    ]
-   },
-   {
-    "team": "Detroit Pistons",
-    "us": false,
-    "values": [
-     "19",
-     "13",
-     ".594",
-     "5"
+     "5.5"
     ]
    },
    {
@@ -1548,16 +1568,16 @@
      "17",
      "15",
      ".531",
-     "7"
+     "7.5"
     ]
    },
    {
     "team": "New York Knicks",
     "us": false,
     "values": [
+     "17",
      "16",
-     "16",
-     ".500",
+     ".515",
      "8"
     ]
    },
@@ -1568,7 +1588,7 @@
      "15",
      "18",
      ".455",
-     "9.5"
+     "10"
     ]
    },
    {
@@ -1578,7 +1598,7 @@
      "15",
      "18",
      ".455",
-     "9.5"
+     "10"
     ]
    },
    {
@@ -1588,16 +1608,16 @@
      "14",
      "18",
      ".438",
-     "10"
+     "10.5"
     ]
    },
    {
     "team": "Toronto Raptors",
     "us": false,
     "values": [
-     "13",
+     "14",
      "19",
-     ".406",
+     ".424",
      "11"
     ]
    },
@@ -1606,9 +1626,9 @@
     "us": false,
     "values": [
      "13",
-     "19",
-     ".406",
-     "11"
+     "20",
+     ".394",
+     "12"
     ]
    },
    {
@@ -1618,7 +1638,7 @@
      "12",
      "21",
      ".364",
-     "12.5"
+     "13"
     ]
    },
    {
@@ -1626,9 +1646,9 @@
     "us": false,
     "values": [
      "12",
-     "21",
-     ".364",
-     "12.5"
+     "22",
+     ".353",
+     "13.5"
     ]
    },
    {
@@ -1638,7 +1658,7 @@
      "5",
      "29",
      ".147",
-     "20"
+     "20.5"
     ]
    }
   ]
@@ -1727,8 +1747,8 @@
   }
  ],
  "tier": "Playoff team",
- "tldr": "Atlanta edged Chicago 112-111 on Tuesday to end a two-game skid and move back to 4th in the East. CJ McCollum is back, but Jalen Johnson is still out.",
- "updatedAt": "2026-12-30",
+ "tldr": "Atlanta edged Chicago 112-111 on Tuesday to end a two-game skid and sits 5th in the East. CJ McCollum is back, Jalen Johnson is still out, and trade target Anthony Davis went to Golden State instead.",
+ "updatedAt": "2026-12-31",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "NBA salaries are widely tracked, but outlets differ slightly on a few players because of bonuses, and two-way pay was not listed.",
