@@ -1,18 +1,18 @@
 {
  "id": "wta",
  "kind": "tour",
- "updatedAt": "2026-12-31",
- "phase": "offseason",
- "seasonLabel": "Offseason, 2027 season starts Jan 1",
- "tldr": "The women's tour is on its short holiday break. Elena Rybakina won two majors and finished 2026 at No. 1, 19-year-old Mirra Andreeva is right behind her, and the 2027 season opens January 1 in Australia.",
+ "updatedAt": "2027-01-01",
+ "phase": "in-season",
+ "seasonLabel": "2027 season, week 1",
+ "tldr": "The 2027 season is under way in Australia. Elena Rybakina starts the year at No. 1, with 19-year-old Mirra Andreeva right behind her. The Australian Open begins January 17.",
  "quickHits": [
   {
    "tag": "No. 1",
    "text": "Elena Rybakina won the Australian Open and U.S. Open and ended the year at No. 1 for the first time."
   },
   {
-   "tag": "Next up",
-   "text": "The United Cup starts January 1 in Perth and Sydney. In U.S. time, the first matches are New Year's Eve at 9 PM ET."
+   "tag": "On now",
+   "text": "The United Cup, a mixed team event, runs through January 10. Coco Gauff leads the United States in Perth. Croatia, in the same group, won its opener behind Donna Vekic."
   },
   {
    "tag": "Americans",
@@ -27,8 +27,8 @@
    "text": "The WTA Finals move to Spectrum Center in Charlotte for 2027 through 2029, and the tour is moving its headquarters there too."
   },
   {
-   "tag": "Korea",
-   "text": "Mirra Andreeva won The Six, an exhibition in South Korea, by beating Aryna Sabalenka in straight sets in Sunday's final. The 19-year-old took home $500,000 and never lost a set."
+   "tag": "Next up",
+   "text": "The Brisbane International is next, with main draw matches starting January 3. Rybakina, Andreeva, Sabalenka, Swiatek and Pegula are all in the field."
   }
  ],
  "sayThis": [
@@ -45,6 +45,14 @@
   "Top players get a lighter load in 2027. Players in the top 50 must enter four WTA 500 events instead of six."
  ],
  "news": [
+  {
+   "date": "2027-01-01",
+   "headline": "United Cup 2027: Format, schedule, groups and everything you need to know",
+   "source": "WTA",
+   "summary": "The first event of the season has started in Perth and Sydney. Men and women play on the same national team. Coco Gauff leads the Americans and Belinda Bencic is back for Switzerland. Iga Swiatek skipped it to start her year in Brisbane. The final is January 10 in Sydney.",
+   "url": "https://www.wtatennis.com/news/4623639/united-cup-2027-preview-format-schedule-groups-and-everything-you-need-to-know",
+   "why": "It is the best early look at who is sharp before the Australian Open."
+  },
   {
    "date": "2026-12-27",
    "headline": "World No. 2 Andreeva defeats 3rd-ranked Sabalenka to win Korea exhibition",
@@ -76,14 +84,6 @@
    "url": "https://www.koreatimes.co.kr/sports/20261223/top-womens-tennis-stars-flocking-to-korea-for-christmas-weekend-exhibition",
    "summary": "Six of the biggest names in the sport are spending Christmas weekend in Incheon, South Korea, for a new exhibition called The Six. The field is Elena Rybakina, Mirra Andreeva, Aryna Sabalenka, Iga Swiatek, Naomi Osaka and Jasmine Paolini. Play runs December 25 to 27, and the winner takes home $500,000. Rybakina and Andreeva were reported as the top two seeds, with byes into Saturday's semifinals.",
    "why": "It is the last look at the top players before the season starts a week later."
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Serena Williams plans to make a big return in 2027",
-   "source": "Punto de Break",
-   "url": "https://www.puntodebreak.com/en/2026/12/22/serena-williams-plans-to-make-big-return-in-2027",
-   "summary": "Italian journalist Angelo Mangiante reports that Serena Williams will play doubles at the Australian Open with Linda Noskova, the reigning Wimbledon champion. The same report says she will team with her sister Venus at the Madrid Open and the French Open. Williams came out of retirement in June and played mixed doubles at the U.S. Open with Carlos Alcaraz. Neither she nor Noskova has confirmed the plan.",
-   "why": "A Serena return in Melbourne would be one of the biggest stories of the tournament."
   }
  ],
  "nextEvent": {

@@ -242,12 +242,12 @@
   }
  ],
  "nextGame": {
-  "brief": "FSU gets a week off before a two-game trip to California. Cal is 11-3 and has won four in a row, though against easy opponents. Guard Nojus Indrusaitis leads the Bears with 17 points a game. The big question is Sebastian Rancik's ankle. FSU just showed it can win without him, but doing that on the road is harder. It is a late one, 9:00 PM ET.",
+  "brief": "FSU gets a week off before a two-game trip to California. Cal is 11-4 after losing its ACC opener. Guard Nojus Indrusaitis leads the Bears with 17 points a game. The big question is Sebastian Rancik's ankle. FSU just showed it can win without him, but doing that on the road is harder. It is a late one, 9:00 PM ET.",
   "date": "2027-01-06",
   "homeAway": "away",
   "keysThem": [
    "Get Nojus Indrusaitis going. He scores 17 points a game.",
-   "Use the home floor, where Cal is 9-2.",
+   "Use the home floor and the long trip to wear FSU down.",
    "Make FSU's other scorers beat you if Sebastian Rancik sits."
   ],
   "keysUs": [
@@ -257,7 +257,7 @@
   ],
   "odds": null,
   "opponent": "California Golden Bears",
-  "opponentRecord": "11-3",
+  "opponentRecord": "11-4",
   "stakes": "A chance to start 2-0 in the ACC.",
   "time": "9:00 PM ET",
   "tv": "ESPNU",
@@ -523,7 +523,7 @@
   },
   {
    "tag": "SCHEDULE",
-   "text": "Next up is a trip to California: at Cal on Jan. 6, then at Stanford. Cal is 11-3 and 9-2 at home."
+   "text": "Next up is a trip to California: at Cal on Jan. 6, then at Stanford. Both lost their ACC openers."
   },
   {
    "tag": "TREND",
@@ -1361,7 +1361,7 @@
    "CONF",
    "ALL"
   ],
-  "group": "ACC (through Dec. 29)",
+  "group": "ACC (through Dec. 31)",
   "rows": [
    {
     "team": "Virginia",
@@ -1372,7 +1372,23 @@
     ]
    },
    {
+    "team": "Duke",
+    "us": false,
+    "values": [
+     "1-0",
+     "12-2"
+    ]
+   },
+   {
     "team": "Miami",
+    "us": false,
+    "values": [
+     "1-0",
+     "12-3"
+    ]
+   },
+   {
+    "team": "Notre Dame",
     "us": false,
     "values": [
      "1-0",
@@ -1385,6 +1401,22 @@
     "values": [
      "1-0",
      "11-4"
+    ]
+   },
+   {
+    "team": "Louisville",
+    "us": false,
+    "values": [
+     "1-0",
+     "10-4"
+    ]
+   },
+   {
+    "team": "North Carolina",
+    "us": false,
+    "values": [
+     "1-0",
+     "10-4"
     ]
    },
    {
@@ -1404,51 +1436,11 @@
     ]
    },
    {
-    "team": "Duke",
-    "us": false,
-    "values": [
-     "0-0",
-     "11-2"
-    ]
-   },
-   {
     "team": "Boston College",
     "us": false,
     "values": [
      "0-0",
      "11-3"
-    ]
-   },
-   {
-    "team": "California",
-    "us": false,
-    "values": [
-     "0-0",
-     "11-3"
-    ]
-   },
-   {
-    "team": "Notre Dame",
-    "us": false,
-    "values": [
-     "0-0",
-     "11-3"
-    ]
-   },
-   {
-    "team": "Virginia Tech",
-    "us": false,
-    "values": [
-     "0-0",
-     "11-3"
-    ]
-   },
-   {
-    "team": "Stanford",
-    "us": false,
-    "values": [
-     "0-0",
-     "10-4"
     ]
    },
    {
@@ -1460,30 +1452,6 @@
     ]
    },
    {
-    "team": "Louisville",
-    "us": false,
-    "values": [
-     "0-0",
-     "9-4"
-    ]
-   },
-   {
-    "team": "North Carolina",
-    "us": false,
-    "values": [
-     "0-0",
-     "9-4"
-    ]
-   },
-   {
-    "team": "Georgia Tech",
-    "us": false,
-    "values": [
-     "0-0",
-     "8-6"
-    ]
-   },
-   {
     "team": "Syracuse",
     "us": false,
     "values": [
@@ -1492,11 +1460,43 @@
     ]
    },
    {
+    "team": "California",
+    "us": false,
+    "values": [
+     "0-1",
+     "11-4"
+    ]
+   },
+   {
+    "team": "Virginia Tech",
+    "us": false,
+    "values": [
+     "0-1",
+     "11-4"
+    ]
+   },
+   {
     "team": "NC State",
     "us": false,
     "values": [
      "0-1",
      "10-5"
+    ]
+   },
+   {
+    "team": "Stanford",
+    "us": false,
+    "values": [
+     "0-1",
+     "10-5"
+    ]
+   },
+   {
+    "team": "Georgia Tech",
+    "us": false,
+    "values": [
+     "0-1",
+     "8-7"
     ]
    },
    {
@@ -1584,7 +1584,7 @@
  ],
  "tier": "Bubble",
  "tldr": "FSU won its ACC opener 67-53 over Syracuse on Tuesday without star scorer Sebastian Rancik. Kam Taylor scored 30. The Seminoles are 11-4 and head to California next week.",
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "FSU does not publish what it pays players, so the figures here are outside estimates of market value, not actual contracts.",

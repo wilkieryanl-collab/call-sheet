@@ -248,6 +248,14 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "headline": "Braves News: Robinson Pi\u00f1a signing, New Year's Day, and more",
+   "source": "Yahoo Sports",
+   "summary": "Atlanta reportedly agreed to a minor league deal with pitcher Robinson Pi\u00f1a. Minor league deals are the only kind teams can make while the lockout is on. There is still no date for the next round of labor talks.",
+   "url": "https://sports.yahoo.com/mlb/articles/braves-news-robinson-pi-signing-050000973.html",
+   "why": "It is about all any team can do until the lockout ends."
+  },
+  {
    "date": "2026-12-23",
    "headline": "Atlanta Braves Move Blocked After MLB Decision",
    "source": "Athlon Sports",
@@ -278,14 +286,6 @@
    "summary": "Owners and the players' union met for about an hour on December 17, their last session of 2026, and never discussed the salary cap that divides them. Owners want a hard limit of $258.2 million per team in 2028, with a minimum payroll of $180.2 million. The union strongly opposes any cap. Talks should resume after New Year's, with spring training scheduled to start February 9.",
    "url": "https://www.deseret.com/sports/2026/12/18/mlb-lockout-talks-end-year-with-no-salary-cap-deal/",
    "why": "No deal means no spring training, and the proposed cap sits just above Atlanta's payroll."
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "MLB's lockout is here. Here is where Braves' roster stands",
-   "source": "Atlanta News First",
-   "summary": "The lockout stopped the Braves from signing major league free agents or trading for locked-out players, and it left the closer job unsettled. Raisel Iglesias, who saved 34 games in 2026, is a free agent who has said he would like to return. If he leaves, Robert Suarez is the likely closer. Evan Phillips, signed for three years and $35 million, would pitch the innings before him.",
-   "url": "https://www.atlantanewsfirst.com/2026/12/02/mlbs-lockout-is-here-here-is-where-braves-roster-stands/",
-   "why": "Who pitches the ninth inning is the biggest hole left on the roster."
   }
  ],
  "nextGame": null,
@@ -1157,7 +1157,7 @@
  ],
  "tier": "Playoff team",
  "tldr": "Atlanta jumped from 76 wins to 94 and an NL East title, lost to the Dodgers in the NLDS, and now sits frozen by the MLB lockout.",
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Salaries are for 2027. Guaranteed deals are public, while arbitration and younger players have only projected pay because the lockout froze talks.",

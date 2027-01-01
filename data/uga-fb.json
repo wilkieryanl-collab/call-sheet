@@ -242,6 +242,14 @@
  },
  "news": [
   {
+   "date": "2026-12-31",
+   "headline": "Georgia's Rasean Dinkins available for CFP matchup vs. BYU despite arrest",
+   "source": "ESPN",
+   "summary": "Starting safety Rasean Dinkins will be available for Friday's Peach Bowl against BYU. He was arrested on Christmas Day on misdemeanor speeding charges. Georgia goes into the quarterfinal close to full strength.",
+   "url": "https://www.espn.com/college-football/story/_/id/50933046/georgia-rasean-dinkins-available-cfp-matchup-vs-byu",
+   "why": "It keeps Georgia's defense intact for its biggest game yet."
+  },
+  {
    "date": "2026-12-29",
    "headline": "CFP Availability Report: Latest on Georgia injuries for Peach Bowl vs. BYU",
    "source": "Yahoo Sports",
@@ -272,18 +280,10 @@
    "summary": "Georgia has lost its first playoff game two years in a row, both times after a long break. Kirby Smart says he has changed how the team prepares this time, but he would not give details. \"I'll be honest with you, I don't really want to share those things,\" he said Monday, sitting alongside BYU coach Kalani Sitake. The Bulldogs will have gone nearly a month without a game when they play on Jan. 1.",
    "url": "https://www.foxsports.com/articles/cfb/kirby-smart-has-made-changes-to-georgias-peach-bowl-prep-but-hes-not-sharing-them",
    "why": "The long layoff is the biggest worry for a team favored by more than two touchdowns."
-  },
-  {
-   "date": "2026-12-21",
-   "headline": "Kirby Smart shares encouraging news on Nate Frazier, declines to update RB's status for Peach Bowl",
-   "source": "Saturday Down South",
-   "summary": "Running back Nate Frazier is \"doing great,\" according to Kirby Smart, but the coach would not say whether he will play against BYU. Frazier was hurt in the regular-season finale against Georgia Tech after three carries, and Georgia won the SEC title without him. He has 578 rushing yards and 11 touchdowns this season. Smart said the official injury report should offer more detail when it comes out before the game.",
-   "url": "https://www.saturdaydownsouth.com/news/college-football/kirby-smart-shares-encouraging-news-on-nate-frazier-declines-to-update-georgia-rbs-status-for-peach-bowl/",
-   "why": "Georgia won without him, but he is its most proven scorer on the ground."
   }
  ],
  "nextGame": {
-  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite, so it is expected to win by about 17 or 18. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away. BYU listed five starters as out on the first injury report, including two offensive linemen, while Georgia's starters are all available.",
+  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite, so it is expected to win by about 17 or 18. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away. BYU listed five starters as out, including two offensive linemen, while Georgia's starters are all available.",
   "date": "2027-01-01",
   "homeAway": "neutral",
   "keysThem": [
@@ -309,7 +309,7 @@
      "via": "FanDuel Research"
     },
     {
-     "asOf": "2026-12-31",
+     "asOf": "2027-01-01",
      "book": "DraftKings",
      "moneyline": "UGA -900, BYU +600",
      "spread": "UGA -17.5",
@@ -680,7 +680,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Good news before the Peach Bowl: all of Georgia's starters are available, per On3. Running back Nate Frazier is not on the first official injury report. Linebacker Amaris Williams (knee) is questionable. BYU listed five starters as out."
+   "text": "Georgia is healthy for Friday's Peach Bowl. Running back Nate Frazier (ankle) is off the injury report, and safety Rasean Dinkins is available. BYU listed five starters as out, and defensive end Bodie Schoonover is reported to be out too."
   }
  ],
  "ranking": "No. 1 CFP seed, No. 1 AP",
@@ -1061,8 +1061,8 @@
   }
  ],
  "tier": "Title contender",
- "tldr": "SEC champs for the third straight year, No. 1 overall CFP seed, and title favorite. Next: BYU in the Peach Bowl quarterfinal on Jan. 1 in Atlanta.",
- "updatedAt": "2026-12-31",
+ "tldr": "SEC champs for the third straight year, No. 1 overall CFP seed, and title favorite. Next: BYU in the Peach Bowl quarterfinal on Friday, Jan. 1, at 4 PM ET in Atlanta.",
+ "updatedAt": "2027-01-01",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Georgia does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",

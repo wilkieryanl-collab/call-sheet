@@ -5,7 +5,7 @@
   "hotSeat": "Safe: extended through 2030, consistent winner",
   "name": "Dustin Kerns",
   "note": "Eighth season. Signed a six-year extension in April 2024. The school did not announce the pay in that deal, but public payroll data shows $375,000 for 2025.",
-  "recordHere": "142-97",
+  "recordHere": "142-98",
   "salary": "$375,000 (2025)",
   "salaryRank": null,
   "since": "2019",
@@ -121,22 +121,26 @@
  ],
  "id": "appstate-bb",
  "lastGame": {
-  "date": "2026-12-21",
-  "homeAway": "away",
-  "opponent": "Grambling State",
+  "date": "2026-12-31",
+  "homeAway": "home",
+  "opponent": "Troy",
   "performers": [
    {
-    "line": "14 pts (6-10 FG), 11 reb",
-    "name": "Da'Mori Lytch"
+    "line": "16 points, 4 threes",
+    "name": "Ben Kopetzki"
    },
    {
-    "line": "10 pts",
-    "name": "Ted Neal"
+    "line": "15 points, 4 threes",
+    "name": "Jaylen Colon"
+   },
+   {
+    "line": "13 points, 5 rebounds, 5-of-6 shooting",
+    "name": "Da'Mori Lytch"
    }
   ],
   "result": "L",
-  "score": "62-68",
-  "summary": "App State led by 11 in the second half, then gave up a 16-4 run. Grambling's Dwayne Pierce had 20 points and 8 assists."
+  "score": "75-85",
+  "summary": "App State shot well, making 11 of 21 threes, but could not get stops. Troy won the rebounding battle 32-18 and made 24 of 27 free throws."
  },
  "leagueTalk": [
   "Arkansas State has the best record in the league at 11-3 and 2-0. Guard Layne Taylor scored 31 in a wild 118-115 win over Rice.",
@@ -172,6 +176,14 @@
  },
  "news": [
   {
+   "date": "2026-12-31",
+   "headline": "Troy Tops Mountaineers In Offensive Shootout",
+   "source": "App State Athletics",
+   "summary": "Troy beat App State 85-75 in Boone, the Mountaineers' first Sun Belt loss. App State made 54 percent of its shots and got within four points late. But Troy made 24 of 27 free throws and scored 24 points off 13 App State turnovers. Ben Kopetzki scored 16 and Jaylen Colon had 15.",
+   "url": "https://appstatesports.com/news/2026/12/31/mens-basketball-troy-tops-mountaineers-in-offensive-shootout.aspx",
+   "why": "It was the first home loss of the season, to a team that had been 0-2 in the league."
+  },
+  {
    "date": "2026-12-21",
    "headline": "Men's Basketball Drops Nonconference Finale",
    "source": "App State Athletics",
@@ -202,54 +214,26 @@
    "summary": "App State beat East Carolina 89-62 in Boone, using nine first-half threes and a 15-3 run to open the second half. Jonathan Moss scored 25 points, Ben Kopetzki had 20 and Jaylen Colon added 19. Coach Dustin Kerns called it the team's most complete game of the season at both ends of the floor. App State is now 3-0 against its in-state rival under Kerns.",
    "url": "https://appstatesports.com/news/2026/12/13/mens-basketball-routs-pirates-to-claim-in-state-showdown.aspx",
    "why": "This is the best App State has looked all season."
-  },
-  {
-   "date": "2026-12-05",
-   "headline": "Kentucky Holds Off App State in Rupp Arena Showdown",
-   "source": "App State Athletics",
-   "summary": "App State lost 76-65 at Kentucky in front of 19,413 fans at Rupp Arena. The Mountaineers trailed 40-30 at halftime and cut the gap to nine in the second half but got no closer to an upset. Kentucky's size decided it, with a 44-25 rebounding edge and 19 points and 10 rebounds from Malachi Moreno. Coach Dustin Kerns said he was disappointed by the result but not by his team's effort.",
-   "url": "https://appstatesports.com/news/2026/12/5/mens-basketball-kentucky-holds-off-app-state-in-rupp-arena-showdown.aspx",
-   "why": "They hung around with a big-name program, but rebounding was the weak spot."
   }
  ],
  "nextGame": {
-  "brief": "App State opens its Sun Belt home slate against Troy, which won the league's regular season last year but has started 0-2 in conference play and is 6-8 overall. Guard Jacoi Hutchinson leads the Trojans and scored 24 in their last league loss. Troy has been leaning on about seven players, so App State's depth could matter late. If the Mountaineers shoot even average, their defense should give them a real chance to start 2-0. App State is favored by 8.5 points, so it is expected to win by about 8 or 9.",
-  "date": "2026-12-31",
+  "brief": "App State gets a quick chance to fix things. South Alabama is 9-7 and 1-2 in the Sun Belt, and it is only 1-4 on the road. Jalen Langsy leads the Jaguars with 18.7 points a game, and Stephen Williams grabs 7.8 rebounds. The Mountaineers need to clean up their defense and rebounding after Troy beat them badly in both.",
+  "date": "2027-01-02",
   "homeAway": "home",
   "keysThem": [
-   "Get Jacoi Hutchinson going. He averages 14.4 points and 4.5 assists.",
-   "Keep a short, seven-man rotation fresh and out of foul trouble.",
-   "Slow down Kopetzki, Moss and Colon, the main App State scorers."
+   "Get Jalen Langsy going. He scores 18.7 points a game.",
+   "Win inside with Stephen Williams, who averages 7.8 rebounds.",
+   "Solve the road. The Jaguars are 1-4 away from home."
   ],
   "keysUs": [
-   "Shoot better than the 33 percent they hit at Louisiana Tech.",
-   "Finish: they led Grambling State by 11 and lost.",
-   "Get Lytch and the bigs going on the glass."
+   "Rebound. Troy won that battle 32-18.",
+   "Stop fouling. Troy made 24 free throws.",
+   "Keep the threes coming after an 11-of-21 day."
   ],
-  "odds": {
-   "asOf": "2026-12-31",
-   "books": [
-    {
-     "asOf": "2026-12-31",
-     "book": "DraftKings",
-     "moneyline": "-463",
-     "spread": "APP -8.5",
-     "total": "136.5",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911957",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "APP -463",
-    "spread": "APP -8.5",
-    "total": "136.5"
-   },
-   "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911957"
-  },
-  "opponent": "Troy",
-  "opponentRecord": "6-8",
-  "stakes": "Sun Belt home opener against last season's regular-season champion, now 0-2 in the league.",
+  "odds": null,
+  "opponent": "South Alabama",
+  "opponentRecord": "9-7",
+  "stakes": "A chance to get back over .500 in the Sun Belt before a tough trip to Arkansas State.",
   "time": "1:00 PM ET",
   "tv": "ESPN+",
   "venue": "Holmes Center",
@@ -303,7 +287,7 @@
     }
    ],
    "role": "Leading scorer, up from Division II Concordia St. Paul.",
-   "statline": "12.3 pts, 4.3 reb, 2.2 ast per game",
+   "statline": "12.3 points, 4.1 rebounds, 2.3 assists per game",
    "stats": [
     {
      "label": "PPG",
@@ -313,17 +297,17 @@
     {
      "label": "RPG",
      "rank": null,
-     "value": "4.3"
+     "value": "4.1"
     },
     {
      "label": "APG",
      "rank": null,
-     "value": "2.2"
+     "value": "2.3"
     },
     {
      "label": "MPG",
      "rank": null,
-     "value": "29.9"
+     "value": "30.3"
     }
    ]
   },
@@ -342,12 +326,12 @@
     }
    ],
    "role": "Explosive freshman who can take over a game.",
-   "statline": "10.7 pts per game; 36 vs. Dartmouth",
+   "statline": "10.8 points per game; 36 against Dartmouth",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "10.7"
+     "value": "10.8"
     },
     {
      "label": "PPG as a starter",
@@ -372,17 +356,17 @@
     }
    ],
    "role": "Senior junior college transfer who shoots threes and sets the table.",
-   "statline": "11.0 pts, 3.1 ast per game",
+   "statline": "11.1 points, 2.9 assists per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "11.0"
+     "value": "11.1"
     },
     {
      "label": "APG",
      "rank": "1st on team",
-     "value": "3.1"
+     "value": "2.9"
     },
     {
      "label": "Threes vs. ECU",
@@ -397,12 +381,12 @@
    "pos": "G",
    "ranks": [],
    "role": "Senior guard and returning starter.",
-   "statline": "10.5 pts, 2.6 reb, 2.4 ast in 8 games",
+   "statline": "9.9 points, 2.6 rebounds, 2.3 assists per game in 9 games",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "10.5"
+     "value": "9.9"
     },
     {
      "label": "RPG",
@@ -412,12 +396,12 @@
     {
      "label": "APG",
      "rank": null,
-     "value": "2.4"
+     "value": "2.3"
     },
     {
      "label": "FG%",
      "rank": null,
-     "value": "44.0"
+     "value": "44.9"
     }
    ]
   },
@@ -432,22 +416,22 @@
     }
    ],
    "role": "Junior college transfer who finishes inside and rebounds.",
-   "statline": "7.3 pts, 4.4 reb, 67% shooting in first 11 games",
+   "statline": "8.0 points, 4.9 rebounds per game on 65 percent shooting",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "7.3"
+     "value": "8.0"
     },
     {
      "label": "RPG",
      "rank": "1st on team",
-     "value": "4.4"
+     "value": "4.9"
     },
     {
      "label": "FG%",
      "rank": null,
-     "value": "67.4"
+     "value": "65.3"
     }
    ]
   },
@@ -457,17 +441,17 @@
    "pos": "F",
    "ranks": [],
    "role": "Senior rim protector whose late blocks sealed the Louisiana Tech win.",
-   "statline": "6.0 pts per game, 52% shooting, starts every night",
+   "statline": "5.9 points, 3.7 rebounds, 1.4 blocks per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "6.0"
+     "value": "5.9"
     },
     {
      "label": "FG%",
      "rank": null,
-     "value": "51.9"
+     "value": "50.0"
     },
     {
      "label": "Late blocks at La. Tech",
@@ -477,12 +461,12 @@
    ]
   }
  ],
- "pulse": 56,
- "pulseWord": "Steady",
+ "pulse": 48,
+ "pulseWord": "Shaky",
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Lost 68-62 at Grambling State on Dec. 21 after leading by 11 in the second half. Grambling closed with a 16-4 run."
+   "text": "Lost 85-75 at home to Troy on Thursday. Donovan Oday scored 26 for the Trojans, who made 24 of 27 free throws. Ben Kopetzki led App State with 16."
   },
   {
    "tag": "RESULT",
@@ -493,8 +477,8 @@
    "text": "Freshman guard Jonathan Moss was Sun Belt Player of the Week on Dec. 15 after scoring 25 on 10-of-14 shooting against East Carolina."
   },
   {
-   "tag": "RESULT",
-   "text": "Routed in-state rival East Carolina 89-62 on Dec. 13. Jaylen Colon hit six threes. Dustin Kerns is 3-0 against the Pirates."
+   "tag": "SCHEDULE",
+   "text": "South Alabama visits Saturday at 1:00 PM ET. After that comes a road trip that starts at Arkansas State on Jan. 7."
   },
   {
    "tag": "ROSTER",
@@ -506,8 +490,8 @@
   }
  ],
  "ranking": "No. 125 NET",
- "record": "9-5",
- "recordDetail": "1-0 Sun Belt",
+ "record": "9-6",
+ "recordDetail": "1-1 Sun Belt",
  "rivals": [
   {
    "line": "You are 2-0 in the league and rolling, but App State won 80-65 when we met last January.",
@@ -526,7 +510,7 @@
   }
  ],
  "sayThis": [
-  "They won a conference road game scoring 51 points. This team wins with defense, allowing only about 62 points a game.",
+  "This team usually wins with defense, allowing about 64 points a game. Troy scored 85.",
   "Jonathan Moss is the freshman to watch. He had 36 in the overtime win over Dartmouth and averaged 19 points in his first four starts.",
   "They stayed within 11 points of Kentucky in a 76-65 loss, so they can hang around with bigger programs.",
   "App State went 11-7 in the Sun Belt last year and tied for second, so a top-half finish is the baseline."
@@ -590,8 +574,8 @@
    "date": "2026-12-31",
    "homeAway": "home",
    "opponent": "Troy",
-   "result": null,
-   "score": null,
+   "result": "L",
+   "score": "75-85",
    "time": "1:00 PM ET",
    "venue": "Holmes Center",
    "city": "Boone, NC",
@@ -648,7 +632,7 @@
    "homeAway": "away",
    "result": null,
    "score": null,
-   "time": "7:00 PM ET",
+   "time": "8:00 PM ET",
    "venue": "First National Bank Arena",
    "city": "Jonesboro, AR",
    "tv": "ESPNU",
@@ -1068,7 +1052,7 @@
    ]
   }
  ],
- "seasonLabel": "2026-27 season, start of Sun Belt play",
+ "seasonLabel": "2026-27 season, Sun Belt play",
  "sources": [
   {
    "title": "Men's Basketball Drops Nonconference Finale",
@@ -1111,7 +1095,7 @@
    "url": "https://goccusports.com/news/2026/12/22/mens-basketball-jaylen-cross-named-sbc-player-of-the-week"
   }
  ],
- "standing": "4th in Sun Belt",
+ "standing": "1-1 in Sun Belt, 7th",
  "standings": {
   "columns": [
    "CONF",
@@ -1120,120 +1104,120 @@
   "group": "Sun Belt",
   "rows": [
    {
-    "team": "Arkansas State",
-    "us": false,
-    "values": [
-     "2-0",
-     "11-3"
-    ]
-   },
-   {
     "team": "James Madison",
     "us": false,
     "values": [
-     "2-0",
-     "9-4"
+     "3-0",
+     "12-4"
     ]
    },
    {
-    "team": "Coastal Carolina",
+    "team": "Arkansas State",
     "us": false,
     "values": [
-     "2-0",
-     "8-6"
-    ]
-   },
-   {
-    "team": "App State",
-    "us": true,
-    "values": [
-     "1-0",
-     "9-5"
+     "2-1",
+     "12-4"
     ]
    },
    {
     "team": "Old Dominion",
     "us": false,
     "values": [
-     "1-1",
-     "9-4"
+     "2-1",
+     "12-4"
     ]
    },
    {
     "team": "Louisiana Tech",
     "us": false,
     "values": [
-     "1-1",
-     "9-5"
+     "2-1",
+     "11-5"
     ]
    },
    {
-    "team": "Marshall",
+    "team": "Coastal Carolina",
     "us": false,
     "values": [
-     "1-1",
-     "7-6"
+     "2-1",
+     "8-8"
     ]
    },
    {
     "team": "Georgia State",
     "us": false,
     "values": [
-     "1-1",
-     "5-9"
+     "2-1",
+     "7-9"
     ]
    },
    {
-    "team": "Louisiana",
-    "us": false,
+    "team": "App State",
+    "us": true,
     "values": [
      "1-1",
-     "4-8"
-    ]
-   },
-   {
-    "team": "ULM",
-    "us": false,
-    "values": [
-     "1-1",
-     "3-11"
-    ]
-   },
-   {
-    "team": "Southern Miss",
-    "us": false,
-    "values": [
-     "0-1",
-     "6-8"
+     "9-6"
     ]
    },
    {
     "team": "South Alabama",
     "us": false,
     "values": [
-     "0-2",
-     "7-7"
+     "1-2",
+     "9-7"
+    ]
+   },
+   {
+    "team": "Marshall",
+    "us": false,
+    "values": [
+     "1-2",
+     "8-7"
     ]
    },
    {
     "team": "Troy",
     "us": false,
     "values": [
-     "0-2",
-     "6-8"
+     "1-2",
+     "7-8"
     ]
    },
    {
     "team": "Georgia Southern",
     "us": false,
     "values": [
+     "1-2",
+     "6-10"
+    ]
+   },
+   {
+    "team": "Louisiana",
+    "us": false,
+    "values": [
+     "1-2",
+     "4-10"
+    ]
+   },
+   {
+    "team": "ULM",
+    "us": false,
+    "values": [
+     "1-2",
+     "3-13"
+    ]
+   },
+   {
+    "team": "Southern Miss",
+    "us": false,
+    "values": [
      "0-2",
-     "5-10"
+     "6-10"
     ]
    }
   ]
  },
- "streak": "L1",
+ "streak": "L2",
  "teamStats": [
   {
    "confOf": null,
@@ -1243,7 +1227,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "73.1"
+   "value": "72.5"
   },
   {
    "confOf": null,
@@ -1253,7 +1237,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "62.5"
+   "value": "64.3"
   },
   {
    "confOf": null,
@@ -1307,8 +1291,8 @@
   }
  ],
  "tier": "Middle of the pack",
- "tldr": "App State is 9-5 and 1-0 in the Sun Belt. The defense travels, but a blown 11-point lead at Grambling State soured the final nonconference game.",
- "updatedAt": "2026-12-31",
+ "tldr": "App State is 9-6 and 1-1 in the Sun Belt after an 85-75 home loss to Troy on Thursday. The defense is usually the strength, but not that day. South Alabama visits Saturday.",
+ "updatedAt": "2027-01-01",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "App State does not publish what it pays players and no outlet has reported figures for this roster, so the list shows class year instead.",
@@ -1629,16 +1613,16 @@
   "coaches": {
    "Dustin Kerns": {
     "hometown": "Kingsport, Tennessee",
-    "recordHere": "142-97 since 2019",
+    "recordHere": "142-98 since 2019",
     "careerPro": null,
-    "careerCollege": "173-134 as a college head coach",
+    "careerCollege": "173-135 as a college head coach",
     "postseason": "One NCAA Tournament (2021) and one NIT (2024) here",
     "stops": [
      {
       "years": "2019-present",
       "team": "App State",
       "role": "Head coach",
-      "record": "142-97",
+      "record": "142-98",
       "note": "Sun Belt tournament and regular-season titles"
      },
      {
@@ -2477,8 +2461,8 @@
      "homeAway": "home",
      "venue": "Holmes Convocation Center",
      "city": "Boone, NC",
-     "time": "1:00 PM ET",
-     "tv": "ESPN+"
+     "result": "L",
+     "score": "75-85"
     },
     {
      "date": "2027-01-02",

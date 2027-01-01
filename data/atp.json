@@ -1,18 +1,18 @@
 {
  "id": "atp",
  "kind": "tour",
- "updatedAt": "2026-12-31",
- "phase": "offseason",
- "seasonLabel": "Offseason, 2027 season starts Jan 1",
- "tldr": "The men's tour is on a short holiday break. Alexander Zverev finished No. 1 for the first time, Jannik Sinner is out of the Australian Open after knee surgery, and the 2027 season opens January 1 with the United Cup in Australia.",
+ "updatedAt": "2027-01-01",
+ "phase": "in-season",
+ "seasonLabel": "2027 season, week 1",
+ "tldr": "The 2027 season is under way with the United Cup in Australia. Alexander Zverev starts the year at No. 1, and Jannik Sinner will miss the Australian Open, which begins January 17, after knee surgery.",
  "quickHits": [
   {
    "tag": "No. 1",
    "text": "Zverev finished 2026 on top of the rankings after winning the French Open and U.S. Open."
   },
   {
-   "tag": "Next up",
-   "text": "The United Cup, a mixed team event, runs January 1 to 10 in Perth and Sydney. Ben Shelton and Coco Gauff lead the Americans."
+   "tag": "On now",
+   "text": "The United Cup, a mixed team event, runs through January 10. Croatia beat Kazakhstan in the opener. Ben Shelton, Coco Gauff and the Americans start Saturday in Perth against Kazakhstan."
   },
   {
    "tag": "Injury",
@@ -46,6 +46,14 @@
  ],
  "news": [
   {
+   "date": "2027-01-01",
+   "headline": "Dino Prizmic's stunning comeback helps Croatia win Perth opener",
+   "source": "ATP Tour",
+   "summary": "Croatia beat Kazakhstan on the first day of the United Cup in Perth. Dino Prizmic was down a set and well behind in the second before beating Aleksandr Shevchenko 4-6, 6-3, 6-4. Mate Pavic and Donna Vekic won the mixed doubles. Both teams are in the same group as the United States.",
+   "url": "https://www.atptour.com/en/news/croatia-kazakhstan-united-cup-2027-friday",
+   "why": "The Americans play Kazakhstan next, then Croatia."
+  },
+  {
    "date": "2026-12-25",
    "headline": "Former world No. 4 Draper withdraws from Australian Open as bone bruising recovery continues",
    "source": "Malay Mail",
@@ -76,14 +84,6 @@
    "url": "https://www.atptour.com/en/news/atp-awards-2026-all-winners",
    "summary": "Alexander Zverev was honored as the year-end No. 1, the first German to finish on top of the ATP rankings. His father, Alexander Zverev Sr., was named Coach of the Year. Jannik Sinner was voted fans' favorite for the fourth straight year, and Carlos Alcaraz won the sportsmanship award for the third time. Rafael Jodar of Spain was the breakthrough player.",
    "why": "It is a quick guide to the names that mattered most this year."
-  },
-  {
-   "date": "2026-12-14",
-   "headline": "Ben Shelton - His 2026 season in review",
-   "source": "Last Word on Sports",
-   "url": "https://lastwordonsports.com/tennis/2026/12/14/ben-shelton-2026-season/",
-   "summary": "Ben Shelton won four titles in 2026, in Dallas, Munich, Stuttgart and Montreal. He reached his first Slam final at the U.S. Open and lost to Alexander Zverev in four sets. He finished a career-best fourth in the world. Juan Carlos Ferrero joins his father, Bryan, on the coaching team for 2027.",
-   "why": "He was born in Atlanta and is the highest ranked American man."
   }
  ],
  "nextEvent": {

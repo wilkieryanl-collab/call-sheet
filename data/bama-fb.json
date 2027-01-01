@@ -281,6 +281,14 @@
  },
  "news": [
   {
+   "date": "2026-12-31",
+   "headline": "Alabama OL Jayvin James plans to enter NCAA transfer portal",
+   "source": "Yahoo Sports",
+   "summary": "Offensive lineman Jayvin James plans to leave Alabama after one season. He came from Mississippi State last year and has one season of eligibility left. The portal, the window for changing schools, opens January 4.",
+   "url": "https://sports.yahoo.com/college-football/articles/alabama-ol-jayvin-james-plans-232945987.html",
+   "why": "Alabama keeps its starting left tackle and center, but the depth behind them is thinning."
+  },
+  {
    "date": "2026-12-27",
    "headline": "Alabama football DB Bray Hubbard declares for NFL draft",
    "source": "Yahoo Sports",
@@ -319,14 +327,6 @@
    "summary": "The Tide opens August 28 at home against Marshall, plays at Ohio State on September 18 and gets Texas and Tennessee at home in October. It ends at Auburn on November 27.",
    "url": "https://rolltide.com/news/2026/12/16/alabama-football-finalizes-2027-schedule",
    "why": "The Ohio State trip will be one of the biggest games of September."
-  },
-  {
-   "date": "2026-12-12",
-   "headline": "Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy",
-   "source": "ESPN",
-   "summary": "Weis ran Lane Kiffin's offenses at three schools. Alabama fired Ryan Grubb from the job on December 7, and Grubb is now headed to TCU.",
-   "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
-   "why": "Alabama took a top play caller from a rival, and now has a new voice for its young quarterback."
   }
  ],
  "nextGame": null,
@@ -421,7 +421,8 @@
     "Duke Johnson II, LB",
     "Steve Bolo Mboumoua, DL",
     "AK Dear, RB",
-    "Chris Booker, OL"
+    "Chris Booker, OL",
+    "Jayvin James, OL"
    ],
    "summary": "The portal runs January 4 to 13. Players can only announce plans until then. Alabama has re-signed Russell, Brooks, running backs Trae'shawn Brown, Daniel Hill and EJ Crowell, tackle Jackson Lloyd, center Racin Delgatty, linebacker Luke Metz, kicker Conor Talty and punter Alex Asparuhov."
   }
@@ -1198,7 +1199,7 @@
  ],
  "tier": "Playoff hopeful",
  "tldr": "Alabama went 10-3, missed the playoff after losing to Auburn, and won the Gasparilla Bowl. DeBoer and quarterback Keelon Russell are back in 2027 with a new offensive coordinator.",
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "contracts": {
   "asOf": "2026-12-26",
   "note": "Alabama does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",

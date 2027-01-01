@@ -3,7 +3,7 @@
   "name": "Grant Leonard",
   "title": "Head coach",
   "since": "2022",
-  "recordHere": "81-71",
+  "recordHere": "82-71",
   "contractThrough": "2030-31",
   "contract": "Extension signed April 2026, fully guaranteed, runs through the 2030-31 season",
   "salary": null,
@@ -134,26 +134,26 @@
  ],
  "id": "queens-bb",
  "lastGame": {
-  "date": "2026-12-21",
-  "homeAway": "away",
-  "opponent": "West Georgia",
-  "result": "L",
-  "score": "92-98",
+  "date": "2026-12-31",
+  "homeAway": "home",
+  "opponent": "Austin Peay",
+  "result": "W",
+  "score": "86-70",
   "performers": [
    {
+    "name": "Jordan Watford",
+    "line": "21 points on 9-of-12 shooting"
+   },
+   {
     "name": "Caleb Jones",
-    "line": "18 pts (6-11 FG)"
+    "line": "20 points, 9 rebounds"
    },
    {
-    "name": "Nasir Mann",
-    "line": "17 pts (6-9 FG), 4 ast"
-   },
-   {
-    "name": "Rickey Ballard",
-    "line": "14 pts, 4 threes"
+    "name": "Isaiah Henry",
+    "line": "10 points, 8 rebounds"
    }
   ],
-  "summary": "Queens led 52-35 at the half and by 12 early in the second. Then West Georgia went on a 17-2 run and never looked back. Chas Lewless had 27 for the Wolves, who grabbed 15 offensive rebounds to Queens' four."
+  "summary": "Austin Peay led by 13 in the first half and had it tied early in the second. Then Queens went on a 25-3 run while the Governors made just 1 of 15 shots. Star Zyree Collins was held to 12 points."
  },
  "leagueTalk": [
   "The ASUN is down to eight teams after five schools left. Austin Peay, Eastern Kentucky, North Alabama, West Georgia and Central Arkansas now play in the United Athletic Conference.",
@@ -175,6 +175,14 @@
   "topEarners": []
  },
  "news": [
+  {
+   "date": "2026-12-31",
+   "headline": "Watford scores 21, Queens (NC) downs Austin Peay 86-70",
+   "source": "AP via Houston Chronicle",
+   "summary": "Queens beat Austin Peay 86-70 in Charlotte. Jordan Watford scored 21 points on 9-of-12 shooting, and Caleb Jones had 20 points and nine rebounds. The Royals trailed by 13 in the first half. They took over with a 25-3 run after halftime.",
+   "url": "https://www.houstonchronicle.com/sports/article/watford-scores-21-queens-nc-downs-austin-peay-22604954.php",
+   "why": "It was a good bounce-back after the collapse at West Georgia."
+  },
   {
    "date": "2026-12-21",
    "headline": "Lewless has 27, West Georgia defeats Queens (NC) 98-92",
@@ -214,58 +222,30 @@
    "summary": "Queens beat Coastal Carolina 86-62 at home and led by as many as 38. Point guard Jordan Watford returned to the lineup and scored 17 points. Caleb Jones had 15 points and seven rebounds. The win ended a three-game losing streak.",
    "url": "https://queensathletics.com/news/2026/12/2/mens-basketball-queens-cruises-past-coastal-carolina",
    "why": "The offense runs better with Watford at the point."
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "Grant Leonard Signs Extension Following Historic 2025-26 Season",
-   "source": "Queens Athletics",
-   "summary": "Queens gave head coach Grant Leonard a new deal through the 2030-31 season, with all of the money guaranteed. Leonard led the Royals to a 21-14 record, their first ASUN tournament title and their first NCAA Tournament. The school did not say what the job pays.",
-   "url": "https://queensathletics.com/news/2026/4/28/mens-basketball-grant-leonard-signs-extension-following-historic-2025-26-season.aspx",
-   "why": "The coach who built this is locked in for years."
   }
  ],
  "nextGame": {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "homeAway": "home",
-  "opponent": "Austin Peay",
-  "opponentRecord": "6-8",
+  "opponent": "Eastern Kentucky",
+  "opponentRecord": "7-8",
   "time": "2:00 PM ET",
   "tv": "ESPN+",
   "venue": "Curry Arena",
   "city": "Charlotte, NC",
-  "stakes": "First home game in two weeks, and a chance to bounce back before league play starts Jan. 9.",
-  "brief": "These two know each other well. Queens beat Austin Peay 90-83 in last season's ASUN semifinals, before the Governors left for the United Athletic Conference. This one does not count in the league standings. Guard Zyree Collins is the player to stop. Collins averages 23.7 points and just scored 32 against Lipscomb. Queens is 3-0 at home and Austin Peay is 0-5 on the road. Queens is favored by 6.5 points, so it is expected to win by about 6 or 7.",
+  "stakes": "The last game before ASUN play starts Jan. 9 at West Florida.",
+  "brief": "Queens is 4-0 at home and has won four of its last five. Eastern Kentucky is 7-8 and 2-4 on the road, and two of its recent wins needed overtime. Damone King leads the Colonels with 13.7 points a game, and Shadrak Lasu is a strong rebounder at 9.2 a game.",
   "keysUs": [
-   "Make someone other than Zyree Collins beat you.",
-   "Clean up the defensive glass after giving up 15 offensive rebounds at West Georgia.",
-   "Play a full second half. They led by 17 last time and lost."
+   "Play defense like the second half Thursday, when Austin Peay scored only 26.",
+   "Keep Shadrak Lasu off the boards.",
+   "Get Jordan Watford to the basket. He made 9 of 12 shots Thursday."
   ],
   "keysThem": [
-   "Get Zyree Collins going early. Collins averages 23.7 points and 4.1 assists.",
-   "Win the boards with Rashaud Marshall, who leads the team at 6.7 rebounds a game.",
-   "Slow the game down and hit some threes. They shoot just 25 percent from deep."
+   "Pound the glass with Shadrak Lasu, who averages 9.2 rebounds.",
+   "Share the ball. Omer Hamama averages 4.2 assists.",
+   "Start fast again. Queens has fallen behind early or blown leads in its last two games."
   ],
-  "odds": {
-   "asOf": "2026-12-31",
-   "books": [
-    {
-     "asOf": "2026-12-31",
-     "book": "DraftKings",
-     "moneyline": "-296",
-     "spread": "QUC -6.5",
-     "total": "163.5",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917960",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "QUC -296",
-    "spread": "QUC -6.5",
-    "total": "163.5"
-   },
-   "source": "DraftKings line shown on ESPN",
-   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917960"
-  },
+  "odds": null,
   "watch": [
    {
     "name": "ESPN+ (now also called ESPN Select)",
@@ -309,7 +289,7 @@
    "ranks": [
     {
      "scope": "team",
-     "text": "Leads Queens in scoring"
+     "text": "Second on Queens in scoring"
     },
     {
      "scope": "conference",
@@ -317,27 +297,27 @@
     }
    ],
    "role": "Senior guard and the steadiest scorer on the team.",
-   "statline": "16.1 pts, 4.5 reb, 2.2 ast per game",
+   "statline": "15.6 points, 4.4 rebounds, 2.3 assists per game",
    "stats": [
     {
      "label": "PPG",
-     "rank": "1st on team",
-     "value": "16.1"
+     "rank": "2nd on team",
+     "value": "15.6"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "4.5"
+     "value": "4.4"
     },
     {
      "label": "MPG",
      "rank": "1st on team",
-     "value": "32.9"
+     "value": "32.6"
     },
     {
      "label": "FG%",
      "rank": null,
-     "value": "50.0"
+     "value": "50.8"
     },
     {
      "label": "Season high",
@@ -357,21 +337,21 @@
     },
     {
      "scope": "team",
-     "text": "Second on Queens in scoring"
+     "text": "Leads Queens in scoring"
     }
    ],
-   "role": "Freshman scorer from Savannah who has led the team in points in each of the last two games.",
-   "statline": "15.8 pts, 3.1 reb, 1.9 ast per game",
+   "role": "Freshman scorer from Savannah who now leads the team in scoring.",
+   "statline": "16.0 points, 3.5 rebounds, 1.9 assists per game",
    "stats": [
     {
      "label": "PPG",
-     "rank": "2nd on team",
-     "value": "15.8"
+     "rank": "1st on team",
+     "value": "16.0"
     },
     {
      "label": "FG%",
      "rank": null,
-     "value": "53.0"
+     "value": "51.9"
     },
     {
      "label": "FT%",
@@ -400,17 +380,17 @@
     }
    ],
    "role": "Sophomore point guard who runs the offense and gets to the foul line.",
-   "statline": "13.0 pts, 5.5 ast, 3.9 reb in 14 games",
+   "statline": "13.5 points, 5.2 assists, 3.9 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "13.0"
+     "value": "13.5"
     },
     {
      "label": "APG",
      "rank": "1st on team",
-     "value": "5.5"
+     "value": "5.2"
     },
     {
      "label": "RPG",
@@ -420,7 +400,7 @@
     {
      "label": "FG%",
      "rank": null,
-     "value": "51.3"
+     "value": "53.5"
     },
     {
      "label": "Season high",
@@ -444,22 +424,22 @@
     }
    ],
    "role": "Senior big man and the best defender on the team.",
-   "statline": "9.9 pts, 3.5 reb, 1.0 blk per game",
+   "statline": "9.7 points, 3.6 rebounds, 1.1 blocks per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "9.9"
+     "value": "9.7"
     },
     {
      "label": "RPG",
      "rank": null,
-     "value": "3.5"
+     "value": "3.6"
     },
     {
      "label": "BPG",
      "rank": "1st on team",
-     "value": "1.0"
+     "value": "1.1"
     },
     {
      "label": "Season high",
@@ -479,22 +459,22 @@
     }
    ],
    "role": "Strong sophomore guard from Charlotte who rebounds like a forward.",
-   "statline": "8.8 pts, 5.4 reb per game",
+   "statline": "8.9 points, 5.6 rebounds per game",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "8.8"
+     "value": "8.9"
     },
     {
      "label": "RPG",
      "rank": "1st on team",
-     "value": "5.4"
+     "value": "5.6"
     },
     {
      "label": "FG%",
      "rank": null,
-     "value": "43.9"
+     "value": "45.0"
     },
     {
      "label": "Season high",
@@ -509,22 +489,22 @@
    "pos": "F",
    "ranks": [],
    "role": "Graduate transfer from Grambling State. Most of his shots are threes.",
-   "statline": "7.3 pts per game, 29 made threes",
+   "statline": "7.4 points per game, 31 made threes",
    "stats": [
     {
      "label": "PPG",
      "rank": null,
-     "value": "7.3"
+     "value": "7.4"
     },
     {
      "label": "3P%",
      "rank": null,
-     "value": "34.5"
+     "value": "35.6"
     },
     {
      "label": "Threes made",
      "rank": null,
-     "value": "29"
+     "value": "31"
     },
     {
      "label": "Threes at BYU",
@@ -539,16 +519,16 @@
    ]
   }
  ],
- "pulse": 57,
+ "pulse": 62,
  "pulseWord": "Steady",
  "quickHits": [
   {
    "tag": "RESULT",
-   "text": "Lost 98-92 at West Georgia on Dec. 21 after leading 52-35 at halftime. The Wolves scored 63 in the second half."
+   "text": "Beat Austin Peay 86-70 at home on Thursday. Jordan Watford scored 21 and Caleb Jones had 20. Queens was down 13 in the first half, then won it with a 25-3 run in the second."
   },
   {
    "tag": "RESULT",
-   "text": "Won 84-68 at North Alabama on Dec. 19. The game was tied 35-35 at the half, then Queens pulled away. Caleb Jones had 21 points."
+   "text": "The loss that still stings: 98-92 at West Georgia on Dec. 21, after leading by 17 at halftime."
   },
   {
    "tag": "AWARD",
@@ -556,7 +536,7 @@
   },
   {
    "tag": "SCHEDULE",
-   "text": "The schedule was brutal. Queens went 0-5 against Oklahoma State, BYU, LSU, Houston and Baylor, and 8-3 against everyone else."
+   "text": "The early schedule was brutal. Queens went 0-5 against Oklahoma State, BYU, LSU, Houston and Baylor, and 9-3 against everyone else."
   },
   {
    "tag": "PRESEASON",
@@ -568,7 +548,7 @@
   }
  ],
  "ranking": "No. 188 KenPom",
- "record": "8-8",
+ "record": "9-8",
  "recordDetail": "0-0 ASUN",
  "rivals": [
   {
@@ -588,9 +568,9 @@
   }
  ],
  "sayThis": [
-  "Do not let the 8-8 record fool you. They lost to Houston, BYU, LSU, Baylor and Oklahoma State, and they are 8-3 against everyone else.",
-  "Caleb Jones is the freshman to watch. The guard averages 15.8 points and has led the team in scoring the last two games.",
-  "They can score with anyone in their league at 82 points a game. The problem is they give up almost 88.",
+  "Do not let the 9-8 record fool you. They lost to Houston, BYU, LSU, Baylor and Oklahoma State, and they are 9-3 against everyone else.",
+  "Caleb Jones is the freshman to watch. The guard now leads the team at 16 points a game.",
+  "They can score with anyone in their league at 82 points a game. The problem is they give up almost 87.",
   "Last March was their first NCAA Tournament ever. They were in Division II until 2022."
  ],
  "schedule": [
@@ -742,8 +722,8 @@
    "date": "2026-12-31",
    "homeAway": "home",
    "opponent": "Austin Peay",
-   "result": null,
-   "score": null,
+   "result": "W",
+   "score": "86-70",
    "time": "2:00 PM ET",
    "venue": "Curry Arena",
    "city": "Charlotte, NC",
@@ -1110,7 +1090,7 @@
     "us": false,
     "values": [
      "0-0",
-     "9-6"
+     "10-7"
     ]
    },
    {
@@ -1118,7 +1098,7 @@
     "us": false,
     "values": [
      "0-0",
-     "9-7"
+     "9-8"
     ]
    },
    {
@@ -1126,7 +1106,7 @@
     "us": true,
     "values": [
      "0-0",
-     "8-8"
+     "9-8"
     ]
    },
    {
@@ -1134,15 +1114,7 @@
     "us": false,
     "values": [
      "0-0",
-     "6-8"
-    ]
-   },
-   {
-    "team": "Lipscomb",
-    "us": false,
-    "values": [
-     "0-0",
-     "5-11"
+     "8-8"
     ]
    },
    {
@@ -1150,7 +1122,15 @@
     "us": false,
     "values": [
      "0-0",
-     "4-10"
+     "6-10"
+    ]
+   },
+   {
+    "team": "Lipscomb",
+    "us": false,
+    "values": [
+     "0-0",
+     "6-11"
     ]
    },
    {
@@ -1158,7 +1138,7 @@
     "us": false,
     "values": [
      "0-0",
-     "4-10"
+     "4-12"
     ]
    },
    {
@@ -1166,12 +1146,12 @@
     "us": false,
     "values": [
      "0-0",
-     "4-11"
+     "4-13"
     ]
    }
   ]
  },
- "streak": "L1",
+ "streak": "W1",
  "teamStats": [
   {
    "confOf": null,
@@ -1181,7 +1161,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "82.3"
+   "value": "82.5"
   },
   {
    "confOf": null,
@@ -1191,7 +1171,7 @@
    "of": null,
    "rank": null,
    "scope": "D-I",
-   "value": "87.9"
+   "value": "86.9"
   },
   {
    "confOf": null,
@@ -1265,8 +1245,8 @@
   }
  ],
  "tier": "Conference favorite",
- "tldr": "Queens is 8-8 and was picked to win the ASUN. The offense is fun. The defense just gave up 63 points in one half and blew a 17-point lead at West Georgia.",
- "updatedAt": "2026-12-31",
+ "tldr": "Queens is 9-8 after beating Austin Peay 86-70 on Thursday. The Royals were picked to win the ASUN, and league play starts Jan. 9. They still give up too many points.",
+ "updatedAt": "2027-01-01",
  "contracts": {
   "asOf": "2026-12-26",
   "note": "Queens is a private school that does not publish what it pays players, and no outlet has reported figures for this roster. The list shows class year instead.",
@@ -1593,16 +1573,16 @@
   "coaches": {
    "Grant Leonard": {
     "hometown": "Milwaukee, Wisconsin",
-    "recordHere": "81-71 since 2022",
+    "recordHere": "82-71 since 2022",
     "careerPro": null,
-    "careerCollege": "81-71 as a college head coach",
+    "careerCollege": "82-71 as a college head coach",
     "postseason": "One NCAA Tournament (2026) and one College Basketball Invitational (2025)",
     "stops": [
      {
       "years": "2022-present",
       "team": "Queens",
       "role": "Head coach",
-      "record": "81-71",
+      "record": "82-71",
       "note": "First ASUN tournament title and first NCAA Tournament trip"
      },
      {
@@ -2374,8 +2354,8 @@
      "homeAway": "home",
      "venue": "Curry Arena",
      "city": "Charlotte, NC",
-     "time": "2:00 PM ET",
-     "tv": "ESPN+"
+     "result": "W",
+     "score": "86-70"
     },
     {
      "date": "2027-01-02",
