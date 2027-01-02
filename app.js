@@ -48,7 +48,7 @@ const CLUBS = TEAMS.filter(t => !t.tour);
 const TIERS = ["Bottom tier", "Rebuilding", "Middle of the pack", "Bubble", "Playoff team", "Title contender"];
 const TABS = { sched: "Schedule", game: "Next game", ranks: "Where they rank", players: "Players", money: "Staff & contracts", future: "Future" };
 const XTABS = { sched: "Schedule", game: "Next game", ranks: "Standings", players: "Players" };
-const tabsOf = t => t.tour ? PTABS : t.x ? XTABS : TABS;
+const tabsOf = t => t.tour ? PTABS : t.x ? XTABS : DIVE.tabs(t);
 const PTABS = { sched: "Schedule", game: "Next event", ranks: "Rankings", players: "Golfers", money: "Prize money" };
 
 /* Opponent abbreviations and colors, for matchup cards. */
@@ -209,7 +209,7 @@ function clean(x) {
   for (const k of ["sayThis", "leagueTalk"]) d[k] = strs(d[k]);
   for (const k of ["fit", "lastGame", "nextGame", "standings", "coach", "money", "pipeline", "lastEvent", "nextEvent"]) d[k] = O(k);
   d.pulse = num(d.pulse);
-  d.people = O("people"); d.contracts = O("contracts"); d.proAlumni = O("proAlumni");
+  d.people = O("people"); d.contracts = O("contracts"); d.proAlumni = O("proAlumni"); d.deep = O("deep");
   if (d.nextGame && !d.nextGame.opponent) d.nextGame = null;
   { const g = d.nextGame || d.nextEvent, m = g && d.schedule.find(x => x.date === (g.date || g.startDate)); // the preview and the schedule row share what each is missing
     if (m) { const f = ["time", "venue", "city", "tv", "watch", "purse", "winnerPay"], n = Object.assign({}, g), q = Object.assign({}, m); for (const k of f) { if (blank(n[k]) && !blank(m[k])) n[k] = m[k]; if (blank(q[k]) && !blank(g[k])) q[k] = g[k]; } if (d.nextGame) d.nextGame = n; else d.nextEvent = n; d.schedule = d.schedule.map(x => x === m ? q : x); } }
@@ -528,7 +528,7 @@ function vTeam(r) {
   if (!d && t.x) { if (window.OWN.visit) OWN.visit(t.id); return hero(t, clean({ id: t.id, tldr: S.miss && S.miss[t.id] ? "ESPN has no page for this team right now. Try again later." : "Getting the latest from ESPN." })); }
   if (!d) return hero(t, clean({ id: t.id, tldr: "No sheet saved yet." })) + '<div style="margin-top:20px">' + gapNote(t, "Nothing is saved for " + t.full + " yet.") + "</div>";
   const tabs = tabsOf(t); if (r.tab === "all") r = Object.assign({}, r, { tab: "", all: 1 });
-  const body = (t.tour ? { "": pgaHome, sched: tabSched, game: pgaEvents, ranks: pgaRanks, players: tabPlayers, money: pgaMoney } : { "": tabHome, sched: tabSched, game: tabGames, ranks: t.x ? OWN.stand : tabRanks, players: t.x ? OWN.roster : tabPlayers, money: tabMoney, future: tabFuture })[r.tab](t, d);
+  const body = (t.tour ? { "": pgaHome, sched: tabSched, game: pgaEvents, ranks: pgaRanks, players: tabPlayers, money: pgaMoney } : { "": tabHome, sched: tabSched, game: tabGames, ranks: t.x ? OWN.stand : tabRanks, players: t.x ? OWN.roster : tabPlayers, money: tabMoney, future: tabFuture, ...(DIVE.body(t, r.tab) ? { [r.tab]: DIVE.body(t, r.tab) } : {}) })[r.tab](t, d);
   return hero(t, d) + '<nav class="tabs" aria-label="' + esc(t.full) + '" >' + [["", "Overview"], ...Object.entries(tabs)].map(([k, n]) => '<a href="' + href(t.id, k) + '"' + (k === r.tab ? ' aria-current="page"' : "") + ">" + (t.tour && k === "players" ? TW(t).many : n) + "</a>").join("") + '</nav><div style="' + css(t) + '">' + body + "</div>";
 }
 const hitsL = d => d.quickHits.length ? card('<ol class="hits">' + d.quickHits.map((q, i) => '<li><span class="n">' + (i + 1) + "</span><span>" + (q.tag ? '<b class="tag">' + esc(Cap(txt(q.tag).toLowerCase())) + "</b>" : "") + rich(q.text) + "</span></li>").join("") + "</ol>") : "";
@@ -717,7 +717,7 @@ const openRow = (act, k, li) => li.replace('<li class="py">', '<li><button class
 function coachRow(t, s) { const p = coachOf(t, s.name).pay || {}, sal = s.salary || p.salary; return openRow("coach", "c:" + t.id + "|" + s.name, payRow(s.name, s.role, sal || "", [s.contract || p.contract, s.note], sal ? s.source || p.source : "Pay not public", 1)); }
 function tabMoney(t, d) {
   const c = d.coach, m = d.money; let L = "", R = "";
-  if (c) L += sec(t.sport === "baseball" ? "Manager" : "Head coach", card('<div class="stack"><h3 class="vshead" style="font-size:40px">' + esc(c.name) + "</h3>" + (c.note ? "<p>" + rich(c.note) + "</p>" : "") + kv([["Pay", c.salary || (coachOf(t, c.name).pay || {}).salary || "Not public"], ["Where that ranks", c.salaryRank], ["Contract", c.contract], ["Signed through", c.contractThrough], ["Buyout", c.buyout], ["Record here", c.recordHere && c.recordHere + (c.since ? " since " + c.since : "")], ["Job security", c.hotSeat], ["Source", c.salarySource]]) + '<p><button class="btn go" data-act="coach" data-k="' + esc("c:" + t.id + "|" + c.name) + '">Full coaching profile' + I.chev + "</button></p></div>")) + (objs(c.staff).length ? sec("Coaching staff", '<ul class="nws ct">' + objs(c.staff).map(s => coachRow(t, s)).join("") + "</ul>") : "");
+  if (c) L += sec(t.sport === "baseball" ? "Manager" : "Head coach", card('<div class="stack"><h3 class="vshead" style="font-size:40px">' + esc(c.name) + "</h3>" + (c.note ? "<p>" + rich(c.note) + "</p>" : "") + kv([["Pay", c.salary || (coachOf(t, c.name).pay || {}).salary || "Not public"], ["Where that ranks", c.salaryRank], ["Contract", c.contract], ["Signed through", c.contractThrough], ["Buyout", c.buyout], ["Record here", c.recordHere && c.recordHere + (c.since ? " since " + c.since : "")], ["Job security", c.hotSeat], ["Source", c.salarySource]]) + '<p><button class="btn go" data-act="coach" data-k="' + esc("c:" + t.id + "|" + c.name) + '">Full coaching profile' + I.chev + "</button></p></div>")) + (DIVE.of(t) && DIVE.staff(t, d) || (objs(c.staff).length ? sec("Coaching staff", '<ul class="nws ct">' + objs(c.staff).map(s => coachRow(t, s)).join("") + "</ul>") : ""));
   if (m) { R += sec(t.college ? "NIL and the budget" : "Payroll", card('<div class="stack">' + (m.headline ? '<p class="lede">' + rich(m.headline) + "</p>" : "") + kv(objs(m.items).map(i => [i.label, i.value])) + "</div>")); if (objs(m.topEarners).length) R += sec(t.college ? "Top NIL valuations" : "Biggest paychecks", card('<ul class="list">' + objs(m.topEarners).map(e => "<li><b>" + esc(e.name) + "</b>" + (e.pos ? ' <span class="muted">' + esc(e.pos) + "</span>" : "") + "<br>" + rich(e.value) + (e.note ? '<br><span class="muted small">' + esc(e.note) + "</span>" : "") + "</li>").join("") + "</ul>")); else if (t.college && !(d.contracts && objs(d.contracts.rows).some(x => txt(x.salary)))) R += '<div class="sec">' + gapNote(t, "No player NIL valuations have been published that we could find.") + "</div>"; }
   if (!t.tour) L += sec(t.college ? "Player NIL and status" : "Player contracts", contractsL(t, d));
   return '<div class="cols"><div>' + L + "</div><div>" + R + "</div></div>";
@@ -727,7 +727,7 @@ function tabFuture(t, d) {
   const c = isO(p.classRank) ? p.classRank : null, o = isO(p.portal) ? p.portal : null, ppl = (a, f) => '<ul class="list">' + a.map(x => "<li><b>" + esc(x.name) + "</b>" + (x.pos ? ' <span class="muted">' + esc(x.pos) + "</span>" : "") + f(x) + "</li>").join("") + "</ul>";
   let L = "", R = ""; const dp = objs(p.draftProspects);
   L += sec(t.college ? (t.sport === "football" ? "NFL" : "NBA") + " draft watch" : t.sport === "baseball" ? "Top prospects" : "Young core and picks", dp.length || p.draftCapital ? card((dp.length ? ppl(dp, x => (x.projection ? "<br>" + rich(x.projection) : "") + (x.note ? '<br><span class="muted small">' + esc(x.note) + "</span>" : "")) : "") + (p.draftCapital ? '<p class="' + (dp.length ? "dont" : "") + '" style="background:var(--soft)">' + rich(p.draftCapital) + "</p>" : "")) : t.college ? card('<p class="muted">No one here is on a published mock draft that we could find.</p>') : "");
-  if (c) R += sec(c.label || "Newest class", card('<p class="lede">' + rich(c.rank) + "</p>" + (objs(c.names).length ? '<div style="margin-top:12px">' + ppl(objs(c.names), x => x.detail ? "<br>" + rich(x.detail) : "") + "</div>" : "")));
+  if (c) R += sec(c.label || "Newest class", card('<p class="lede">' + rich(c.rank) + "</p>" + (objs(c.names).length ? '<div style="margin-top:12px">' + ppl(objs(c.names), x => x.detail ? "<br>" + rich(x.detail) : "") + "</div>" : "") + (DIVE.of(t) ? '<p class="dpm"><a class="btn sm" href="' + href(t.id, "class") + '">Every signee, one by one' + I.chev + "</a></p>" : "")));
   if (o) { const row = (n, a, k) => strs(a).length ? '<div><h3 class="' + k + '">' + n + "</h3><ul>" + strs(a).map(x => "<li>" + esc(x) + "</li>").join("") + "</ul></div>" : ""; R += sec("Transfer portal", card('<div class="stack">' + (o.summary ? "<p>" + esc(o.summary) + "</p>" : "") + row("Coming in", o.in, "good") + row("Leaving", o.out, "bad") + "</div>")); }
   return (p.headline ? '<p class="lede sec">' + rich(p.headline) + "</p>" : "") + '<div class="cols"><div>' + L + sec("Dates to know", d.dates.filter(x => days(x.date) >= 0).length ? card('<ul class="list">' + d.dates.filter(x => days(x.date) >= 0).map(x => dateRow({ t, date: x.date, label: x.label })).join("") + "</ul>") : "") + "</div><div>" + R + "</div></div>";
 }
@@ -926,7 +926,7 @@ addEventListener("claude:export", e => { if ($("news") && S.newsAll) e.detail.se
 window.redraw = () => render();
 /* ================= events ================= */
 const ACT = {
-  ...OWN.act, ...BOX.act,
+  ...OWN.act, ...BOX.act, ...DIVE.act,
   theme(b) { LOOK.setTheme(b.dataset.k); render(true); },
   ...(window.COLLEGE ? COLLEGE.act : {}),
   skip(b, e) { e.preventDefault(); $("view").focus(); }, story() { S.story = 0; drawStory(); openD($("story")); }, storyat(b) { S.story = +b.dataset.i; drawStory(); openD($("story")); }, snext() { step(1); if (S.story > storyList().length) $("story").close(); }, sprev() { step(-1); }, closes() { $("story").close(); }, closed() { $("drawer").close(); },

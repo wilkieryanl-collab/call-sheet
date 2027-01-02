@@ -64,3 +64,17 @@ html.wopen{overflow:hidden}.welcome{border:0;padding:0;margin:0;width:100vw;max-
 @media(min-width:900px){.bxs{margin:0;padding:0}.bx tr>th:first-child{padding-left:0;width:200px;max-width:220px}.bxg{padding-bottom:24px}}
 .cgl:not(.box) .cl{gap:8px}.cgl:not(.box) .cn{overflow-wrap:anywhere}.cgl:not(.box) .cn em{display:inline-block}@media(max-width:374px){.cgl:not(.box) .cn{font-size:15px}.cgl:not(.box) .cch{width:24px;height:24px}.cgl:not(.box) .crec{font-size:13px}}
 .ladder[hidden]{display:none}
+
+/* the deep dive pages */
+.dpn{margin-top:10px;max-width:68ch}.dpc{margin-top:16px}.dpseg{margin-top:12px}.dpm{margin-top:12px}.dpsh{font-size:23px;margin-top:34px}.dpsh+p{color:var(--ink2);max-width:62ch}
+.tiles.dpt{max-width:none}.dpt dd{white-space:normal}
+.dpl{display:grid;gap:8px;max-width:64ch}.dpl li{padding-left:16px;position:relative;line-height:1.45}.dpl li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--ac)}
+.dpu{margin-top:8px}.dpr>.fh{grid-template-columns:minmax(0,1fr) 18px;gap:14px;padding:14px 0;text-align:left}
+.dph{display:grid;gap:4px;min-width:0;line-height:1.4}.dp1{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 9px}.dpg{display:flex;flex-wrap:wrap;gap:6px;margin-top:3px}
+.dps{font-size:14px;letter-spacing:1px;color:var(--line);white-space:nowrap}.dps b{color:var(--gold);font-weight:400}
+.dpx{display:grid;gap:16px;padding:2px 0 24px}.dpx p{max-width:64ch}.dpb h4{font:700 18px/1.2 var(--disp);margin-bottom:5px}.dp2{display:grid;gap:16px}.dp2>div{display:grid;gap:16px;align-content:start}
+.dpo{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;white-space:nowrap}.dpo i{width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}.dpo.good{color:var(--good)}.dpo.mid{color:var(--mid)}.dpo.bad{color:var(--bad)}
+.dpq{padding:9px 0;border-top:1px solid var(--line)}.dpp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:14px 0;align-items:start}.dpv{font-weight:650}.dpw{max-width:64ch}
+@media (min-width:900px){.dp2{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 36px}}
+@media (max-width:620px){.tiles.dpt{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}.dpp{grid-template-columns:minmax(0,1fr);gap:6px}}
+@media (max-width:620px){.chips.one.dpc{margin-top:14px}}

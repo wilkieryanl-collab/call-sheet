@@ -5,7 +5,7 @@
   "hotSeat": "Safe, three straight SEC titles",
   "name": "Kirby Smart",
   "note": "AP SEC Coach of the Year. Must replace his defensive coordinator and DB coach after the playoff.",
-  "recordHere": "129-22",
+  "recordHere": "130-22",
   "salary": "$13 million per year (USA Today)",
   "salaryRank": "Tied 2nd nationally with LSU's Lane Kiffin, behind Indiana's Curt Cignetti (USA Today)",
   "since": "2016",
@@ -127,11 +127,10 @@
    "Deep run game, 202 rush yards per game"
   ],
   "summary": "Georgia is the class of the SEC: 8-1 in the league, a game clear of Texas and Tennessee, then a 17-point win over Texas in the title game. Computer ratings had it No. 1 nationally by a wide margin. It is the betting favorite to win the national title.",
-  "titleOdds": "+100 national title (FanDuel, after first round)",
   "weaknesses": [
-   "Frazier ankle injury",
+   "Elijah Griffin's knee injury",
    "Two defensive coaches leaving after the playoff",
-   "Nearly four weeks off before the quarterfinal"
+   "A light pass rush from the edges"
   ]
  },
  "history": [
@@ -158,26 +157,30 @@
  ],
  "id": "uga-fb",
  "lastGame": {
-  "date": "2026-12-05",
+  "date": "2027-01-01",
   "homeAway": "neutral",
-  "opponent": "Texas Longhorns",
+  "opponent": "BYU Cougars",
   "performers": [
    {
-    "line": "20-of-25, 255 yds, 1 pass TD, 1 rush TD, game MVP",
-    "name": "Gunner Stockton"
+    "name": "Gunner Stockton",
+    "line": "18 of 27 passes, 167 yards, 2 touchdowns, 1 interception"
    },
    {
-    "line": "9-yard TD run with 1:45 left",
-    "name": "Dwight Phillips Jr."
+    "name": "Nate Frazier",
+    "line": "83 rushing yards on 19 carries, 1 touchdown"
+   },
+   {
+    "name": "KJ Bolden",
+    "line": "8 tackles"
    }
   ],
   "result": "W",
-  "score": "34-17",
-  "summary": "SEC Championship in Atlanta. Georgia outgained Texas 397-289 and sealed it on a late Dwight Phillips Jr. touchdown run."
+  "score": "31-15",
+  "summary": "Peach Bowl, a playoff quarterfinal in Atlanta. Terrell Foster blocked a punt and Ethan Barbour recovered it for the first touchdown. Georgia led 17-0 at halftime, held the ball for 35 minutes and outgained BYU 369-257."
  },
  "leagueTalk": [
   "Defending champion Indiana is out. BYU beat the Hoosiers 31-21 in Provo in the first round.",
-  "Utah, Notre Dame and Wake Forest joined Georgia with first-round byes. Alabama and USC were left out of the 12-team field.",
+  "Notre Dame beat Iowa 34-21 in the Cotton Bowl, so it is one of the last four teams left.",
   "Georgia beat Texas in the last SEC Championship Game ever played, so the league title will be decided differently from now on.",
   "Lane Kiffin's LSU finished 7-5 even though he is tied for the second-highest coaching salary in the country."
  ],
@@ -242,6 +245,22 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "headline": "Stockton throws 2 touchdown passes as top seed Georgia rolls past BYU 31-15 in Peach quarterfinal",
+   "source": "AP via ESPN",
+   "url": "https://www.espn.com/college-football/recap/_/gameId/401874342",
+   "summary": "Georgia beat BYU 31-15 on Friday in Atlanta. A blocked punt in the end zone got the scoring started, and the Bulldogs led 17-0 at halftime. Nate Frazier ran for 83 yards and a touchdown. Georgia had lost in the quarterfinals each of the last two years.",
+   "why": "Georgia is two wins from its first national title since the 2022 season."
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Georgia DL Elijah Griffin likely out for rest of postseason after Peach Bowl injury",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-georgia-dl-elijah-griffin-likely-out-for-rest-of-postseason-after-peach-bowl-injury-011352784.html",
+   "summary": "Starting defensive tackle Elijah Griffin was carted off in the third quarter with a right knee injury. ESPN reported that it is likely season-ending, with more tests to come.",
+   "why": "He is one of Georgia's best young players, and the defensive line has to cover for him in the semifinal."
+  },
+  {
    "date": "2026-12-31",
    "headline": "Georgia's Rasean Dinkins available for CFP matchup vs. BYU despite arrest",
    "source": "ESPN",
@@ -272,113 +291,46 @@
    "summary": "Outside linebacker Amaris Williams went through drills this week as Georgia got ready for BYU. He tore his ACL in the spring and has not played a game for the Bulldogs yet. Running back Nate Frazier, who missed the SEC title game with an ankle injury, was also in drills on Tuesday. Kirby Smart would not say whether either will play.",
    "url": "https://www.si.com/college/georgia/former-five-star-spotted-back-at-practice-for-georgia-football-01mafam8p4g5",
    "why": "Georgia could be close to full strength for the Peach Bowl."
-  },
-  {
-   "date": "2026-12-21",
-   "headline": "Kirby Smart has made changes to Georgia's Peach Bowl prep, but he's not sharing them",
-   "source": "AP via Fox Sports",
-   "summary": "Georgia has lost its first playoff game two years in a row, both times after a long break. Kirby Smart says he has changed how the team prepares this time, but he would not give details. \"I'll be honest with you, I don't really want to share those things,\" he said Monday, sitting alongside BYU coach Kalani Sitake. The Bulldogs will have gone nearly a month without a game when they play on Jan. 1.",
-   "url": "https://www.foxsports.com/articles/cfb/kirby-smart-has-made-changes-to-georgias-peach-bowl-prep-but-hes-not-sharing-them",
-   "why": "The long layoff is the biggest worry for a team favored by more than two touchdowns."
   }
  ],
  "nextGame": {
-  "brief": "Georgia opens its playoff in its home-state NFL stadium as a 17.5-point favorite, so it is expected to win by about 17 or 18. BYU earned the trip by beating defending champion Indiana 31-21 in Provo behind three Bachmeier touchdown passes. The game turns on whether BYU can run on a Georgia defense that is second nationally in yards allowed. If it cannot, Georgia should pull away. BYU listed five starters as out, including two offensive linemen, while Georgia's starters are all available.",
-  "date": "2027-01-01",
+  "date": "2027-01-14",
   "homeAway": "neutral",
-  "keysThem": [
-   "QB Bear Bachmeier must hurt Georgia with his legs. He ran for 73 yards against Indiana.",
-   "Keep the run game alive. BYU averages 173.8 rush yards per game, 44th in FBS.",
-   "BYU corners must hold up against Georgia's speed at receiver."
-  ],
-  "keysUs": [
-   "Stop the run first. Georgia allows 93.9 rush yards per game, 7th nationally.",
-   "Shake off the rust early after nearly four weeks without a game.",
-   "Let Stockton stay efficient. He has only 4 interceptions all season."
-  ],
-  "odds": {
-   "asOf": "2026-12-23",
-   "books": [
-    {
-     "asOf": "2026-12-23",
-     "book": "FanDuel",
-     "moneyline": "UGA -1200, BYU +680",
-     "spread": "UGA -17.5",
-     "total": "49.5",
-     "url": "https://fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027",
-     "via": "FanDuel Research"
-    },
-    {
-     "asOf": "2027-01-01",
-     "book": "DraftKings",
-     "moneyline": "UGA -900, BYU +600",
-     "spread": "UGA -17.5",
-     "total": "49.5",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874342",
-     "via": "ESPN"
-    }
-   ],
-   "consensus": {
-    "moneyline": "UGA -1200, BYU +680",
-    "spread": "UGA -17.5",
-    "total": "49.5"
-   },
-   "source": "FanDuel line shown on FanDuel Research",
-   "sourceUrl": "https://fanduel.com/research/georgia-vs-byu-peach-bowl-college-football-odds-picks-best-bets-1-1-2027"
-  },
-  "opponent": "BYU Cougars",
-  "opponentRecord": "11-2",
-  "stakes": "CFP quarterfinal. Win and Georgia is two games from a national title.",
-  "time": "4:00 PM ET",
-  "tv": "ABC",
-  "venue": "Mercedes-Benz Stadium",
-  "city": "Atlanta, GA",
+  "time": "7:30 PM ET",
+  "tv": "TNT",
+  "venue": "Hard Rock Stadium",
+  "city": "Miami Gardens, FL",
   "watch": [
    {
-    "name": "ABC",
+    "name": "TNT",
     "kind": "TV",
-    "note": "Free with an antenna"
+    "note": "Cable or satellite"
    },
    {
-    "name": "ESPN",
+    "name": "truTV",
     "kind": "TV",
     "note": "Same game on cable or satellite"
    },
    {
-    "name": "ESPN app",
-    "kind": "Streaming",
-    "note": "ESPN Unlimited subscription or a TV provider login"
-   },
-   {
-    "name": "Fubo",
-    "kind": "Streaming",
-    "note": "Carries ABC and ESPN; subscription needed"
-   },
-   {
-    "name": "Sling",
-    "kind": "Streaming",
-    "note": "Sling Orange or Essentials, through ESPN"
-   },
-   {
-    "name": "DIRECTV",
-    "kind": "Streaming",
-    "note": "Carries ABC and ESPN; subscription needed"
-   },
-   {
-    "name": "YouTube TV",
+    "name": "HBO Max",
     "kind": "Streaming",
     "note": "Subscription needed"
-   },
-   {
-    "name": "Georgia Bulldogs radio network",
-    "kind": "Radio",
-    "note": "Jeff Dantzler and Jon Stinchcomb; free stream at georgiadogs.com"
-   },
-   {
-    "name": "BYUradio and KSL NewsRadio",
-    "kind": "Radio",
-    "note": "BYU broadcast; KSL is 102.7 FM and 1160 AM in Utah"
    }
+  ],
+  "opponent": "Texas or Wake Forest",
+  "opponentRecord": null,
+  "odds": null,
+  "stakes": "Playoff semifinal. The winner plays for the national championship.",
+  "brief": "Georgia has almost two weeks to get ready. The opponent comes out of Saturday's Rose Bowl, where Texas is favored by 3.5 over Wake Forest, so expected to win by about 3 or 4. Georgia already beat Texas 34-17 in the SEC title game. The big question is how the defensive line holds up if Elijah Griffin is out.",
+  "keysUs": [
+   "Fill in for Elijah Griffin. Jordan Hall, Josh Horton and Nnamdi Ogboko will play more.",
+   "Keep the ball. Georgia had it for 35 of 60 minutes against BYU.",
+   "Win on special teams again."
+  ],
+  "keysThem": [
+   "Protect the punter. Georgia blocked one for a touchdown against BYU.",
+   "Get Stockton off schedule. He threw an early interception Friday.",
+   "Run at the middle of the line while Griffin is out."
   ]
  },
  "nextUp": null,
@@ -441,8 +393,10 @@
   "headline": "Three defenders are projected first-round picks in 2027, and a top-10 signing class is on the way.",
   "portal": {
    "in": [],
-   "out": [],
-   "summary": "The portal opens Jan. 4, with extra time for playoff teams. Quarterback is the big question with Stockton out of eligibility."
+   "out": [
+    "Maurice Hayes, cornerback, says he plans to transfer"
+   ],
+   "summary": "The portal, the window when players can change schools, opens Jan. 4 and closes Jan. 13, with extra time for playoff teams. Quarterback is the big question with Stockton out of eligibility."
   }
  },
  "players": [
@@ -469,27 +423,27 @@
     }
    ],
    "role": "Senior leader, AP SEC Offensive Player of the Year.",
-   "statline": "2,878 pass yds, 27 TD, 4 INT, 73.5% comp; 299 rush yds, 5 TD",
+   "statline": "3,045 passing yards, 29 touchdowns, 5 interceptions, 73 percent completed; 321 rushing yards, 5 touchdowns",
    "stats": [
     {
      "label": "Pass yards",
      "rank": null,
-     "value": "2,878"
+     "value": "3,045"
     },
     {
      "label": "Pass TD",
      "rank": null,
-     "value": "27"
+     "value": "29"
     },
     {
      "label": "INT",
      "rank": null,
-     "value": "4"
+     "value": "5"
     },
     {
      "label": "Completion %",
      "rank": null,
-     "value": "73.5"
+     "value": "72.9"
     },
     {
      "label": "Rush TD",
@@ -517,12 +471,12 @@
     }
    ],
    "role": "Best defender in the country by the awards.",
-   "statline": "78 tackles, 15 TFL, 6 sacks, 2 fumble-return TDs",
+   "statline": "84 tackles, 15 behind the line, 6 sacks, 2 touchdowns",
    "stats": [
     {
      "label": "Tackles",
      "rank": null,
-     "value": "78"
+     "value": "84"
     },
     {
      "label": "Tackles for loss",
@@ -556,12 +510,12 @@
     }
    ],
    "role": "Unanimous All-American on the back end.",
-   "statline": "48 tackles, 4 TFL, 3 INT, 3 pass breakups",
+   "statline": "56 tackles, 5 behind the line, 3 interceptions, 4 passes knocked down",
    "stats": [
     {
      "label": "Tackles",
      "rank": null,
-     "value": "48"
+     "value": "56"
     },
     {
      "label": "INT",
@@ -571,12 +525,12 @@
     {
      "label": "Tackles for loss",
      "rank": null,
-     "value": "4"
+     "value": "5"
     },
     {
      "label": "Pass breakups",
      "rank": null,
-     "value": "3"
+     "value": "4"
     }
    ]
   },
@@ -591,7 +545,7 @@
     }
    ],
    "role": "Lockdown corner and projected first-round pick.",
-   "statline": null,
+   "statline": "29 tackles, 2 interceptions, 9 passes knocked down",
    "stats": []
   },
   {
@@ -605,22 +559,22 @@
     }
    ],
    "role": "Speed back who took over with Frazier hurt.",
-   "statline": "692 rush yds on 98 carries",
+   "statline": "738 rushing yards on 105 carries",
    "stats": [
     {
      "label": "Rush yards",
      "rank": "1st on team",
-     "value": "692"
+     "value": "738"
     },
     {
      "label": "Carries",
      "rank": null,
-     "value": "98"
+     "value": "105"
     },
     {
      "label": "Yards per carry",
      "rank": null,
-     "value": "7.1"
+     "value": "7.0"
     }
    ]
   },
@@ -635,17 +589,17 @@
     }
    ],
    "role": "Top target in a spread-it-around passing game.",
-   "statline": "39 catches, 671 yds, 7 TD",
+   "statline": "42 catches, 697 yards, 7 touchdowns",
    "stats": [
     {
      "label": "Catches",
      "rank": "1st on team",
-     "value": "39"
+     "value": "42"
     },
     {
      "label": "Receiving yards",
      "rank": "1st on team",
-     "value": "671"
+     "value": "697"
     },
     {
      "label": "Receiving TD",
@@ -660,11 +614,11 @@
  "quickHits": [
   {
    "tag": "PLAYOFFS",
-   "text": "Georgia is the No. 1 CFP seed and had a first-round bye. It plays BYU in the Peach Bowl quarterfinal Jan. 1, 4 PM ET, in Atlanta."
+   "text": "Georgia is in the semifinals. It plays the winner of Saturday's Rose Bowl between Texas and Wake Forest on Jan. 14 in the Orange Bowl, near Miami."
   },
   {
    "tag": "RESULT",
-   "text": "Beat Texas 34-17 on Dec. 5 in the last SEC Championship Game ever played. It was Georgia's third straight SEC title."
+   "text": "Beat BYU 31-15 on Friday in the Peach Bowl. A blocked punt that Ethan Barbour fell on in the end zone started a 17-point second quarter. Gunner Stockton threw two touchdown passes."
   },
   {
    "tag": "COACHING",
@@ -680,12 +634,12 @@
   },
   {
    "tag": "INJURY",
-   "text": "Georgia is healthy for Friday's Peach Bowl. Running back Nate Frazier (ankle) is off the injury report, and safety Rasean Dinkins is available. BYU listed five starters as out, and defensive end Bodie Schoonover is reported to be out too."
+   "text": "Star defensive tackle Elijah Griffin was carted off Friday with a right knee injury. ESPN reported that his season is likely over. Georgia has not given an update."
   }
  ],
  "ranking": "No. 1 CFP seed, No. 1 AP",
- "record": "12-1",
- "recordDetail": "8-1 SEC, 11-1 regular season, won SEC Championship",
+ "record": "13-1",
+ "recordDetail": "8-1 SEC, 11-1 regular season, won the SEC Championship and the Peach Bowl",
  "rivals": [
   {
    "line": "We can talk about anything except Nov. 28. It was 63-0.",
@@ -704,9 +658,9 @@
   }
  ],
  "sayThis": [
-  "Georgia's only loss was 27-24 to Auburn in October. Since then it has won six straight, none closer than 17 points.",
+  "Georgia's only loss was 27-24 to Auburn in October. Since then it has won seven straight, none closer than 16 points.",
   "This is a defense-first team again: about 13 points and 261 yards allowed per game, both second-best in the country.",
-  "Stockton is not flashy but he is efficient: 73.5 percent completions, 27 touchdowns, only 4 interceptions, and two straight SEC title game MVPs.",
+  "Stockton is not flashy but he is efficient: 73 percent of his passes completed, 29 touchdowns and only 5 interceptions.",
   "The real question is next year: Stockton is out of eligibility and the defensive coordinator is leaving for Florida State."
  ],
  "schedule": [
@@ -759,8 +713,8 @@
    "date": "2027-01-01",
    "homeAway": "neutral",
    "opponent": "BYU (Peach Bowl, CFP quarterfinal)",
-   "result": null,
-   "score": null,
+   "result": "W",
+   "score": "31-15",
    "venue": "Mercedes-Benz Stadium",
    "city": "Atlanta, GA",
    "time": "4:00 PM ET",
@@ -812,6 +766,34 @@
      "note": "BYU broadcast; KSL is 102.7 FM and 1160 AM in Utah"
     }
    ]
+  },
+  {
+   "date": "2027-01-14",
+   "homeAway": "neutral",
+   "time": "7:30 PM ET",
+   "tv": "TNT",
+   "venue": "Hard Rock Stadium",
+   "city": "Miami Gardens, FL",
+   "watch": [
+    {
+     "name": "TNT",
+     "kind": "TV",
+     "note": "Cable or satellite"
+    },
+    {
+     "name": "truTV",
+     "kind": "TV",
+     "note": "Same game on cable or satellite"
+    },
+    {
+     "name": "HBO Max",
+     "kind": "Streaming",
+     "note": "Subscription needed"
+    }
+   ],
+   "opponent": "Texas or Wake Forest (Orange Bowl, CFP semifinal)",
+   "result": null,
+   "score": null
   }
  ],
  "seasonLabel": "2026 season, College Football Playoff (No. 1 seed, first-round bye)",
@@ -997,7 +979,7 @@
    }
   ]
  },
- "streak": "W6",
+ "streak": "W7",
  "teamStats": [
   {
    "confOf": 16,
@@ -1061,7 +1043,7 @@
   }
  ],
  "tier": "Title contender",
- "tldr": "SEC champs for the third straight year, No. 1 overall CFP seed, and title favorite. Next: BYU in the Peach Bowl quarterfinal on Friday, Jan. 1, at 4 PM ET in Atlanta.",
+ "tldr": "Georgia beat BYU 31-15 in the Peach Bowl and is one win from the national title game. Next: the Orange Bowl semifinal on Thursday, Jan. 14, at 7:30 PM ET against Texas or Wake Forest.",
  "updatedAt": "2027-01-01",
  "contracts": {
   "asOf": "2026-12-23",
@@ -1118,7 +1100,7 @@
     "salary": "$833K estimate",
     "contract": null,
     "through": "Sophomore",
-    "note": "On3 values him at $1 million",
+    "note": "Hurt his knee in the Peach Bowl. On3 values him at $1 million",
     "source": "The NIL Standard"
    },
    {
@@ -1163,7 +1145,7 @@
     "salary": "$750K estimate",
     "contract": null,
     "through": "Junior",
-    "note": "Hurt against Georgia Tech, Peach Bowl status not announced",
+    "note": "Ran for 83 yards in the Peach Bowl after missing the SEC title game",
     "source": "The NIL Standard"
    },
    {
@@ -1340,7 +1322,7 @@
   ]
  },
  "proAlumni": {
-  "asOf": "2026-12-23",
+  "asOf": "2027-01-01",
   "note": "Includes injured reserve, practice squads and players who later transferred. Some backups come from September roster lists, so a few may have moved.",
   "rows": [
    {
@@ -1576,7 +1558,7 @@
     "pos": "RB",
     "team": "New Orleans Saints",
     "league": "NFL",
-    "status": null,
+    "status": "Practice squad",
     "salary": null,
     "contract": null,
     "note": "Traded from the 49ers in 2026",
@@ -1684,10 +1666,10 @@
     "pos": "LB",
     "team": "Indianapolis Colts",
     "league": "NFL",
-    "status": null,
+    "status": "Injured reserve",
     "salary": null,
     "contract": null,
-    "note": "2026 second-round pick",
+    "note": "2026 second-round pick; started seven games before a hamstring injury in December",
     "years": null,
     "source": null
    },
@@ -1912,10 +1894,10 @@
     "pos": "QB",
     "team": "Los Angeles Rams",
     "league": "NFL",
-    "status": null,
+    "status": "Suspended",
     "salary": null,
     "contract": null,
-    "note": "Backs up fellow Bulldog Matthew Stafford",
+    "note": "Backs up fellow Bulldog Matthew Stafford; suspended for the last two games of the season",
     "years": null,
     "source": null
    },
@@ -1960,7 +1942,7 @@
     "pos": "DT",
     "team": "Baltimore Ravens",
     "league": "NFL",
-    "status": null,
+    "status": "Injured reserve",
     "salary": null,
     "contract": null,
     "note": null,
@@ -2006,7 +1988,7 @@
    {
     "name": "Dillon Bell",
     "pos": "WR",
-    "team": "Minnesota Vikings",
+    "team": "Cleveland Browns",
     "league": "NFL",
     "status": null,
     "salary": null,
@@ -2044,7 +2026,7 @@
     "pos": "DT",
     "team": "Green Bay Packers",
     "league": "NFL",
-    "status": "Injured reserve",
+    "status": null,
     "salary": null,
     "contract": null,
     "note": null,
@@ -2162,9 +2144,9 @@
    {
     "name": "Zion Logue",
     "pos": "DT",
-    "team": "Cleveland Browns",
+    "team": "Indianapolis Colts",
     "league": "NFL",
-    "status": "Practice squad",
+    "status": null,
     "salary": null,
     "contract": null,
     "note": null,
@@ -2192,6 +2174,30 @@
     "salary": null,
     "contract": null,
     "note": "2026 rookie",
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "Derion Kendrick",
+    "pos": "CB",
+    "team": "Dallas Cowboys",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
+    "years": null,
+    "source": null
+   },
+   {
+    "name": "John FitzPatrick",
+    "pos": "TE",
+    "team": "Kansas City Chiefs",
+    "league": "NFL",
+    "status": "Practice squad",
+    "salary": null,
+    "contract": null,
+    "note": null,
     "years": null,
     "source": null
    }
@@ -2300,16 +2306,16 @@
   "coaches": {
    "Kirby Smart": {
     "hometown": "Bainbridge, Georgia",
-    "recordHere": "129-22 since 2016",
+    "recordHere": "130-22 since 2016",
     "careerPro": null,
-    "careerCollege": "129-22 as a college head coach",
-    "postseason": "Two national titles and five SEC titles here. Playing BYU in the playoff on January 1, 2027.",
+    "careerCollege": "130-22 as a college head coach",
+    "postseason": "Two national titles and five SEC titles here. Beat BYU in the Peach Bowl and plays in the Orange Bowl semifinal on January 14, 2027.",
     "stops": [
      {
       "years": "2016-present",
       "team": "Georgia",
       "role": "Head coach",
-      "record": "129-22",
+      "record": "130-22",
       "note": "Won national titles in the 2021 and 2022 seasons"
      },
      {
@@ -2445,7 +2451,7 @@
       "years": "2015-19",
       "team": "Colorado State",
       "role": "Head coach",
-      "record": null,
+      "record": "28-35",
       "note": null
      },
      {
@@ -3289,8 +3295,8 @@
      "city": "Atlanta, GA",
      "note": "Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
      "post": true,
-     "time": "4:00 PM ET",
-     "tv": "ABC, ESPN"
+     "result": "W",
+     "score": "31-15"
     }
    ]
   },
@@ -3379,5 +3385,3386 @@
     }
    ]
   }
- ]
+ ],
+ "deep": {
+  "class": {
+   "asOf": "2027-01-02",
+   "label": "2027 recruiting class",
+   "headline": "29 signees, three five-stars, and eight offensive linemen. Georgia pulled 11 of them away from other schools.",
+   "facts": [
+    [
+     "No. 7",
+     "in the country"
+    ],
+    [
+     "29",
+     "players signed"
+    ],
+    [
+     "3",
+     "five-stars"
+    ],
+    [
+     "11",
+     "flipped from other schools"
+    ]
+   ],
+   "note": "Rank is the 247Sports Composite on signing day, which blends the big recruiting sites. On3 and Rivals also had Georgia seventh. Later updates have moved it between fourth and seventh.",
+   "how": "Players are rated from two to five stars. Only about 30 high school players a year get five. A flip means a player promised one school he was coming, then signed with another.",
+   "strengths": [
+    "The offensive line. Eight signed, led by the No. 1 tackle in the country. Smart said it is probably the deepest line group he has signed at Georgia.",
+    "Star power on offense: the No. 1 tackle, the No. 1 running back and the No. 2 tight end.",
+    "The finish. McNeil, Carson, Brown, Bailey, Pridgeon and Luke all came on board in the last week.",
+    "Close to home. Sixteen of the 29 are from the state of Georgia."
+   ],
+   "holes": [
+    "No five-star on defense for the second year in a row, and no defender in the national top 100.",
+    "Edge rusher. Georgia signed one, and he is a three-star.",
+    "The defensive line. Four of the big names Georgia chased went elsewhere.",
+    "Two of the coaches who recruited the defense, Glenn Schumann and Donte Williams, are leaving."
+   ],
+   "misses": [
+    {
+     "name": "Marcus Fakatou",
+     "pos": "DL",
+     "text": "Five-star. Signed with Ohio State after a late Georgia push."
+    },
+    {
+     "name": "Karlos May",
+     "pos": "DL",
+     "text": "Four-star. Chose Ohio State."
+    },
+    {
+     "name": "Kasi Currie",
+     "pos": "DL",
+     "text": "Chose Texas."
+    },
+    {
+     "name": "Kadin Fife",
+     "pos": "DL",
+     "text": "Chose Louisville, which surprised people."
+    },
+    {
+     "name": "Alius Mayo",
+     "pos": "CB",
+     "text": "The top junior college cornerback. Was committed to Georgia, then flipped to Purdue."
+    },
+    {
+     "name": "Temorris Campbell",
+     "pos": "LB",
+     "text": "Was committed to Georgia, then backed out on Oct. 25."
+    }
+   ],
+   "next": "One more could join. Kellan Hall, a five-star some rank as the best recruit in the country, may move up to this class. Georgia is a finalist, and he was expected to decide on Jan. 3. Most signees move in on Jan. 6. Dollar and Ty Johnson follow on Jan. 10, after the Navy All-American Bowl.",
+   "disclaimer": "Hometown, stats and rankings come from the sources named. How each player fits and what he might do as a freshman is our read of the roster. Georgia has not announced any of it.",
+   "sources": [
+    {
+     "title": "Georgia Athletics: the full signing class",
+     "url": "https://georgiadogs.com/news/2026/12/7/football-bulldogs-welcome-2027-early-signing-period-class"
+    },
+    {
+     "title": "247Sports: closer look at the class",
+     "url": "https://247sports.com/college/georgia/longformarticle/signing-day-georgia-bulldogs-recruiting-class-2027-293771503/"
+    },
+    {
+     "title": "DawgNation: Smart on every position",
+     "url": "https://www.dawgnation.com/football/kirby-smart-gives-his-thoughts-every-position-group-georgias-2027-signing-class/AQRV34ZJ6NGJ7OYJNJ57KRQ6JM/"
+    },
+    {
+     "title": "AJC: 28 players, 15 from Georgia",
+     "url": "https://www.ajc.com/sports/2026/12/georgia-football-2027-signing-class/"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Mark Matthews",
+     "pos": "OT",
+     "group": "Offensive line",
+     "stars": 5,
+     "size": "6-foot-6, 300 pounds",
+     "hometown": "Fort Lauderdale, Florida",
+     "school": "St. Thomas Aquinas",
+     "top": "No. 3 in the country, No. 1 offensive tackle",
+     "ranks": [
+      "247Sports Composite: No. 3 overall, No. 1 offensive tackle",
+      "Rivals industry ranking: No. 2 overall, No. 1 offensive tackle, No. 1 in Florida"
+     ],
+     "commit": "Picked Texas A&M on May 15, reopened his recruitment on Nov. 8, and chose Georgia the next day.",
+     "flip": "Texas A&M",
+     "over": "Texas A&M, Miami and LSU",
+     "hs": [
+      "Only started playing football as a high school freshman, on the defensive line.",
+      "Started at left tackle as a sophomore, then moved to right tackle as a junior.",
+      "Part of state championship teams in each of his first three seasons."
+     ],
+     "honors": [
+      "Under Armour All-America Game",
+      "Polynesian Bowl",
+      "Finalist for the 2026 Nat Moore Trophy, given to South Florida's top player"
+     ],
+     "gap": "Georgia is losing left tackle Earnest Greene III, an All-American who is out of college seasons. Matthews has said he wants to be Georgia's next left tackle.",
+     "year1": "The favorite among the freshmen to play. Backup Ekene Ogboko knows the offense and will make him earn the job.",
+     "when": "Should play right away",
+     "story": "The best prospect in the class and the biggest recruiting win of Georgia's season. He has only played football for four years, so scouts think there is a lot of growth left.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/mark-matthews/11508"
+     }
+    },
+    {
+     "name": "Kemon Spell",
+     "pos": "RB",
+     "group": "Running back",
+     "stars": 5,
+     "size": "5-foot-10, 210 pounds",
+     "hometown": "McKeesport, Pennsylvania",
+     "school": "McKeesport",
+     "top": "No. 6 in the country, No. 1 running back",
+     "ranks": [
+      "247Sports Composite: No. 6 overall, No. 1 running back",
+      "Rivals: No. 13 overall, No. 1 running back"
+     ],
+     "commit": "Was committed to Penn State, backed out after the school fired coach James Franklin, and picked Georgia in early February 2026.",
+     "flip": null,
+     "over": "Penn State, Notre Dame, Ohio State and Miami",
+     "hs": [
+      "2025: ran for 1,755 yards on 136 carries and scored 32 touchdowns, even though he missed three games.",
+      "2024: 1,681 yards and 24 touchdowns on 157 carries, 10.7 yards each time he ran.",
+      "2023: 517 yards and 12 touchdowns as a freshman.",
+      "2026: ran for 296 yards and four touchdowns in one game against Thomas Jefferson. We could not find his full senior totals."
+     ],
+     "honors": [
+      "USA Today All-USA East offensive player of the year for 2025",
+      "Trib HSSN Player of the Year for 2025",
+      "Navy All-American Bowl"
+     ],
+     "gap": "Nate Frazier could leave early for the NFL. Dwight Phillips Jr., Chauncey Bowens and Bo Walker can all come back, so this is more about adding a star than plugging a hole.",
+     "year1": "Georgia rotates its backs, which gives freshmen carries. Expect a real share of the work, more if Frazier leaves.",
+     "when": "Should play right away",
+     "story": "He broke his school's career rushing record as a junior and led McKeesport to three straight league finals. He also scores as a receiver and on kick returns.",
+     "early": "Penn State",
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/kemon-spell/11516"
+     }
+    },
+    {
+     "name": "Jaxon Dollar",
+     "pos": "TE",
+     "group": "Tight end",
+     "stars": 5,
+     "size": "6-foot-3, 230 pounds",
+     "hometown": "Denver, North Carolina",
+     "school": "East Lincoln",
+     "top": "No. 25 in the country, No. 2 tight end",
+     "ranks": [
+      "247Sports Composite: No. 25 overall, No. 2 tight end",
+      "Rivals: No. 25 overall, No. 2 tight end"
+     ],
+     "commit": "Committed at the end of April 2026 and stayed committed.",
+     "flip": null,
+     "over": "Clemson, Miami, Notre Dame and Texas",
+     "hs": [
+      "2026: 102 catches for 2,013 yards and 22 touchdowns. MaxPreps says nobody else in the country reached 2,000 receiving yards.",
+      "On defense in 2026: 52 tackles, seven sacks and three interceptions, all three returned for touchdowns.",
+      "2025: 54 catches for 1,190 yards and 20 touchdowns.",
+      "His team went 11-2 and reached the state quarterfinals. He also punted."
+     ],
+     "honors": [
+      "MaxPreps North Carolina Player of the Year",
+      "Gatorade North Carolina Player of the Year",
+      "Arnold Solomon Award, for the state's top player",
+      "Navy All-American Bowl on Jan. 9"
+     ],
+     "gap": "Lawson Luckie is a senior, though he may have a season left. Georgia uses two or three tight ends at once more than most teams.",
+     "year1": "A crowded room with Jaden Reddell, Elyiss Williams, Ethan Barbour and Kaiden Prothro. His catching is good enough to get him on the field anyway.",
+     "when": "Could push for a role",
+     "story": "One of the best senior seasons any player in America had. He lines up everywhere: next to the line, in the backfield and out wide.",
+     "early": null,
+     "source": {
+      "title": "MaxPreps player of the year story",
+      "url": "https://www.maxpreps.com/news/8Er44Uwp10mBOkISYHVD6w/jaxon-dollar-named-2026-maxpreps-north-carolina-high-school-football-player-of-the-year.htm"
+     }
+    },
+    {
+     "name": "Kennedee Jackson",
+     "pos": "OT",
+     "group": "Offensive line",
+     "stars": 4,
+     "size": "6-foot-6, 297 pounds",
+     "hometown": "Lithonia, Georgia",
+     "school": "Lithonia",
+     "top": "No. 80 in the country, No. 10 offensive tackle",
+     "ranks": [
+      "247Sports: No. 80 overall, No. 10 offensive tackle, No. 6 in Georgia",
+      "On3 industry ranking: No. 83 overall, No. 6 offensive tackle",
+      "ESPN: No. 153 overall"
+     ],
+     "commit": "Committed to Florida on June 2. Georgia got him to campus for an official visit and flipped him about a week and a half later.",
+     "flip": "Florida",
+     "over": null,
+     "hs": [
+      "2026: helped Lithonia go 7-5 and reach the second round of the playoffs.",
+      "Played on both lines at McDonough High before that, and made the all-region first team there."
+     ],
+     "honors": [
+      "First-team all-region at McDonough"
+     ],
+     "gap": "Tackle depth. Georgia loses Earnest Greene III, and right tackle Juan Gaston will be a junior.",
+     "year1": "Likely a backup who learns behind Gaston and competes with Mark Matthews and Kelsey Adams.",
+     "when": "Could push for a role",
+     "story": "He spent less than two weeks as a Florida commit. He gives Georgia a second tackle ranked in the national top 100.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/kennedee-jackson/11505"
+     }
+    },
+    {
+     "name": "Jamir Dean",
+     "pos": "WR",
+     "group": "Wide receiver",
+     "stars": 4,
+     "size": "6-foot-1, 175 pounds",
+     "hometown": "Alcoa, Tennessee",
+     "school": "Alcoa",
+     "top": "No. 89 in the country, No. 15 to 19 receiver",
+     "ranks": [
+      "247Sports Composite: No. 89 overall on signing day",
+      "247Sports' own list: No. 126 overall, No. 18 receiver",
+      "On3 industry ranking: No. 105 overall, No. 20 receiver"
+     ],
+     "commit": "Flipped from Penn State on June 15, 2026.",
+     "flip": "Penn State",
+     "over": null,
+     "hs": [
+      "2025: the Knoxville News Sentinel credited him with 53 catches for 1,141 yards and 16 touchdowns. Georgia's bio lists 34 catches for 590 yards and 11 touchdowns, and we could not settle which is right.",
+      "2026: won another Tennessee state title, the latest in a long run for Alcoa.",
+      "Has run 100 meters in 10.69 seconds and scored more than 1,000 points in basketball."
+     ],
+     "honors": [
+      "2026 Tennessee 3A state champion"
+     ],
+     "gap": "Georgia wants speed to throw deep to. London Humphreys is a senior, and the rest of the group can return.",
+     "year1": "Fifth or sixth receiver to start, with a chance on kick returns. Talyn Taylor, Craig Dandridge and Isiah Canion are ahead of him.",
+     "when": "Could push for a role",
+     "story": "The top receiver in the class. He comes from a program that wins the state title almost every year.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/jamir-dean/11500"
+     }
+    },
+    {
+     "name": "Isaac McNeil",
+     "pos": "LB",
+     "group": "Linebacker",
+     "stars": 4,
+     "size": "6-foot-1, 225 pounds",
+     "hometown": "Mobile, Alabama",
+     "school": "Vigor",
+     "top": "No. 119 in the country, No. 9 linebacker",
+     "ranks": [
+      "247Sports Composite: No. 119 overall, No. 9 linebacker, No. 2 in Alabama",
+      "On3 industry ranking: No. 124 overall, No. 8 linebacker",
+      "ESPN: No. 158 overall"
+     ],
+     "commit": "Committed to Auburn on June 2. Flipped to Georgia on Dec. 1, the day before signing day.",
+     "flip": "Auburn",
+     "over": null,
+     "hs": [
+      "2026: 80 tackles and six tackles behind the line by early December, and an Alabama 4A state title.",
+      "Vigor won the final 34-0.",
+      "2025: 92 tackles and nine sacks."
+     ],
+     "honors": [
+      "First-team all-state in Alabama's Class 4A"
+     ],
+     "gap": "The biggest need on the roster. Kirby Smart said three of the four linebackers who played the most may be leaving: Chris Cole and Raylen Wilson lead that list.",
+     "year1": "He should play on special teams at once and has a real path to snaps at linebacker by midseason.",
+     "when": "Should play right away",
+     "story": "Georgia's highest-ranked defensive signee. He named Glenn Schumann as a reason he liked Georgia, and Schumann is leaving for Florida State, so the new coach has some bonding to do.",
+     "early": null,
+     "source": {
+      "title": "DawgNation on the flip",
+      "url": "https://www.dawgnation.com/recruiting/sentells-intel/breaking-4-star-lb-isaac-mcneil-flips-auburn-georgia-football/PSR5LLRKHREUBJQXCAQOWRAN7I/"
+     }
+    },
+    {
+     "name": "Adryan Cole",
+     "pos": "S",
+     "group": "Defensive back",
+     "stars": 4,
+     "size": "6-foot-1, 200 pounds",
+     "hometown": "Douglasville, Georgia",
+     "school": "Douglas County",
+     "top": "No. 157 in the country, No. 12 safety",
+     "ranks": [
+      "247Sports Composite: No. 157 overall on signing day",
+      "Rivals: No. 158 overall when he committed, later No. 9 among safeties"
+     ],
+     "commit": "Committed in mid-July 2026 after an official visit in June.",
+     "flip": null,
+     "over": "Florida, Ole Miss, LSU, Ohio State, Auburn and Miami",
+     "hs": [
+      "2026: 46 tackles, one sack, one interception, two passes knocked down, one forced fumble and one recovery.",
+      "2025: 69 tackles, two behind the line, one sack and one interception.",
+      "Played at Pace Academy in Atlanta before moving to Douglas County."
+     ],
+     "honors": [],
+     "gap": "KJ Bolden could be a first-round pick in April, and Khalil Barnes, Zion Branch and Kyron Jones are seniors.",
+     "year1": "Special teams first. Rasean Dinkins, Ja'Marley Riddle and Tyriq Green can all come back at safety.",
+     "when": "Could push for a role",
+     "story": "A big safety who also played offense in high school. He is the top-ranked of the four safeties in this class.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/adryan-cole/11499"
+     }
+    },
+    {
+     "name": "Joakim Gouda",
+     "pos": "LB",
+     "group": "Linebacker",
+     "stars": 4,
+     "size": "6-foot-2, 225 pounds",
+     "hometown": "Douglasville, Georgia",
+     "school": "McEachern",
+     "top": "No. 193 in the country, No. 14 linebacker",
+     "ranks": [
+      "247Sports Composite: No. 193 overall, No. 14 linebacker",
+      "On3 industry ranking: No. 164 overall, No. 16 linebacker"
+     ],
+     "commit": "Committed on June 1, 2026.",
+     "flip": null,
+     "over": "Florida, Texas and Auburn",
+     "hs": [
+      "2026 at McEachern: 33 tackles, 1.5 sacks and two forced fumbles in 10 games for a 9-3 team.",
+      "2025 at South Paulding: 100 tackles, two sacks and a forced fumble in nine games."
+     ],
+     "honors": [],
+     "gap": "Same need as Isaac McNeil. For a while he was the only linebacker in the class, after Temorris Campbell backed out in October.",
+     "year1": "Special teams and a backup spot, with a chance at more if both Chris Cole and Raylen Wilson go.",
+     "when": "Could push for a role",
+     "story": "He built his reputation as a tackling machine at South Paulding, then played a smaller role on a loaded McEachern team.",
+     "early": null,
+     "source": {
+      "title": "AJC on his commitment",
+      "url": "https://www.ajc.com/sports/2026/06/theyre-just-elite-4-star-mceachern-lb-joakim-gouda-commits-to-georgia/"
+     }
+    },
+    {
+     "name": "Kelsey Adams",
+     "pos": "OT",
+     "group": "Offensive line",
+     "stars": 4,
+     "size": "6-foot-6, 315 pounds",
+     "hometown": "College Park, Georgia",
+     "school": "Langston Hughes (Fairburn)",
+     "top": "No. 224 in the country, No. 14 offensive tackle",
+     "ranks": [
+      "247Sports: No. 224 overall. He was as high as No. 75 earlier.",
+      "On3 industry ranking: No. 183 overall, No. 14 offensive tackle"
+     ],
+     "commit": "Committed on Sept. 27, 2025 and stuck with it for 14 months, even as LSU tried hard to flip him.",
+     "flip": null,
+     "over": "LSU, Georgia Tech, Miami, North Carolina and Ohio State",
+     "hs": [
+      "2026: helped Langston Hughes go 8-3 behind an offense that scored 39.3 points a game and topped 50 five times."
+     ],
+     "honors": [
+      "Under Armour All-America Game",
+      "Polynesian Bowl",
+      "AJC Super 11, the paper's list of the state's best seniors"
+     ],
+     "gap": "Tackle depth behind Juan Gaston and whoever replaces Earnest Greene III.",
+     "year1": "Probably a learning year. Three highly ranked tackles came in at once.",
+     "when": "Likely a year or two away",
+     "story": "The first big piece of the class, and a loyal one.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/kelsey-adams/11498"
+     }
+    },
+    {
+     "name": "Colton Nussmeier",
+     "pos": "QB",
+     "group": "Quarterback",
+     "stars": 4,
+     "size": "6-foot-4, 200 pounds",
+     "hometown": null,
+     "school": "Ryan (Denton, Texas)",
+     "top": "No. 241 in the country, No. 20 quarterback",
+     "ranks": [
+      "Signing day list: No. 241 overall, No. 20 quarterback",
+      "Rivals industry ranking: No. 197 overall, No. 16 quarterback when he committed"
+     ],
+     "commit": "Committed on June 5, 2026.",
+     "flip": null,
+     "over": "Arkansas, Kentucky and UCLA",
+     "hs": [
+      "2026: Texas officials ruled him ineligible for varsity football after he changed schools, so there is almost no senior film.",
+      "2025 at Marcus High in Flower Mound, Texas: 1,390 yards, 12 touchdowns and one interception in eight games, plus 278 rushing yards.",
+      "2024: 1,894 yards, 16 touchdowns and three interceptions."
+     ],
+     "honors": [],
+     "gap": "Gunner Stockton is out of college seasons. Smart said he wanted to restock the quarterback room with players to develop.",
+     "year1": "A redshirt year is most likely. That means he practices but saves the season. Ryan Puglisi and Ryan Montgomery are next in line.",
+     "when": "Likely a year or two away",
+     "story": "A pocket passer who protects the ball: 28 touchdowns and four interceptions in his two years as a starter. The missed senior year means he has catching up to do.",
+     "early": null,
+     "source": {
+      "title": "Denton Record-Chronicle",
+      "url": "https://dentonrc.com/sports/high_schools/ryan_raiders/ryan-quarterback-colton-nussmeier-commits-to-georgia-following-family-s-football-pedigree/article_64a68a38-24e1-43da-a85e-b0d950bcd1dd.html"
+     }
+    },
+    {
+     "name": "Nate Carson",
+     "pos": "OL",
+     "group": "Offensive line",
+     "stars": 4,
+     "size": "6-foot-4, 290 pounds",
+     "hometown": "Columbia, South Carolina",
+     "school": "Irmo",
+     "top": "No. 270 in the country, No. 18 inside lineman",
+     "ranks": [
+      "On3 industry ranking: No. 270 overall, No. 18 inside lineman",
+      "247Sports Composite: No. 36 offensive tackle"
+     ],
+     "commit": "Picked South Carolina over Georgia on July 3, backed out on Nov. 30, and signed with Georgia on Dec. 2.",
+     "flip": "South Carolina",
+     "over": "South Carolina, Clemson and Colorado",
+     "hs": [
+      "We could not find season stats or 2026 honors. Linemen rarely have any kept."
+     ],
+     "honors": [],
+     "gap": "Center Drew Bobo is out of college seasons, which opens a spot inside.",
+     "year1": "Likely a backup guard while he learns. Zykie Helton and Dontrell Glover are both expected to have seasons left.",
+     "when": "Likely a year or two away",
+     "story": "Rivals had him as the best offensive lineman in South Carolina. He can play guard or tackle.",
+     "early": null,
+     "source": {
+      "title": "SI on South Carolina's signing day",
+      "url": "https://www.si.com/high-school/south-carolina/clemson-lands-dutch-fork-stars-georgia-flips-nate-carson-on-south-carolina-signing-day-01m8y9nrbfyk"
+     }
+    },
+    {
+     "name": "Harrison Luke",
+     "pos": "S",
+     "group": "Defensive back",
+     "stars": 4,
+     "size": "6-foot, 195 pounds",
+     "hometown": "Bogart, Georgia",
+     "school": "North Oconee",
+     "top": "No. 295 in the country, No. 24 safety",
+     "ranks": [
+      "247Sports Composite: No. 295 overall, No. 24 safety, No. 29 in Georgia",
+      "Rivals: No. 148 overall, No. 11 safety"
+     ],
+     "commit": "Committed to Clemson in September 2025. Signed with Georgia on Dec. 3, and it became public on Dec. 5.",
+     "flip": "Clemson",
+     "over": null,
+     "hs": [
+      "2026: North Oconee went 11-3 and reached the state semifinals.",
+      "2024: part of a 15-0 team that won the school's first state title.",
+      "We could not find his tackle and interception totals."
+     ],
+     "honors": [],
+     "gap": "Safety, where KJ Bolden and three seniors could all be gone.",
+     "year1": "Special teams first, with a chance to climb quickly if Bolden leaves.",
+     "when": "Could push for a role",
+     "story": "The last player to join. Services disagree about him by almost 150 spots, and Sports Illustrated picked him as a signee who is better than his ranking.",
+     "early": null,
+     "source": {
+      "title": "AJC on the flip",
+      "url": "https://www.ajc.com/sports/2026/12/harrison-luke-flips-from-clemson-to-georgia-football/"
+     }
+    },
+    {
+     "name": "DJ Dotson",
+     "pos": "OT",
+     "group": "Offensive line",
+     "stars": 4,
+     "size": "6-foot-7, 340 pounds",
+     "hometown": "Hattiesburg, Mississippi",
+     "school": "Oak Grove",
+     "top": "No. 92 on 247Sports, but far lower elsewhere",
+     "ranks": [
+      "247Sports: four stars, No. 92 overall, No. 11 offensive tackle, as listed in Georgia's bio",
+      "Rivals industry ranking: three stars, No. 933 overall, No. 72 offensive tackle when he committed"
+     ],
+     "commit": "Committed on May 31, 2026, at the end of his official visit, and shut down his recruitment on the spot.",
+     "flip": null,
+     "over": "Ole Miss, LSU, Georgia Tech and Auburn",
+     "hs": [
+      "We could not find season stats or 2026 honors."
+     ],
+     "honors": [],
+     "gap": "Size and depth at tackle.",
+     "year1": "A long-term project at a spot where three other tackles signed too.",
+     "when": "Likely a year or two away",
+     "story": "Already built like an NFL tackle. The services could hardly disagree more about him, which makes him one of the most interesting players to follow.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/dj-dotson/11502"
+     }
+    },
+    {
+     "name": "Langston Pridgeon",
+     "pos": "CB",
+     "group": "Defensive back",
+     "stars": 4,
+     "size": "6-foot-2, 195 pounds",
+     "hometown": null,
+     "school": "DeMatha Catholic (Hyattsville, Maryland)",
+     "top": "No. 31 to 33 cornerback",
+     "ranks": [
+      "Rivals: No. 33 cornerback in this class",
+      "ESPN: No. 31 cornerback",
+      "247Sports Composite: No. 9 cornerback in the 2028 class, before he moved up a year"
+     ],
+     "commit": "Committed on Nov. 30, 2026, and moved up from the 2028 class to do it.",
+     "flip": null,
+     "over": null,
+     "hs": [
+      "2025 at Stone Bridge High in Ashburn, Virginia: 73 tackles, two sacks, two forced fumbles and one interception.",
+      "Moved to DeMatha, a national power, for 2026. We could not find those totals."
+     ],
+     "honors": [
+      "More than 30 scholarship offers"
+     ],
+     "gap": "Ellis Robinson IV is a projected first-round pick and Maurice Hayes says he is transferring.",
+     "year1": "He will be a year younger than everyone else, so patience makes sense.",
+     "when": "Likely a year or two away",
+     "story": "A tall corner who skipped his last year of high school to get to Georgia sooner. He named secondary coach Donte Williams as a reason, and Williams is leaving for Eastern Michigan.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/langston-pridgeon/11532"
+     }
+    },
+    {
+     "name": "Miller Westerfield",
+     "pos": "OL",
+     "group": "Offensive line",
+     "stars": 4,
+     "size": "6-foot-5, 290 pounds",
+     "hometown": "Roswell, Georgia",
+     "school": "Roswell",
+     "top": "No. 390 in the country, No. 31 to 40 offensive tackle",
+     "ranks": [
+      "247Sports Composite: No. 390 overall, No. 40 offensive tackle, No. 43 in Georgia",
+      "Rivals industry ranking: No. 395 overall, No. 31 offensive tackle"
+     ],
+     "commit": "Committed in July 2026 after an official visit in June.",
+     "flip": null,
+     "over": "Tennessee and LSU",
+     "hs": [
+      "2026: helped Roswell go 8-4 and reach the second round of the playoffs.",
+      "2025: helped Roswell go 12-2 and reach the state semifinals."
+     ],
+     "honors": [
+      "Second-team all-region"
+     ],
+     "gap": "Guard or center, with Drew Bobo leaving.",
+     "year1": "A learning year. He has to move inside after playing tackle.",
+     "when": "Likely a year or two away",
+     "story": "One Atlanta outlet called him the meanest lineman Georgia has recruited.",
+     "early": null,
+     "source": {
+      "title": "On3 on his commitment",
+      "url": "https://www.on3.com/college/georgia-bulldogs/news/4-star-ot-miller-westerfield-commits-to-georgia/"
+     }
+    },
+    {
+     "name": "Seth Williams",
+     "pos": "S",
+     "group": "Defensive back",
+     "stars": 4,
+     "size": "6-foot-3, 185 pounds",
+     "hometown": "Atlanta, Georgia",
+     "school": "Lakeside",
+     "top": "No. 409 in the country, No. 37 safety",
+     "ranks": [
+      "247Sports Composite: No. 409 overall, No. 37 safety, No. 45 in Georgia",
+      "Rivals industry ranking: No. 369 overall"
+     ],
+     "commit": "Was committed to Clemson, backed out on April 9, and picked Georgia over Clemson on July 31, 2026.",
+     "flip": null,
+     "over": "Clemson",
+     "hs": [
+      "2026: 45 tackles, an interception and a fumble recovery through six games. He also ran a kickoff back 99 yards, his second return touchdown of the year.",
+      "2025: 73 tackles, two interceptions and five tackles behind the line, plus 222 receiving yards."
+     ],
+     "honors": [],
+     "gap": "Free safety, the deep middle spot KJ Bolden plays now.",
+     "year1": "Special teams and maybe kick returns. He needs to add weight.",
+     "when": "Likely a year or two away",
+     "story": "A long, fast athlete who picked up 52 scholarship offers. He finished high school in December so he can join the team early.",
+     "early": "Clemson",
+     "source": {
+      "title": "DawgNation on his commitment",
+      "url": "https://www.dawgnation.com/recruiting/sentells-intel/seth-williams-commits-georgia-football-bulldogs-beat-out-clemson-4-star-db/4UGYVXDVCVHRJBFKZP52GZXTHU/"
+     }
+    },
+    {
+     "name": "Antwan McKoy",
+     "pos": "DL",
+     "group": "Defensive line",
+     "stars": 4,
+     "size": "6-foot-3, 295 pounds",
+     "hometown": "St. Pauls, North Carolina",
+     "school": "St. Pauls",
+     "top": "No. 451 in the country, No. 51 defensive lineman",
+     "ranks": [
+      "247Sports Composite: No. 451 overall, No. 51 defensive lineman, No. 13 in North Carolina",
+      "Rivals: No. 50 defensive lineman"
+     ],
+     "commit": "Committed in June 2026.",
+     "flip": null,
+     "over": "South Carolina, Miami and NC State",
+     "hs": [
+      "2026: 44 tackles, 19 behind the line, six sacks and an interception for an 8-4 team.",
+      "2024: his best year, with 60 tackles, 19 behind the line and 10 sacks.",
+      "Career: 144 tackles and 23 sacks."
+     ],
+     "honors": [],
+     "gap": "Jordan Hall and Josh Horton are seniors, and Elijah Griffin was hurt in the Peach Bowl.",
+     "year1": "Probably a rotation player at most as a freshman. Georgia plays a lot of linemen.",
+     "when": "Could push for a role",
+     "story": "He lived in other teams' backfields in high school. Georgia won him from South Carolina.",
+     "early": null,
+     "source": {
+      "title": "The Robesonian",
+      "url": "https://www.robesonian.com/sports/430340/st-pauls-mckoy-remains-a-bulldog-signs-with-georgia"
+     }
+    },
+    {
+     "name": "Taurean Rawlins",
+     "pos": "WR",
+     "group": "Wide receiver",
+     "stars": 3,
+     "size": "5-foot-11, 170 pounds",
+     "hometown": "Sandy Springs, Georgia",
+     "school": "Mount Vernon",
+     "top": "No. 458 in the country, No. 64 receiver",
+     "ranks": [
+      "Rivals industry ranking: No. 458 overall, No. 64 receiver, No. 51 in Georgia",
+      "On3: No. 477 overall"
+     ],
+     "commit": "Committed on May 31, 2026, during his official visit.",
+     "flip": null,
+     "over": "Ohio State, Indiana and Arkansas",
+     "hs": [
+      "2026: 43 catches for 594 yards and nine touchdowns in 10 games, plus 102 rushing yards and three more touchdowns.",
+      "2025: 67 catches for 1,395 yards and 17 touchdowns, according to MaxPreps."
+     ],
+     "honors": [],
+     "gap": "The quick receiver who works all over the field. Georgia has talked about using him the way it used Ladd McConkey.",
+     "year1": "He could help on special teams. The receiver group is deep.",
+     "when": "Likely a year or two away",
+     "story": "Smaller than most Georgia receivers but very productive. His high school coach is former Georgia receiver Terrence Edwards.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/taurean-rawlins/11515"
+     }
+    },
+    {
+     "name": "Ty Johnson",
+     "pos": "OL",
+     "group": "Offensive line",
+     "stars": 3,
+     "size": "6-foot-5, 300 pounds",
+     "hometown": "Mount Pleasant, South Carolina",
+     "school": "Lucy Beckham",
+     "top": "No. 487 in the country, No. 40 offensive tackle",
+     "ranks": [
+      "Rivals industry ranking: No. 487 overall, No. 40 offensive tackle"
+     ],
+     "commit": "Committed in March 2026.",
+     "flip": null,
+     "over": "Missouri, NC State, Nebraska and South Carolina",
+     "hs": [
+      "We could not find season stats or 2026 honors beyond his all-star game."
+     ],
+     "honors": [
+      "Navy All-American Bowl on Jan. 9"
+     ],
+     "gap": "More depth for a line that loses two starters.",
+     "year1": "A learning year.",
+     "when": "Likely a year or two away",
+     "story": "Went from no scholarship offers to more than 20.",
+     "early": null,
+     "source": {
+      "title": "NBC Sports",
+      "url": "https://www.nbcsports.com/college-football/navy-all-american-bowl/news/georgia-commit-ty-johnson-honored-as-a-2027-navy-all-american"
+     }
+    },
+    {
+     "name": "Abram Eisenhower",
+     "pos": "OL",
+     "group": "Offensive line",
+     "stars": 3,
+     "size": "6-foot-4, 295 pounds",
+     "hometown": "Valdosta, Georgia",
+     "school": "Lowndes",
+     "top": "No. 535 in the country, No. 34 inside lineman",
+     "ranks": [
+      "Rivals industry ranking: No. 535 overall, No. 34 inside lineman",
+      "247Sports Composite: No. 47 offensive tackle"
+     ],
+     "commit": "Committed in early April 2026.",
+     "flip": null,
+     "over": "Florida State, South Carolina and Auburn",
+     "hs": [
+      "2026: helped Lowndes go 10-2 in Georgia's biggest classification."
+     ],
+     "honors": [
+      "AJC all-state team, Class 7A",
+      "GPB Sports all-state team"
+     ],
+     "gap": "Center. Drew Bobo is leaving, and Eisenhower is expected to move there from tackle.",
+     "year1": "Backup center is open for someone to win. Zykie Helton could also slide over from guard.",
+     "when": "Could push for a role",
+     "story": "More than 30 schools offered him a scholarship.",
+     "early": null,
+     "source": {
+      "title": "AJC all-state teams",
+      "url": "https://www.ajc.com/sports/2026/12/2026-all-state-football-teams/"
+     }
+    },
+    {
+     "name": "Nash Johnson",
+     "pos": "CB",
+     "group": "Defensive back",
+     "stars": 3,
+     "size": "6-foot, 170 pounds",
+     "hometown": "Powder Springs, Georgia",
+     "school": "McEachern",
+     "top": "No. 551 in the country, No. 54 cornerback",
+     "ranks": [
+      "247Sports Composite: No. 551 overall, No. 54 cornerback when he flipped"
+     ],
+     "commit": "First picked Alabama, then Auburn on May 31, then Georgia in mid-October.",
+     "flip": "Auburn",
+     "over": null,
+     "hs": [
+      "2026: McEachern went 9-3 and gave up 13.4 points a game.",
+      "2025 at Creekside: part of a 15-0 state championship team.",
+      "We could not find his interception or pass breakup totals."
+     ],
+     "honors": [],
+     "gap": "Cornerback depth with Ellis Robinson IV likely headed to the NFL.",
+     "year1": "Special teams. He needs to add weight.",
+     "when": "Likely a year or two away",
+     "story": "Three SEC commitments in about a year. Georgia flipped him days before playing Auburn.",
+     "early": "Alabama",
+     "source": {
+      "title": "247Sports on the flip",
+      "url": "https://247sports.com/college/auburn/article/nash-johnson-iii-flips-from-auburn-tigers-to-georgia-bulldogs-football-recruiting-291235378/"
+     }
+    },
+    {
+     "name": "Olayiwola Taiwo",
+     "pos": "EDGE",
+     "group": "Edge rusher",
+     "stars": 3,
+     "size": "6-foot-3, 225 pounds",
+     "hometown": "Hampton, Georgia",
+     "school": "Lovejoy",
+     "top": "No. 718 in the country, No. 69 edge rusher",
+     "ranks": [
+      "On3 industry ranking: No. 718 overall, No. 69 edge rusher",
+      "247Sports: No. 88 edge rusher, No. 123 in Georgia"
+     ],
+     "commit": "Committed on June 1, 2026.",
+     "flip": null,
+     "over": "Kansas, Cincinnati and Tulane",
+     "hs": [
+      "2026: 39 tackles, five behind the line and 2.5 sacks in seven games."
+     ],
+     "honors": [],
+     "gap": "The only edge rusher in the class. Gabe Harris Jr. is a senior, and nobody on the team had more than six sacks.",
+     "year1": "He needs to get bigger first. Quintavius Johnson, Khamari Brooks and Amaris Williams are ahead of him.",
+     "when": "Likely a year or two away",
+     "story": "Quick off the ball and still growing. This is the thinnest spot in the class.",
+     "early": null,
+     "source": {
+      "title": "247Sports profile",
+      "url": "https://247sports.com/player/olayiwola-taiwo-46162419/"
+     }
+    },
+    {
+     "name": "Waylon Wooten",
+     "pos": "DL",
+     "group": "Defensive line",
+     "stars": 3,
+     "size": "6-foot-1, 315 pounds",
+     "hometown": "Ellenwood, Georgia",
+     "school": "Grayson",
+     "top": "No. 788 in the country, No. 84 defensive lineman",
+     "ranks": [
+      "On3 industry ranking: No. 788 overall, No. 84 defensive lineman",
+      "247Sports Composite: No. 1,019 overall"
+     ],
+     "commit": "Committed in late May 2026, the first defensive lineman in the class.",
+     "flip": null,
+     "over": "Ohio State, Florida, Florida State and LSU",
+     "hs": [
+      "2026: 40 tackles, five behind the line and one sack for a team that reached the state semifinals.",
+      "2025: 32 tackles, 11 behind the line, three sacks and 11 pressures on the quarterback."
+     ],
+     "honors": [],
+     "gap": "Nose tackle, the big man in the middle. Jordan Hall is a senior.",
+     "year1": "A learning year behind Nnamdi Ogboko and Nasir Johnson.",
+     "when": "Likely a year or two away",
+     "story": "A wide, strong inside player from one of Georgia's best high school programs.",
+     "early": null,
+     "source": {
+      "title": "Georgia Athletics bio",
+      "url": "https://georgiadogs.com/sports/football/roster/waylon-wooten/11520"
+     }
+    },
+    {
+     "name": "Max Brown",
+     "pos": "LB",
+     "group": "Linebacker",
+     "stars": 3,
+     "size": "6-foot, 220 pounds",
+     "hometown": "Jefferson, Georgia",
+     "school": "Jefferson",
+     "top": "No. 847 in the country, No. 71 linebacker",
+     "ranks": [
+      "Rivals industry ranking: No. 847 overall, No. 71 linebacker",
+      "247Sports: No. 97 linebacker"
+     ],
+     "commit": "Committed to Clemson in June 2025. Flipped to Georgia on signing day, Dec. 2.",
+     "flip": "Clemson",
+     "over": null,
+     "hs": [
+      "2026: 121 tackles, 15 behind the line and four sacks. On offense he ran for 821 yards and 10 touchdowns.",
+      "2024: 152 tackles and first-team all-state honors."
+     ],
+     "honors": [
+      "First-team all-state as a sophomore"
+     ],
+     "gap": "Linebacker, the spot Smart said he had to fix.",
+     "year1": "Special teams right away. He plays hard and tackles well, which is how Georgia freshmen get on the field.",
+     "when": "Could push for a role",
+     "story": "His stats look better than his ranking. He was the third linebacker Georgia signed.",
+     "early": null,
+     "source": {
+      "title": "Sic 'Em Dawgs on the flip",
+      "url": "https://sicemdawgs.com/2026/12/max-brown-commits-to-uga-football-on-early-signing-day"
+     }
+    },
+    {
+     "name": "Noah Parker",
+     "pos": "RB",
+     "group": "Running back",
+     "stars": 3,
+     "size": "5-foot-9, 198 pounds",
+     "hometown": "Montezuma, Georgia",
+     "school": "Macon County",
+     "top": "No. 52 running back",
+     "ranks": [
+      "Signing day list: No. 52 running back",
+      "On3 industry ranking: No. 859 overall, No. 64 running back"
+     ],
+     "commit": "Committed on Nov. 15, 2025, while at a Georgia home game, and never left.",
+     "flip": null,
+     "over": "Alabama, Florida State, Tennessee and Georgia Tech",
+     "hs": [
+      "2026: 2,009 yards and 30 touchdowns on 219 carries, according to Georgia. Another 138 yards and a touchdown as a receiver.",
+      "Ran for at least 100 yards in 12 games, with a best of 282 yards and five touchdowns in a playoff game.",
+      "Career: more than 4,400 yards and 68 touchdowns, a school record."
+     ],
+     "honors": [
+      "GPB Sports all-state team"
+     ],
+     "gap": "Depth behind a group that could lose Nate Frazier.",
+     "year1": "Likely a redshirt year, which means he practices but saves the season.",
+     "when": "Likely a year or two away",
+     "story": "Put up bigger numbers than almost anyone in the class. Sports Illustrated picked him as a signee who is better than his ranking.",
+     "early": null,
+     "source": {
+      "title": "SI: better than their ranking",
+      "url": "https://www.si.com/college/georgia/football/recruiting-scoop-these-georgia-football-signees-are-better-than-their-ranking-01m9t5vnsj1t"
+     }
+    },
+    {
+     "name": "Braylon Miller",
+     "pos": "S",
+     "group": "Defensive back",
+     "stars": 3,
+     "size": "5-foot-10, 190 pounds",
+     "hometown": "Covington, Georgia",
+     "school": "Newton",
+     "top": "No. 962 in the country, No. 100 safety",
+     "ranks": [
+      "247Sports Composite: No. 962 overall, No. 100 safety",
+      "Rivals: No. 952 overall, No. 110 safety"
+     ],
+     "commit": "Committed to Liberty on May 31. Flipped to Georgia in October during his visit for the Auburn game.",
+     "flip": "Liberty",
+     "over": null,
+     "hs": [
+      "2026 on offense: 657 rushing yards and 11 touchdowns, plus 438 passing yards and six touchdown throws.",
+      "2026 on defense: well over 120 tackles. Outlets count between 124 and 141, and between three and six interceptions.",
+      "In the state semifinals he scored five times and made 17 tackles."
+     ],
+     "honors": [
+      "AJC Georgia Player of the Year for 2026, all classes"
+     ],
+     "gap": "The nickel, the extra defensive back who covers the slot. Khalil Barnes is a senior there.",
+     "year1": "DawgNation expects him to start out at nickel. Of the three-stars coming straight from high school, he has the best odds to play.",
+     "when": "Could push for a role",
+     "story": "The best high school player in Georgia this year, according to the AJC, and only a three-star. He did everything for Newton: ran, threw, caught and led the defense.",
+     "early": null,
+     "source": {
+      "title": "AJC player of the year story",
+      "url": "https://www.ajc.com/sports/2026/12/braylon-miller-player-of-the-year/"
+     }
+    },
+    {
+     "name": "AJ Bailey",
+     "pos": "WR",
+     "group": "Wide receiver",
+     "stars": 3,
+     "size": "6-foot-3, 185 pounds",
+     "hometown": "Social Circle, Georgia",
+     "school": "Social Circle",
+     "top": "No. 1,263 in the country, No. 170 receiver",
+     "ranks": [
+      "On3 industry ranking: No. 1,263 overall, No. 185 receiver",
+      "247Sports: No. 170 receiver",
+      "Rivals: No. 2,461 overall"
+     ],
+     "commit": "Visited for the Georgia Tech game on Nov. 28, got an offer, and signed on Dec. 2. He had been headed to Tulsa.",
+     "flip": "Tulsa",
+     "over": "Tulsa and Stony Brook",
+     "hs": [
+      "2026: 27 catches for 507 yards and seven touchdowns.",
+      "Also on defense: 50 tackles, five interceptions and eight passes knocked down for a 9-3 team."
+     ],
+     "honors": [],
+     "gap": "A tall receiver to develop.",
+     "year1": "A learning year.",
+     "when": "Likely a year or two away",
+     "story": "The signing day surprise. Almost no big schools knew about him.",
+     "early": null,
+     "source": {
+      "title": "Sic 'Em Dawgs",
+      "url": "https://sicemdawgs.com/2026/12/aj-bailey-commits-to-uga-football-on-early-signing-day"
+     }
+    },
+    {
+     "name": "Christian Mays",
+     "pos": "DT",
+     "group": "Defensive line",
+     "stars": 3,
+     "size": "6-foot-5, 340 pounds",
+     "hometown": "McLain, Mississippi",
+     "school": "Northeast Mississippi Community College",
+     "top": "No. 1 junior college defensive lineman",
+     "ranks": [
+      "247Sports: No. 1 junior college defensive lineman, No. 3 junior college player overall"
+     ],
+     "commit": "Committed to Tennessee on June 6. Flipped to Georgia on Oct. 19.",
+     "flip": "Tennessee",
+     "over": null,
+     "hs": [
+      "2026 at junior college: 16 tackles, three behind the line and a forced fumble.",
+      "2025: 17 tackles, five behind the line."
+     ],
+     "honors": [],
+     "gap": "He is the plug-in answer at defensive tackle, with Jordan Hall and Josh Horton both seniors and Elijah Griffin hurt.",
+     "year1": "He has already played two years of college football, so he is here to play now.",
+     "when": "Should play right away",
+     "story": "Junior college players are older and stronger than freshmen. Smart said high school linemen are not always ready, which is why Georgia went this way.",
+     "early": null,
+     "source": {
+      "title": "247Sports on the flip",
+      "url": "https://247sports.com/college/georgia/article/georgia-flips-nations-no-1-juco-dl-christian-mays-from-tennessee-291510056/"
+     }
+    },
+    {
+     "name": "Bo Bryan",
+     "pos": "QB",
+     "group": "Quarterback",
+     "stars": 3,
+     "size": "6-foot-1, 205 pounds",
+     "hometown": "Franklin, Tennessee",
+     "school": "Battle Ground Academy",
+     "top": "No. 162 quarterback",
+     "ranks": [
+      "Rivals: No. 2,552 overall, No. 162 quarterback",
+      "Other lists had him No. 141 among quarterbacks"
+     ],
+     "commit": "Committed in late October 2026, soon after Georgia became the first major school to offer.",
+     "flip": null,
+     "over": null,
+     "hs": [
+      "2026: completed 72 percent of his passes for 2,761 yards, with about 42 touchdowns and five interceptions. He missed four games.",
+      "Threw four touchdowns in the state final, a 55-32 win."
+     ],
+     "honors": [
+      "2026 Tennessee private school state champion"
+     ],
+     "gap": "Bodies at quarterback. Gunner Stockton leaves, and Smart said others could too.",
+     "year1": "Fourth or fifth on the depth chart. The plan is to develop.",
+     "when": "Likely a year or two away",
+     "story": "His only other offers were from smaller schools such as Austin Peay and East Tennessee State. Then he threw about 42 touchdown passes and won a state title.",
+     "early": null,
+     "source": {
+      "title": "DawgNation",
+      "url": "https://www.dawgnation.com/recruiting/sentells-intel/bo-bryan-fairytale-year-uga-football-signee-ends-state-title/7HEJVSSCJJFELPGIAVJENHHR5I/"
+     }
+    }
+   ]
+  },
+  "roster": {
+   "asOf": "2027-01-01",
+   "note": "Stats cover all 14 games through the Peach Bowl, added up from ESPN's box scores. Linemen on offense have no stats to count. Class year, size and hometown come from ESPN's roster.",
+   "elig": "New college rules give most players up to five seasons, so some seniors may be able to come back. Georgia has not said who will. Players have until mid-January to decide on the NFL draft.",
+   "words": {
+    "out": "Out of college seasons",
+    "draft": "NFL decision coming",
+    "maybe": "Could come back",
+    "sen": "Senior, no word yet",
+    "portal": "Says he is transferring",
+    "back": "Can return"
+   },
+   "groups": [
+    {
+     "name": "Quarterbacks",
+     "rows": [
+      {
+       "name": "Gunner Stockton",
+       "pos": "QB",
+       "no": "14",
+       "cls": "Senior",
+       "home": "Tiger, Georgia",
+       "size": "6-foot-1, 215 pounds",
+       "job": "QB1",
+       "role": "Starting quarterback and the heart of the team. AP SEC Offensive Player of the Year and the most valuable player of two SEC title games.",
+       "stats": "234 of 321 passes for 3,045 yards, 29 touchdowns, 5 interceptions. 82 carries for 321 yards and 5 touchdowns",
+       "out": "out",
+       "left": "None",
+       "next": "His last games are in this playoff. Mock drafts have him going late or not at all."
+      },
+      {
+       "name": "Ryan Puglisi",
+       "pos": "QB",
+       "no": "12",
+       "cls": "Junior",
+       "home": "Paxton, Massachusetts",
+       "size": "6-foot-3, 210 pounds",
+       "job": "QB2",
+       "role": "The backup all season. Accurate in mop-up time, with no interceptions.",
+       "stats": "32 of 44 passes for 380 yards, 3 touchdowns, 0 interceptions. 3 carries for 85 yards and 1 touchdown",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "The favorite to start in 2027 unless Georgia brings in a transfer."
+      },
+      {
+       "name": "Ryan Montgomery",
+       "pos": "QB",
+       "no": "15",
+       "cls": "Sophomore",
+       "home": "Findlay, Ohio",
+       "size": "6-foot-3, 215 pounds",
+       "job": "QB3",
+       "role": "Third quarterback. Barely played.",
+       "stats": "3 of 6 passes for 66 yards, 1 touchdown, 0 interceptions. 1 carry for 5 yards",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "Smart has named him as an option next to Puglisi."
+      },
+      {
+       "name": "Hezekiah Millender",
+       "pos": "QB",
+       "no": "19",
+       "cls": "Sophomore",
+       "home": "Goodyear, Arizona",
+       "size": "6-foot-3, 205 pounds",
+       "role": "Reserve quarterback.",
+       "stats": "3 carries for 27 yards",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Bryson Beaver",
+       "pos": "QB",
+       "no": "18",
+       "cls": "Freshman",
+       "home": "Murrieta, California",
+       "size": "6-foot-3, 205 pounds",
+       "role": "Freshman quarterback who came in through the transfer portal.",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "A longer-term bet."
+      },
+      {
+       "name": "Colter Ginn",
+       "pos": "QB",
+       "no": "17",
+       "cls": "Junior",
+       "home": "Perry, Georgia",
+       "size": "6-foot-3, 205 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Jake Bobo",
+       "pos": "QB",
+       "no": "25",
+       "cls": "Sophomore",
+       "home": "Athens, Georgia",
+       "size": "6-foot, 200 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      }
+     ],
+     "text": "Everything changes here. Gunner Stockton is done after this season, and nobody behind him has much experience."
+    },
+    {
+     "name": "Running backs",
+     "rows": [
+      {
+       "name": "Nate Frazier",
+       "pos": "RB",
+       "no": "3",
+       "cls": "Junior",
+       "home": "Compton, California",
+       "size": "5-foot-10, 205 pounds",
+       "job": "Starter",
+       "role": "The lead back. Led the team in rushing touchdowns despite missing time with an ankle injury. Third-team All-SEC.",
+       "stats": "122 carries for 661 yards and 12 touchdowns. 9 catches for 69 yards",
+       "out": "draft",
+       "left": "One more season at least",
+       "next": "A junior who can leave for the NFL. If he stays, he is the top back again."
+      },
+      {
+       "name": "Dwight Phillips Jr.",
+       "pos": "RB",
+       "no": "20",
+       "cls": "Junior",
+       "home": "Mableton, Georgia",
+       "size": "5-foot-10, 185 pounds",
+       "job": "Rotation",
+       "role": "The speed back. Led Georgia in rushing yards at about seven yards a carry.",
+       "stats": "105 carries for 738 yards and 3 touchdowns. 19 catches for 167 yards and 1 touchdown",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Would take on even more if Frazier leaves."
+      },
+      {
+       "name": "Bo Walker",
+       "pos": "RB",
+       "no": "24",
+       "cls": "Sophomore",
+       "home": "Ellenwood, Georgia",
+       "size": "5-foot-9, 210 pounds",
+       "job": "Rotation",
+       "role": "Ran well when others were hurt, at better than five yards a carry.",
+       "stats": "74 carries for 384 yards and 2 touchdowns. 6 catches for 7 yards",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "Could be squeezed by five-star Kemon Spell."
+      },
+      {
+       "name": "Chauncey Bowens",
+       "pos": "RB",
+       "no": "5",
+       "cls": "Junior",
+       "home": "Port Saint Lucie, Florida",
+       "size": "5-foot-11, 225 pounds",
+       "job": "Rotation",
+       "role": "The power back near the goal line. Missed a stretch with a foot injury.",
+       "stats": "42 carries for 138 yards and 7 touchdowns. 12 catches for 149 yards and 1 touchdown",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "A healthy senior year is the goal."
+      },
+      {
+       "name": "Nick Peal",
+       "pos": "RB",
+       "no": "30",
+       "cls": "Freshman",
+       "home": "Roswell, Georgia",
+       "size": "5-foot-10, 199 pounds",
+       "role": "Freshman who played in blowouts.",
+       "stats": "25 carries for 117 yards and 1 touchdown. 2 catches for 16 yards and 1 touchdown",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Jae Lamar",
+       "pos": "RB",
+       "no": "27",
+       "cls": "Freshman",
+       "home": "Moultrie, Georgia",
+       "size": "5-foot-11, 205 pounds",
+       "role": "Freshman who got a few carries late in blowouts.",
+       "stats": "14 carries for 98 yards and 2 touchdowns",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Dante Dowdell",
+       "pos": "RB",
+       "no": "22",
+       "cls": "Senior",
+       "home": "Picayune, Mississippi",
+       "size": "6-foot-2, 225 pounds",
+       "role": "Veteran who transferred from Kentucky. He has no stats in ESPN's box scores this season.",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Micah Bell",
+       "pos": "RB",
+       "no": "26",
+       "cls": "Senior",
+       "home": "Houston, Texas",
+       "size": "5-foot-10, 185 pounds",
+       "stats": "2 carries for -1 yards",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Wade Penn",
+       "pos": "RB",
+       "no": "31",
+       "cls": "Junior",
+       "home": "Atlanta, Georgia",
+       "size": "5-foot-10, 200 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      }
+     ],
+     "text": "Deep and fast. Georgia shares the carries, and only Nate Frazier has an NFL decision to make."
+    },
+    {
+     "name": "Receivers",
+     "rows": [
+      {
+       "name": "Craig Dandridge",
+       "pos": "WR",
+       "no": "81",
+       "cls": "Freshman",
+       "home": "Memphis, Tennessee",
+       "size": "6-foot-1, 185 pounds",
+       "job": "Starter",
+       "role": "The deep threat: about 16 yards a catch, second on the team in yards.",
+       "stats": "7 carries for 52 yards and 2 touchdowns. 37 catches for 597 yards and 3 touchdowns",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "A big part of 2027. ESPN lists him as a freshman."
+      },
+      {
+       "name": "Talyn Taylor",
+       "pos": "WR",
+       "no": "1",
+       "cls": "Sophomore",
+       "home": "Geneva, Illinois",
+       "size": "6-foot, 190 pounds",
+       "job": "Starter",
+       "role": "The top receiver. Leads the team in catches, yards and touchdowns.",
+       "stats": "2 carries for 37 yards. 42 catches for 697 yards and 7 touchdowns",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "The number one target again, with a new quarterback."
+      },
+      {
+       "name": "Isiah Canion",
+       "pos": "WR",
+       "no": "6",
+       "cls": "Junior",
+       "home": "Warner Robins, Georgia",
+       "size": "6-foot-4, 205 pounds",
+       "job": "Starter",
+       "role": "Big target who transferred from Georgia Tech. Came on late and caught a touchdown in the Peach Bowl.",
+       "stats": "4 carries for 17 yards. 19 catches for 244 yards and 2 touchdowns",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Set for a bigger role."
+      },
+      {
+       "name": "Sacovie White-Helton",
+       "pos": "WR",
+       "no": "0",
+       "cls": "Junior",
+       "home": "Cartersville, Georgia",
+       "size": "5-foot-9, 180 pounds",
+       "job": "Rotation",
+       "role": "Slot receiver and the punt returner, with a return touchdown.",
+       "stats": "4 carries for 27 yards. 18 catches for 195 yards and 1 touchdown. 5 kickoff returns for 130 yards. 25 punt returns for 272 yards and 1 touchdown",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "London Humphreys",
+       "pos": "WR",
+       "no": "16",
+       "cls": "Senior",
+       "home": "Nashville, Tennessee",
+       "size": "6-foot-2, 200 pounds",
+       "job": "Rotation",
+       "role": "Fast veteran who stretches the field.",
+       "stats": "2 carries for 12 yards. 20 catches for 208 yards and 4 touchdowns",
+       "out": "maybe",
+       "left": "One more season, if he wants it",
+       "next": "Has a season left if he wants it. He has not said."
+      },
+      {
+       "name": "Landon Roldan",
+       "pos": "WR",
+       "no": "8",
+       "cls": "Sophomore",
+       "home": "Bogart, Georgia",
+       "size": "6-foot, 185 pounds",
+       "role": "Reserve who chipped in with two touchdowns.",
+       "stats": "4 carries for 27 yards and 1 touchdown. 6 catches for 97 yards and 1 touchdown",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Jeremy Bell",
+       "pos": "WR",
+       "no": "11",
+       "cls": "Junior",
+       "home": "Homerville, Georgia",
+       "size": "6-foot, 175 pounds",
+       "stats": "1 carry for 11 yards. 3 catches for 79 yards and 1 touchdown",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Tyler J. Williams",
+       "pos": "WR",
+       "no": "13",
+       "cls": "Sophomore",
+       "home": "Tampa, Florida",
+       "size": "6-foot-2, 205 pounds",
+       "stats": "4 catches for 50 yards",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "CJ Wiley",
+       "pos": "WR",
+       "no": "4",
+       "cls": "Sophomore",
+       "home": "Baton Rouge, Louisiana",
+       "size": "6-foot-4, 210 pounds",
+       "stats": "2 catches for 21 yards",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Ryan Mosley",
+       "pos": "WR",
+       "no": "85",
+       "cls": "Freshman",
+       "home": "Carrollton, Georgia",
+       "size": "6-foot-2, 205 pounds",
+       "stats": "3 catches for 26 yards",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Thomas Blackshear",
+       "pos": "WR",
+       "no": "2",
+       "cls": "Sophomore",
+       "home": "Savannah, Georgia",
+       "size": "6-foot-1, 200 pounds",
+       "stats": "5 catches for 48 yards",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Dallas Dickerson",
+       "pos": "WR",
+       "no": "84",
+       "cls": "Freshman",
+       "home": "Athens, Georgia",
+       "size": "6-foot, 185 pounds",
+       "stats": "1 catch for 17 yards",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Will Taylor",
+       "pos": "WR",
+       "no": "47",
+       "cls": "Senior",
+       "home": "Milton, Georgia",
+       "size": "6-foot-2, 195 pounds",
+       "stats": "1 tackle",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Benjamin McElreath",
+       "pos": "WR",
+       "no": "37",
+       "cls": "Sophomore",
+       "home": "Macon, Georgia",
+       "size": "5-foot-11, 175 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Brody Tolbert",
+       "pos": "WR",
+       "no": "83",
+       "cls": "Sophomore",
+       "home": "Athens, Georgia",
+       "size": "6-foot-1, 180 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Danny Curran",
+       "pos": "WR",
+       "no": "46",
+       "cls": "Senior",
+       "home": "Marietta, Georgia",
+       "size": "6-foot-1, 190 pounds",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Jackson St. Clair",
+       "pos": "WR",
+       "no": "36",
+       "cls": "Sophomore",
+       "home": "Perry, Georgia",
+       "size": "5-foot-9, 165 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Tre Shields",
+       "pos": "WR",
+       "no": "86",
+       "cls": "Freshman",
+       "home": "Flowery Branch, Georgia",
+       "size": "6-foot-1, 189 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Walter Blanchard",
+       "pos": "WR",
+       "no": "28",
+       "cls": "Senior",
+       "home": "Columbus, Georgia",
+       "size": "6-foot-1, 195 pounds",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      }
+     ],
+     "text": "No superstar, but lots of options, and nearly everyone can return."
+    },
+    {
+     "name": "Tight ends",
+     "rows": [
+      {
+       "name": "Lawson Luckie",
+       "pos": "TE",
+       "no": "7",
+       "cls": "Senior",
+       "home": "Norcross, Georgia",
+       "size": "6-foot-4, 240 pounds",
+       "job": "Starter",
+       "role": "Veteran starter and a strong blocker.",
+       "stats": "20 catches for 275 yards and 3 touchdowns",
+       "out": "maybe",
+       "left": "One more season, if he wants it",
+       "next": "Has a season left if he wants it. He has not said."
+      },
+      {
+       "name": "Ethan Barbour",
+       "pos": "TE",
+       "no": "9",
+       "cls": "Sophomore",
+       "home": "Alpharetta, Georgia",
+       "size": "6-foot-3, 235 pounds",
+       "job": "Rotation",
+       "role": "Four touchdown catches, plus a blocked punt he fell on for a score in the Peach Bowl.",
+       "stats": "16 catches for 119 yards and 4 touchdowns",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Jaden Reddell",
+       "pos": "TE",
+       "no": "23",
+       "cls": "Junior",
+       "home": "Raymore, Missouri",
+       "size": "6-foot-4, 240 pounds",
+       "job": "Rotation",
+       "role": "The big-play tight end at 19 yards a catch. Also takes handoffs, including a 40-yard run in the Peach Bowl.",
+       "stats": "6 carries for 96 yards and 1 touchdown. 16 catches for 308 yards and 1 touchdown",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Next in line if Luckie leaves."
+      },
+      {
+       "name": "Elyiss Williams",
+       "pos": "TE",
+       "no": "10",
+       "cls": "Sophomore",
+       "home": "Kingsland, Georgia",
+       "size": "6-foot-7, 255 pounds",
+       "job": "Rotation",
+       "role": "Huge target at 6-foot-7.",
+       "stats": "8 catches for 97 yards and 2 touchdowns",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "One of the players with the most room to grow."
+      },
+      {
+       "name": "Kaiden Prothro",
+       "pos": "TE",
+       "no": "80",
+       "cls": "Freshman",
+       "home": "Bowdon, Georgia",
+       "size": "6-foot-6, 230 pounds",
+       "role": "Freshman with one touchdown.",
+       "stats": "2 catches for 22 yards and 1 touchdown",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Brayden Fogle",
+       "pos": "TE",
+       "no": "88",
+       "cls": "Freshman",
+       "home": "Lexington, Ohio",
+       "size": "6-foot-4, 250 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Colton Heinrich",
+       "pos": "TE",
+       "no": "82",
+       "cls": "Junior",
+       "home": "Coral Springs, Florida",
+       "size": "6-foot-4, 235 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "David Lalaian",
+       "pos": "TE",
+       "no": "41",
+       "cls": "Senior",
+       "home": "Monroe, Georgia",
+       "size": "6-foot-2, 225 pounds",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Lincoln Keyes",
+       "pos": "TE",
+       "no": "87",
+       "cls": "Freshman",
+       "home": "Saline, Michigan",
+       "size": "6-foot-6, 250 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      }
+     ],
+     "text": "The deepest group on offense, with a five-star on the way."
+    },
+    {
+     "name": "Offensive line",
+     "rows": [
+      {
+       "name": "Dontrell Glover",
+       "pos": "OL",
+       "no": "63",
+       "cls": "Sophomore",
+       "home": "Fairburn, Georgia",
+       "size": "6-foot-3, 320 pounds",
+       "job": "Left guard",
+       "role": "Second-year starter. Second-team All-SEC by the coaches.",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "One of the anchors of the 2027 line."
+      },
+      {
+       "name": "Drew Bobo",
+       "pos": "OL",
+       "no": "74",
+       "cls": "Senior",
+       "home": "Athens, Georgia",
+       "size": "6-foot-5, 305 pounds",
+       "job": "Center",
+       "role": "Sets up the whole line. First-team All-SEC by the coaches.",
+       "out": "out",
+       "left": "None",
+       "next": "The NFL is next. Center is an open job."
+      },
+      {
+       "name": "Earnest Greene III",
+       "pos": "OL",
+       "no": "71",
+       "cls": "Senior",
+       "home": "Los Angeles, California",
+       "size": "6-foot-4, 320 pounds",
+       "job": "Left tackle",
+       "role": "Protects the quarterback's blind side. First-team All-SEC by the coaches and an All-American.",
+       "out": "out",
+       "left": "None",
+       "next": "The NFL is next. Mark Matthews and Ekene Ogboko lead the race to replace him."
+      },
+      {
+       "name": "Juan Gaston",
+       "pos": "OL",
+       "no": "73",
+       "cls": "Sophomore",
+       "home": "Atlanta, Georgia",
+       "size": "6-foot-7, 360 pounds",
+       "job": "Right tackle",
+       "role": "The biggest man on the team at 360 pounds. Second-team All-SEC by the coaches.",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "Back at right tackle, or a candidate to move to the left side."
+      },
+      {
+       "name": "Zykie Helton",
+       "pos": "C",
+       "no": "55",
+       "cls": "Freshman",
+       "home": "Carrollton, Georgia",
+       "size": "6-foot-3, 300 pounds",
+       "job": "Right guard",
+       "role": "Started every game as a true freshman and had not allowed a sack when ESPN put him in its top 50 freshmen.",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "A future star. Could move to center."
+      },
+      {
+       "name": "Daniel Calhoun",
+       "pos": "OL",
+       "no": "70",
+       "cls": "Junior",
+       "home": "Marietta, Georgia",
+       "size": "6-foot-6, 325 pounds",
+       "job": "Backup",
+       "role": "Experienced backup.",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Could push for an inside spot."
+      },
+      {
+       "name": "Ekene Ogboko",
+       "pos": "OL",
+       "no": "72",
+       "cls": "Freshman",
+       "home": "Durham, North Carolina",
+       "size": "6-foot-6, 320 pounds",
+       "job": "Backup",
+       "role": "Backup left tackle as a freshman.",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "In the fight to replace Earnest Greene III."
+      },
+      {
+       "name": "TyQuez Richardson",
+       "pos": "OL",
+       "no": "79",
+       "cls": "Junior",
+       "home": "Atlanta, Georgia",
+       "size": "6-foot-5, 325 pounds",
+       "role": "Came in through the transfer portal for depth.",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Michael Uini",
+       "pos": "OL",
+       "no": "52",
+       "cls": "Junior",
+       "home": "Kempner, Texas",
+       "size": "6-foot-7, 325 pounds",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Cortez Smith",
+       "pos": "OL",
+       "no": "50",
+       "cls": "Sophomore",
+       "home": "Lilburn, Georgia",
+       "size": "6-foot-3, 320 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Dennis Uzochukwu",
+       "pos": "OL",
+       "no": "65",
+       "cls": "Sophomore",
+       "home": "Lawrenceville, Georgia",
+       "size": "6-foot-5, 300 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Graham Houston",
+       "pos": "OL",
+       "no": "69",
+       "cls": "Freshman",
+       "home": "Buford, Georgia",
+       "size": "6-foot-4, 315 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Henry Peagler",
+       "pos": "OL",
+       "no": "60",
+       "cls": "Junior",
+       "home": "Blackshear, Georgia",
+       "size": "6-foot-3, 290 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Jahzare Jackson",
+       "pos": "OL",
+       "no": "64",
+       "cls": "Junior",
+       "home": "San Diego, California",
+       "size": "6-foot-10, 350 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Malachi Toliver",
+       "pos": "OL",
+       "no": "51",
+       "cls": "Junior",
+       "home": "Cartersville, Georgia",
+       "size": "6-foot-5, 320 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Marcus Harrison",
+       "pos": "OL",
+       "no": "76",
+       "cls": "Junior",
+       "home": "Buffalo, New York",
+       "size": "6-foot-8, 330 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Mason Short",
+       "pos": "OL",
+       "no": "75",
+       "cls": "Sophomore",
+       "home": "Evans, Georgia",
+       "size": "6-foot-6, 310 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Tate Nelms",
+       "pos": "OL",
+       "no": "78",
+       "cls": "Junior",
+       "home": "Woodstock, Georgia",
+       "size": "6-foot-3, 285 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Tyreek Jemison",
+       "pos": "OL",
+       "no": "66",
+       "cls": "Freshman",
+       "home": "Dallas, Georgia",
+       "size": "6-foot-4, 325 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Waltclaire Flynn Jr.",
+       "pos": "OL",
+       "no": "54",
+       "cls": "Junior",
+       "home": "Grayson, Georgia",
+       "size": "6-foot-2, 290 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Zach Lewis",
+       "pos": "OL",
+       "no": "53",
+       "cls": "Freshman",
+       "home": "Suwanee, Georgia",
+       "size": "6-foot-4, 290 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      }
+     ],
+     "text": "Maybe the best line in the country. It loses left tackle Earnest Greene III and center Drew Bobo."
+    },
+    {
+     "name": "Defensive line",
+     "rows": [
+      {
+       "name": "Jordan Hall",
+       "pos": "DL",
+       "no": "44",
+       "cls": "Senior",
+       "home": "Jacksonville, Florida",
+       "size": "6-foot-4, 320 pounds",
+       "job": "Starter",
+       "role": "Big man in the middle who eats up blockers.",
+       "stats": "28 tackles, 2.5 behind the line",
+       "out": "sen",
+       "left": "None under the old four-season rule",
+       "next": "Listed as a senior, and he has not said what is next."
+      },
+      {
+       "name": "Elijah Griffin",
+       "pos": "DL",
+       "no": "90",
+       "cls": "Sophomore",
+       "home": "Pooler, Georgia",
+       "size": "6-foot-4, 310 pounds",
+       "job": "Starter",
+       "role": "The best of the young linemen. Carted off in the Peach Bowl with a right knee injury, and ESPN reported his season is likely over.",
+       "stats": "28 tackles, 3 behind the line, 2 sacks, 1 pass knocked down",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "The key is how his knee heals."
+      },
+      {
+       "name": "Nnamdi Ogboko",
+       "pos": "DL",
+       "no": "95",
+       "cls": "Junior",
+       "home": "Durham, North Carolina",
+       "size": "6-foot-4, 340 pounds",
+       "job": "Rotation",
+       "role": "340-pound run stopper.",
+       "stats": "18 tackles, 1 behind the line",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Next up in the middle."
+      },
+      {
+       "name": "Valdin Sone",
+       "pos": "DL",
+       "no": "52",
+       "cls": "Freshman",
+       "home": "Malmo, Sweden",
+       "size": "6-foot-4, 305 pounds",
+       "job": "Rotation",
+       "role": "Freshman from Sweden who played in the rotation.",
+       "stats": "11 tackles, 1 behind the line, 1 sack",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Joseph Jonah-Ajonye",
+       "pos": "DL",
+       "no": "99",
+       "cls": "Junior",
+       "home": "Shenandoah, Texas",
+       "size": "6-foot-4, 275 pounds",
+       "job": "Rotation",
+       "role": "Made plays when he got in, including 1.5 sacks.",
+       "stats": "17 tackles, 1.5 behind the line, 1.5 sacks",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "In line for more snaps if the seniors leave."
+      },
+      {
+       "name": "Josh Horton",
+       "pos": "DT",
+       "no": "81",
+       "cls": "Senior",
+       "home": "Atlanta, Georgia",
+       "size": "6-foot-4, 305 pounds",
+       "job": "Rotation",
+       "role": "Veteran rotation lineman with two sacks.",
+       "stats": "8 tackles, 3 behind the line, 2 sacks, 1 pass knocked down",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "JJ Hanne",
+       "pos": "DL",
+       "no": "96",
+       "cls": "Sophomore",
+       "home": "Berlin, Germany",
+       "size": "6-foot-4, 290 pounds",
+       "job": "Rotation",
+       "role": "Second-year lineman from Germany.",
+       "stats": "9 tackles",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Anthony Lonon Jr.",
+       "pos": "DL",
+       "no": "38",
+       "cls": "Freshman",
+       "home": "Athens, Georgia",
+       "size": "6-foot-2, 275 pounds",
+       "role": "Freshman from Athens who had 2.5 sacks in limited time.",
+       "stats": "4 tackles, 2.5 behind the line, 2.5 sacks",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "One to watch."
+      },
+      {
+       "name": "PJ Dean",
+       "pos": "DL",
+       "no": "33",
+       "cls": "Freshman",
+       "home": "Winston-Salem, North Carolina",
+       "size": "6-foot-4, 255 pounds",
+       "role": "Freshman with 1.5 sacks.",
+       "stats": "5 tackles, 1.5 behind the line, 1.5 sacks",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Justin Greene",
+       "pos": "DE",
+       "no": "91",
+       "cls": "Junior",
+       "home": "Dacula, Georgia",
+       "size": "6-foot-4, 275 pounds",
+       "stats": "3 tackles",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Carter Luckie",
+       "pos": "DL",
+       "no": "41",
+       "cls": "Freshman",
+       "home": "Norcross, Georgia",
+       "size": "6-foot-5, 275 pounds",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Clinton Barlow",
+       "pos": "DL",
+       "no": "67",
+       "cls": "Senior",
+       "home": "Charlotte, North Carolina",
+       "size": "6-foot-4, 315 pounds",
+       "stats": "1 tackle",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "London Seymour",
+       "pos": "DL",
+       "no": "55",
+       "cls": "Sophomore",
+       "home": "Suwanee, Georgia",
+       "size": "6-foot-4, 305 pounds",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Nasir Johnson",
+       "pos": "DL",
+       "no": "56",
+       "cls": "Junior",
+       "home": "Dublin, Georgia",
+       "size": "6-foot-5, 340 pounds",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Preston Carey",
+       "pos": "DL",
+       "no": "92",
+       "cls": "Freshman",
+       "home": "Bradenton, Florida",
+       "size": "6-foot-4, 300 pounds",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "Three more seasons at least"
+      }
+     ],
+     "text": "A rotation of big bodies. Two seniors may leave, and Elijah Griffin is hurt."
+    },
+    {
+     "name": "Edge rushers",
+     "rows": [
+      {
+       "name": "Quintavius Johnson",
+       "pos": "LB",
+       "no": "3",
+       "cls": "Junior",
+       "home": "Atlanta, Georgia",
+       "size": "6-foot-4, 255 pounds",
+       "job": "Starter",
+       "role": "Starts on the other edge.",
+       "stats": "29 tackles, 3.5 behind the line, 2 sacks, 2 passes knocked down",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "The most proven edge rusher if Harris leaves."
+      },
+      {
+       "name": "Gabe Harris Jr.",
+       "pos": "LB",
+       "no": "0",
+       "cls": "Senior",
+       "home": "Thomasville, Georgia",
+       "size": "6-foot-4, 260 pounds",
+       "job": "Starter",
+       "role": "Veteran on the edge with four sacks.",
+       "stats": "23 tackles, 4 behind the line, 4 sacks",
+       "out": "maybe",
+       "left": "One more season, if he wants it",
+       "next": "Has a season left if he wants it. He has not said."
+      },
+      {
+       "name": "Khamari Brooks",
+       "pos": "LB",
+       "no": "15",
+       "cls": "Freshman",
+       "home": "Bogart, Georgia",
+       "size": "6-foot-3, 245 pounds",
+       "job": "Rotation",
+       "role": "Freshman from just down the road who earned regular snaps and recovered two fumbles.",
+       "stats": "22 tackles, 3 behind the line, 1 sack",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "A likely starter before long."
+      },
+      {
+       "name": "Amaris Williams",
+       "pos": "LB",
+       "no": "17",
+       "cls": "Junior",
+       "home": "Fayetteville, North Carolina",
+       "size": "6-foot-3, 255 pounds",
+       "job": "Out",
+       "role": "Transferred from Auburn. Has missed the whole season with a knee injury but is practicing again.",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Like adding a new player for 2027."
+      },
+      {
+       "name": "Chase Linton",
+       "pos": "LB",
+       "no": "85",
+       "cls": "Sophomore",
+       "home": "Atlanta, Georgia",
+       "size": "6-foot-4, 230 pounds",
+       "role": "Young edge rusher with a few snaps.",
+       "stats": "3 tackles",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Darren Ikinnagbon",
+       "pos": "LB",
+       "no": "11",
+       "cls": "Sophomore",
+       "home": "Hillside, New Jersey",
+       "size": "6-foot-5, 255 pounds",
+       "role": "Young edge rusher with a few snaps.",
+       "stats": "4 tackles",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Isaiah Gibson",
+       "pos": "DE",
+       "no": "29",
+       "cls": "Sophomore",
+       "home": "Warner Robins, Georgia",
+       "size": "6-foot-4, 255 pounds",
+       "role": "Former five-star recruit still waiting for a bigger role.",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "Two more seasons at least"
+      }
+     ],
+     "text": "The players who chase the quarterback from the outside. Solid, without one dominant name."
+    },
+    {
+     "name": "Linebackers",
+     "rows": [
+      {
+       "name": "Chris Cole",
+       "pos": "LB",
+       "no": "9",
+       "cls": "Junior",
+       "home": "Salem, Virginia",
+       "size": "6-foot-3, 235 pounds",
+       "job": "Starter",
+       "role": "The best defender in the country by the awards. Won the Butkus (top linebacker) and the Bednarik (top defender). Unanimous All-American.",
+       "stats": "84 tackles, 15 behind the line, 6 sacks, 3 passes knocked down, 2 touchdowns",
+       "out": "draft",
+       "left": "One more season at least",
+       "next": "A projected first-round pick who is expected to have that choice in January."
+      },
+      {
+       "name": "Justin Williams",
+       "pos": "LB",
+       "no": "19",
+       "cls": "Junior",
+       "home": "Conroe, Texas",
+       "size": "6-foot-2, 225 pounds",
+       "job": "Starter",
+       "role": "Fast, physical and getting better. Had seven tackles, a sack and a fumble recovery in the Peach Bowl.",
+       "stats": "57 tackles, 8 behind the line, 4.5 sacks, 1 pass knocked down",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Would be the leader of this group if Cole and Wilson go."
+      },
+      {
+       "name": "Raylen Wilson",
+       "pos": "LB",
+       "no": "5",
+       "cls": "Senior",
+       "home": "Tallahassee, Florida",
+       "size": "6-foot-1, 235 pounds",
+       "job": "Starter",
+       "role": "Second on the team in tackles. Third-team All-SEC by the coaches.",
+       "stats": "75 tackles, 8 behind the line, 4 sacks, 1 interception",
+       "out": "sen",
+       "left": "None under the old four-season rule",
+       "next": "Smart counted him among the linebackers who may leave."
+      },
+      {
+       "name": "Terrell Foster",
+       "pos": "LB",
+       "no": "30",
+       "cls": "Senior",
+       "home": "Kennesaw, Georgia",
+       "size": "6-foot-1, 220 pounds",
+       "job": "Special teams",
+       "role": "Blocked the punt that turned the Peach Bowl, then ran one back 21 yards.",
+       "stats": "12 tackles, 1.5 behind the line",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Nick Abrams II",
+       "pos": "LB",
+       "no": "42",
+       "cls": "Freshman",
+       "home": "Baltimore, Maryland",
+       "size": "6-foot-2, 225 pounds",
+       "job": "Backup",
+       "role": "Freshman who missed the Peach Bowl.",
+       "stats": "7 tackles",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Zayden Walker",
+       "pos": "LB",
+       "no": "10",
+       "cls": "Sophomore",
+       "home": "Ellaville, Georgia",
+       "size": "6-foot-1, 225 pounds",
+       "job": "Backup",
+       "role": "Highly rated recruit who has played a little.",
+       "stats": "9 tackles, 0.5 behind the line",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "Needs to take the next step. The chance will be there."
+      },
+      {
+       "name": "AJ Kruah",
+       "pos": "LB",
+       "no": "13",
+       "cls": "Sophomore",
+       "home": "Philadelphia, Pennsylvania",
+       "size": "6-foot-1, 225 pounds",
+       "job": "Backup",
+       "role": "Backup who missed the Peach Bowl.",
+       "stats": "13 tackles, 1 behind the line",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "One of the next men up."
+      },
+      {
+       "name": "Elijah Littlejohn",
+       "pos": "LB",
+       "no": "35",
+       "cls": "Freshman",
+       "home": "Charlotte, North Carolina",
+       "size": "6-foot-2, 225 pounds",
+       "stats": "4 tackles, 1 behind the line, 1 sack",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Terrence Penick Jr.",
+       "pos": "LB",
+       "no": "45",
+       "cls": "Freshman",
+       "home": "Snellville, Georgia",
+       "size": "6-foot-1, 215 pounds",
+       "stats": "6 tackles",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Duncan Carpenter",
+       "pos": "LB",
+       "no": "48",
+       "cls": "Sophomore",
+       "home": "Dalton, Georgia",
+       "size": "6-foot-3, 225 pounds",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Eli Barrow",
+       "pos": "LB",
+       "no": "46",
+       "cls": "Junior",
+       "home": "Cedartown, Georgia",
+       "size": "5-foot-10, 220 pounds",
+       "out": "back",
+       "left": "One more season at least"
+      }
+     ],
+     "text": "The strength of this team, and the biggest worry for next year."
+    },
+    {
+     "name": "Cornerbacks",
+     "rows": [
+      {
+       "name": "Demello Jones",
+       "pos": "DB",
+       "no": "8",
+       "cls": "Junior",
+       "home": "Swainsboro, Georgia",
+       "size": "6-foot-1, 185 pounds",
+       "job": "Starter",
+       "role": "Starts opposite Robinson and had nine passes knocked down.",
+       "stats": "34 tackles, 1.5 behind the line, 2 interceptions, 9 passes knocked down",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Becomes the top corner if Robinson leaves."
+      },
+      {
+       "name": "Ellis Robinson IV",
+       "pos": "DB",
+       "no": "1",
+       "cls": "Junior",
+       "home": "New Haven, Connecticut",
+       "size": "6-foot, 180 pounds",
+       "job": "Starter",
+       "role": "A lockdown corner, the kind who can cover a top receiver alone. Second-team All-American.",
+       "stats": "29 tackles, 2 interceptions, 9 passes knocked down",
+       "out": "draft",
+       "left": "One more season at least",
+       "next": "Projected first-round pick, as high as No. 11."
+      },
+      {
+       "name": "Braylon Conley",
+       "pos": "DB",
+       "no": "24",
+       "cls": "Junior",
+       "home": "Houston, Texas",
+       "size": "6-foot-1, 195 pounds",
+       "job": "Rotation",
+       "role": "Transferred from USC and backs up both corners.",
+       "stats": "13 tackles, 2 behind the line, 1 interception, 3 passes knocked down",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "In line to start."
+      },
+      {
+       "name": "Jontae Gilbert",
+       "pos": "DB",
+       "no": "25",
+       "cls": "Sophomore",
+       "home": "Atlanta, Georgia",
+       "size": "6-foot-1, 190 pounds",
+       "job": "Backup",
+       "role": "Young backup.",
+       "stats": "5 tackles",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Gentry Williams",
+       "pos": "DB",
+       "no": "26",
+       "cls": "Senior",
+       "home": "Tulsa, Oklahoma",
+       "size": "5-foot-11, 190 pounds",
+       "role": "Transferred from Oklahoma and hardly played.",
+       "stats": "1 tackle",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Justice Fitzpatrick",
+       "pos": "DB",
+       "no": "6",
+       "cls": "Freshman",
+       "home": "Fort Lauderdale, Florida",
+       "size": "6-foot-1, 195 pounds",
+       "role": "Freshman who hardly played.",
+       "stats": "0 tackles, 1 pass knocked down",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "Should compete for real time if Robinson leaves."
+      },
+      {
+       "name": "Maurice Hayes",
+       "pos": "CB",
+       "no": "16",
+       "cls": "Junior",
+       "home": "Perry, Georgia",
+       "size": "6-foot, 180 pounds",
+       "role": "Played in two games this season.",
+       "out": "portal",
+       "left": "One more season at least",
+       "next": "The only Georgia player known to be leaving by transfer so far."
+      },
+      {
+       "name": "Caden Harris",
+       "pos": "DB",
+       "no": "18",
+       "cls": "Freshman",
+       "home": "Brownsville, Tennessee",
+       "size": "6-foot, 180 pounds",
+       "stats": "2 tackles",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Jaylan Morgan",
+       "pos": "DB",
+       "no": "32",
+       "cls": "Sophomore",
+       "home": "Murfreesboro, Tennessee",
+       "size": "6-foot, 195 pounds",
+       "stats": "2 tackles",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Jordan Smith",
+       "pos": "DB",
+       "no": "28",
+       "cls": "Freshman",
+       "home": "Warner Robins, Georgia",
+       "size": "6-foot-2, 200 pounds",
+       "stats": "1 tackle, 2 passes knocked down",
+       "out": "back",
+       "left": "Three more seasons at least"
+      }
+     ],
+     "text": "Ellis Robinson IV is probably off to the NFL. Two transfers and two young players are waiting."
+    },
+    {
+     "name": "Safeties",
+     "rows": [
+      {
+       "name": "Rasean Dinkins",
+       "pos": "S",
+       "no": "14",
+       "cls": "Sophomore",
+       "home": "Warner Robins, Georgia",
+       "size": "5-foot-11, 190 pounds",
+       "job": "Starter",
+       "role": "Third on the team in tackles. Had an interception in the Peach Bowl.",
+       "stats": "64 tackles, 4.5 behind the line, 2 sacks, 1 interception, 2 passes knocked down",
+       "out": "back",
+       "left": "Two more seasons at least",
+       "next": "The safety to build around in 2027."
+      },
+      {
+       "name": "KJ Bolden",
+       "pos": "DB",
+       "no": "4",
+       "cls": "Junior",
+       "home": "Buford, Georgia",
+       "size": "6-foot, 195 pounds",
+       "job": "Starter",
+       "role": "Does everything at safety. Unanimous All-American who led Georgia with eight tackles in the Peach Bowl.",
+       "stats": "56 tackles, 5 behind the line, 0.5 sacks, 3 interceptions, 4 passes knocked down",
+       "out": "draft",
+       "left": "One more season at least",
+       "next": "Projected first-round pick."
+      },
+      {
+       "name": "Khalil Barnes",
+       "pos": "S",
+       "no": "7",
+       "cls": "Senior",
+       "home": "Athens, Georgia",
+       "size": "6-foot, 200 pounds",
+       "job": "Starter",
+       "role": "Transferred home from Clemson and starts at nickel, the extra defensive back who covers the slot.",
+       "stats": "34 tackles, 5.5 behind the line, 1.5 sacks, 1 interception, 7 passes knocked down",
+       "out": "maybe",
+       "left": "One more season, if he wants it",
+       "next": "Has a season left if he wants it. He has not said."
+      },
+      {
+       "name": "Blake Stewart",
+       "pos": "S",
+       "no": "27",
+       "cls": "Freshman",
+       "home": "Atlanta, Georgia",
+       "size": "6-foot, 190 pounds",
+       "job": "Rotation",
+       "role": "Freshman who earned steady playing time.",
+       "stats": "10 tackles, 1 interception, 3 passes knocked down",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "On track for a bigger role."
+      },
+      {
+       "name": "Zion Branch",
+       "pos": "S",
+       "no": "2",
+       "cls": "Senior",
+       "home": "Las Vegas, Nevada",
+       "size": "6-foot-2, 210 pounds",
+       "job": "Rotation",
+       "role": "Veteran who rotates in.",
+       "stats": "11 tackles, 1 pass knocked down",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Tyriq Green",
+       "pos": "S",
+       "no": "23",
+       "cls": "Freshman",
+       "home": "Atlanta, Georgia",
+       "size": "5-foot-11, 200 pounds",
+       "job": "Rotation",
+       "role": "Freshman who ran a kickoff back for a touchdown and scored on defense before he was hurt.",
+       "stats": "9 tackles, 1 touchdown. 4 kickoff returns for 143 yards and 1 touchdown. 2 punt returns for 8 yards",
+       "out": "back",
+       "left": "Three more seasons at least",
+       "next": "Exciting player if he is healthy."
+      },
+      {
+       "name": "Ja'Marley Riddle",
+       "pos": "S",
+       "no": "12",
+       "cls": "Junior",
+       "home": "Kingsland, Georgia",
+       "size": "6-foot, 185 pounds",
+       "job": "Rotation",
+       "role": "Transferred from East Carolina.",
+       "stats": "16 tackles, 1 pass knocked down",
+       "out": "back",
+       "left": "One more season at least",
+       "next": "Could start if Bolden leaves."
+      },
+      {
+       "name": "Kyron Jones",
+       "pos": "DB",
+       "no": "31",
+       "cls": "Senior",
+       "home": "Charlotte, North Carolina",
+       "size": "6-foot, 205 pounds",
+       "job": "Rotation",
+       "role": "Veteran who has been hurt and missed the Peach Bowl.",
+       "stats": "5 tackles",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Todd Robinson",
+       "pos": "S",
+       "no": "22",
+       "cls": "Sophomore",
+       "home": "Valdosta, Georgia",
+       "size": "5-foot-11, 205 pounds",
+       "stats": "5 tackles",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Zech Fort",
+       "pos": "S",
+       "no": "20",
+       "cls": "Freshman",
+       "home": "Long Beach, California",
+       "size": "5-foot-11, 200 pounds",
+       "stats": "1 tackle",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Daniel Okonkwo",
+       "pos": "S",
+       "no": "36",
+       "cls": "Freshman",
+       "home": "Powder Springs, Georgia",
+       "size": "6-foot, 205 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      }
+     ],
+     "text": "Led by KJ Bolden, one of the best in the country. Could lose four players."
+    },
+    {
+     "name": "Kickers and snappers",
+     "rows": [
+      {
+       "name": "Drew Miller",
+       "pos": "P",
+       "no": "90",
+       "cls": "Junior",
+       "home": "Mediapolis, Iowa",
+       "size": "6-foot-2, 210 pounds",
+       "job": "Punter",
+       "role": "Has only had to punt about two or three times a game.",
+       "stats": "35 punts, 44.7 yards each",
+       "out": "back",
+       "left": "One more season at least"
+      },
+      {
+       "name": "Peyton Woodring",
+       "pos": "PK",
+       "no": "91",
+       "cls": "Senior",
+       "home": "Lafayette, Louisiana",
+       "size": "5-foot-10, 190 pounds",
+       "job": "Kicker",
+       "role": "Has made every extra point this year.",
+       "stats": "16 of 21 field goals, 73 of 73 extra points",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Harran Zureikat",
+       "pos": "PK",
+       "no": "99",
+       "cls": "Freshman",
+       "home": "Pittsburgh, Pennsylvania",
+       "size": "6-foot-1, 190 pounds",
+       "stats": "3 of 3 extra points",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Carter Horton",
+       "pos": "P",
+       "no": "93",
+       "cls": "Senior",
+       "home": "Perry, Georgia",
+       "size": "6-foot-5, 215 pounds",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Colton Dermer",
+       "pos": "LS",
+       "no": "50",
+       "cls": "Freshman",
+       "home": "Glendale, Arizona",
+       "size": "6-foot-2, 230 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Connor Ferguson",
+       "pos": "PK",
+       "no": "98",
+       "cls": "Sophomore",
+       "home": "Savannah, Georgia",
+       "size": "5-foot-9, 155 pounds",
+       "out": "back",
+       "left": "Two more seasons at least"
+      },
+      {
+       "name": "Henry Bates",
+       "pos": "PK",
+       "no": "94",
+       "cls": "Senior",
+       "home": "Waycross, Georgia",
+       "size": "5-foot-11, 190 pounds",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      },
+      {
+       "name": "Wade Register",
+       "pos": "P",
+       "no": "97",
+       "cls": "Freshman",
+       "home": "Dublin, Georgia",
+       "size": "6-foot-3, 225 pounds",
+       "out": "back",
+       "left": "Three more seasons at least"
+      },
+      {
+       "name": "Will Snellings",
+       "pos": "LS",
+       "no": "51",
+       "cls": "Senior",
+       "home": "Fayetteville, Georgia",
+       "size": "6-foot-2, 225 pounds",
+       "out": "sen",
+       "left": "None under the old four-season rule"
+      }
+     ],
+     "text": "Steady. The kicker is listed as a senior."
+    }
+   ]
+  },
+  "staff": {
+   "asOf": "2027-01-02",
+   "note": "Season numbers cover all 14 games. Recruits are listed with the coach of their position, which is not always the coach who led the recruiting.",
+   "change": [
+    {
+     "title": "A new leader for the defense",
+     "text": "Glenn Schumann is leaving after 11 seasons at Georgia, the last five running the defense. Georgia has not named a replacement. Co-coordinator Travaris Robinson is seen as the favorite. Andrew Thacker, who has run defenses at Temple and Georgia Tech, is another name inside the building."
+    },
+    {
+     "title": "A new cornerbacks coach",
+     "text": "Donte Williams was one of Georgia's best recruiters. His replacement walks into a room that may also lose Ellis Robinson IV."
+    },
+    {
+     "title": "A new linebackers coach",
+     "text": "Schumann did both jobs. Whoever gets this one may have to replace three of the top four linebackers."
+    },
+    {
+     "title": "The offense stays together",
+     "text": "Mike Bobo, Phil Rauscher, Todd Hartley, James Coley and Josh Crawford have not been tied to any other job in the reports we found. That would help with a new quarterback."
+    }
+   ],
+   "rows": [
+    {
+     "name": "Kirby Smart",
+     "unit": "13-1, a third straight SEC title and the No. 1 seed in the playoff. He is the AP's SEC Coach of the Year. Georgia had lost in the quarterfinals the last two years, and the Peach Bowl win ended that streak.",
+     "path": "Played safety at Georgia, then spent nine years with Nick Saban at Alabama. Took over his old school in 2016 and is 130-22 with national titles for the 2021 and 2022 seasons.",
+     "recruit": "Every big recruiting win runs through him. Nate Carson named his relationship with Smart as a big reason he changed his mind and signed with Georgia.",
+     "next": "He has to hire two defensive leaders in January while still coaching in the playoff."
+    },
+    {
+     "name": "Glenn Schumann",
+     "unit": "His defense gives up 13.2 points and 261 yards a game. His linebackers include Chris Cole, who won the award for the best defender in the country.",
+     "path": "Came with Smart from Alabama in 2016 and rose from linebackers coach to running the defense in 2022.",
+     "recruit": "His position signed four-star Isaac McNeil, four-star Joakim Gouda and three-star Max Brown. McNeil named him as a reason he liked Georgia.",
+     "next": "He is Florida State's new head coach and is expected to stay through Georgia's last playoff game.",
+     "tag": "Leaving"
+    },
+    {
+     "name": "Mike Bobo",
+     "unit": "The offense scores 41.4 points and gains 453 yards a game. Gunner Stockton became the AP's top offensive player in the SEC under him, with 29 touchdown passes and five interceptions.",
+     "path": "Georgia's old quarterback ran this offense from 2007 to 2014, was head coach at Colorado State for five years, and came back to lead it again in 2023.",
+     "recruit": "Signed quarterbacks Colton Nussmeier and Bo Bryan. He made the first major offer Bryan got.",
+     "next": "His job is to break in a new quarterback. Ryan Puglisi is the first in line."
+    },
+    {
+     "name": "Donte Williams",
+     "unit": "Coaches the cornerbacks. Ellis Robinson IV made second-team All-American, and opponents average 164 passing yards a game.",
+     "path": "Known as one of the best recruiters in college football. He coached at Nebraska, Oregon and USC, where he was interim head coach in 2021, before joining Georgia in 2024.",
+     "recruit": "247Sports lists him as the lead recruiter for corner Nash Johnson. Langston Pridgeon also named him as a reason he picked Georgia.",
+     "next": "He is Eastern Michigan's new head coach and plans to stay through the playoff.",
+     "tag": "Leaving"
+    },
+    {
+     "name": "Travaris Robinson",
+     "unit": "His safeties may be the best group in the country. KJ Bolden is a unanimous All-American, and Rasean Dinkins is third on the team in tackles.",
+     "path": "Ran South Carolina's defense for five seasons, then coached at Miami and Alabama before coming to Georgia in 2024.",
+     "recruit": "Four safeties signed: Adryan Cole, Harrison Luke, Seth Williams and Braylon Miller, the state's player of the year.",
+     "next": "DawgNation calls him the strongest candidate on staff to replace Schumann. His current deal ends in June 2027.",
+     "tag": "Could be promoted"
+    },
+    {
+     "name": "Todd Hartley",
+     "unit": "Five of his tight ends have caught touchdowns. Together they have 62 catches, 821 yards and 11 touchdowns.",
+     "path": "Has coached Georgia's tight ends since 2019, including Brock Bowers, and both national title teams.",
+     "recruit": "Signed Jaxon Dollar, the No. 2 tight end in the country, over Clemson, Miami, Notre Dame and Texas.",
+     "next": "Nearly everyone can return, and Dollar arrives in January."
+    },
+    {
+     "name": "Tray Scott",
+     "unit": "Opponents run for only 96.5 yards a game. He does it with a rotation rather than one star.",
+     "path": "On staff since 2017, longer than anyone but Smart, Schumann and the strength coach. Nine of his Georgia linemen had been drafted as of March 2026.",
+     "recruit": "Signed Antwan McKoy, Waylon Wooten and junior college star Christian Mays. McKoy and Wooten both built close ties with him. He missed on four bigger names.",
+     "next": "He may lose two seniors, and Elijah Griffin is hurt. That is why Mays matters."
+    },
+    {
+     "name": "James Coley",
+     "unit": "Talyn Taylor and Craig Dandridge have combined for 79 catches, 1,294 yards and 10 touchdowns.",
+     "path": "Second time at Georgia. He was here from 2016 to 2019 and ran the offense in his last year.",
+     "recruit": "Signed Jamir Dean, flipped from Penn State, plus Taurean Rawlins and AJ Bailey.",
+     "next": "Most of the group can return. They will have a new quarterback to learn."
+    },
+    {
+     "name": "Josh Crawford",
+     "unit": "Georgia runs for 202.5 yards a game, even with Nate Frazier and Chauncey Bowens both missing time.",
+     "path": "Coached receivers at Western Kentucky and Georgia Tech before switching to running backs at Georgia in 2024.",
+     "recruit": "Signed Kemon Spell, the No. 1 running back in the country, and Noah Parker, who ran for 2,009 yards as a senior.",
+     "next": "Keeping everyone happy. If Frazier stays, he will have six backs who can play."
+    },
+    {
+     "name": "Phil Rauscher",
+     "unit": "Four of his five starters made first or second team All-SEC. Right guard Zykie Helton made the AP's first team as a freshman.",
+     "path": "Spent most of his career in the NFL, including time leading the lines in Minnesota and Jacksonville. Took over Georgia's line in 2026.",
+     "recruit": "Eight linemen signed, led by five-star tackle Mark Matthews. Smart said it is probably the deepest line group he has signed here.",
+     "next": "Has to replace the left tackle and the center at the same time."
+    },
+    {
+     "name": "Larry Knight",
+     "unit": "His edge rushers have combined for seven sacks. Most of Georgia's pressure has come from the linebackers instead.",
+     "path": "Grew up in Augusta. Coached at Georgia State, Georgia Tech and Arkansas State, and came from West Virginia in February 2026.",
+     "recruit": "Signed only one edge rusher, three-star Olayiwola Taiwo.",
+     "next": "Gets Amaris Williams back from a knee injury. Needs someone to become a star."
+    },
+    {
+     "name": "Kirk Benedict",
+     "unit": "A blocked punt for a touchdown turned the Peach Bowl. Georgia has also scored on a punt return and a kickoff return. Peyton Woodring has made 16 of 21 field goals and every extra point.",
+     "path": "Spent eight years at Duke, came to Georgia in 2022, and took over special teams in 2024.",
+     "next": "The kicker is listed as a senior, so he may need a new one."
+    },
+    {
+     "name": "Scott Sinclair",
+     "unit": "Runs strength and conditioning, the year-round training program.",
+     "path": "Has been with Smart since the first day in 2016.",
+     "next": "Most of the 29 signees start working with him this month."
+    }
+   ]
+  },
+  "pros": {
+   "asOf": "2026-12-31",
+   "note": "Stats are from ESPN's box scores through the Thursday game on Dec. 31. Each man's label is our read of his season. Linemen on offense have no stats to count, so those notes lean on published grades and reports.",
+   "top": [
+    [
+     "3",
+     "confirmed Pro Bowl picks: Brock Bowers, James Cook and Jalen Carter"
+    ],
+    [
+     "1,497",
+     "rushing yards for James Cook"
+    ],
+    [
+     "161",
+     "tackles for Nakobe Dean"
+    ],
+    [
+     "1,053",
+     "receiving yards for George Pickens"
+    ]
+   ],
+   "groups": [
+    {
+     "name": "Stars",
+     "text": "The best of the group this season.",
+     "rows": [
+      {
+       "name": "James Cook",
+       "pos": "RB",
+       "team": "Buffalo Bills",
+       "stats": "306 carries for 1,497 yards and 13 touchdowns. 24 catches for 192 yards and 1 touchdown",
+       "how": "A Pro Bowl pick, with the best season by any Georgia player in the league. About 100 yards a game.",
+       "mark": "Star"
+      },
+      {
+       "name": "Brock Bowers",
+       "pos": "TE",
+       "team": "Las Vegas Raiders",
+       "stats": "71 catches for 940 yards and 6 touchdowns",
+       "how": "Named a Pro Bowl starter at tight end even though he missed two games. Caught all nine passes thrown to him in Week 16.",
+       "mark": "Star"
+      },
+      {
+       "name": "Jalen Carter",
+       "pos": "DT",
+       "team": "Philadelphia Eagles",
+       "stats": "47 tackles, 8 sacks, 1 interception, 4 passes knocked down",
+       "how": "Third straight Pro Bowl pick. Also returned an interception for a touchdown. Listed as doubtful this week.",
+       "mark": "Star"
+      },
+      {
+       "name": "Nakobe Dean",
+       "pos": "LB",
+       "team": "Las Vegas Raiders",
+       "stats": "161 tackles, 3.5 sacks, 1 interception, 4 passes knocked down",
+       "how": "The best year of his career, in his first season with the Raiders. More than 10 tackles a game.",
+       "mark": "Star"
+      },
+      {
+       "name": "George Pickens",
+       "pos": "WR",
+       "team": "Dallas Cowboys",
+       "stats": "80 catches for 1,053 yards and 8 touchdowns",
+       "how": "Over 1,000 yards, playing on a one-year deal. He is set up for a big contract.",
+       "mark": "Star"
+      },
+      {
+       "name": "D'Andre Swift",
+       "pos": "RB",
+       "team": "Chicago Bears",
+       "stats": "217 carries for 815 yards and 14 touchdowns. 39 catches for 324 yards and 1 touchdown",
+       "how": "Chicago's lead back and one of the league's best near the goal line.",
+       "mark": "Star"
+      },
+      {
+       "name": "Roquan Smith",
+       "pos": "LB",
+       "team": "Baltimore Ravens",
+       "stats": "133 tackles, 2.5 sacks, 1 interception, 4 passes knocked down",
+       "how": "Still a tackling machine and the leader of Baltimore's defense.",
+       "mark": "Star"
+      },
+      {
+       "name": "Kamari Lassiter",
+       "pos": "CB",
+       "team": "Houston Texans",
+       "stats": "85 tackles, 1 sack, 2 interceptions, 16 passes knocked down",
+       "how": "A third-year corner who knocks down everything. Nine tackles in Houston's Week 16 win.",
+       "mark": "Star"
+      },
+      {
+       "name": "Amarius Mims",
+       "pos": "OT",
+       "team": "Cincinnati Bengals",
+       "how": "Had allowed one sack all season through 14 games, one of the best marks at tackle. He protects Joe Burrow.",
+       "mark": "Star"
+      },
+      {
+       "name": "Jared Wilson",
+       "pos": "OL",
+       "team": "New England Patriots",
+       "how": "Moved to center and became one of the better ones in the league. Gave up one sack in his first 542 pass plays.",
+       "mark": "Star"
+      }
+     ]
+    },
+    {
+     "name": "Solid starters",
+     "text": "On the field nearly every week.",
+     "rows": [
+      {
+       "name": "Matthew Stafford",
+       "pos": "QB",
+       "team": "Los Angeles Rams",
+       "stats": "346 of 520 passes for 3,496 yards, 22 touchdowns, 15 interceptions. 25 carries for 23 yards",
+       "how": "Still starting for the Rams a year after winning league MVP. The interceptions are up.",
+       "mark": "Up and down"
+      },
+      {
+       "name": "Quay Walker",
+       "pos": "LB",
+       "team": "Las Vegas Raiders",
+       "stats": "115 tackles, 2.5 sacks, 1 pass knocked down",
+       "how": "Joined Dean with the Raiders. The two Bulldogs start side by side.",
+       "mark": "Strong"
+      },
+      {
+       "name": "Malaki Starks",
+       "pos": "S",
+       "team": "Baltimore Ravens",
+       "stats": "101 tackles, 1 sack, 2 passes knocked down",
+       "how": "Second year as a starter, and already over 100 tackles.",
+       "mark": "Strong"
+      },
+      {
+       "name": "Tykee Smith",
+       "pos": "S",
+       "team": "Tampa Bay Buccaneers",
+       "stats": "98 tackles, 1 sack, 3 interceptions, 7 passes knocked down",
+       "how": "Three interceptions and nearly 100 tackles for Tampa Bay.",
+       "mark": "Strong"
+      },
+      {
+       "name": "Nolan Smith Jr.",
+       "pos": "OLB",
+       "team": "Philadelphia Eagles",
+       "stats": "37 tackles, 8 sacks, 1 pass knocked down",
+       "how": "Eight sacks, tied with teammate Jalen Carter.",
+       "mark": "Strong"
+      },
+      {
+       "name": "Javon Bullard",
+       "pos": "DB",
+       "team": "Green Bay Packers",
+       "stats": "64 tackles, 7 passes knocked down",
+       "how": "Every-week starter in Green Bay's secondary.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Eric Stokes",
+       "pos": "CB",
+       "team": "Las Vegas Raiders",
+       "stats": "56 tackles, 2 sacks, 5 passes knocked down",
+       "how": "Starts at corner for the Raiders, one of four Bulldogs in that lineup.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Travon Walker",
+       "pos": "DE",
+       "team": "Jacksonville Jaguars",
+       "stats": "39 tackles, 5 sacks, 4 passes knocked down",
+       "how": "Steady, if short of star level for a former No. 1 overall pick.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Jordan Davis",
+       "pos": "DT",
+       "team": "Jacksonville Jaguars",
+       "stats": "40 tackles, 3 sacks, 1 pass knocked down",
+       "how": "Run stopper who was traded from Philadelphia to Jacksonville in November.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Devonte Wyatt",
+       "pos": "DT",
+       "team": "Green Bay Packers",
+       "stats": "38 tackles, 4 sacks",
+       "how": "Dependable inside pass rusher for the Packers.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Daylen Everette",
+       "pos": "CB",
+       "team": "Pittsburgh Steelers",
+       "stats": "53 tackles, 2 interceptions, 11 passes knocked down",
+       "how": "A third-round rookie who won a starting job and has 11 passes knocked down.",
+       "mark": "Strong"
+      },
+      {
+       "name": "Ladd McConkey",
+       "pos": "WR",
+       "team": "Los Angeles Chargers",
+       "stats": "44 catches for 618 yards and 4 touchdowns",
+       "how": "His numbers are down this season, and he has missed time.",
+       "mark": "Up and down"
+      },
+      {
+       "name": "Darnell Washington",
+       "pos": "TE",
+       "team": "Pittsburgh Steelers",
+       "stats": "29 catches for 380 yards and 3 touchdowns",
+       "how": "At 6-foot-7, he blocks like a lineman and has become a real part of the passing game.",
+       "mark": "Strong"
+      },
+      {
+       "name": "Adonai Mitchell",
+       "pos": "WR",
+       "team": "New York Jets",
+       "stats": "27 catches for 469 yards and 3 touchdowns",
+       "how": "Started at Georgia before transferring to Texas. About 17 yards a catch for the Jets.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Andrew Thomas",
+       "pos": "OT",
+       "team": "New York Giants",
+       "how": "The Giants' left tackle. Played through a groin injury early in the season. We could not find a recent report.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Monroe Freeling",
+       "pos": "OT",
+       "team": "Carolina Panthers",
+       "how": "The rookie first-round pick moved to right tackle and struggled early. He has been better since November.",
+       "mark": "Up and down"
+      },
+      {
+       "name": "Dylan Fairchild",
+       "pos": "G",
+       "team": "Cincinnati Bengals",
+       "how": "Cincinnati's starting left guard in his second season. Graded a little below average in late November.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Tate Ratledge",
+       "pos": "G",
+       "team": "Detroit Lions",
+       "how": "Starting guard for Detroit. Has played through knee and ankle trouble.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Brett Thorson",
+       "pos": "P",
+       "team": "Minnesota Vikings",
+       "stats": "51 punts, 50.3 yards each, 26 inside the 20",
+       "how": "Undrafted rookie who won the punting job. Averages more than 50 yards a punt.",
+       "mark": "Strong"
+      },
+      {
+       "name": "Charlie Woerner",
+       "pos": "TE",
+       "team": "Atlanta Falcons",
+       "stats": "7 catches for 54 yards and 1 touchdown",
+       "how": "Blocking tight end for the Falcons.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Tyrion Ingram-Dawkins",
+       "pos": "DL",
+       "team": "Minnesota Vikings",
+       "stats": "33 tackles, 2.5 sacks, 2 passes knocked down",
+       "how": "Earning more snaps on Minnesota's line in his second season.",
+       "mark": "Solid"
+      },
+      {
+       "name": "Smael Mondon Jr.",
+       "pos": "LB",
+       "team": "Philadelphia Eagles",
+       "stats": "50 tackles, 1 pass knocked down",
+       "how": "Took over a bigger role for the Eagles and had 16 tackles in one game.",
+       "mark": "Strong"
+      }
+     ]
+    },
+    {
+     "name": "Role players and backups",
+     "text": "Part-time jobs, learning, or waiting.",
+     "rows": [
+      {
+       "name": "Carson Beck",
+       "pos": "QB",
+       "team": "Arizona Cardinals",
+       "stats": "39 of 72 passes for 405 yards, 2 touchdowns, 6 interceptions",
+       "how": "Rookie who was named the Cardinals' starter for Week 16. A rough start: six interceptions to two touchdowns. He finished college at Miami.",
+       "mark": "Learning"
+      },
+      {
+       "name": "Zachariah Branch",
+       "pos": "WR",
+       "team": "Atlanta Falcons",
+       "stats": "22 catches for 220 yards and 1 touchdown. 11 punt returns for 143 yards",
+       "how": "Rookie receiver and punt returner for the Falcons.",
+       "mark": "Learning"
+      },
+      {
+       "name": "Broderick Jones",
+       "pos": "OT",
+       "team": "Dallas Cowboys",
+       "how": "Traded from Pittsburgh to Dallas in August to compete at right tackle. We could not confirm how much he has played.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Justin Fields",
+       "pos": "QB",
+       "team": "Kansas City Chiefs",
+       "how": "Backs up Patrick Mahomes in Kansas City. He finished college at Ohio State.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Trevor Etienne",
+       "pos": "RB",
+       "team": "Carolina Panthers",
+       "stats": "22 carries for 43 yards. 5 catches for 33 yards. 18 punt returns for 174 yards",
+       "how": "Backup runner who has found a home returning punts.",
+       "mark": "Role player"
+      },
+      {
+       "name": "Colbie Young",
+       "pos": "WR",
+       "team": "Cincinnati Bengals",
+       "stats": "9 catches for 61 yards and 2 touchdowns",
+       "how": "Rookie with two touchdown catches.",
+       "mark": "Learning"
+      },
+      {
+       "name": "Oscar Delp",
+       "pos": "TE",
+       "team": "New Orleans Saints",
+       "stats": "7 catches for 48 yards",
+       "how": "Rookie tight end, mostly blocking so far.",
+       "mark": "Learning"
+      },
+      {
+       "name": "Kelee Ringo",
+       "pos": "CB",
+       "team": "Philadelphia Eagles",
+       "stats": "15 tackles",
+       "how": "Backup corner and special teams player.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Malik Herring",
+       "pos": "DE",
+       "team": "Miami Dolphins",
+       "stats": "18 tackles, 1 sack, 1 pass knocked down",
+       "how": "Rotation lineman.",
+       "mark": "Role player"
+      },
+      {
+       "name": "Nazir Stackhouse",
+       "pos": "DT",
+       "team": "Tennessee Titans",
+       "stats": "18 tackles, 1 pass knocked down",
+       "how": "Rotation nose tackle.",
+       "mark": "Role player"
+      },
+      {
+       "name": "Chaz Chambliss",
+       "pos": "OLB",
+       "team": "Minnesota Vikings",
+       "stats": "14 tackles",
+       "how": "Backup pass rusher and special teams player.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Ben Yurosek",
+       "pos": "TE",
+       "team": "Minnesota Vikings",
+       "stats": "8 catches for 101 yards",
+       "how": "Backup tight end.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Dillon Bell",
+       "pos": "WR",
+       "team": "Cleveland Browns",
+       "how": "Undrafted rookie who moved from Minnesota to Cleveland. No catches in the box scores yet.",
+       "mark": "Learning"
+      },
+      {
+       "name": "Warren Brinson",
+       "pos": "DT",
+       "team": "Green Bay Packers",
+       "stats": "3 tackles",
+       "how": "Back on the active roster after time on injured reserve.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Zion Logue",
+       "pos": "DT",
+       "team": "Indianapolis Colts",
+       "how": "Moved up to the Colts' main roster from Cleveland's practice squad.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Micah Morris",
+       "pos": "OL",
+       "team": "Philadelphia Eagles",
+       "how": "Sixth-round rookie lineman.",
+       "mark": "Learning"
+      },
+      {
+       "name": "Sedrick Van Pran-Granger",
+       "pos": "C",
+       "team": "Indianapolis Colts",
+       "how": "Played center for the Colts in Week 16.",
+       "mark": "Backup"
+      },
+      {
+       "name": "Nick Moore",
+       "pos": "LS",
+       "team": "Baltimore Ravens",
+       "how": "Long snapper, the specialist who snaps on punts and kicks.",
+       "mark": "Role player"
+      },
+      {
+       "name": "Stetson Bennett IV",
+       "pos": "QB",
+       "team": "Los Angeles Rams",
+       "stats": "2 of 3 passes for 13 yards, 0 touchdowns, 0 interceptions",
+       "how": "Made his first NFL appearance this season. Serving a two-game suspension to end the season for breaking the league's performance-enhancing drug policy. His coach called it a medication mix-up.",
+       "mark": "Suspended"
+      }
+     ]
+    },
+    {
+     "name": "Hurt",
+     "text": "Their season was cut short.",
+     "rows": [
+      {
+       "name": "CJ Allen",
+       "pos": "LB",
+       "team": "Indianapolis Colts",
+       "stats": "66 tackles, 3.5 sacks, 3 passes knocked down",
+       "how": "The second-round rookie started seven games before a hamstring injury ended his season on Dec. 22. A very good first year.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "Mykel Williams",
+       "pos": "DE",
+       "team": "San Francisco 49ers",
+       "stats": "20 tackles, 2.5 sacks",
+       "how": "Came back in October from a torn knee ligament. Listed as out this week.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "Tyson Campbell",
+       "pos": "CB",
+       "team": "Cleveland Browns",
+       "stats": "55 tackles, 1 interception, 8 passes knocked down",
+       "how": "Starting corner for Cleveland. Listed as out this week.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "Jalon Walker",
+       "pos": "LB",
+       "team": "Atlanta Falcons",
+       "how": "Tore a knee ligament in training camp and has not played.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "Warren McClendon Jr.",
+       "pos": "OT",
+       "team": "Los Angeles Rams",
+       "how": "Started 13 games at tackle for the Rams before a triceps injury in December.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "Cade Mays",
+       "pos": "C",
+       "team": "Detroit Lions",
+       "how": "Detroit's center until an ankle injury likely ended his season. He finished college at Tennessee.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "Christen Miller",
+       "pos": "DT",
+       "team": "New Orleans Saints",
+       "stats": "5 tackles",
+       "how": "The second-round rookie played only a handful of games.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "John Jenkins",
+       "pos": "DT",
+       "team": "Baltimore Ravens",
+       "stats": "13 tackles",
+       "how": "The veteran is on injured reserve. He was drafted in 2013.",
+       "mark": "Hurt"
+      },
+      {
+       "name": "Arian Smith",
+       "pos": "WR",
+       "team": "New York Jets",
+       "how": "Has been on injured reserve for most of the season.",
+       "mark": "Hurt"
+      }
+     ]
+    },
+    {
+     "name": "Practice squads",
+     "text": "They practice with a team and hope for a call-up.",
+     "rows": [
+      {
+       "name": "Zamir White",
+       "pos": "RB",
+       "team": "New Orleans Saints",
+       "stats": "1 carry for 5 yards",
+       "how": "Practice squad runner for the Saints.",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Mecole Hardman Jr.",
+       "pos": "WR",
+       "team": "Indianapolis Colts",
+       "how": "Has won Super Bowls with Kansas City. Now with the Colts.",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Azeez Ojulari",
+       "pos": "OLB",
+       "team": "Las Vegas Raiders",
+       "how": "Former second-round pick with the Raiders.",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Jamaree Salyer",
+       "pos": "OL",
+       "team": "Arizona Cardinals",
+       "how": "Has started at guard and tackle in the league.",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Robert Beal Jr.",
+       "pos": "DE",
+       "team": "Indianapolis Colts",
+       "stats": "1 tackle",
+       "how": "Signed with the Colts on Dec. 21.",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Dominic Lovett",
+       "pos": "WR",
+       "team": "Detroit Lions",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Dan Jackson",
+       "pos": "S",
+       "team": "Carolina Panthers",
+       "how": "Signed with Carolina in November.",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Kendall Milton",
+       "pos": "RB",
+       "team": "Cincinnati Bengals",
+       "stats": "4 carries for 17 yards. 1 catch for 7 yards",
+       "how": "Got four carries in one game this season.",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Noah Thomas",
+       "pos": "WR",
+       "team": "Cincinnati Bengals",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Xavier Truss",
+       "pos": "OL",
+       "team": "Cleveland Browns",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Beau Gardner",
+       "pos": "LS",
+       "team": "Chicago Bears",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "Derion Kendrick",
+       "pos": "CB",
+       "team": "Dallas Cowboys",
+       "stats": "2 tackles",
+       "mark": "Practice squad"
+      },
+      {
+       "name": "John FitzPatrick",
+       "pos": "TE",
+       "team": "Kansas City Chiefs",
+       "mark": "Practice squad"
+      }
+     ]
+    }
+   ]
+  }
+ }
 }

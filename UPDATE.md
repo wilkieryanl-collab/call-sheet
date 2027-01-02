@@ -16,6 +16,8 @@ Run `python3 tools/seasons.py --tours <that year>` once, before the new year's e
 ## Mondays
 Also refresh the seven `league-*.json` roundups, `players`, `contracts`, `coach`, `pipeline`, `proAlumni` (trades, signings, releases), and prize money on the tours (replace "(2026)" figures once 2027 ones are announced).
 
+- Georgia football has a `deep` section: `class` (every signee), `roster` (every player), `staff` and `pros`. Never drop it. On Mondays, fix what changed: who is leaving or staying (`out` on a roster row: `out`, `portal`, `draft`, `maybe`, `sen` or `back`), new coaches, late signees, and pro stats with their `asOf`. Signee profiles are hometown and football only, nothing about family or health.
+
 ## People (the profile pages)
 `people` in each team file holds the background shown on player and coach pages. `people.players[name]`: `hometown before blurb entered deal{years,total,perYear,kind} source size age`. `people.coaches[name]`: `recordHere careerPro careerCollege postseason stops played highlights hometown pay source`. Names match the ones in `players`, `contracts.rows` and `coach.staff`.
 - Every day: after a win or loss, update the head coach's `recordHere`, career total and current `stops` record, both in `people.coaches` and `coach.recordHere`.
