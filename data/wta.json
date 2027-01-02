@@ -1,7 +1,7 @@
 {
  "id": "wta",
  "kind": "tour",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "phase": "in-season",
  "seasonLabel": "2027 season, week 1",
  "tldr": "The 2027 season is under way in Australia. Elena Rybakina starts the year at No. 1, with 19-year-old Mirra Andreeva right behind her. The Australian Open begins January 17.",
@@ -12,7 +12,7 @@
   },
   {
    "tag": "On now",
-   "text": "The United Cup, a mixed team event, runs through January 10. Coco Gauff leads the United States in Perth. Croatia, in the same group, won its opener behind Donna Vekic."
+   "text": "The United Cup, a mixed team event, runs through January 10. Croatia and Switzerland won their openers on Friday. Coco Gauff and the United States were set to start Saturday in Perth against Kazakhstan."
   },
   {
    "tag": "Americans",
@@ -28,7 +28,7 @@
   },
   {
    "tag": "Next up",
-   "text": "The Brisbane International is next, with main draw matches starting January 3. Rybakina, Andreeva, Sabalenka, Swiatek and Pegula are all in the field."
+   "text": "The Brisbane International starts Sunday. Rybakina, Andreeva, Sabalenka, Swiatek and Pegula all skip the first round, so they begin play around Tuesday and Wednesday."
   }
  ],
  "sayThis": [
@@ -45,6 +45,14 @@
   "Top players get a lighter load in 2027. Players in the top 50 must enter four WTA 500 events instead of six."
  ],
  "news": [
+  {
+   "date": "2027-01-01",
+   "headline": "Croatia, Switzerland open United Cup with 2-1 victories",
+   "source": "Yardbarker",
+   "summary": "Croatia beat Kazakhstan 2-1 and Switzerland also won 2-1 on the first day of the United Cup. Kazakhstan's Yulia Putintseva beat Donna Vekic 7-5, 6-3 before Croatia took the deciding mixed doubles.",
+   "url": "https://yardbarker.com/tennis/articles/croatia_switzerland_open_united_cup_with_2_1_victories/s1_17058_44787459",
+   "why": "Croatia is in the same group as the United States."
+  },
   {
    "date": "2027-01-01",
    "headline": "United Cup 2027: Format, schedule, groups and everything you need to know",
@@ -76,14 +84,6 @@
    "summary": "Aryna Sabalenka opened The Six, a six-player exhibition in Incheon, South Korea, with a 6-3, 6-1 win over Naomi Osaka. She next meets world No. 1 Elena Rybakina. Mirra Andreeva waits in the other semifinal for Iga Swiatek or Jasmine Paolini. The final is Sunday. The results do not count toward the rankings.",
    "url": "https://uk.lapresse.it/sport-en/2026/12/25/tennis-the-six-sabalenka-beats-osaka-to-reach-the-semi-finals/",
    "why": "Rybakina beat Sabalenka in both hard-court major finals this year, so this is a fun rematch."
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Top women's tennis stars flocking to Korea for Christmas weekend exhibition",
-   "source": "The Korea Times",
-   "url": "https://www.koreatimes.co.kr/sports/20261223/top-womens-tennis-stars-flocking-to-korea-for-christmas-weekend-exhibition",
-   "summary": "Six of the biggest names in the sport are spending Christmas weekend in Incheon, South Korea, for a new exhibition called The Six. The field is Elena Rybakina, Mirra Andreeva, Aryna Sabalenka, Iga Swiatek, Naomi Osaka and Jasmine Paolini. Play runs December 25 to 27, and the winner takes home $500,000. Rybakina and Andreeva were reported as the top two seeds, with byes into Saturday's semifinals.",
-   "why": "It is the last look at the top players before the season starts a week later."
   }
  ],
  "nextEvent": {

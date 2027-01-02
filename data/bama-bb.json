@@ -208,6 +208,14 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "headline": "Alabama Gets Major Injury Update Ahead of SEC Opener",
+   "source": "Yahoo Sports",
+   "summary": "Amari Allen and Keitenn Bristow have both practiced the last two days after missing the Samford win. Coach Nate Oats said Allen looked great, but the team will not push it if the medical staff says no. Tarris Bouie is out.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/alabama-gets-major-injury-ahead-003214253.html",
+   "why": "Allen averages 16.3 points and leads the team in rebounds and assists."
+  },
+  {
    "date": "2026-12-29",
    "headline": "Holloway scores 22 points, Diaz adds season-high 21, and Alabama beats Samford 82-64",
    "source": "AP via ESPN",
@@ -238,18 +246,10 @@
    "summary": "ESPN's latest list has Alabama at No. 6 for the 2027 class. The Tide have three commitments. Forward Zion Green is ranked No. 16 in the country, guard Chase Lumpkin No. 24 and center Yohane Kabongo No. 67. LSU is first, and Georgia and Mississippi State are also in the top 10.",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50242145/2027-mens-basketball-recruiting-class-rankings",
    "why": "The next wave of talent looks strong even while this season wobbles."
-  },
-  {
-   "date": "2026-12-16",
-   "headline": "Holloway, Fielder score 24 points apiece as Alabama defeats South Florida 102-91",
-   "source": "AP via ESPN",
-   "summary": "Alabama won 102-91 at South Florida for its second straight win. Aden Holloway and Drew Fielder each scored 24, and Amari Allen had 22. Holloway hit six threes and had 74 points over the last three games. Alabama used an 8-0 run in the second half to go up 74-59.",
-   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401906766",
-   "why": "It is Alabama's only win so far on an opponent's home court."
   }
  ],
  "nextGame": {
-  "brief": "Alabama opens SEC play at Mississippi State, which is 10-4 and unbeaten at home. Guard Josh Hubbard is one of the league's best scorers at 18.2 points a game. The big question is whether Amari Allen can play on his sprained ankle. He leads Alabama in rebounds and assists. Alabama has lost five of its last nine games, so a road win would settle some nerves.",
+  "brief": "Alabama opens SEC play at Mississippi State, which is 10-4 and unbeaten at home. Guard Josh Hubbard is one of the league's best scorers at 18.2 points a game. Amari Allen, who leads Alabama in rebounds and assists, has practiced for two days on his sprained ankle and has a good chance to play. Alabama has lost five of its last nine games, so a road win would settle some nerves. Alabama is favored by 1.5 points, which makes it close to a coin flip.",
   "date": "2027-01-02",
   "homeAway": "away",
   "opponent": "Mississippi State Bulldogs",
@@ -269,7 +269,27 @@
    "Pound the boards with Tristan Reed, who averages 8.1 rebounds.",
    "Protect the home floor. Mississippi State is 7-0 there."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2027-01-02",
+   "books": [
+    {
+     "asOf": "2027-01-02",
+     "book": "DraftKings",
+     "moneyline": "-119",
+     "spread": "ALA -1.5",
+     "total": "167.5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401902305",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "ALA -119",
+    "spread": "ALA -1.5",
+    "total": "167.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401902305"
+  },
   "watch": [
    {
     "name": "SEC Network",
@@ -554,7 +574,7 @@
   },
   {
    "tag": "INJURIES",
-   "text": "Amari Allen missed the Samford game with a sprained ankle. Coach Nate Oats said he expects Allen to play Saturday but will not rush a decision. Jaxon Richardson and Jamarion Davis-Fleming are back."
+   "text": "Amari Allen, who sprained an ankle and missed the Samford game, has practiced for two days. Coach Nate Oats said Allen looked great and may play Saturday. Tarris Bouie will sit out."
   },
   {
    "tag": "SCHEDULE",
@@ -1524,7 +1544,7 @@
  ],
  "tier": "Bubble",
  "tldr": "Alabama is 9-5 after beating Samford 82-64 on Tuesday without injured star Amari Allen. SEC play starts Saturday at Mississippi State.",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "contracts": {
   "asOf": "2026-12-26",
   "note": "Alabama does not publish what it pays players. Only Amari Allen had a published value, and it is an outside estimate and not an actual contract.",
@@ -2742,7 +2762,8 @@
      "homeAway": "home",
      "venue": "Coleman Coliseum",
      "city": "Tuscaloosa, AL",
-     "time": "8:30 PM ET"
+     "time": "8:30 PM ET",
+     "tv": "ESPN"
     },
     {
      "date": "2027-03-03",

@@ -234,7 +234,7 @@
   "venue": "Curry Arena",
   "city": "Charlotte, NC",
   "stakes": "The last game before ASUN play starts Jan. 9 at West Florida.",
-  "brief": "Queens is 4-0 at home and has won four of its last five. Eastern Kentucky is 7-8 and 2-4 on the road, and two of its recent wins needed overtime. Damone King leads the Colonels with 13.7 points a game, and Shadrak Lasu is a strong rebounder at 9.2 a game.",
+  "brief": "Queens is 4-0 at home and has won four of its last five. Eastern Kentucky is 7-8 and 2-4 on the road, and two of its recent wins needed overtime. Damone King leads the Colonels with 13.7 points a game, and Shadrak Lasu is a strong rebounder at 9.2 a game. Queens is favored by 11.5 points, so it is expected to win by about 11 or 12.",
   "keysUs": [
    "Play defense like the second half Thursday, when Austin Peay scored only 26.",
    "Keep Shadrak Lasu off the boards.",
@@ -245,7 +245,27 @@
    "Share the ball. Omer Hamama averages 4.2 assists.",
    "Start fast again. Queens has fallen behind early or blown leads in its last two games."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2027-01-02",
+   "books": [
+    {
+     "asOf": "2027-01-02",
+     "book": "DraftKings",
+     "moneyline": "-770",
+     "spread": "QUC -11.5",
+     "total": "166.5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922238",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "QUC -770",
+    "spread": "QUC -11.5",
+    "total": "166.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922238"
+  },
   "watch": [
    {
     "name": "ESPN+ (now also called ESPN Select)",
@@ -1246,7 +1266,7 @@
  ],
  "tier": "Conference favorite",
  "tldr": "Queens is 9-8 after beating Austin Peay 86-70 on Thursday. The Royals were picked to win the ASUN, and league play starts Jan. 9. They still give up too many points.",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "contracts": {
   "asOf": "2026-12-26",
   "note": "Queens is a private school that does not publish what it pays players, and no outlet has reported figures for this roster. The list shows class year instead.",
@@ -2435,7 +2455,8 @@
      "homeAway": "home",
      "venue": "Curry Arena",
      "city": "Charlotte, NC",
-     "time": "3:00 PM ET"
+     "time": "4:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-11",
@@ -2443,7 +2464,8 @@
      "homeAway": "away",
      "venue": "UNF Arena",
      "city": "Jacksonville, FL",
-     "time": "7:00 PM ET"
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-13",
@@ -2451,7 +2473,8 @@
      "homeAway": "away",
      "venue": "Swisher Gymnasium",
      "city": "Jacksonville, FL",
-     "time": "3:00 PM ET"
+     "time": "3:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-18",
@@ -2459,7 +2482,8 @@
      "homeAway": "home",
      "venue": "Curry Arena",
      "city": "Charlotte, NC",
-     "time": "7:00 PM ET"
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-20",
@@ -2467,7 +2491,8 @@
      "homeAway": "home",
      "venue": "Curry Arena",
      "city": "Charlotte, NC",
-     "time": "3:00 PM ET"
+     "time": "3:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-25",
@@ -2475,7 +2500,8 @@
      "homeAway": "away",
      "venue": "Allen Arena",
      "city": "Nashville, TN",
-     "time": "8:00 PM ET"
+     "time": "8:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-27",
@@ -2483,7 +2509,8 @@
      "homeAway": "away",
      "venue": "Knights Hall",
      "city": "Louisville, KY",
-     "time": "2:00 PM ET"
+     "time": "2:00 PM ET",
+     "tv": "ESPN+"
     }
    ]
   }

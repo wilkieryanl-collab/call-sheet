@@ -313,23 +313,43 @@
   }
  ],
  "nextGame": {
-  "brief": "This is a much better test than Milwaukee. Dallas is 20-11 and has won five straight behind Cooper Flagg, who averages 28 points, 8 assists and 7 rebounds. He bruised his right arm Wednesday and was listed as doubtful for Friday's game in Houston, so his status for Saturday is unclear. Kyrie Irving (knee) is out. Dallas will be playing for the second night in a row. Atlanta is still missing Jalen Johnson and Aaron Wiggins.",
+  "brief": "Dallas is hot and worn out at the same time. The Mavericks have won six straight and nine of their last 10. On Friday they won 114-104 in Houston with all five usual starters sitting out. Cooper Flagg has a bruised right arm, and his status for Saturday is not settled. Kyrie Irving (knee) is out. Atlanta is still missing Jalen Johnson and Aaron Wiggins. The Hawks are favored by 6.5 points, so they are expected to win by about 6 or 7.",
   "date": "2027-01-02",
   "homeAway": "home",
   "keysThem": [
-   "Survive without Cooper Flagg if he cannot play.",
+   "Keep getting points from the bench. Santi Aldama scored 23 as a reserve Friday.",
    "Chase shooters. Atlanta made 18 threes against Milwaukee.",
    "Keep it close through three quarters. Atlanta is 16-0 when it leads after three."
   ],
   "keysUs": [
    "Ride Nickeil Alexander-Walker, who has scored 60 points in his last two games.",
-   "Push the pace. Dallas plays in Houston the night before.",
+   "Push the pace. Dallas played in Houston the night before.",
    "Let Dyson Daniels hunt steals. He leads the NBA with 102."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2027-01-02",
+   "books": [
+    {
+     "asOf": "2027-01-02",
+     "book": "DraftKings",
+     "moneyline": "-237",
+     "spread": "ATL -6.5",
+     "total": "224.5",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910245",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "ATL -237",
+    "spread": "ATL -6.5",
+    "total": "224.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/nba/game/_/gameId/401910245"
+  },
   "opponent": "Dallas Mavericks",
-  "opponentRecord": "20-11",
-  "stakes": "Atlanta is tied with Detroit for 3rd in the East and half a game ahead of Miami.",
+  "opponentRecord": "21-11",
+  "stakes": "A win would move Atlanta level with Detroit for 3rd in the East.",
   "time": "7:30 PM ET",
   "tv": "Atlanta News First",
   "venue": "State Farm Arena",
@@ -620,7 +640,7 @@
   },
   {
    "tag": "NEXT UP",
-   "text": "Dallas visits Saturday at 7:30 PM ET. The Mavericks are 20-11 and have won five in a row, but star Cooper Flagg has a bruised right arm and may not play."
+   "text": "Dallas visits Saturday at 7:30 PM ET. The Mavericks are 21-11 and have won six in a row. They beat Houston 114-104 on Friday even though all five usual starters were out, including star Cooper Flagg (right arm)."
   },
   {
    "tag": "TRADE",
@@ -628,7 +648,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Forwards Mouhamed Gueye (foot) and Asa Newell (toe) are also out. Rookie center Henri Veesaar (knee) is out for the season."
+   "text": "Forwards Mouhamed Gueye (foot) and Asa Newell (toe) are also out, and center Jock Landale (knee) is listed as out for Saturday. Rookie center Henri Veesaar (knee) is out for the season."
   },
   {
    "tag": "CUP",
@@ -1486,7 +1506,7 @@
    "url": "https://www.si.com/nba/hawks/onsi/hawks-pistons-preview-injuries-odds-score-prediction-projected-starters-for-wednesday-s-game-01mahcr25r4s"
   }
  ],
- "standing": "3rd in East, 1st in Southeast",
+ "standing": "4th in East, 1st in Southeast",
  "standings": {
   "columns": [
    "W",
@@ -1500,9 +1520,9 @@
     "team": "Boston Celtics",
     "us": false,
     "values": [
-     "25",
+     "26",
      "8",
-     ".758",
+     ".765",
      "-"
     ]
    },
@@ -1510,10 +1530,20 @@
     "team": "Philadelphia 76ers",
     "us": false,
     "values": [
-     "22",
+     "23",
      "12",
-     ".647",
+     ".657",
      "3.5"
+    ]
+   },
+   {
+    "team": "Detroit Pistons",
+    "us": false,
+    "values": [
+     "21",
+     "13",
+     ".618",
+     "5"
     ]
    },
    {
@@ -1523,17 +1553,7 @@
      "20",
      "13",
      ".606",
-     "5"
-    ]
-   },
-   {
-    "team": "Detroit Pistons",
-    "us": false,
-    "values": [
-     "20",
-     "13",
-     ".606",
-     "5"
+     "5.5"
     ]
    },
    {
@@ -1543,7 +1563,7 @@
      "20",
      "14",
      ".588",
-     "5.5"
+     "6"
     ]
    },
    {
@@ -1551,9 +1571,9 @@
     "us": false,
     "values": [
      "18",
-     "15",
-     ".545",
-     "7"
+     "16",
+     ".529",
+     "8"
     ]
    },
    {
@@ -1563,7 +1583,7 @@
      "17",
      "17",
      ".500",
-     "8.5"
+     "9"
     ]
    },
    {
@@ -1573,7 +1593,17 @@
      "16",
      "18",
      ".471",
-     "9.5"
+     "10"
+    ]
+   },
+   {
+    "team": "Toronto Raptors",
+    "us": false,
+    "values": [
+     "15",
+     "19",
+     ".441",
+     "11"
     ]
    },
    {
@@ -1583,7 +1613,7 @@
      "15",
      "19",
      ".441",
-     "10.5"
+     "11"
     ]
    },
    {
@@ -1593,17 +1623,7 @@
      "14",
      "19",
      ".424",
-     "11"
-    ]
-   },
-   {
-    "team": "Toronto Raptors",
-    "us": false,
-    "values": [
-     "14",
-     "19",
-     ".424",
-     "11"
+     "11.5"
     ]
    },
    {
@@ -1613,7 +1633,7 @@
      "13",
      "20",
      ".394",
-     "12"
+     "12.5"
     ]
    },
    {
@@ -1623,7 +1643,7 @@
      "13",
      "21",
      ".382",
-     "12.5"
+     "13"
     ]
    },
    {
@@ -1631,9 +1651,9 @@
     "us": false,
     "values": [
      "12",
-     "22",
-     ".353",
-     "13.5"
+     "23",
+     ".343",
+     "14.5"
     ]
    },
    {
@@ -1641,9 +1661,9 @@
     "us": false,
     "values": [
      "5",
-     "30",
-     ".143",
-     "21"
+     "31",
+     ".139",
+     "22"
     ]
    }
   ]
@@ -1732,8 +1752,8 @@
   }
  ],
  "tier": "Playoff team",
- "tldr": "Atlanta closed 2026 with a 128-111 win over Milwaukee and climbed to 3rd in the East. Nickeil Alexander-Walker scored 32. Jalen Johnson is still out.",
- "updatedAt": "2027-01-01",
+ "tldr": "Atlanta closed 2026 with a 128-111 win over Milwaukee. The Hawks are 20-13 and fourth in the East. Hot Dallas visits Saturday, and its star, Cooper Flagg, may not play.",
+ "updatedAt": "2027-01-02",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "NBA salaries are widely tracked, but outlets differ slightly on a few players because of bonuses, and two-way pay was not listed.",

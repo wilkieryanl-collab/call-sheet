@@ -1,7 +1,7 @@
 {
  "id": "atp",
  "kind": "tour",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "phase": "in-season",
  "seasonLabel": "2027 season, week 1",
  "tldr": "The 2027 season is under way with the United Cup in Australia. Alexander Zverev starts the year at No. 1, and Jannik Sinner will miss the Australian Open, which begins January 17, after knee surgery.",
@@ -12,7 +12,7 @@
   },
   {
    "tag": "On now",
-   "text": "The United Cup, a mixed team event, runs through January 10. Croatia beat Kazakhstan in the opener. Ben Shelton, Coco Gauff and the Americans start Saturday in Perth against Kazakhstan."
+   "text": "The United Cup, a mixed team event, runs through January 10. Croatia and Switzerland won their openers on Friday. Ben Shelton, Coco Gauff and the Americans were set to start Saturday in Perth against Kazakhstan."
   },
   {
    "tag": "Injury",
@@ -47,6 +47,14 @@
  "news": [
   {
    "date": "2027-01-01",
+   "headline": "Brisbane ATP draw: Zverev starts with Vallejo",
+   "source": "Tennis Majors",
+   "summary": "No. 1 Alexander Zverev opens the Brisbane International against Adolfo Daniel Vallejo of Paraguay. Defending champion Daniil Medvedev faces Denis Shapovalov, and American Taylor Fritz plays Alexei Popyrin. Joao Fonseca pulled out with a knee problem.",
+   "url": "https://www.tennismajors.com/atp/brisbane-international-atp-250/brisbane-atp-draw-zverev-starts-with-vallejo-halys-faces-rinderknech-in-round-one-868723.html",
+   "why": "It is the last real warm-up week for many players before the Australian Open."
+  },
+  {
+   "date": "2027-01-01",
    "headline": "Dino Prizmic's stunning comeback helps Croatia win Perth opener",
    "source": "ATP Tour",
    "summary": "Croatia beat Kazakhstan on the first day of the United Cup in Perth. Dino Prizmic was down a set and well behind in the second before beating Aleksandr Shevchenko 4-6, 6-3, 6-4. Mate Pavic and Donna Vekic won the mixed doubles. Both teams are in the same group as the United States.",
@@ -76,14 +84,6 @@
    "url": "https://lastwordonsports.com/tennis/2026/12/22/frances-tiafoe-2026-resurgence/",
    "summary": "Frances Tiafoe finished 2026 ranked eighth in the world. He reached three finals and won the grass event in Halle, beating Taylor Fritz for his first title since 2023. He also made the Cincinnati final, where he lost to Arthur Fils.",
    "why": "The US now has three men in the top 10."
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards",
-   "source": "ATP Tour",
-   "url": "https://www.atptour.com/en/news/atp-awards-2026-all-winners",
-   "summary": "Alexander Zverev was honored as the year-end No. 1, the first German to finish on top of the ATP rankings. His father, Alexander Zverev Sr., was named Coach of the Year. Jannik Sinner was voted fans' favorite for the fourth straight year, and Carlos Alcaraz won the sportsmanship award for the third time. Rafael Jodar of Spain was the breakthrough player.",
-   "why": "It is a quick guide to the names that mattered most this year."
   }
  ],
  "nextEvent": {

@@ -289,6 +289,14 @@
  },
  "news": [
   {
+   "date": "2027-01-01",
+   "headline": "FSU Football Reaches 20 Transfer Portal Departures",
+   "source": "Yahoo Sports",
+   "summary": "Defensive lineman Judah Daniels is the latest Florida State player to say he will transfer. That makes about 20 before the window even opens on Monday. Daniels played in one game.",
+   "url": "https://sports.yahoo.com/college-football/articles/fsu-football-reaches-20-transfer-130004789.html",
+   "why": "New coach Glenn Schumann has a lot of spots to fill."
+  },
+  {
    "date": "2026-12-22",
    "headline": "Florida State DL Mandrell, Darryll Desir intend to enter transfer portal",
    "source": "On3",
@@ -319,18 +327,10 @@
    "summary": "Safety Ashlynd Barker announced on social media that he is entering the 2027 NFL Draft after four seasons at Florida State. The Columbus, Georgia, native played 48 games for the Seminoles and started 21. He finished 2026 with 71 tackles, third most on the team, plus two interceptions. His next stop is the Senior Bowl, a showcase game for NFL scouts, on Jan. 30 in Mobile, Alabama.",
    "url": "https://247sports.com/college/florida-state/article/florida-state-safety-ashlynd-barker-releases-farewell-message-as-he-declares-for-nfl-draft-294556913/",
    "why": "He is a likely FSU name to follow on draft weekend."
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Florida State Raises $33.4M Amid Coach Glenn Schumann Hiring",
-   "source": "Front Office Sports",
-   "summary": "Seminole Boosters, the group that raises money for FSU athletics, has brought in $33.4 million since Nov. 1, according to its chief executive, Stephen Ponder. He estimated that donor renewals jumped from about 30 a week to more than 300 a week after Schumann was hired on Nov. 23. The boosters have also partnered with The Battle's End, the group that arranges endorsement money for players, to combine their fundraising.",
-   "url": "https://frontofficesports.com/article/florida-state-raises-33-4m-amid-coach-glenn-schumann-hiring/",
-   "why": "Donor money helps pay for the roster rebuild."
   }
  ],
  "nextGame": null,
- "nextUp": "The transfer portal opens Jan. 4-13, 2027, and the traditional signing period begins Feb. 3, 2027.",
+ "nextUp": "The transfer portal, the window for changing schools, opens Jan. 4 and closes Feb. 8. The traditional signing period begins Feb. 3, 2027.",
  "phase": "offseason",
  "pipeline": {
   "classRank": {
@@ -398,9 +398,10 @@
     "Tre Wisner, RB (plans to enter)",
     "Nehemiah Chandler, CB (plans to enter)",
     "Quindarrius Jones, CB (plans to enter)",
-    "Blake Nichelson, LB (plans to enter)"
+    "Blake Nichelson, LB (plans to enter)",
+    "Judah Daniels, DL (plans to enter)"
    ],
-   "summary": "The window is Jan. 4-13. At least 16 players plan to enter, including two quarterbacks and the top pass rushers. Defensive back Jordan Crutchfield is staying. No incoming transfers yet."
+   "summary": "The window runs Jan. 4 to Feb. 8. At least 20 players plan to enter, including two quarterbacks and the top pass rushers. Defensive back Jordan Crutchfield is staying. No incoming transfers yet."
   }
  },
  "players": [
@@ -623,7 +624,7 @@
   },
   {
    "tag": "PORTAL",
-   "text": "At least 16 players plan to leave when the portal, the window for changing schools, opens Jan. 4. They include defensive linemen Mandrell and Darryll Desir, sack leader Rylan Kennedy, linebacker Blake Nichelson and quarterbacks Kevin Sperry and Malachi Marshall."
+   "text": "At least 20 players plan to leave when the portal, the window for changing schools, opens Jan. 4. They include defensive linemen Mandrell and Darryll Desir, sack leader Rylan Kennedy, linebacker Blake Nichelson and quarterbacks Kevin Sperry and Malachi Marshall."
   }
  ],
  "ranking": null,
@@ -1009,7 +1010,7 @@
  ],
  "tier": "Rebuilding",
  "tldr": "FSU went 5-7, fired Mike Norvell on Nov. 1 and hired Georgia defensive coordinator Glenn Schumann, who is rebuilding the staff and roster.",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "FSU does not publish what it pays players, so most figures here are outside estimates of market value for 2026, not actual contracts.",

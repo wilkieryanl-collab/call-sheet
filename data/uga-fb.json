@@ -254,10 +254,10 @@
   },
   {
    "date": "2027-01-01",
-   "headline": "Georgia DL Elijah Griffin likely out for rest of postseason after Peach Bowl injury",
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-georgia-dl-elijah-griffin-likely-out-for-rest-of-postseason-after-peach-bowl-injury-011352784.html",
-   "summary": "Starting defensive tackle Elijah Griffin was carted off in the third quarter with a right knee injury. ESPN reported that it is likely season-ending, with more tests to come.",
+   "headline": "Georgia believes Elijah Griffin's injury significant, but further testing needed",
+   "source": "ESPN",
+   "url": "https://www.espn.com/college-football/story/_/id/50942123/sources-georgia-elijah-griffin-suffers-season-ending-injury",
+   "summary": "Starting defensive tackle Elijah Griffin was carted off in the third quarter with a right knee injury. ESPN reports that Georgia is bracing to play the rest of the postseason without him. More tests are planned.",
    "why": "He is one of Georgia's best young players, and the defensive line has to cover for him in the semifinal."
   },
   {
@@ -396,7 +396,7 @@
    "out": [
     "Maurice Hayes, cornerback, says he plans to transfer"
    ],
-   "summary": "The portal, the window when players can change schools, opens Jan. 4 and closes Jan. 13, with extra time for playoff teams. Quarterback is the big question with Stockton out of eligibility."
+   "summary": "The portal, the window when players can change schools, opens Jan. 4 and closes Feb. 8. Quarterback is the big question with Stockton out of eligibility."
   }
  },
  "players": [
@@ -634,7 +634,7 @@
   },
   {
    "tag": "INJURY",
-   "text": "Star defensive tackle Elijah Griffin was carted off Friday with a right knee injury. ESPN reported that his season is likely over. Georgia has not given an update."
+   "text": "Star defensive tackle Elijah Griffin was carted off Friday with a right knee injury. Georgia believes it is significant and expects to play the rest of the playoff without him, though more tests are coming."
   }
  ],
  "ranking": "No. 1 CFP seed, No. 1 AP",
@@ -1044,7 +1044,7 @@
  ],
  "tier": "Title contender",
  "tldr": "Georgia beat BYU 31-15 in the Peach Bowl and is one win from the national title game. Next: the Orange Bowl semifinal on Thursday, Jan. 14, at 7:30 PM ET against Texas or Wake Forest.",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "Georgia does not publish what it pays players, so these are outside estimates of market value and not actual contracts.",
@@ -3297,6 +3297,17 @@
      "post": true,
      "result": "W",
      "score": "31-15"
+    },
+    {
+     "date": "2027-01-14",
+     "opponent": "Texas or Wake Forest",
+     "homeAway": "neutral",
+     "venue": "Hard Rock Stadium",
+     "city": "Miami Gardens, FL",
+     "note": "Playoff Semifinal at the Capital One Orange Bowl",
+     "post": true,
+     "time": "7:30 PM ET",
+     "tv": "TNT"
     }
    ]
   },

@@ -217,7 +217,7 @@
   }
  ],
  "nextGame": {
-  "brief": "App State gets a quick chance to fix things. South Alabama is 9-7 and 1-2 in the Sun Belt, and it is only 1-4 on the road. Jalen Langsy leads the Jaguars with 18.7 points a game, and Stephen Williams grabs 7.8 rebounds. The Mountaineers need to clean up their defense and rebounding after Troy beat them badly in both.",
+  "brief": "App State gets a quick chance to fix things. South Alabama is 9-7 and 1-2 in the Sun Belt, and it is only 1-4 on the road. Jalen Langsy leads the Jaguars with 18.7 points a game, and Stephen Williams grabs 7.8 rebounds. The Mountaineers need to clean up their defense and rebounding after Troy beat them badly in both. App State is favored by 5.5 points, so it is expected to win by about 5 or 6.",
   "date": "2027-01-02",
   "homeAway": "home",
   "keysThem": [
@@ -230,7 +230,27 @@
    "Stop fouling. Troy made 24 free throws.",
    "Keep the threes coming after an 11-of-21 day."
   ],
-  "odds": null,
+  "odds": {
+   "asOf": "2027-01-02",
+   "books": [
+    {
+     "asOf": "2027-01-02",
+     "book": "DraftKings",
+     "moneyline": "-247",
+     "spread": "APP -5.5",
+     "total": "133.5",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911964",
+     "via": "ESPN"
+    }
+   ],
+   "consensus": {
+    "moneyline": "APP -247",
+    "spread": "APP -5.5",
+    "total": "133.5"
+   },
+   "source": "DraftKings line shown on ESPN",
+   "sourceUrl": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911964"
+  },
   "opponent": "South Alabama",
   "opponentRecord": "9-7",
   "stakes": "A chance to get back over .500 in the Sun Belt before a tough trip to Arkansas State.",
@@ -632,7 +652,7 @@
    "homeAway": "away",
    "result": null,
    "score": null,
-   "time": "8:00 PM ET",
+   "time": "7:00 PM ET",
    "venue": "First National Bank Arena",
    "city": "Jonesboro, AR",
    "tv": "ESPNU",
@@ -1292,7 +1312,7 @@
  ],
  "tier": "Middle of the pack",
  "tldr": "App State is 9-6 and 1-1 in the Sun Belt after an 85-75 home loss to Troy on Thursday. The defense is usually the strength, but not that day. South Alabama visits Saturday.",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "contracts": {
   "asOf": "2026-12-23",
   "note": "App State does not publish what it pays players and no outlet has reported figures for this roster, so the list shows class year instead.",
@@ -2479,7 +2499,7 @@
      "homeAway": "away",
      "venue": "First National Bank Arena",
      "city": "Jonesboro, AR",
-     "time": "8:00 PM ET",
+     "time": "7:00 PM ET",
      "tv": "ESPNU"
     },
     {
@@ -2550,7 +2570,8 @@
      "homeAway": "home",
      "venue": "Holmes Convocation Center",
      "city": "Boone, NC",
-     "time": "1:00 PM ET"
+     "time": "1:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-10",
@@ -2558,7 +2579,8 @@
      "homeAway": "away",
      "venue": "Atlantic Union Bank Center",
      "city": "Harrisonburg, VA",
-     "time": "7:00 PM ET"
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-13",
@@ -2566,7 +2588,8 @@
      "homeAway": "home",
      "venue": "Holmes Convocation Center",
      "city": "Boone, NC",
-     "time": "1:00 PM ET"
+     "time": "1:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-18",
@@ -2574,7 +2597,8 @@
      "homeAway": "home",
      "venue": "Holmes Convocation Center",
      "city": "Boone, NC",
-     "time": "6:30 PM ET"
+     "time": "6:30 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-20",
@@ -2582,7 +2606,8 @@
      "homeAway": "away",
      "venue": "GSU Convocation Center",
      "city": "Atlanta, GA",
-     "time": "3:00 PM ET"
+     "time": "3:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-23",
@@ -2590,7 +2615,8 @@
      "homeAway": "away",
      "venue": "The HTC Center",
      "city": "Conway, SC",
-     "time": "7:00 PM ET"
+     "time": "7:00 PM ET",
+     "tv": "ESPN+"
     },
     {
      "date": "2027-02-26",
@@ -2598,7 +2624,8 @@
      "homeAway": "home",
      "venue": "Holmes Convocation Center",
      "city": "Boone, NC",
-     "time": "6:30 PM ET"
+     "time": "6:30 PM ET",
+     "tv": "ESPN+"
     }
    ]
   }
